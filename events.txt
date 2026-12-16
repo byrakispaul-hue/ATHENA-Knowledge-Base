@@ -1,21 +1,201 @@
-ATHENA Knowledge Base v0.1 | events
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Events
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Dominion Warzone is described as a week-long cross-server competition ending in an invasion. Guild vs Guild concerns territory and coordination. Shadowfront is a guild combat event. Operation Blackout involves Tithe Collector fleets and Collector Orders. Trade Route Defense involves convoy protection in three phases. Arms Race involves five training-fleet waves. Top 100 Galactic Traders is described as a seven-day development and PvP event with Gram blueprints. United Frontline is described as cooperative shrine combat, but a later editorial reports suspension; check availability. Crime Hunt offers Jodie fragments; Starry Recruitment offers Evan Rogers and Killer Bee fragments. Calamity Befalls offers Cocoon fragments and modules. KABOOM ROBOTS emphasizes area damage. Paths to Dominance concerns Xarnas. Schedules, rewards, entry limits and server eligibility must be checked in-game.
+DOMINION WARZONE
 
-Sources:
+Category: Server versus Server (SvS).
+
+The community guide describes five preparation
+days followed by a cross-server battle.
+
+Preparation points determine which server
+becomes the attacker and which becomes
+the defender.
+
+The main objective is control of the
+Ascendancy Fortress.
+
+Season 2 introduces elimination rounds
+and seasonal server rankings.
+
+Source:
+https://fgf1125.com/
 https://fgfwiki.com/en/events/dominion_war_zone
-https://fgfwiki.com/en/events/gvg
-https://fgfwiki.com/en/events/shadowfront
-https://fgfwiki.com/en/events/operation_blackout
-https://fgfwiki.com/en/events/trade_route_defense
-https://fgfwiki.com/en/events/arms_race
-https://fgfwiki.com/en/events/top100_traders
-https://fgfwiki.com/en/events/united_frontline
-https://fgfwiki.com/en/events/crime_hunt
-https://fgfwiki.com/en/events/calamity
-https://fgfwiki.com/en/events/starry_recruitment
-https://fgfwiki.com/en/events/kaboom
-https://fgfwiki.com/en/events/battle_trial
-https://fgfwiki.com/en/events/dominance
+
+COMMERCE GUILD DUEL
+
+Competitive event between Commerce Guilds.
+
+Coordinate resource consumption, upgrades
+and other activities with daily scoring tasks.
+
+The December 2026 update introduces a Sunday
+Stand Down stage with rewards related to
+combat craft losses during Duel Day.
+
+Source:
 https://fgfwiki.com/en/events/commerce_guild_duel_league
+
+SHADOWFRONT
+
+Category: Guild combat event.
+
+Coordinate fleet deployment and participation.
+During certain Vault awakening phases,
+resource nodes can restore minor flagship damage.
+
+Players are restricted from leaving their
+Commerce Guild on Battle Day.
+
+Source:
+https://fgfwiki.com/en/events/shadowfront
+
+UNITED FRONTLINE
+
+Category: Cross-server cooperative boss event.
+
+Availability and schedules depend on server
+eligibility. Recent release notes describe
+Friday testing on selected servers.
+
+Source:
+https://fgfwiki.com/en/events/united_frontline
+
+TRADE ROUTE DEFENSE
+
+Category: Escort and tower defense.
+
+The community guide reports a five-day cycle.
+Confirm the current schedule in-game.
+
+Source:
+https://fgfwiki.com/en/events/trade_route_defense
+
+PATHS TO DOMINANCE
+
+Category: Fortress conquest.
+
+Reported duration: 24 hours.
+Coordinate guild participation and objectives.
+
+Source:
+https://fgfwiki.com/en/events/dominance
+
+OPERATION BLACKOUT
+
+The event includes Tithe Collector targets.
+The search function is accessible through
+the main game interface.
+
+Source:
+https://fgfwiki.com/en/events/operation_blackout
+
+KABOOM, ROBOTS!
+
+Category: Ground combat.
+
+Rankings prioritize kill counts.
+Completion time resolves tied kill counts.
+
+Source:
+https://fgfwiki.com/en/events/kaboom
+
+AMUSEMENT PARK DEFENSE
+
+New ground combat event introduced
+in December 2026.
+
+Scheduled to alternate with Kaboom, Robots!
+from Sunday to Monday.
+
+Initially available on selected test servers.
+Availability on Server #1130 is unconfirmed.
+
+BATTLE TRIAL
+
+Challenge-based combat event.
+
+Stage 10 enemy strength was reduced
+in a previous game update.
+
+Source:
+https://fgfwiki.com/en/events/battle_trial
+
+DISCIPLE HUNTING GROUNDS
+
+Consult the dedicated hunting-grounds.txt
+knowledge file for detailed information.
+
+Always distinguish general game mechanics
+from Server #1130 rules.
+
+SEASON 2: AROMABLOOM TRADE WAR
+
+New seasonal guild event introduced
+with the Siwenna map.
+
+December updates increased chest analysis
+progress from selected Trader Commissions.
+
+ADDITIONAL EVENT REFERENCES
+
+Arms Race:
+https://fgfwiki.com/en/events/arms_race
+
+Top 100 Traders:
+https://fgfwiki.com/en/events/top100_traders
+
+Crime Hunt:
+https://fgfwiki.com/en/events/crime_hunt
+
+Calamity:
+https://fgfwiki.com/en/events/calamity
+
+Starry Recruitment:
+https://fgfwiki.com/en/events/starry_recruitment
+
+Guild versus Guild:
+https://fgfwiki.com/en/events/gvg
+
+GENERAL EVENT STRATEGY
+
+- Check daily scoring objectives.
+- Coordinate participation with guild leaders.
+- Save resources for relevant scoring stages.
+- Claim available milestone rewards.
+- Check event deadlines and server time.
+- Avoid unnecessary fleet losses.
+- Respect server and alliance agreements.
+
+FREE-TO-PLAY STRATEGY
+
+Prioritize achievable milestone rewards.
+Use accumulated resources strategically.
+Coordinate activities with overlapping events.
+Do not assume purchases are necessary.
+
+ACCURACY AND LIMITATIONS
+
+Event schedules, eligibility, minimum guild
+membership, scoring requirements and rewards
+may change between servers and seasons.
+
+Never invent exact requirements or rewards.
+
+Current in-game event descriptions take
+priority over older community guides.
+
+Do not assume every listed event is currently
+available on Server #1130.
+
+GENERAL SOURCES
+
+Community Event Encyclopedia:
+https://fgfwiki.com/en/events
+
+Official game release notes:
+https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599
+
+Official Season 2 gameplay presentation:
+https://www.youtube.com/watch?v=1Pzh0dTLvq4
