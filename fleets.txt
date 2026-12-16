@@ -1,9 +1,196 @@
-ATHENA Knowledge Base v0.1 | fleets
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Fleets
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Select a fleet style to counter the opponent and align champion energy types. Consider command points, component quality and skill order rather than power alone. The community repair guide reports passive durability recovery for active fleets docked at Home Port, excluding trade-route and hangar ships. Verify repair behavior in the current client. No universally optimal lineup is established.
+FLEET OVERVIEW
 
-Sources:
+Fleet effectiveness depends on multiple factors:
+
+- Flagship selection.
+- Champion composition.
+- Combat Style.
+- Component quality.
+- Command Points.
+- Research progression.
+- Skill order and synergy.
+- Fleet condition.
+
+Displayed Fleet Power alone does not
+guarantee victory against an opponent.
+
+COMBAT STYLES
+
+The three combat Styles are:
+
+- Beam.
+- Kinetic.
+- Ionic.
+
+Community documentation reports the
+following counter relationship:
+
+Beam counters Kinetic.
+Kinetic counters Ionic.
+Ionic counters Beam.
+
+Some community sources contradict this
+relationship. Verify the current in-game
+combat descriptions before treating it
+as definitive.
+
+CHAMPION SYNERGY
+
+Match Champion energy types with the
+combat Style of the fleet where appropriate.
+
+Consider offensive abilities, defensive
+abilities and skill interactions.
+
+Do not select Champions based exclusively
+on individual power or rarity.
+
+A coordinated composition may perform
+better than a collection of individually
+powerful Champions.
+
+FLAGSHIP SELECTION
+
+Select a Flagship according to:
+
+- Intended combat role.
+- Available Champions.
+- Component compatibility.
+- Opponent's combat Style.
+- Available upgrade resources.
+
+There is no universally optimal Flagship
+for every combat situation.
+
+COMMAND POINTS
+
+Community combat documentation associates
+Command Points with combat effectiveness.
+
+Exact damage and mitigation formulas
+require independent verification.
+
+FLEET COMPONENTS
+
+Core components determine combat Style,
+according to community documentation.
+
+Other components contribute to fleet
+attributes and overall effectiveness.
+
+Prioritize upgrades that complement
+the fleet's intended combat role.
+
+PVP FLEET STRATEGY
+
+Recommended approach:
+
+- Examine the opponent's fleet composition.
+- Consider combat Style advantages.
+- Evaluate Champion synergy.
+- Check fleet condition before attacking.
+- Avoid relying exclusively on Fleet Power.
+- Review battle reports after engagements.
+- Adjust composition based on actual results.
+
+PVE FLEET STRATEGY
+
+Recommended approach:
+
+- Balance damage output and survivability.
+- Minimize unnecessary repair expenditure.
+- Select fleets appropriate to the target.
+- Improve efficiency through repeated testing.
+- Preserve stronger fleets for difficult targets.
+
+FLEET REPAIR AND RECOVERY
+
+Home Port repair is discussed in
+community documentation.
+
+Exact repair rates, resource costs,
+passive recovery conditions and repair
+bonuses require in-game verification.
+
+Avoid unnecessary engagements when
+fleet recovery would delay important
+events or alliance operations.
+
+MULTIPLE FLEET MANAGEMENT
+
+Recommended fleet allocation:
+
+Fleet 1:
+Primary combat fleet.
+
+Fleet 2:
+Secondary combat or support fleet.
+
+Fleet 3:
+Additional combat or PvE fleet.
+
+Fleet 4:
+Flexible fleet for additional operations,
+if the fourth Battle Queue is unlocked.
+
+These are strategic recommendations,
+not mandatory fleet assignments.
+
+FREE-TO-PLAY STRATEGY
+
+- Prioritize development of the main fleet.
+- Avoid distributing scarce upgrade materials
+  across too many Flagships and Champions.
+- Develop secondary fleets gradually.
+- Coordinate upgrades with suitable events.
+- Analyze battle reports before investing.
+- Focus on long-term combat efficiency.
+
+ALLIANCE OPERATIONS
+
+Coordinate fleet deployment with
+alliance leadership during organized events.
+
+Respect applicable server rules,
+alliance agreements and diplomatic policies.
+
+Do not confuse alliance-specific rules
+with universal game mechanics.
+
+BATTLE REPORT ANALYSIS
+
+When evaluating a defeat, consider:
+
+- Opponent's combat Style.
+- Champion composition.
+- Command Point differences.
+- Component quality.
+- Skill interactions.
+- Fleet condition.
+- Research and combat bonuses.
+
+A higher displayed Fleet Power does not
+necessarily explain the battle outcome.
+
+ACCURACY AND LIMITATIONS
+
+Do not invent exact fleet statistics,
+damage formulas, repair costs or bonuses.
+
+Distinguish strategic recommendations
+from confirmed game mechanics.
+
+Current in-game information takes priority
+over older community documentation.
+
+SOURCES
+
 https://fgfwiki.com/en/guides/fleet-power
+
 https://fgfwiki.com/en/guides/home-port-repair
+
 https://fgfwiki.com/en/guides/combat-math
