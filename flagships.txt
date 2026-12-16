@@ -1,9 +1,179 @@
-ATHENA Knowledge Base v0.1 | flagships
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Flagships
+Game: Foundation: Galactic Frontier
+Updated: 2026-12-16
+Status: Community reference. Verify current in-game statistics.
 
-Core components determine fleet damage style. Other components improve attributes. The community guide describes Gungnir as an energy-control flagship. Breakthroughs use Prismatic Cores; the guide recommends balanced module progression at levels 3, 6 and 9 across Gram, Opportunity and Demerzel. Check current upgrade probabilities and costs in-game. The introductory export lists other flagship names without corroboration; do not assume they exist.
+1. FLAGSHIP FUNDAMENTALS
 
-Sources:
+A flagship's hull and its damage style are separate concepts.
+
+Available damage styles:
+- Beam
+- Kinetic
+- Ionic
+
+The installed Core Component determines the fleet's damage style. Flagships are not permanently restricted to one damage style.
+
+2. GRAM
+
+Primary role: Sustained combat, healing and mobility.
+Primary scaling: INT (Intelligence).
+
+Reported abilities:
+- Relentless Strike: Healing and champion energy regeneration.
+- Blitz Assault: Reported 15% movement speed bonus.
+- Get the Jump: Passive attribute improvements.
+
+Recommended for:
+- Early progression.
+- Sustained PvE combat.
+- Fleets focused on healing and champion abilities.
+- Players with limited upgrade resources.
+
+Prioritize Intelligence, survivability and compatible champions.
+
+3. OPPORTUNITY
+
+Primary role: Trading and offensive combat.
+Primary scaling: ATK (Attack).
+
+Strengths:
+- Cargo capacity.
+- Trading efficiency.
+- Strong offensive potential.
+
+Weaknesses:
+- Limited defensive capabilities compared with more durable builds.
+
+Suitable for aggressive fleets and burst damage strategies.
+
+4. DEMERZEL
+
+Primary role: Combat control and enemy disruption.
+Primary scaling: ATK (Attack).
+
+Strengths:
+- Enemy energy disruption.
+- Offensive debuffs.
+- PvP-oriented strategies.
+
+Tactical Oppression is reported to unlock at promotion rank 1 and reduce enemy Attack and Intelligence.
+
+Verify current ability values in-game.
+
+5. GUNGNIR
+
+Primary role: Energy management and combat pacing.
+
+A community guide reports the following effects at maximum upgrades:
+- 720 additional energy per rotation.
+- Enemy energy recovery reduced by 300.
+- Accumulating combat bonuses reaching 25%.
+
+These values are community-reported and may depend on upgrade levels or game versions.
+
+Gungnir is particularly interesting for advanced fleets, extended battles and rally-oriented strategies.
+
+Its effectiveness depends on blueprint progression and champion compatibility.
+
+6. CHAMPION RESONANCE
+
+Matching champion styles can improve fleet attributes.
+
+Reported resonance bonuses:
+- Two matching champions: 10%.
+- Three matching champions: 20%.
+
+Relevant attributes include ATK, DEF and INT.
+
+Check the active resonance indicators in the fleet interface.
+
+Champion promotion levels, ability synergy and formation order also influence combat performance.
+
+7. FLAGSHIP PROMOTION
+
+Promotion requires flagship blueprints.
+
+Community-reported blueprint requirements:
+
+Rank 1: 100
+Rank 2: 200
+Rank 3: 400
+Rank 4: 600
+Rank 5: 800
+Rank 6: 1200
+
+Reported cumulative requirement: 3300 blueprints.
+
+Verify requirements before spending resources.
+
+8. COMPONENTS AND MODULES
+
+The Core Component determines damage style.
+
+Other components improve combat attributes.
+
+Choose components according to:
+- Flagship ability scaling.
+- Champion compatibility.
+- Fleet combat role.
+- Enemy composition.
+- Component quality and progression.
+
+9. PRISMATIC CORES AND BREAKTHROUGHS
+
+Prismatic Cores are required for module breakthroughs.
+
+A community guide reports an initial success probability of 4%, with guaranteed success on attempt 40 for the described upgrade cycle.
+
+Higher breakthrough stages may have different probabilities and resource costs.
+
+A balanced progression strategy is to improve several flagships through stages 3, 6 and 9 rather than exhausting resources on one ship.
+
+Check current breakthrough conditions in-game.
+
+10. FLEET BUILDING RECOMMENDATIONS
+
+- Build around available and promoted champions.
+- Match champion styles with the installed Core Component.
+- Prioritize attributes that improve flagship abilities.
+- Avoid spreading limited resources across too many fleets.
+- Consider PvE, PvP, trading and rally requirements separately.
+- Do not assume that higher Combat Power always guarantees victory.
+- Follow applicable AOTA and server rules.
+
+There is no universally best flagship for every player.
+
+11. SOURCES
+
+Flagship Guide:
+https://fgfwiki.com/en/flagships
+
+Gungnir Guide:
 https://fgfwiki.com/en/guides/gungnir-guide
+
+Prismatic Cores:
 https://fgfwiki.com/en/guides/prismatic-cores
+
+Fleet Power:
 https://fgfwiki.com/en/guides/fleet-power
+
+Flagship Promotion:
+https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-flagship-promotion
+
+Gram Build:
+https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-gram
+
+Flagship Formation Builder:
+https://www.allclash.com/all-flagship-formations-in-foundation-galactic-frontier/
+
+Flagship Strategy:
+https://foundationgalacticfrontiergame.wiki/tier-list/flagships/
+
+12. ACCURACY NOTES
+
+Community guides may contain outdated or conflicting information.
+
+Do not invent abilities, statistics, unlock requirements or upgrade costs.
+
+When sources disagree, explain the uncertainty and recommend checking the current in-game description.
