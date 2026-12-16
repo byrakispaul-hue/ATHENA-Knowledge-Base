@@ -1,75 +1,76 @@
+
 {
-  "version": "0.1",
+  "version": "0.2",
   "language": "en",
   "files": [
     {
       "file": "combat.txt",
-      "topics": "Combat, damage types, counters, CP, stats",
+      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP",
       "status": "community_unverified"
     },
     {
       "file": "flagships.txt",
-      "topics": "Flagships, Gram, Opportunity, Demerzel, Gungnir, modules",
+      "topics": "Flagships, Gram, Opportunity, Demerzel, Gungnir, modules, components, core components, breakthroughs, Prismatic Cores, ship upgrades",
       "status": "community_unverified"
     },
     {
       "file": "champions.txt",
-      "topics": "Champions, heroes, abilities, synergy, crew",
+      "topics": "Champions, heroes, abilities, skills, synergy, crew, energy compatibility, promotion, Champion development, combinations",
       "status": "community_unverified"
     },
     {
       "file": "fleets.txt",
-      "topics": "Fleet composition, escorts, repair, formation",
+      "topics": "Fleet composition, escorts, repair, formation, fleet power, fleet configuration, survivability, Auto-Raid, fleet optimization",
       "status": "community_unverified"
     },
     {
       "file": "events.txt",
-      "topics": "Events, SvS, GvG, Shadowfront, rewards",
+      "topics": "Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards",
       "status": "community_unverified"
     },
     {
       "file": "hunting-grounds.txt",
-      "topics": "Hunting Grounds, orbs, PvP, zones",
-      "status": "missing_game_data"
+      "topics": "Disciple Hunting Grounds, Glory Orbs, Energy Bodies, Glory Points, PvP zones, passive systems, tagging, friendly PvP, Gu, Epunamun, Apedemak, Kibuka, rankings, event duration, rewards",
+      "status": "community_unverified"
     },
     {
       "file": "buildings.txt",
-      "topics": "Buildings, construction, HQ, core, queues",
+      "topics": "Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed",
       "status": "community_unverified"
     },
     {
       "file": "research.txt",
-      "topics": "Research, technology, Computing Nexus, resistance",
+      "topics": "Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities",
       "status": "community_unverified"
     },
     {
       "file": "resources.txt",
-      "topics": "Resources, vouchers, credits, recycling, shops",
+      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management",
       "status": "community_unverified"
     },
     {
       "file": "alliances.txt",
-      "topics": "Alliances, guild roles, cooperation, occupation",
+      "topics": "Alliances, guild roles, Chairman, Viceroy, Warmonger, Diplomat, Recruiter, leadership, diplomacy, cooperation, mergers, member transfers, non-aggression agreements, war declarations, conflict resolution",
       "status": "community_unverified"
     },
     {
       "file": "planets.txt",
-      "topics": "Planet Ports, Star Ports, Home Port, Siwenna",
+      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion",
       "status": "community_unverified"
     },
     {
       "file": "guilds.txt",
-      "topics": "Guilds, trade, vouchers, commerce, ports",
+      "topics": "Guilds, Commerce Guilds, trade, Guild Vouchers, commerce, ports, Guild store, Guild assistance, collective development, Guild rewards",
       "status": "community_unverified"
     },
     {
       "file": "strategy.txt",
-      "topics": "Strategy, progression, F2P, gift codes, migration",
+      "topics": "Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice",
       "status": "community_unverified"
     },
     {
       "file": "glossary.txt",
-      "topics": "Glossary, ATK, DEF, INT, CP, DR, SvS, GvG",
+      "topics": "Glossary, terminology, abbreviations, definitions, translations, ATK, DEF, INT, CP, DR, SvS, GvG, PvP, PvE, F2P, DPS, HP, AoE, AFK, NAP, FFA, RNG, gaming vocabulary",
       "status": "community_unverified"
     }
   ]
