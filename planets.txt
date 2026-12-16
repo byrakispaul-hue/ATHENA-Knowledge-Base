@@ -1,9 +1,147 @@
-ATHENA Knowledge Base v0.1 | planets
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Planets and Ports
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-A Home Port is a settlement and fleet recall/respawn location. Planet Ports can provide settlement benefits, trade capacity, building speed and daily rewards. Star Ports provide guild benefits but are not Home Ports. Neutral settlement and conquest depend on system level and guild territory. Season 2 guides describe Siwenna systems from levels 8–12, with Orun at the center. Magnetic resistance can be increased through the Electromagnetic Shield Tower, higher-level Home Ports and guild cooperation. Ore Refinery converts Magnetite Ore to Resistance Crystals according to the guide. Check seasonal availability.
+HOME PORT
 
-Sources:
+Each player may have one active Home Port.
+Eligible port levels depend on Energy Core level.
+
+Benefits:
+- Settlement bonuses.
+- Fleet recall and respawn.
+- Recall charges regenerate every 15 minutes.
+- Better Trader Commissions.
+- Greater trading capacity and fleet reach.
+
+PLANET PORTS
+
+Guild-controlled planets provide:
+- Resource income.
+- Guild ranking points.
+- Settlement opportunities.
+
+Research can increase the guild's Planet
+Port capacity to 16.
+
+Neutral ports in systems up to Level 5
+do not generate guild resource income.
+
+HOME PORT BONUSES
+
+Level | Trade Attempts | Building Speed | Daily Reward
+1     | 10             | +2%            | Tier 1
+2     | 16             | +3%            | Tier 2
+3     | 20             | +3%            | Tier 3
+4     | 26             | +4%            | Tier 4
+5     | 30             | +5%            | Tier 5
+6     | 36             | +5%            | Tier 6
+7     | 40             | +6%            | Tier 7
+8     | 40             | +7%            | Tier 8
+9     | 40             | +8%            | Tier 9
+
+STAR PORTS
+
+Star Ports cannot serve as Home Ports.
+They provide a 20% bonus for trade into
+their system from the player's Home Port.
+
+Stellar Halo bonuses benefit the entire guild.
+Identical Star Port levels do not stack.
+
+STELLAR HALO BONUSES
+
+Level | ATK  | INT  | DEF
+1     | 2%   | 0%   | 0%
+2     | 0%   | 3%   | 0%
+3     | 0%   | 0%   | 4%
+4     | 5%   | 0%   | 0%
+5     | 0%   | 5%   | 0%
+6     | 0%   | 0%   | 7%
+7     | 7%   | 0%   | 7%
+8     | 0%   | 7%   | 7%
+9     | 10%  | 10%  | 0%
+
+PORT OCCUPATION
+
+War declarations require authorized guild
+leadership: Chairman or Executive Manager.
+
+Initial Level 1 Planet Port attacks are
+exempt from prior territorial requirements.
+
+Other Planet Port declarations require
+a Star Port in the same or adjacent system.
+
+Star Port declarations require an existing
+Planet Port in the target system.
+
+After the countdown, attackers have one hour
+to initiate combat.
+
+Victory goes to the fleet delivering the
+final Fortress HP damage.
+
+Temporary protection follows the battle.
+
+OCCUPATION REWARDS
+
+- Guild-wide resource bonuses.
+- Battle participation rewards.
+- First-conquest rewards.
+- Planet Port settlement benefits.
+- Star Port combat bonuses.
+
+OVERLORD SYSTEM
+
+Star Port ownership enables Overlord
+nominations. The official guide lists
+a 10% ATK bonus as an example.
+
+CLAIMING REWARDS
+
+Daily rewards: Trade Network Events.
+Resource income: Guild > Ports > Claim.
+
+STRATEGIC RECOMMENDATIONS
+
+For developing alliances:
+- Begin with achievable Level 1 targets.
+- Coordinate participation and fleet strength.
+- Prioritize economic growth.
+- Consider Star Ports of different levels.
+- Maintain nearby Planet Ports.
+- Coordinate territorial expansion with allies.
+- Respect server and diplomatic agreements.
+
+SEASON-SPECIFIC MECHANICS
+
+Trade Era progression, territorial access,
+magnetic resistance and occupation conditions
+may vary by season.
+
+Consult current in-game requirements before
+planning an occupation.
+
+ACCURACY AND LIMITATIONS
+
+Core mechanics and numerical bonuses are
+documented in official guides dated
+October 21, 2025.
+
+Later updates may change these values.
+Do not invent occupation costs, required
+fleet power or current planetary ownership.
+
+SOURCES
+
+Official Home Port Guide:
+https://www.foundation.game/en/news/official-guide-home-port
+
+Official Port Occupation Guide:
+https://www.foundation.game/en/news/official-guide-port-occupation
+
+Community references:
 https://fgfwiki.com/en/guides/home-port
 https://fgfwiki.com/en/guides/port-occupation
 https://fgfwiki.com/en/guides/season2-siwenna-guide
