@@ -1,8 +1,107 @@
-ATHENA Knowledge Base v0.1 | champions
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Champions
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Match champion energy types to the ships they command. The detailed guide reports two matching champions grant 10% and three grant 20% to ATK, DEF and INT; the introductory section instead claims 15% for three, so verify. Formation order affects skill activation. Names mentioned include Doug Rockwell, Klara, Kama Moai, Jodie Beart, Evan Rogers, Eva von Trier, Aliya, Killer Bee and Cocoon. Exact roles, skills, tier rankings and upgrade costs in the introductory export are not independently validated. Consult current champion cards.
+CHAMPION ENERGY TYPES
 
-Sources:
+- Beam
+- Kinetic
+- Ionic (Ion)
+
+ENERGY COUNTERS
+
+Beam counters Kinetic.
+Kinetic counters Ionic.
+Ionic counters Beam.
+
+The official guide documents a 5% damage
+advantage for favorable energy matchups.
+
+CHAMPION SYNERGY
+
+2 matching Champions:
++10% ATK, DEF and INT.
+
+3 matching Champions:
++20% ATK, DEF and INT.
+
+STAT DEFINITIONS
+
+ATK: Offensive effectiveness.
+DEF: Protection against incoming damage.
+INT: Ability effectiveness, depending
+on the Champion's role.
+
+FORMATION AND SKILL ORDER
+
+Champion abilities activate from left
+to right in the formation.
+
+Consider placing buff and debuff abilities
+before the primary damage dealer.
+
+CHAMPION ROLES
+
+- Damage dealers
+- Defensive Champions
+- Healers
+- Support Champions
+- Buff and debuff specialists
+
+FLEET BUILDING STRATEGY
+
+Prioritize compatible energy types.
+Consider skill interactions, survivability,
+equipment and Champion development.
+
+Do not evaluate a formation exclusively
+by its displayed fleet power.
+
+PVP STRATEGY
+
+Consider enemy energy types, defensive
+abilities, control effects and skill order.
+Respect all applicable server and alliance
+rules.
+
+PVE STRATEGY
+
+Adapt formations to the encounter.
+Balance damage and survivability.
+Use healing or defensive support when needed.
+
+FLAGSHIP COMPATIBILITY
+
+Energy Type and Flagship Style are related
+but distinct mechanics.
+
+The Flagship Core Component determines
+the fleet's damage Style.
+
+Evaluate Champion abilities together with
+Flagship abilities and component bonuses.
+
+ACCURACY AND LIMITATIONS
+
+The official Fleet Power guide supports
+the synergy values and counter cycle above.
+
+Older community summaries contain conflicting
+values. Prefer official documentation and
+current in-game descriptions.
+
+Individual Champion rankings, exact skill
+multipliers, promotion costs and optimal
+named formations require additional verified
+information.
+
+Never invent missing Champion statistics.
+
+SOURCES
+
+Official FunPlus guide:
+https://www.foundation.game/en/news/official-guide-mastering-fleet-power
+
+Community references:
 https://fgfwiki.com/en/guides/fleet-power
 https://fgfwiki.com/en/champions
