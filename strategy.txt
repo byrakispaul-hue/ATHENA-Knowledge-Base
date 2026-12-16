@@ -1,10 +1,345 @@
-ATHENA Knowledge Base v0.1 | strategy
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Strategy
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Prioritize upgrades that improve long-term construction, trade and research. Match fleet style and champions, and coordinate guild events. Avoid assuming that old event or migration dates remain valid. The export describes gift-code redemption through profile settings and rewards via mailbox; check current interface. Migration eligibility and permit costs depend on the active migration notice. Community opinions and proposed changes are not implemented mechanics.
+GENERAL STRATEGY
 
-Sources:
+Successful progression requires a balance
+between economic development, research,
+fleet strength, resource management and
+alliance cooperation.
+
+Total combat power alone does not
+guarantee victory.
+
+EARLY GAME STRATEGY
+
+Recommended priorities:
+
+1. Develop economic infrastructure.
+2. Improve construction efficiency.
+3. Maintain consistent research progress.
+4. Develop a primary combat fleet.
+5. Match Champions with fleet energy types.
+6. Join an active and organized alliance.
+7. Participate in suitable events.
+8. Save rare progression materials.
+
+Avoid distributing valuable resources
+across too many projects simultaneously.
+
+MID GAME STRATEGY
+
+Focus on:
+
+- Improving primary fleet effectiveness.
+- Developing Champion synergy.
+- Improving Flagship components.
+- Expanding economic capabilities.
+- Participating in collective events.
+- Developing Guild technology.
+- Preparing specialized fleets.
+- Improving territorial access.
+
+Identify the weakest part of your
+development before investing resources.
+
+LATE GAME STRATEGY
+
+Recommended objectives:
+
+- Optimize specialized combat fleets.
+- Improve advanced Flagship components.
+- Develop alternative fleet configurations.
+- Coordinate territorial operations.
+- Maintain sustainable resource income.
+- Prepare for competitive events.
+- Strengthen diplomatic cooperation.
+- Support developing alliance members.
+
+FREE-TO-PLAY STRATEGY
+
+Players who do not purchase premium
+packages should prioritize efficiency.
+
+Recommended practices:
+
+- Collect available free rewards.
+- Complete achievable daily activities.
+- Participate in rewarding events.
+- Use available Guild assistance.
+- Save scarce upgrade materials.
+- Concentrate investment on a primary fleet.
+- Avoid unnecessary fleet losses.
+- Compare available shop rewards.
+- Plan upgrades before spending resources.
+
+Do not assume that paid purchases
+are required for successful progression.
+
+RESOURCE MANAGEMENT
+
+Prioritize resources according to
+their long-term strategic value.
+
+Consider:
+
+- Material availability.
+- Replacement difficulty.
+- Upgrade requirements.
+- Expected progression benefits.
+- Event opportunities.
+- Alternative acquisition methods.
+
+Avoid spending rare materials simply
+because an upgrade is available.
+
+Keep reserves for important upgrades
+and unexpected strategic requirements.
+
+CONSTRUCTION STRATEGY
+
+Community guides recommend prioritizing
+buildings that improve long-term
+economic and construction efficiency.
+
+Crew Cabins and Cargo Holds are
+mentioned as useful early priorities.
+
+Repair Cabins and Research Office
+may become increasingly important
+depending on player objectives.
+
+Exact priorities depend on the
+current development stage.
+
+RESEARCH STRATEGY
+
+Balance research between:
+
+- Economic development.
+- Construction efficiency.
+- Combat effectiveness.
+- Fleet survivability.
+- Guild development.
+
+Prioritize technologies that provide
+lasting benefits and support the
+player's main development objectives.
+
+FLEET DEVELOPMENT
+
+A strong fleet requires coordination
+between multiple elements:
+
+- Flagship configuration.
+- Champion selection.
+- Energy type compatibility.
+- Component quality.
+- Research bonuses.
+- Command Points.
+- Combat objectives.
+
+Do not evaluate a fleet exclusively
+by its displayed combat power.
+
+CHAMPION DEVELOPMENT
+
+Concentrate valuable upgrade materials
+on Champions that support the player's
+primary fleet configuration.
+
+Consider:
+
+- Energy type compatibility.
+- Champion abilities.
+- Skill interactions.
+- Survivability.
+- Offensive effectiveness.
+- Intended combat role.
+
+Avoid universal Champion rankings
+without considering fleet composition
+and current game balance.
+
+PVP STRATEGY
+
+Before engaging another player:
+
+- Evaluate the opponent's fleet.
+- Consider energy type advantages.
+- Review available combat information.
+- Assess potential repair costs.
+- Consider alliance consequences.
+- Check applicable server rules.
+
+Avoid unnecessary engagements that
+consume resources without providing
+meaningful strategic benefits.
+
+PVE STRATEGY
+
+Optimize fleet configurations for
+consistent performance against
+non-player opponents.
+
+Consider:
+
+- Damage efficiency.
+- Fleet survivability.
+- Repair requirements.
+- Available rewards.
+- Time investment.
+
+A sustainable fleet may be more useful
+than a configuration that wins quickly
+but suffers excessive losses.
+
+EVENT STRATEGY
+
+Before participating in an event:
+
+1. Read the current event description.
+2. Check eligibility requirements.
+3. Review available rewards.
+4. Identify scoring objectives.
+5. Estimate resource expenditure.
+6. Coordinate with alliance members.
+7. Decide whether participation
+   supports your development goals.
+
+Avoid spending valuable resources
+on rewards that provide less value
+than the resources consumed.
+
+DAILY PROGRESSION
+
+Suggested daily routine:
+
+- Review available activities.
+- Collect eligible rewards.
+- Check construction progress.
+- Check research progress.
+- Review fleet condition.
+- Complete suitable trading activities.
+- Participate in available Guild tasks.
+- Review active events.
+- Communicate with alliance members.
+
+This is a recommended routine,
+not a mandatory game requirement.
+
+ALLIANCE STRATEGY
+
+Effective alliances benefit from:
+
+- Reliable active members.
+- Clear leadership responsibilities.
+- Coordinated development.
+- Collective event participation.
+- Territorial planning.
+- Diplomatic stability.
+- Member training.
+- Fair play.
+
+Support developing members instead
+of concentrating all assistance
+on the strongest players.
+
+TERRITORIAL STRATEGY
+
+Evaluate potential territory according to:
+
+- Available settlement benefits.
+- Resource opportunities.
+- Trade accessibility.
+- Defensive requirements.
+- Strategic location.
+- Alliance objectives.
+- Current occupation requirements.
+
+Territorial expansion should be
+sustainable and coordinated.
+
+DIPLOMATIC STRATEGY
+
+Diplomacy can reduce unnecessary
+conflicts and support long-term
+alliance development.
+
+Recommended principles:
+
+- Respect existing agreements.
+- Communicate before escalating disputes.
+- Maintain reliable partnerships.
+- Avoid unnecessary provocation.
+- Coordinate through authorized leaders.
+- Document important agreements.
+
+SERVER MIGRATION
+
+Migration decisions should consider:
+
+- Server activity.
+- Alliance opportunities.
+- Existing diplomatic relationships.
+- Eligibility requirements.
+- Transfer restrictions.
+- Current migration availability.
+
+Historical migration announcements
+must not be treated as current schedules.
+
+COMMON STRATEGIC MISTAKES
+
+- Spending rare materials without planning.
+- Developing too many fleets simultaneously.
+- Ignoring economic development.
+- Selecting incompatible Champions.
+- Relying exclusively on combat power.
+- Participating in every event regardless
+  of resource costs.
+- Engaging in unnecessary conflicts.
+- Ignoring alliance and server rules.
+- Following outdated guides without
+  checking current game mechanics.
+
+PERSONALIZED STRATEGIC ADVICE
+
+Useful player information includes:
+
+- Current development level.
+- Available Flagships.
+- Available Champions.
+- Primary fleet configuration.
+- Available resources.
+- Current research progress.
+- Main development objectives.
+- Free-to-play or spending preference.
+
+Strategic recommendations should be
+adapted to the player's circumstances.
+
+ACCURACY AND LIMITATIONS
+
+This document combines general strategic
+recommendations with community guide
+references.
+
+Recommendations are not mandatory
+game mechanics.
+
+Exact statistics, upgrade costs,
+event schedules, Champion rankings
+and migration requirements must be
+verified against current game data.
+
+SOURCES
+
 https://fgfwiki.com/en/guides/building-priority
+
 https://fgfwiki.com/en/guides/resource-priority
+
 https://fgfwiki.com/en/guides/fleet-power
+
 https://fgfwiki.com/en/news/migration
