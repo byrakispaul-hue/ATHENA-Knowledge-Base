@@ -1,9 +1,304 @@
-ATHENA Knowledge Base v0.1 | guilds
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Guilds
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Guild members can claim eligible resource earnings through the guild port interface. Home Port level affects trade opportunities and rewards. Guild assistance and commerce are progression tools; exact assistance percentages and trade limits are not verified. The export also describes a third-party FGF Wiki guild management tool; it is not an in-game feature.
+GUILD OVERVIEW
 
-Sources:
+Commerce Guilds allow players to cooperate,
+develop territory, participate in collective
+events and access shared economic benefits.
+
+GUILD MEMBERSHIP BENEFITS
+
+- Access to Guild-controlled Planet Ports.
+- Territory-based resource income.
+- Guild-wide combat bonuses.
+- Coordinated rallies and events.
+- Guild assistance.
+- Guild technology development.
+- Guild Shop access.
+- Collective territorial expansion.
+
+PLANET PORTS
+
+Guild-controlled Planet Ports generate
+resource earnings and occupation points.
+
+Eligible Guild members can establish
+their Home Port at these locations.
+
+Neutral Ports do not generate Guild
+resource earnings.
+
+STAR PORTS
+
+Star Ports provide strategic benefits
+but cannot serve as personal Home Ports.
+
+Benefits include:
+
+- Stellar Halo bonuses.
+- Conditional trade bonuses.
+- Access to Overlord nominations.
+
+GUILD TERRITORY LIMITS
+
+Published guides report:
+
+Maximum Planet Ports: 16.
+Maximum Star Ports: 8.
+Maximum combined Ports: 24.
+
+Planet Port capacity depends on
+Guild research progression.
+
+GUILD RESOURCE EARNINGS
+
+To collect available territory income:
+
+Guild > Ports > Claim.
+
+Income depends on controlled territory.
+
+Members should collect available
+earnings regularly.
+
+Guild membership alone does not guarantee
+a specific amount of daily income.
+
+HOME PORT BENEFITS
+
+A suitable Home Port can improve:
+
+- Trade capacity.
+- Construction speed.
+- Daily reward quality.
+- Available Trader Commissions.
+- Fleet operating range.
+
+Available settlement locations depend
+on territory and Energy Core progression.
+
+STELLAR HALO
+
+Stellar Halo provides Guild-wide bonuses
+associated with controlled Star Ports.
+
+Reported bonuses affect:
+
+- ATK: Attack.
+- INT: Intelligence.
+- DEF: Defense.
+
+The following values are reported
+by community documentation:
+
+Level 1: ATK +2%.
+Level 2: INT +3%.
+Level 3: DEF +4%.
+Level 4: ATK +5%.
+Level 5: INT +5%.
+Level 6: DEF +7%.
+Level 7: ATK +7%, DEF +7%.
+Level 8: INT +7%, DEF +7%.
+Level 9: ATK +10%, INT +10%.
+
+Duplicate Star Ports of the same level
+reportedly do not stack their Halo bonuses.
+
+Verify current values in-game.
+
+STAR PORT TRADE BONUS
+
+Official documentation reports a 20%
+trade bonus for qualifying trades from
+the Home Port into a system where the
+Guild controls the relevant Star Port.
+
+This is not a universal 20% bonus
+to every resource acquisition activity.
+
+OVERLORD SYSTEM
+
+Control of a Star Port allows a Guild
+to nominate an Overlord.
+
+The official guide reports five
+Overlord positions across the Province.
+
+An example of an Overlord benefit
+is a 10% Attack increase.
+
+A Guild cannot hold more than one
+Overlord position per quadrant.
+
+PORT OCCUPATION REWARDS
+
+Depending on eligibility, rewards include:
+
+- Guild-wide resource benefits.
+- Individual participation rewards.
+- First occupation rewards.
+- Home Port settlement benefits.
+- Stellar Halo bonuses.
+
+GUILD TECHNOLOGY
+
+Guild technology supports collective
+development and territorial progression.
+
+Members should coordinate donations
+and research priorities.
+
+Exact technology requirements, costs
+and bonuses must be verified in-game.
+
+GUILD ASSISTANCE
+
+Members can cooperate through the
+Guild Help system.
+
+Check available assistance options
+and current assistance limits in-game.
+
+GUILD VOUCHERS
+
+Guild Vouchers are used in the Guild Shop.
+
+Recommended purchases depend on
+current development priorities.
+
+Consider:
+
+- Technology Speedups.
+- Construction Speedups.
+- Recruitment materials.
+- Rare progression resources.
+
+Check current stock and purchase limits.
+
+GUILD RALLIES
+
+Guild rallies allow coordinated
+participation against eligible targets.
+
+Sacred Tribute rallies are a documented
+source of Prismatic Cores.
+
+Coordinate rally participation with
+other members to improve efficiency.
+
+GUILD GIFTS
+
+Guild gifts provide opportunities
+for collective rewards.
+
+Gift availability, eligibility and limits
+depend on current game mechanics.
+
+Do not assume unlimited gifting or
+unrestricted gifts between Guilds.
+
+JOINING A GUILD
+
+Before joining, consider:
+
+- Member activity.
+- Leadership organization.
+- Controlled territory.
+- Available Home Ports.
+- Event participation.
+- Guild rules.
+- Diplomatic relationships.
+- Time zone compatibility.
+
+LEAVING OR CHANGING GUILDS
+
+Before changing Guilds:
+
+- Claim available territory earnings.
+- Complete ongoing collective activities.
+- Check Home Port eligibility.
+- Review upcoming Guild events.
+- Confirm any membership restrictions.
+- Coordinate with Guild leadership.
+
+Leaving may result in loss of access
+to Guild territory, collective bonuses
+and Guild-specific activities.
+
+Verify any cooldowns in-game.
+
+GUILD EVENT REQUIREMENTS
+
+Some collective events may require
+a minimum number of eligible members.
+
+Requirements can differ by event,
+server progression and game version.
+
+Do not assume that every Guild event
+has the same membership requirement.
+
+GUILD DEVELOPMENT STRATEGY
+
+Recommended priorities:
+
+1. Maintain active membership.
+2. Develop Guild technology.
+3. Secure useful Planet Ports.
+4. Establish reliable economic income.
+5. Coordinate Star Port occupation.
+6. Maintain diplomatic relationships.
+7. Organize collective event participation.
+8. Support developing members.
+
+Territorial expansion should match
+the Guild's ability to defend its assets.
+
+FREE-TO-PLAY STRATEGY
+
+- Collect available Guild income.
+- Participate in suitable rallies.
+- Contribute to Guild development.
+- Use available Guild assistance.
+- Participate in collective events.
+- Spend Guild Vouchers efficiently.
+- Cooperate with experienced members.
+
+ACCURACY AND LIMITATIONS
+
+Official guides describe game mechanics
+at their publication date.
+
+Community guides may contain outdated
+or unverified information.
+
+Current in-game descriptions take
+priority over older documentation.
+
+Do not invent event requirements,
+membership limits, donation costs,
+gift limits or cooldown durations.
+
+Guild-specific policies and diplomatic
+agreements are separate from universal
+game mechanics.
+
+OFFICIAL SOURCES
+
+https://www.foundation.game/en/news/official-guide-home-port
+
+https://www.foundation.game/en/news/official-guide-port-occupation
+
+COMMUNITY SOURCES
+
 https://fgfwiki.com/en/guides/guild-vouchers
+
 https://fgfwiki.com/en/guides/home-port
-https://fgfwiki.com/en/guides/port-occupation
+
+https://fgfwiki.com/guides/port-occupation
+
+https://foundationgalacticfrontierguide.wiki/guides/guilds/
+
+https://fgfdeck.com/guides/resources
