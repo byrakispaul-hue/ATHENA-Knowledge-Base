@@ -1,8 +1,164 @@
-ATHENA Knowledge Base v0.1 | combat
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Combat
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-The detailed Fleet Power guide reports Beam > Kinetic > Ionic > Beam, with a 5% style advantage. The introductory encyclopedia section reverses this cycle; verify in-game before treating it as definitive. ATK affects attacks and relevant skills; INT affects ability output; DEF mitigates incoming damage. Community combat testing suggests command point advantages affect damage and mitigation. Exact formulas and timing require verification.
+ENERGY COUNTER SYSTEM
 
-Sources:
+Energy Type | Strong Against | Weak Against
+Beam        | Kinetic        | Ionic
+Kinetic     | Ionic          | Beam
+Ionic       | Beam           | Kinetic
+
+A favorable energy matchup increases
+damage by 5%.
+
+COMBAT ATTRIBUTES
+
+ATK: Offensive damage.
+DEF: Incoming damage mitigation.
+INT: Effectiveness of Champion abilities,
+including healing and defensive skills.
+
+CHAMPION SYNERGY
+
+Matching Champions to their assigned
+ships provides the following bonuses:
+
+2 matching Champions: +10% ATK, DEF, INT.
+3 matching Champions: +20% ATK, DEF, INT.
+
+FLAGSHIP COMBAT STYLE
+
+The equipped Core Component determines
+the fleet's combat Style.
+
+Countering an opposing Style provides
+a 5% damage advantage.
+
+Do not assume that Energy Type and Style
+bonuses stack additively.
+
+Additional components improve combat
+attributes according to their quality.
+
+SKILL ACTIVATION ORDER
+
+Champion skills execute from the leftmost
+formation position toward the rightmost.
+
+Consider activating support abilities
+before offensive abilities.
+
+COMMAND POINTS
+
+Community combat testing suggests that
+Command Point advantages influence damage
+and damage mitigation.
+
+Exact formulas, thresholds and multipliers
+have not been independently verified.
+
+Do not invent Command Point calculations.
+
+FLEET POWER
+
+Displayed fleet power alone is not
+sufficient to predict a battle outcome.
+
+When evaluating combat effectiveness,
+consider:
+
+- Energy Type compatibility.
+- Flagship Style.
+- Champion synergy.
+- Component quality.
+- Skill interactions.
+- Fleet composition.
+- Research and active bonuses.
+- Current fleet condition.
+
+PVP STRATEGY
+
+Recommended preparation:
+
+1. Examine the opponent's fleet.
+2. Select a favorable Energy Type.
+3. Review Champion compatibility.
+4. Optimize skill activation order.
+5. Check available combat bonuses.
+6. Coordinate with alliance members.
+7. Respect server and alliance rules.
+
+PVE STRATEGY
+
+Adapt fleet composition to the encounter.
+
+If survivability is insufficient, consider
+defensive or healing Champions.
+
+If damage output is insufficient, review
+offensive abilities, components and synergy.
+
+Compare battle reports after changing
+the fleet composition.
+
+BATTLE REPORT ANALYSIS
+
+When available, examine:
+
+- Damage inflicted and received.
+- Fleet losses.
+- Champion performance.
+- Ability effectiveness.
+- Active combat bonuses.
+- Opponent composition.
+
+Use repeated tests under similar conditions
+before drawing conclusions about mechanics.
+
+COMPONENT ACQUISITION
+
+The official guide identifies:
+
+- Glory Shop.
+- Ascendancy Shrines.
+- Tribute Vessels.
+
+Check current availability in-game.
+
+SERVER #1130
+
+General combat mechanics do not override
+server rules or diplomatic agreements.
+
+Always follow the current AOTA rules
+and approved server regulations.
+
+ACCURACY AND LIMITATIONS
+
+Official Fleet Power documentation dated
+December 3, 2025 confirms the Energy Type
+counter cycle and Champion synergy bonuses.
+
+Older community summaries contain
+conflicting information.
+
+Exact damage formulas, critical hit rates,
+counterattack calculations, Command Point
+multipliers and repair costs require
+additional verification.
+
+Current in-game descriptions take priority
+if mechanics have changed.
+
+Never invent combat statistics or guarantee
+victory based on fleet power alone.
+
+SOURCES
+
+Official FunPlus Fleet Power Guide:
+https://www.foundation.game/en/news/official-guide-mastering-fleet-power
+
+Community references:
 https://fgfwiki.com/en/guides/fleet-power
 https://fgfwiki.com/en/guides/combat-math
