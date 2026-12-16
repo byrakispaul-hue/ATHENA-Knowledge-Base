@@ -1,8 +1,286 @@
-ATHENA Knowledge Base v0.1 | alliances
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Alliances
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Commerce Guilds coordinate port occupation, member support and resource earnings. The port guide describes war declarations by chairmen and executive managers, with territorial prerequisites. Guild-owned ports can provide shared benefits. Check current guild research, permissions and occupation limits. AOTA rules are not universal game rules.
+ALLIANCE OVERVIEW
 
-Sources:
+Commerce Guilds provide an organized
+framework for cooperation between players.
+
+Their main objectives include:
+
+- Collective development.
+- Territorial expansion.
+- Resource acquisition.
+- Military coordination.
+- Event participation.
+- Member protection.
+- Diplomatic cooperation.
+
+ALLIANCE LEADERSHIP
+
+Leadership responsibilities may be
+distributed among the following roles:
+
+CHAIRMAN
+Overall leadership, administration,
+strategic direction and decision-making.
+
+VICEROY
+Supports the Chairman and coordinates
+leadership activities.
+
+WARMONGER
+Coordinates military operations,
+combat preparation and fleet strategy.
+
+DIPLOMAT
+Manages external relationships,
+negotiations and conflict resolution.
+
+RECRUITER
+Coordinates recruitment, member
+integration and membership development.
+
+These descriptions represent organizational
+responsibilities. Exact in-game permissions
+must be verified in the current game interface.
+
+MEMBERSHIP MANAGEMENT
+
+Effective alliances should establish:
+
+- Clear membership requirements.
+- Activity expectations.
+- Transparent leadership responsibilities.
+- Communication channels.
+- Training opportunities.
+- Fair disciplinary procedures.
+- Support for developing players.
+
+ALLIANCE DIPLOMACY
+
+Diplomatic cooperation may include:
+
+- Non-aggression agreements.
+- Mutual assistance agreements.
+- Strategic partnerships.
+- Joint military operations.
+- Territorial agreements.
+- Temporary member exchanges.
+- Coordinated event participation.
+
+Diplomatic agreements are player-created
+arrangements unless explicitly supported
+by an in-game diplomatic mechanic.
+
+An agreement does not automatically
+prevent players from attacking each other.
+
+NON-AGGRESSION AGREEMENTS
+
+A non-aggression agreement may establish
+mutual restrictions on hostile activities.
+
+Depending on the negotiated terms,
+these may include:
+
+- Fleet attacks.
+- Resource plundering.
+- Sabotage.
+- Territorial interference.
+- Disruption of collective events.
+
+The exact restrictions depend on the
+agreement between the participating alliances.
+
+MUTUAL ASSISTANCE
+
+Allied organizations may cooperate through:
+
+- Defensive coordination.
+- Strategic information sharing.
+- Joint event preparation.
+- Player training.
+- Recruitment assistance.
+- Territorial planning.
+
+Do not assume that every diplomatic
+partnership includes military assistance.
+
+ALLIANCE MERGERS
+
+A merger combines members or organizational
+structures from separate alliances.
+
+Before considering a merger, evaluate:
+
+- Leadership structure.
+- Available membership capacity.
+- Existing diplomatic agreements.
+- Territory ownership.
+- Member activity.
+- Communication languages.
+- Distribution of responsibilities.
+- Long-term strategic objectives.
+
+A temporary member exchange does not
+automatically constitute a merger.
+
+TEMPORARY MEMBER TRANSFERS
+
+Temporary transfers may support:
+
+- Collective event participation.
+- Training.
+- Strategic cooperation.
+- Membership development.
+- Territorial operations.
+
+Before transferring members, verify
+current membership restrictions, event
+eligibility and possible cooldowns.
+
+WAR DECLARATIONS
+
+Community documentation describes
+territorial war declarations involving
+authorized Guild leadership.
+
+Chairmen and executive managers are
+mentioned in the available port guide.
+
+Territorial prerequisites may apply.
+
+Exact declaration permissions, timers,
+costs and requirements must be checked
+in the current game interface.
+
+TERRITORIAL COOPERATION
+
+Alliances should coordinate:
+
+- Planet Port occupation.
+- Star Port occupation.
+- Territorial defense.
+- Fleet deployment.
+- Resource access.
+- Strategic expansion.
+
+Territorial agreements between players
+must not be confused with automatic
+in-game protection.
+
+CONFLICT RESOLUTION
+
+Recommended procedure:
+
+1. Identify the incident.
+2. Collect relevant battle reports.
+3. Confirm the circumstances.
+4. Contact the appropriate diplomat.
+5. Discuss a peaceful resolution.
+6. Inform alliance leadership.
+7. Document the agreed outcome.
+
+Avoid unnecessary escalation and
+retaliation before the circumstances
+have been established.
+
+ALLIANCE EVENT PARTICIPATION
+
+Collective events may require:
+
+- Eligible Guild membership.
+- Sufficient active participants.
+- Coordinated fleet deployment.
+- Appropriate territorial access.
+- Compliance with event-specific rules.
+
+Minimum membership requirements may
+differ between events.
+
+Always verify the current requirements
+in the event interface.
+
+ALLIANCE DEVELOPMENT STRATEGY
+
+Recommended priorities:
+
+1. Recruit reliable active members.
+2. Establish clear leadership roles.
+3. Maintain effective communication.
+4. Support weaker members.
+5. Develop Guild technology.
+6. Coordinate collective activities.
+7. Secure sustainable territory.
+8. Establish diplomatic partnerships.
+9. Maintain internal stability.
+10. Encourage fair play.
+
+ALLIANCE COMMUNICATION
+
+Discord and other communication platforms
+can support alliance organization.
+
+Useful communication areas include:
+
+- Announcements.
+- General discussion.
+- Game guides.
+- Military coordination.
+- Diplomatic communication.
+- Leadership discussions.
+- Training and member support.
+
+Confidential information should only
+be shared with authorized members.
+
+SERVER-SPECIFIC RULES
+
+Individual servers may establish
+additional community agreements.
+
+These may concern:
+
+- Protected locations.
+- Trading activities.
+- Hunting Grounds.
+- PvP restrictions.
+- Diplomatic procedures.
+
+Server-specific rules are not universal
+game mechanics.
+
+AOTA POLICY
+
+AOTA-specific rules and diplomatic
+agreements are maintained separately
+in approved alliance documentation.
+
+Do not disclose confidential leadership
+discussions or unpublished agreements.
+
+Do not invent alliance decisions,
+voting results or diplomatic commitments.
+
+ACCURACY AND LIMITATIONS
+
+Organizational recommendations are
+strategic advice, not mandatory
+game mechanics.
+
+Exact permissions, membership limits,
+event requirements, transfer restrictions
+and cooldowns must be verified in-game.
+
+SOURCES
+
+Community game mechanics references:
+
 https://fgfwiki.com/en/guides/port-occupation
+
 https://fgfwiki.com/en/guides/home-port
+
+Diplomatic and organizational sections:
+General alliance management recommendations.
