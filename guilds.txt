@@ -1,0 +1,9 @@
+ATHENA Knowledge Base v0.1 | guilds
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Guild members can claim eligible resource earnings through the guild port interface. Home Port level affects trade opportunities and rewards. Guild assistance and commerce are progression tools; exact assistance percentages and trade limits are not verified. The export also describes a third-party FGF Wiki guild management tool; it is not an in-game feature.
+
+Sources:
+https://fgfwiki.com/en/guides/guild-vouchers
+https://fgfwiki.com/en/guides/home-port
+https://fgfwiki.com/en/guides/port-occupation

@@ -1,0 +1,8 @@
+ATHENA Knowledge Base v0.1 | research
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Research supports economic and combat progression. The export mentions personal combat and guild development technologies and Computing Nexus adviser slots, but exact counts and names are not verified. Season 2 guides describe resistance upgrades for magnetic storms. Check the current technology tree for prerequisites and costs.
+
+Sources:
+https://fgfwiki.com/en/guides/fusion-seed-guide
+https://fgfwiki.com/en/news/magnetic-resistance

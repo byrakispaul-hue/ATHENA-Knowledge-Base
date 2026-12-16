@@ -1,0 +1,21 @@
+ATHENA Knowledge Base v0.1 | events
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Dominion Warzone is described as a week-long cross-server competition ending in an invasion. Guild vs Guild concerns territory and coordination. Shadowfront is a guild combat event. Operation Blackout involves Tithe Collector fleets and Collector Orders. Trade Route Defense involves convoy protection in three phases. Arms Race involves five training-fleet waves. Top 100 Galactic Traders is described as a seven-day development and PvP event with Gram blueprints. United Frontline is described as cooperative shrine combat, but a later editorial reports suspension; check availability. Crime Hunt offers Jodie fragments; Starry Recruitment offers Evan Rogers and Killer Bee fragments. Calamity Befalls offers Cocoon fragments and modules. KABOOM ROBOTS emphasizes area damage. Paths to Dominance concerns Xarnas. Schedules, rewards, entry limits and server eligibility must be checked in-game.
+
+Sources:
+https://fgfwiki.com/en/events/dominion_war_zone
+https://fgfwiki.com/en/events/gvg
+https://fgfwiki.com/en/events/shadowfront
+https://fgfwiki.com/en/events/operation_blackout
+https://fgfwiki.com/en/events/trade_route_defense
+https://fgfwiki.com/en/events/arms_race
+https://fgfwiki.com/en/events/top100_traders
+https://fgfwiki.com/en/events/united_frontline
+https://fgfwiki.com/en/events/crime_hunt
+https://fgfwiki.com/en/events/calamity
+https://fgfwiki.com/en/events/starry_recruitment
+https://fgfwiki.com/en/events/kaboom
+https://fgfwiki.com/en/events/battle_trial
+https://fgfwiki.com/en/events/dominance
+https://fgfwiki.com/en/events/commerce_guild_duel_league

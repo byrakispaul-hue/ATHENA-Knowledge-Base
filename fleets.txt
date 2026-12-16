@@ -1,0 +1,9 @@
+ATHENA Knowledge Base v0.1 | fleets
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Select a fleet style to counter the opponent and align champion energy types. Consider command points, component quality and skill order rather than power alone. The community repair guide reports passive durability recovery for active fleets docked at Home Port, excluding trade-route and hangar ships. Verify repair behavior in the current client. No universally optimal lineup is established.
+
+Sources:
+https://fgfwiki.com/en/guides/fleet-power
+https://fgfwiki.com/en/guides/home-port-repair
+https://fgfwiki.com/en/guides/combat-math

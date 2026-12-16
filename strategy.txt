@@ -1,0 +1,10 @@
+ATHENA Knowledge Base v0.1 | strategy
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Prioritize upgrades that improve long-term construction, trade and research. Match fleet style and champions, and coordinate guild events. Avoid assuming that old event or migration dates remain valid. The export describes gift-code redemption through profile settings and rewards via mailbox; check current interface. Migration eligibility and permit costs depend on the active migration notice. Community opinions and proposed changes are not implemented mechanics.
+
+Sources:
+https://fgfwiki.com/en/guides/building-priority
+https://fgfwiki.com/en/guides/resource-priority
+https://fgfwiki.com/en/guides/fleet-power
+https://fgfwiki.com/en/news/migration

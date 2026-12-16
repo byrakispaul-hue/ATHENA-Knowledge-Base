@@ -1,0 +1,8 @@
+ATHENA Knowledge Base v0.1 | alliances
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Commerce Guilds coordinate port occupation, member support and resource earnings. The port guide describes war declarations by chairmen and executive managers, with territorial prerequisites. Guild-owned ports can provide shared benefits. Check current guild research, permissions and occupation limits. AOTA rules are not universal game rules.
+
+Sources:
+https://fgfwiki.com/en/guides/port-occupation
+https://fgfwiki.com/en/guides/home-port

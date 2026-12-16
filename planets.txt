@@ -1,0 +1,11 @@
+ATHENA Knowledge Base v0.1 | planets
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+A Home Port is a settlement and fleet recall/respawn location. Planet Ports can provide settlement benefits, trade capacity, building speed and daily rewards. Star Ports provide guild benefits but are not Home Ports. Neutral settlement and conquest depend on system level and guild territory. Season 2 guides describe Siwenna systems from levels 8–12, with Orun at the center. Magnetic resistance can be increased through the Electromagnetic Shield Tower, higher-level Home Ports and guild cooperation. Ore Refinery converts Magnetite Ore to Resistance Crystals according to the guide. Check seasonal availability.
+
+Sources:
+https://fgfwiki.com/en/guides/home-port
+https://fgfwiki.com/en/guides/port-occupation
+https://fgfwiki.com/en/guides/season2-siwenna-guide
+https://fgfwiki.com/en/news/magnetic-resistance
+https://fgfwiki.com/en/news/season2-complete-map-reveal

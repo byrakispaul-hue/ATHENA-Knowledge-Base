@@ -1,0 +1,76 @@
+{
+  "version": "0.1",
+  "language": "en",
+  "files": [
+    {
+      "file": "combat.txt",
+      "topics": "Combat, damage types, counters, CP, stats",
+      "status": "community_unverified"
+    },
+    {
+      "file": "flagships.txt",
+      "topics": "Flagships, Gram, Opportunity, Demerzel, Gungnir, modules",
+      "status": "community_unverified"
+    },
+    {
+      "file": "champions.txt",
+      "topics": "Champions, heroes, abilities, synergy, crew",
+      "status": "community_unverified"
+    },
+    {
+      "file": "fleets.txt",
+      "topics": "Fleet composition, escorts, repair, formation",
+      "status": "community_unverified"
+    },
+    {
+      "file": "events.txt",
+      "topics": "Events, SvS, GvG, Shadowfront, rewards",
+      "status": "community_unverified"
+    },
+    {
+      "file": "hunting-grounds.txt",
+      "topics": "Hunting Grounds, orbs, PvP, zones",
+      "status": "missing_game_data"
+    },
+    {
+      "file": "buildings.txt",
+      "topics": "Buildings, construction, HQ, core, queues",
+      "status": "community_unverified"
+    },
+    {
+      "file": "research.txt",
+      "topics": "Research, technology, Computing Nexus, resistance",
+      "status": "community_unverified"
+    },
+    {
+      "file": "resources.txt",
+      "topics": "Resources, vouchers, credits, recycling, shops",
+      "status": "community_unverified"
+    },
+    {
+      "file": "alliances.txt",
+      "topics": "Alliances, guild roles, cooperation, occupation",
+      "status": "community_unverified"
+    },
+    {
+      "file": "planets.txt",
+      "topics": "Planet Ports, Star Ports, Home Port, Siwenna",
+      "status": "community_unverified"
+    },
+    {
+      "file": "guilds.txt",
+      "topics": "Guilds, trade, vouchers, commerce, ports",
+      "status": "community_unverified"
+    },
+    {
+      "file": "strategy.txt",
+      "topics": "Strategy, progression, F2P, gift codes, migration",
+      "status": "community_unverified"
+    },
+    {
+      "file": "glossary.txt",
+      "topics": "Glossary, ATK, DEF, INT, CP, DR, SvS, GvG",
+      "status": "community_unverified"
+    }
+  ]
+}

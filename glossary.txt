@@ -1,0 +1,10 @@
+ATHENA Knowledge Base v0.1 | glossary
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+ATK: attack. DEF: defense. INT: intelligence, associated with ability effectiveness. CP: command points. DR: damage reduction in combat; daily reward in Home Port context. SvS: server versus server. GvG: guild versus guild. F2P: free to play. Ionic and Ion refer to the same energy category in the supplied export. Home Port: player settlement. Star Port: guild territorial asset.
+
+Sources:
+https://fgfwiki.com/en/guides/fleet-power
+https://fgfwiki.com/en/guides/combat-math
+https://fgfwiki.com/en/events/dominion_war_zone
+https://fgfwiki.com/en/events/gvg

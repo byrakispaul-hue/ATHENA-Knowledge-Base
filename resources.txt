@@ -1,0 +1,9 @@
+ATHENA Knowledge Base v0.1 | resources
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Community advice favors scarce progression materials and research speedups over basic resource purchases. Guild Vouchers can be used in the guild store; check current stock and limits. The Renewal Shop recycles surplus items, and the Appearance Shop offers cosmetics. Exact conversion rates, prices and daily farming caps need current confirmation.
+
+Sources:
+https://fgfwiki.com/en/guides/resource-priority
+https://fgfwiki.com/en/guides/guild-vouchers
+https://fgfwiki.com/en/guides/economy-recycling-guide

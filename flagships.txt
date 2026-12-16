@@ -1,0 +1,9 @@
+ATHENA Knowledge Base v0.1 | flagships
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Core components determine fleet damage style. Other components improve attributes. The community guide describes Gungnir as an energy-control flagship. Breakthroughs use Prismatic Cores; the guide recommends balanced module progression at levels 3, 6 and 9 across Gram, Opportunity and Demerzel. Check current upgrade probabilities and costs in-game. The introductory export lists other flagship names without corroboration; do not assume they exist.
+
+Sources:
+https://fgfwiki.com/en/guides/gungnir-guide
+https://fgfwiki.com/en/guides/prismatic-cores
+https://fgfwiki.com/en/guides/fleet-power

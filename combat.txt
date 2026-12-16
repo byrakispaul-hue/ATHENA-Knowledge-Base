@@ -1,0 +1,8 @@
+ATHENA Knowledge Base v0.1 | combat
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+The detailed Fleet Power guide reports Beam > Kinetic > Ionic > Beam, with a 5% style advantage. The introductory encyclopedia section reverses this cycle; verify in-game before treating it as definitive. ATK affects attacks and relevant skills; INT affects ability output; DEF mitigates incoming damage. Community combat testing suggests command point advantages affect damage and mitigation. Exact formulas and timing require verification.
+
+Sources:
+https://fgfwiki.com/en/guides/fleet-power
+https://fgfwiki.com/en/guides/combat-math

@@ -1,0 +1,9 @@
+ATHENA Knowledge Base v0.1 | buildings
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Community advice prioritizes Crew Cabins for construction speed and Cargo Holds for trade rewards, followed by Repair Cabins and Research Office. A guide reports that upgrades started during a temporary second construction queue continue after its activation window ends. Fusion Seeds are described as materials for level 31–35 city upgrades. Verify prerequisites, costs and availability in-game.
+
+Sources:
+https://fgfwiki.com/en/guides/building-priority
+https://fgfwiki.com/en/guides/build-queue-trick
+https://fgfwiki.com/en/guides/fusion-seed-guide

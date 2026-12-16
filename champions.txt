@@ -1,0 +1,8 @@
+ATHENA Knowledge Base v0.1 | champions
+Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+
+Match champion energy types to the ships they command. The detailed guide reports two matching champions grant 10% and three grant 20% to ATK, DEF and INT; the introductory section instead claims 15% for three, so verify. Formation order affects skill activation. Names mentioned include Doug Rockwell, Klara, Kama Moai, Jodie Beart, Evan Rogers, Eva von Trier, Aliya, Killer Bee and Cocoon. Exact roles, skills, tier rankings and upgrade costs in the introductory export are not independently validated. Consult current champion cards.
+
+Sources:
+https://fgfwiki.com/en/guides/fleet-power
+https://fgfwiki.com/en/champions
