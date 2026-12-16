@@ -1,6 +1,6 @@
 
 {
-  "version": "0.2",
+  "version": "0.3",
   "language": "en",
   "files": [
     {
@@ -72,6 +72,12 @@
       "file": "glossary.txt",
       "topics": "Glossary, terminology, abbreviations, definitions, translations, ATK, DEF, INT, CP, DR, SvS, GvG, PvP, PvE, F2P, DPS, HP, AoE, AFK, NAP, FFA, RNG, gaming vocabulary",
       "status": "community_unverified"
+    },
+    {
+      "file": "gift-codes.txt",
+      "topics": "Gift codes, redeem codes, promo codes, active codes, expired codes, free rewards, redemption instructions",
+      "status": "community_unverified"
     }
   ]
 }
+
