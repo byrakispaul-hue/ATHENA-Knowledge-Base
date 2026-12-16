@@ -1,9 +1,246 @@
-ATHENA Knowledge Base v0.1 | resources
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Resources
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Community advice favors scarce progression materials and research speedups over basic resource purchases. Guild Vouchers can be used in the guild store; check current stock and limits. The Renewal Shop recycles surplus items, and the Appearance Shop offers cosmetics. Exact conversion rates, prices and daily farming caps need current confirmation.
+PRIMARY RESOURCES
 
-Sources:
+- Food.
+- Water.
+- Metal.
+- Galactic Coin.
+
+These resources support construction,
+research, upgrades and Champion development.
+
+Galactic Coin and Credits are different
+currencies and are not interchangeable.
+
+RESOURCE ACQUISITION
+
+Available activities include:
+
+- Resource production buildings.
+- Trade routes.
+- Trader Commissions.
+- Ruins Excavation.
+- Guild activities.
+- Tribute Vessel rallies.
+- Event rewards.
+- Guild Port earnings.
+- Daily activity rewards.
+
+Availability depends on account development
+and server progression.
+
+GUILD VOUCHERS
+
+Guild Vouchers are used in the Guild Shop.
+
+Reported acquisition methods:
+
+- Guild donations.
+- Ascendancy Shrine activities.
+- Holy Tribute Vessels.
+- Arms Race rewards.
+
+Recommended purchases:
+
+- Technology Speedups.
+- Construction Speedups.
+- Recruitment Beacons.
+- Valuable progression materials.
+
+Compare current prices, discounts and
+purchase limits before spending.
+
+CREDITS
+
+Credits can be used for eligible purchases
+and timer acceleration.
+
+Recommended strategy:
+
+- Prioritize valuable discounted items.
+- Avoid unnecessary basic resource purchases.
+- Save Credits for important progression goals.
+- Compare available shop offers.
+
+ACTION POINTS (AP)
+
+Action Points are required for certain
+missions, combat activities and events.
+
+Prioritize activities providing resources
+or rewards needed for current objectives.
+
+SPEEDUPS
+
+Speedups reduce eligible activity timers.
+
+Common categories include:
+
+- Universal Speedups.
+- Building Speedups.
+- Technology Speedups.
+- Shipbuilding Speedups.
+
+Use specialized Speedups first when possible.
+Preserve Universal Speedups for flexibility.
+
+Coordinate spending with suitable events
+to maximize additional milestone rewards.
+
+CHAMPION FRAGMENTS
+
+Champion Fragments support Champion development.
+
+Preserve valuable Universal Fragments
+for important long-term Champion investments.
+
+COMPONENT BLUEPRINTS
+
+Component Blueprints support ship component
+development and progression.
+
+Reported sources include events and
+Ascendancy Shrine activities.
+
+PRISMATIC CORES
+
+Prismatic Cores support advanced
+Flagship Breakthrough progression.
+
+Sacred Tribute rallies are a reported
+source of Prismatic Cores.
+
+FUSION SEEDS
+
+Fusion Seeds support advanced building
+and technology progression.
+
+Reported sources include:
+
+- Fusion Seed Refinery.
+- Trader Commissions.
+- Ruins Excavation.
+
+Check current in-game availability.
+
+RENEWAL SHOP
+
+The Renewal Shop allows eligible surplus
+materials to be recycled into Loopback Tokens.
+
+Community documentation reports availability
+on servers at least five weeks old,
+with access linked to the first Loopback Token.
+
+Reported recyclable materials include:
+
+- Surplus Flagship Blueprints.
+- Legendary Oath Crystals.
+- Surplus Flagship Components.
+
+Verify item eligibility before conversion.
+
+Do not recycle materials that may still
+be needed for future upgrades.
+
+LOOPBACK TOKENS
+
+Loopback Tokens are a recycling currency.
+
+Community documentation reports that
+these tokens do not expire during
+regular shop refresh cycles.
+
+APPEARANCE SHOP
+
+The Appearance Shop is associated
+with the Trader Center.
+
+Reported available items include:
+
+- Flagship Skins.
+- Kill Effects.
+- Avatar Frames.
+- Chat Bubbles.
+- Name Tags.
+
+Some cosmetic items provide passive
+fleet attribute bonuses.
+
+Community documentation reports monthly
+shop rotations and purchase limit resets.
+
+Verify individual item bonuses in-game.
+
+APPEARANCE TOKENS
+
+Reported acquisition methods:
+
+- Event rewards.
+- Eligible purchase packs.
+- Renewal Shop exchanges.
+
+Community documentation reports that
+Appearance Tokens do not expire.
+
+FREE-TO-PLAY RESOURCE STRATEGY
+
+- Prioritize the next important upgrade.
+- Identify the resource limiting progression.
+- Collect available production rewards.
+- Claim Guild Port earnings.
+- Complete useful daily activities.
+- Participate in coordinated Guild events.
+- Avoid unnecessary premium currency spending.
+- Preserve rare progression materials.
+- Compare discounted shop offers.
+- Maintain a reserve for future upgrades.
+
+RESOURCE SPENDING PRIORITIES
+
+Recommended general approach:
+
+1. Essential Energy Core requirements.
+2. Important research progression.
+3. Primary fleet development.
+4. Long-term economic improvements.
+5. Secondary fleet development.
+6. Optional cosmetic purchases.
+
+Adjust priorities according to account
+development and available opportunities.
+
+ACCURACY AND LIMITATIONS
+
+Community information may become outdated.
+
+Do not invent resource quantities,
+drop rates, exchange rates, shop prices
+or purchase limits.
+
+Always verify current event currencies,
+shop availability and expiration dates.
+
+Strategic recommendations are not
+mandatory game mechanics.
+
+SOURCES
+
 https://fgfwiki.com/en/guides/resource-priority
+
 https://fgfwiki.com/en/guides/guild-vouchers
+
 https://fgfwiki.com/en/guides/economy-recycling-guide
+
+https://fgfwiki.com/de/guides/economy-recycling-guide
+
+https://fgfdeck.com/guides/resources
+
+https://fgfdeck.com/guides/earning-speed-ups
+
+https://foundation-galactic-frontier.fandom.com/wiki/3_Resources
+
+https://fgfwiki.com/en/events/arms_race
