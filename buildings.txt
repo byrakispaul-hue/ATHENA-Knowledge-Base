@@ -1,9 +1,126 @@
-ATHENA Knowledge Base v0.1 | buildings
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Buildings
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Community advice prioritizes Crew Cabins for construction speed and Cargo Holds for trade rewards, followed by Repair Cabins and Research Office. A guide reports that upgrades started during a temporary second construction queue continue after its activation window ends. Fusion Seeds are described as materials for level 31–35 city upgrades. Verify prerequisites, costs and availability in-game.
+BUILDING OVERVIEW
 
-Sources:
+Building upgrades support economic growth,
+fleet development, research efficiency
+and long-term player progression.
+
+ENERGY CORE
+
+Prioritize Energy Core progression when
+it unlocks important new capabilities.
+
+Check the required prerequisite buildings
+before starting expensive upgrades.
+
+CREW CABINS
+
+Community guides recommend prioritizing
+Crew Cabins to improve construction speed.
+
+Earlier investment in construction efficiency
+may provide long-term development benefits.
+
+CARGO HOLDS
+
+Community documentation associates Cargo
+Holds with improved trade rewards.
+
+Recommended for players focusing on
+economic growth and trading activities.
+
+REPAIR CABINS
+
+Repair Cabins support fleet recovery.
+
+Consider prioritizing these buildings
+when frequent combat and fleet recovery
+are important to your playstyle.
+
+RESEARCH OFFICE
+
+The Research Office supports technological
+development.
+
+Balance research-related upgrades with
+construction and economic development.
+
+COMPUTING NEXUS
+
+Community documentation mentions adviser
+slots associated with the Computing Nexus.
+
+Exact unlock requirements, slot counts
+and bonuses require in-game verification.
+
+ADVANCED BUILDING PROGRESSION
+
+Fusion Seeds are associated with advanced
+building and research progression.
+
+Consult the current Energy Core requirements
+before investing advanced resources.
+
+RECOMMENDED BUILDING PRIORITIES
+
+General community recommendation:
+
+1. Crew Cabins.
+2. Cargo Holds.
+3. Repair Cabins.
+4. Research Office.
+
+Energy Core prerequisites may override
+this recommended order.
+
+ECONOMIC PLAYER STRATEGY
+
+Prioritize construction efficiency,
+trade benefits and sustainable development.
+
+COMBAT PLAYER STRATEGY
+
+Prioritize buildings supporting fleet
+development, recovery and military research.
+
+FREE-TO-PLAY STRATEGY
+
+- Keep construction queues active when affordable.
+- Prioritize buildings with lasting benefits.
+- Plan upgrades around Energy Core requirements.
+- Save speedups for suitable progression events.
+- Avoid unnecessary upgrades that delay progression.
+- Maintain sufficient resources for future upgrades.
+- Compare upgrade benefits before spending.
+
+CONSTRUCTION QUEUES
+
+Community documentation discusses temporary
+construction bonuses and queue management.
+
+The exact behavior of temporary bonuses
+and additional construction queues requires
+verification in the current game version.
+
+ACCURACY AND LIMITATIONS
+
+Building priorities are recommendations,
+not mandatory progression requirements.
+
+Exact construction costs, upgrade durations,
+maximum levels and percentage bonuses
+must be verified in-game.
+
+Do not invent building statistics or
+claim that unverified mechanics are confirmed.
+
+SOURCES
+
 https://fgfwiki.com/en/guides/building-priority
+
 https://fgfwiki.com/en/guides/build-queue-trick
+
 https://fgfwiki.com/en/guides/fusion-seed-guide
