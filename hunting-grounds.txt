@@ -1,7 +1,59 @@
-ATHENA Knowledge Base v0.1 | hunting-grounds
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Hunting Grounds
+Game: Foundation: Galactic Frontier
+Updated: 2026-12-16
+Status: Community reference; verify current in-game details.
 
-The supplied wiki export does not establish Hunting Grounds mechanics. Do not infer orb rewards, entry requirements or PvP restrictions. Ask for the current in-game event description. Server-specific rules are separate from game mechanics and must be obtained from approved server announcements.
+1. EVENT OVERVIEW
 
-Sources:
-No relevant source in supplied export.
+Disciple Hunting Grounds is an event involving energy collection and player-versus-player combat.
+
+Community guides report that the event occurs every two weeks, lasts one day, and features rotating PvP zones at three-hour intervals. Check the current event timetable before participating.
+
+2. ENERGY BODIES AND GLORY ORBS
+
+Energy Bodies, also known as Glory Orbs, can be collected following stellar eruptions.
+
+Players should monitor the event timetable, travel to the relevant star systems and prepare their fleets before the next eruption.
+
+3. PVP AND GLORY POINTS
+
+Players can earn Glory Points through PvP combat during the event.
+
+Friendly PvP between consenting players is another community-reported method of earning Glory Points.
+
+Always respect applicable server rules and alliance agreements.
+
+4. REWARDS
+
+Community documentation reports portrait rewards and buffs for the top ten ranked players.
+
+Exact rewards, scoring formulas, eligibility requirements and collection limits must be checked in the current in-game event description.
+
+5. STRATEGIC RECOMMENDATIONS
+
+- Check the timetable for each event round.
+- Prepare fleets before stellar eruptions.
+- Coordinate with alliance members.
+- Avoid unnecessary fleet losses.
+- Respect peaceful orb collectors.
+- Monitor ranking progress and repair costs.
+
+6. SERVER #1130
+
+Server-specific Hunting Grounds rules are separate from universal game mechanics.
+
+Refer to the current AOTA server rules and approved server announcements for permitted activities in Gu, Epunamun, Apedemak and Kibuka.
+
+7. SOURCES
+
+Community Events Guide:
+https://foundation-galactic-frontier.fandom.com/wiki/2_Events
+
+Gameplay demonstration by Cukuplah Bang:
+https://www.youtube.com/watch?v=Vy87RB72h5g
+
+Official game updates:
+https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599
+
+Information may change following game updates.
+Do not invent missing mechanics, rewards or statistics.
