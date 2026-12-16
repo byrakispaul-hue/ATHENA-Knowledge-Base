@@ -1,8 +1,171 @@
-ATHENA Knowledge Base v0.1 | research
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Research
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-Research supports economic and combat progression. The export mentions personal combat and guild development technologies and Computing Nexus adviser slots, but exact counts and names are not verified. Season 2 guides describe resistance upgrades for magnetic storms. Check the current technology tree for prerequisites and costs.
+RESEARCH OVERVIEW
 
-Sources:
+Research supports economic development,
+military strength and long-term progression.
+
+Research priorities depend on the player's
+development stage, fleet composition,
+available resources and server progression.
+
+ECONOMIC RESEARCH
+
+Recommended priorities:
+
+- Resource production.
+- Resource storage.
+- Construction efficiency.
+- Research efficiency.
+- Long-term resource sustainability.
+
+MILITARY RESEARCH
+
+Recommended priorities:
+
+- Combat Craft Modification.
+- Fleet offensive capabilities.
+- Fleet defensive capabilities.
+- Technologies supporting the main fleet.
+- Combat specialization.
+
+COMPUTING NEXUS
+
+Community documentation mentions adviser
+slots associated with the Computing Nexus.
+
+Exact slot counts, adviser bonuses and
+unlock requirements remain unverified.
+
+EPOCH OF FUSION SEED
+
+This advanced research system supports
+progression beyond Energy Core Level 30.
+
+Reported unlock requirements:
+
+- Server progression: Week 27.
+- Combat Craft Modification: 40%.
+
+The original September 2026 requirement
+was 60%, reportedly reduced to 40%
+in version 1.1.154.
+
+Older community guides report different
+requirements and may be outdated.
+
+Always verify availability in-game.
+
+FUSION SEED ECONOMY
+
+Fusion Seeds are required for advanced
+research and building upgrades.
+
+Reported acquisition methods:
+
+- Fusion Seed Refinery.
+- Trader Commissions.
+- Ruins Excavation.
+- Optional purchase packs.
+
+FUSION REACTORS
+
+Reported maximum: 6 reactors.
+
+Increasing reactor levels and capacity
+improves Fusion Seed production.
+
+ENERGY CORE PROGRESSION
+
+Completing Fusion Power Systems raises
+the Energy Core level cap to 35.
+
+Energy Core Level 33 unlocks the fourth
+Battle Queue, allowing four fleets
+to operate simultaneously.
+
+COMBAT SPECIALIZATION
+
+At 80% Combat Craft Modification progress,
+community documentation reports access
+to three specialization branches:
+
+- Kinetic Specialization.
+- Beam Specialization.
+- Ion Specialization.
+
+Prioritize the branch matching the
+combat Style of your primary fleet.
+
+RECOMMENDED DEVELOPMENT STRATEGY
+
+EARLY GAME
+
+Focus on economic sustainability and
+essential progression requirements.
+
+MID GAME
+
+Balance military research with resource
+production and Energy Core progression.
+
+LATE GAME
+
+Develop Fusion Seed production and
+prioritize Energy Core Level 33 before
+diversifying advanced investments.
+
+FREE-TO-PLAY STRATEGY
+
+- Avoid unnecessary resource expenditure.
+- Keep research active when affordable.
+- Prioritize technologies with lasting benefits.
+- Coordinate speedup use with relevant events.
+- Avoid spreading resources across too many
+  competing research objectives.
+- Focus on the primary fleet before developing
+  additional combat specializations.
+
+ALLIANCE AND GUILD DEVELOPMENT
+
+Personal research and collective development
+should be treated as separate systems.
+
+Coordinate collective research priorities
+with alliance leadership where applicable.
+
+SEASON 2 RESEARCH
+
+Magnetic Resistance is associated with
+Season 2 progression.
+
+Exact requirements and resistance thresholds
+must be checked against current in-game
+descriptions.
+
+ACCURACY AND LIMITATIONS
+
+Research costs, durations, unlock conditions
+and technology bonuses may change after
+game updates.
+
+Do not invent exact research statistics,
+resource costs or adviser bonuses.
+
+When recommending research, distinguish
+strategic advice from verified game mechanics.
+
+Current in-game information takes priority
+over older community documentation.
+
+SOURCES
+
 https://fgfwiki.com/en/guides/fusion-seed-guide
+
 https://fgfwiki.com/en/news/magnetic-resistance
+
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-fusion-singularity
+
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-core-upgrade-requirements
