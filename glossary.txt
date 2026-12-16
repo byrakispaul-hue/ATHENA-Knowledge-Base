@@ -1,10 +1,417 @@
-ATHENA Knowledge Base v0.1 | glossary
-Status: community reference, not independently verified; source snapshot supplied by user, labeled August 2026.
+ATHENA Knowledge Base v0.2 | Glossary
+Updated: 2026-12-16
+Game: Foundation: Galactic Frontier
 
-ATK: attack. DEF: defense. INT: intelligence, associated with ability effectiveness. CP: command points. DR: damage reduction in combat; daily reward in Home Port context. SvS: server versus server. GvG: guild versus guild. F2P: free to play. Ionic and Ion refer to the same energy category in the supplied export. Home Port: player settlement. Star Port: guild territorial asset.
+COMBAT TERMINOLOGY
 
-Sources:
+ATK - Attack
+Attribute associated with offensive strength.
+
+DEF - Defense
+Attribute associated with defensive strength.
+
+INT - Intelligence
+Attribute associated with ability effectiveness.
+
+CP - Command Points
+Combat-related points associated with
+fleet mechanics and abilities.
+
+DR - Damage Reduction
+Reduction of incoming damage in combat.
+In Home Port discussions, DR may also
+refer to Daily Reward.
+
+DPS - Damage Per Second
+General gaming term describing damage
+output over time.
+
+HP - Health Points or Hit Points
+General gaming term describing health
+or remaining durability.
+
+AoE - Area of Effect
+An effect that can affect multiple targets.
+
+BUFF
+A beneficial effect that improves
+attributes or performance.
+
+DEBUFF
+A negative effect that reduces
+attributes or performance.
+
+COUNTER
+A configuration or combat style that
+has an advantage against another.
+
+SYNERGY
+The combined effectiveness of compatible
+Champions, Flagships or abilities.
+
+ENERGY AND DAMAGE TYPES
+
+BEAM
+One of the three combat energy styles.
+
+KINETIC
+One of the three combat energy styles.
+
+IONIC / ION
+One of the three combat energy styles.
+
+ENERGY TYPE COMPATIBILITY
+Compatibility between fleet combat
+styles and Champion energy types.
+
+For exact combat advantages and
+synergy percentages, consult current
+game information and combat.txt.
+
+FLEET TERMINOLOGY
+
+FLAGSHIP
+The principal ship of a fleet.
+
+FLEET
+An organized group of ships used
+for combat or other activities.
+
+CHAMPION
+A character associated with fleet
+command, abilities or bonuses.
+
+COMPONENT
+An equipment element associated
+with Flagship configuration.
+
+CORE COMPONENT
+A central component associated
+with the Flagship's combat style.
+
+BREAKTHROUGH
+An advanced progression or
+upgrade process.
+
+PRISMATIC CORE
+A progression material associated
+with Flagship breakthroughs.
+
+AUTO-RAID
+An automated raiding function.
+Exact behavior depends on current
+game settings and mechanics.
+
+FLEET POWER
+The displayed strength of a fleet.
+It does not guarantee combat victory.
+
+PVP AND PVE
+
+PvP - Player versus Player
+Combat involving human players.
+
+PvE - Player versus Environment
+Combat against non-player opponents.
+
+GvG - Guild versus Guild
+Competition involving organized Guilds.
+
+SvS - Server versus Server
+Competition involving different servers.
+
+FFA - Free-for-All
+Combat without agreed player-specific
+restrictions, subject to applicable rules.
+
+FRIENDLY PvP
+Combat between consenting players
+for training or event participation.
+
+NPC - Non-Player Character
+A game-controlled character or opponent.
+
+ECONOMY AND DEVELOPMENT
+
+F2P - Free-to-Play
+Playing without spending real money.
+
+P2W - Pay-to-Win
+A general gaming expression describing
+perceived advantages from paid purchases.
+
+WHALE
+Informal gaming term for a player
+who spends substantial amounts of money.
+
+RESOURCE
+A material or currency used for
+development or other game activities.
+
+SPEEDUP
+An item used to reduce a timer.
+
+GUILD VOUCHER
+A currency associated with Guild rewards
+and Guild store purchases.
+
+FUSION SEED
+A game-specific progression item.
+Consult the relevant guide for its
+current function and requirements.
+
+RESEARCH
+Development of technologies that
+support economic or combat progression.
+
+UPGRADE
+Improvement of a building, component,
+Champion or other game element.
+
+FARMING
+Repeated activities performed to
+obtain resources or rewards.
+
+GRINDING
+Repeated gameplay intended to
+achieve long-term progression.
+
+TERRITORY AND LOCATIONS
+
+HOME PORT
+A player's settlement and fleet
+recall or respawn location.
+
+PLANET PORT
+A planetary port associated with
+settlement and territorial benefits.
+
+STAR PORT
+A port associated with Guild
+territorial benefits.
+
+TRADER GUILD HUB
+A trading-related location.
+
+ASCENDANCY SHRINE
+A named location within the game.
+
+SYSTEM
+A location or region within
+the galactic map.
+
+TERRITORY
+An area or location associated
+with territorial control.
+
+OCCUPATION
+The process of establishing
+control over a location.
+
+MIGRATION
+Movement between game servers,
+subject to current eligibility
+and migration restrictions.
+
+ALLIANCE TERMINOLOGY
+
+GUILD / COMMERCE GUILD
+An organized group of cooperating players.
+
+ALLIANCE
+A player organization or a diplomatic
+partnership between organizations,
+depending on the context.
+
+CHAIRMAN
+Alliance leadership role.
+
+VICEROY
+Deputy leadership role.
+
+WARMONGER
+Military leadership role.
+
+DIPLOMAT
+Role associated with external relations.
+
+RECRUITER
+Role associated with member recruitment.
+
+R1 / R2 / R3 / R4 / R5
+Membership or leadership rank labels.
+Exact permissions and responsibilities
+depend on the organization and game.
+
+NAP - Non-Aggression Pact
+A player-created agreement restricting
+hostile actions between participants.
+
+MERGER
+Combination of separate organizations
+or their memberships.
+
+ALLY
+A player or organization participating
+in a cooperative relationship.
+
+SABOTAGE
+Hostile interference with another
+player's or organization's activities.
+
+PLUNDER
+Acquisition of resources through
+hostile gameplay activities.
+
+EVENT TERMINOLOGY
+
+HUNTING GROUNDS
+A game event involving designated
+systems and competitive activities.
+
+GLORY POINTS
+Points associated with competitive
+event progression or rankings.
+
+GLORY ORBS / ENERGY BODIES
+Terms reported in community discussions
+of Hunting Grounds activities.
+
+TAGGING
+A context-dependent player expression.
+Its exact meaning should be clarified
+when discussing event mechanics.
+
+LEADERBOARD
+A ranking of participating players
+or organizations.
+
+SEASON
+A defined period of game progression
+or competitive activities.
+
+RESET
+The renewal of a timer, activity,
+reward period or other game feature.
+
+COOLDOWN
+A waiting period before an action
+becomes available again.
+
+DAILY REWARD
+A reward associated with daily
+eligibility or activities.
+
+EVENT NAMES
+
+Dominion Warzone
+Guild versus Guild
+Shadowfront
+Operation Blackout
+Trade Route Defense
+Arms Race
+Top 100 Traders
+United Frontline
+Crime Hunt
+Calamity
+Starry Recruitment
+Kaboom
+Battle Trial
+Dominance
+Commerce Guild Duel League
+Disciple Hunting Grounds
+
+Consult events.txt or hunting-grounds.txt
+for relevant event information.
+
+GENERAL GAMING ABBREVIATIONS
+
+AFK - Away From Keyboard
+A player who is temporarily inactive.
+
+GG - Good Game
+An expression of sportsmanship.
+
+GL - Good Luck
+An expression wishing someone success.
+
+HF - Have Fun
+A friendly gaming expression.
+
+OP - Overpowered
+Informal description of something
+considered unusually powerful.
+
+META
+Commonly favored strategies or
+configurations in the current game balance.
+
+RNG - Random Number Generation
+Randomness affecting game outcomes.
+
+CD - Cooldown
+Waiting period between actions.
+
+AoE - Area of Effect
+An effect covering multiple targets.
+
+UTC - Coordinated Universal Time
+A standard time reference.
+
+ETA - Estimated Time of Arrival
+An estimated arrival time.
+
+QoL - Quality of Life
+Features or improvements that make
+gameplay more convenient.
+
+MULTILINGUAL TERMINOLOGY
+
+Preserve official English game names
+when translating explanations.
+
+Translate definitions into the
+player's preferred language.
+
+When useful, include the original
+English term alongside its translation.
+
+Do not invent official localized names.
+
+AMBIGUOUS TERMINOLOGY
+
+Some abbreviations have multiple meanings.
+
+Interpret them according to context.
+
+If the intended meaning is unclear,
+ask the player for clarification.
+
+Do not invent definitions for unknown
+game-specific terms.
+
+ACCURACY AND LIMITATIONS
+
+This glossary combines community
+game terminology with general
+gaming vocabulary.
+
+General gaming abbreviations are
+not necessarily official game labels.
+
+Exact mechanics, formulas, permissions,
+statistics and localized names must
+be verified against current game data.
+
+SOURCES
+
 https://fgfwiki.com/en/guides/fleet-power
+
 https://fgfwiki.com/en/guides/combat-math
+
 https://fgfwiki.com/en/events/dominion_war_zone
+
 https://fgfwiki.com/en/events/gvg
+
+General gaming terminology:
+Common gaming vocabulary.
