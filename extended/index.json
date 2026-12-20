@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.4.0",
+  "catalog_version": "0.5.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -892,6 +892,250 @@
           "all": [
             "component|komponent|εξαρτημ",
             "set bonus|setbonus|set effect|σετ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources-shops",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/resources-shops.json",
+      "topic": "Resources, currencies, shop offers, AP, recycling and cosmetics",
+      "entities": [
+        {
+          "id": "economy.basics",
+          "terms": [
+            "primary resources",
+            "basic resources",
+            "resource farming",
+            "ressourcen farmen",
+            "βασικοι ποροι"
+          ]
+        },
+        {
+          "id": "economy.farming",
+          "terms": [
+            "galactic coin",
+            "food processing room",
+            "trader commissions",
+            "resource production",
+            "ruins excavation",
+            "galaktische munzen",
+            "γαλαξιακα νομισματα"
+          ]
+        },
+        {
+          "id": "economy.materials",
+          "terms": [
+            "computational components",
+            "repair modules",
+            "repair module",
+            "computational component",
+            "reparaturmodule",
+            "υλικα επισκευης"
+          ]
+        },
+        {
+          "id": "economy.guild_earn",
+          "terms": [
+            "guild voucher income",
+            "guild vouchers",
+            "guild voucher",
+            "gildengutscheine",
+            "κουπονια συμμαχιας",
+            "shrine assist"
+          ]
+        },
+        {
+          "id": "economy.guild_speed",
+          "terms": [
+            "guild shop",
+            "weekly speed ups",
+            "technology speed ups",
+            "technology speedups",
+            "building speedups",
+            "shipbuilding speedups",
+            "gildenshop"
+          ]
+        },
+        {
+          "id": "economy.guild_crew",
+          "terms": [
+            "guild beacons",
+            "echo modules",
+            "echo of deep space",
+            "echoes of deep space"
+          ]
+        },
+        {
+          "id": "economy.glory",
+          "terms": [
+            "glory shop",
+            "glory reset",
+            "glory expiration",
+            "ruhmshop",
+            "ruhm laden"
+          ]
+        },
+        {
+          "id": "economy.valor",
+          "terms": [
+            "valor shop",
+            "lily fragments",
+            "lily champion fragments",
+            "tapferkeit shop",
+            "valor laden"
+          ]
+        },
+        {
+          "id": "economy.intel",
+          "terms": [
+            "intel exchange",
+            "intel shop",
+            "legendary training manuals",
+            "intel austausch",
+            "εγχειριδια εκπαιδευσης"
+          ]
+        },
+        {
+          "id": "economy.speedups",
+          "terms": [
+            "speed up",
+            "speed ups",
+            "speedup",
+            "speedups",
+            "speed up costs",
+            "zeitbeschleuniger",
+            "επιταχυνσεις"
+          ]
+        },
+        {
+          "id": "economy.ap",
+          "terms": [
+            "action points",
+            "ap refill",
+            "ap potion",
+            "ap potions",
+            "aktionspunkte",
+            "ποντοι δρασης"
+          ]
+        },
+        {
+          "id": "economy.ap_shop",
+          "terms": [
+            "ap potion price",
+            "purple ap potion",
+            "collector orders",
+            "ap shop"
+          ]
+        },
+        {
+          "id": "economy.renewal",
+          "terms": [
+            "renewal shop",
+            "recycling shop",
+            "recycle shop",
+            "loopback token",
+            "loopback tokens",
+            "erneuerungsshop",
+            "καταστημα ανακυκλωσης"
+          ]
+        },
+        {
+          "id": "economy.appearance",
+          "terms": [
+            "appearance shop",
+            "appearance tokens",
+            "luminous expedition",
+            "kill effects",
+            "aussehensshop",
+            "aussehens tokens"
+          ]
+        },
+        {
+          "id": "economy.supply",
+          "terms": [
+            "supply voucher",
+            "supply vouchers",
+            "deep space supply depot"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "economy.guild_crew",
+          "all": [
+            "guild shop|gildenshop|guild voucher|gildengutschein",
+            "beacon|crew|echo|leuchtfeuer|πληρωμα"
+          ]
+        },
+        {
+          "id": "economy.guild_earn",
+          "all": [
+            "guild voucher|gildengutschein|κουπον.*συμμαχ",
+            "earn|farm|daily|assist|bekomm|taglich|κερδ|ημερ"
+          ]
+        },
+        {
+          "id": "economy.guild_speed",
+          "all": [
+            "guild voucher|gildengutschein|κουπον.*συμμαχ",
+            "speed|beschleunig|επιταχυν"
+          ]
+        },
+        {
+          "id": "economy.farming",
+          "all": [
+            "\\bfood\\b|\\bwater\\b|\\bmetal\\b|nahrung|wasser|metall|τροφη|νερο|μεταλλ",
+            "farm|where|get|earn|obtain|wo|βρω|που|παραγωγ"
+          ]
+        },
+        {
+          "id": "economy.ap",
+          "all": [
+            "\\bap\\b|action point|aktionspunkt|ποντ.*δρασ",
+            "recovery|recover|refill|regen|regener|auffull|αναπληρ|ωρα"
+          ]
+        },
+        {
+          "id": "economy.ap_shop",
+          "all": [
+            "\\bap\\b|action point|aktionspunkt",
+            "shop|price|cost|potion|preis|kost|κοστ|τιμ"
+          ]
+        },
+        {
+          "id": "economy.valor",
+          "all": [
+            "\\bvalor\\b|tapferkeit|ανδρει",
+            "beacon|lily|fragment|speed|price|cost|shop|τιμ|κοστ"
+          ]
+        },
+        {
+          "id": "economy.intel",
+          "all": [
+            "\\bintel\\b",
+            "manual|beacon|fragment|price|cost|shop|exchange|τιμ|κοστ"
+          ]
+        },
+        {
+          "id": "economy.glory",
+          "all": [
+            "\\bglory\\b|\\bruhm\\b",
+            "module|chest|price|cost|shop|expire|reset|τιμ|κοστ"
+          ]
+        },
+        {
+          "id": "economy.speedups",
+          "all": [
+            "speed.?up|beschleunig|επιταχυν",
+            "credits|valor|collector orders|price|discount|kost|κοστ"
+          ]
+        },
+        {
+          "id": "economy.appearance",
+          "all": [
+            "appearance|aussehen|cosmetic|skin",
+            "token|passive|bonus|shop|εικον|μπον"
           ]
         }
       ]
