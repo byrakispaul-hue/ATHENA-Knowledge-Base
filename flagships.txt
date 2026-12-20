@@ -1,4 +1,4 @@
-ATHENA Knowledge Base v0.3 | Flagships
+ATHENA Knowledge Base v0.4 | Flagships
 Game: Foundation: Galactic Frontier
 Updated: 2026-12-20
 Status: Mixed developer and community references. Verify current in-game statistics.
@@ -118,6 +118,13 @@ Other components improve combat attributes.
 
 Community equipment examples (verify tooltips): three matching Epic Kinetic pieces provide +10% to the applicable combat attribute for Kinetic units; three matching Legendary Atlas MK2 pieces provide +20% ATK, DEF and INT to Kinetic formation units, and five qualifying pieces add 10 Fleet Command Points. Do not assume identical numeric bonuses for other families. Slots: Control Cube, Railgun, Omni Radar, Composite Armor and Thruster. Recorded Legendary families: Atlas MK2 (Kinetic), Galaxy Zero (Beam), Thor Gen6 (Ion).
 
+Regional publisher guide (Chinese edition, 2026-06-30, not international or Server #1130 verified):
+- Six quality colors: white, green, blue, purple, gold (Legendary), red (highest grade; exact international name not confirmed).
+- Control Cube: INT, ATK, critical damage; Railgun: DEF, ATK, critical rate; Omni Radar: INT, HP, critical resistance; Composite Armor: DEF, HP, critical resistance; Thruster: DEF, HP, critical rate. Exact attribute values are not established.
+- Legendary components become red quality when the individual component reaches Empowerment +9 (not ordinary level 9). The +6 Potent Empowerment unlock is separate.
+- Initial ordinary level cap 30; each standard Breakthrough raises the ceiling by 10 according to the regional guide. Normal leveling uses modules or spare gear; Breakthrough requires appropriate matching copies. The community planner describes a separate final Breakthrough at level 70; this does not establish a level-80 cap.
+- FGF Deck community craft example: nine matching Atlas MK2 Control Cube blueprint pieces craft one item; six owned means three more. Exclude the equipped component from spare copies. Confirm each actual recipe and later Breakthrough copy requirement.
+
 Choose components according to:
 - Flagship ability scaling.
 - Champion compatibility.
@@ -131,7 +138,18 @@ Prismatic Cores are used for component Empowerment. Ordinary Breakthrough is dis
 
 The developer-attributed July 28, 2026 patch notes report level 70 component availability at server age 27 weeks and a Quick Craft feature. Potent Empowerment unlocks for the individual component at +6; a Catalyst Device allows using multiple Prismatic Cores in one attempt for extra Luck. Exact costs and odds are not established.
 
-A balanced progression strategy is to improve several flagships through stages 3, 6 and 9 rather than exhausting resources on one ship.
+FGF Deck community standard Empowerment budgets from zero Luck (Prismatic Cores; each step is per item):
+Stage | tries to guarantee | Core Component max | each other slot max
++0 to +1 | 7 | 21 | 14
++1 to +2 | 9 | 54 | 36
++2 to +3 | 13 | 117 | 78
++3 to +4 | 15 | 180 | 135
++4 to +5 | 18 | 270 | 216
+All five slots +0 to +3: 704 total (192 for Core Component plus four times 128). All five +0 to +5: 2558 total. All five +3 to +5: 1854 total. Early success can lower costs. A reported single +5 to +6 attempt on an unspecified component cost 15 Prismatic Cores with a 6% displayed chance, not guaranteed success or a universal price. Above +5, use the displayed cost per attempt times remaining standard attempts to guarantee; no full reliable +6 to +9 or Potent Empowerment cost table.
+
+Energy Resonance (community example): all five at +3 grants 5% damage reduction to matching units; all five at +6 grants a further threshold of 5% increased damage. Check matching scope and stacking in the client.
+
+Prioritize usable sets and completed fleet resonance thresholds according to the player's fleet needs. The main fleet may benefit most from the first +3 threshold; do not assume every player should distribute upgrades identically.
 
 Check current breakthrough conditions in-game.
 
@@ -212,6 +230,15 @@ https://www.foundation.game/ja/news/gamewith%E5%AE%87%E5%AE%99sf%E6%88%A6%E7%95%
 
 Chinese regional publisher flagship guide (regional applicability only):
 https://jidi.haowancheng.cn/news/%E7%B2%BE%E5%93%81%E6%94%BB%E7%95%A5-%E6%97%97%E8%88%B0%E5%85%A5%E9%97%A8%E5%85%A8%E6%96%B9%E4%BD%8D%E8%A7%A3%E6%9E%90
+
+FGF Deck Component Empowerment:
+https://fgfdeck.com/guides/component-empowerment
+
+FGF Deck Component Upgrades:
+https://fgfdeck.com/flagship-components
+
+FGF Deck Component farming:
+https://fgfdeck.com/guides/flagship-components
 
 13. ACCURACY NOTES
 
