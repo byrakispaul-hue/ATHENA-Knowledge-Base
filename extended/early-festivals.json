@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Early Seasonal Festivals",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -137,6 +137,20 @@
       "url": "https://www.sotwe.com/foundationgf_en",
       "checked_at": "2026-12-20",
       "note": "Official-account post confirms dates and community voting; exact opening/closing times not stated."
+    },
+    "calendar_initial": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — 2027 Community Calendar original contest announcement",
+      "url": "https://www.instalker.org/FoundationGF_EN/status/2124140787780763917",
+      "checked_at": "2026-12-20",
+      "note": "Original rewards per winning artwork; original all-winner schedule superseded by Dec 15 update."
+    },
+    "calendar_updated": {
+      "kind": "developer_announcement_republished",
+      "title": "Nyx — 2027 Community Calendar Contest updated schedule, December 15, 2026",
+      "url": "https://www.nyxguild.com/news/fgf-1582396642949337165",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed new monthly deadlines, announcement and 72-hour mail distribution."
     }
   },
   "records": [
@@ -539,6 +553,37 @@
       "missing_fields": [
         "exact UTC opening/closing hours, vote limits and later round channels",
         "winners and reward details"
+      ]
+    },
+    {
+      "id": "festival.calendar_2027",
+      "kind": "community_campaign",
+      "name": "2027 Community Calendar Contest — updated monthly submission schedule",
+      "aliases": [
+        "2027 community calendar",
+        "community calendar contest",
+        "calendar contest",
+        "calendar wallpaper",
+        "february wallpaper",
+        "january wallpaper"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "calendar_initial",
+        "calendar_updated"
+      ],
+      "detail": "Original Nov 2026 announcement invited players to submit a Foundation-themed wallpaper for chosen month(s) with in-game UID via official Discord. The original plan for all 12 winners to be announced Dec 29 was superseded by the Dec 15, 2026 update: submissions and winner selections are now monthly, one winning design per 2027 month. January submissions closed; January winner still scheduled Dec 29, 2026. February wallpaper submission deadline January 18, 2027 at 13:00 UTC. Winners for February–December announced after their submission window closes and no later than the final day of the corresponding month. Other submission dates should be checked in official Discord https://discord.com/channels/1275441685031157902/1573475417900318831/1582390159054475446; do not assume all deadlines are the 18th. Original announcement lists each winning design reward: 100 Platinum Credits, 10,000 Credits and 10 Venturous Memories. Updated notice states rewards sent via in-game mail within 72 hours after each monthly winner announcement; no specific claim expiry was stated. This is not a guaranteed entrant reward. Announced future schedule, not current live confirmation or proof of a prize.",
+      "announced_february_deadline_utc": "2027-01-18T13:00:00Z",
+      "announced_january_winner_date": "2026-12-29",
+      "announced_reward_delivery_hours": 72,
+      "original_per_winning_design_rewards": {
+        "platinum_credits": 100,
+        "credits": 10000,
+        "venturous_memories": 10
+      },
+      "missing_fields": [
+        "other month-specific submission deadlines and current entries",
+        "later winner results and mail claim expiry"
       ]
     }
   ],
