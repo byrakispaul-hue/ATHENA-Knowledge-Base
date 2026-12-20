@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.9.0",
+  "catalog_version": "0.10.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -2292,6 +2292,236 @@
             "home port|planet port|guild port",
             "daily reward|claim|collect",
             "where|how|claim|collect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guilds-alliances",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/guilds-alliances.json",
+      "topic": "Commerce Guild membership, management and development",
+      "entities": [
+        {
+          "id": "guild.joining",
+          "terms": [
+            "join a guild",
+            "guild invitation",
+            "guild application",
+            "create a guild"
+          ]
+        },
+        {
+          "id": "guild.leaving",
+          "terms": [
+            "change guild",
+            "leave guild",
+            "quit guild",
+            "switch guild",
+            "rejoin guild"
+          ]
+        },
+        {
+          "id": "guild.shadowfront_exit",
+          "terms": [
+            "shadowfront battle day"
+          ]
+        },
+        {
+          "id": "guild.cancel_rally",
+          "terms": [
+            "r4 r5 rally",
+            "cancel guild rally",
+            "cancel rally deployment"
+          ]
+        },
+        {
+          "id": "guild.removal",
+          "terms": [
+            "member removal",
+            "member removals",
+            "guild kick limit",
+            "kick guild members"
+          ]
+        },
+        {
+          "id": "guild.disband",
+          "terms": [
+            "disband guild",
+            "guild disbandment",
+            "disband a guild",
+            "dissolve guild"
+          ]
+        },
+        {
+          "id": "guild.rankings",
+          "terms": [
+            "guild leaderboards",
+            "guild rankings",
+            "technology donations ranking"
+          ]
+        },
+        {
+          "id": "guild.polls",
+          "terms": [
+            "guild polls",
+            "guild poll",
+            "guild announcements",
+            "urgent announcements",
+            "anonymous voting"
+          ]
+        },
+        {
+          "id": "guild.logs",
+          "terms": [
+            "guild log",
+            "guild activity log"
+          ]
+        },
+        {
+          "id": "guild.recruitment",
+          "terms": [
+            "guild recruitment",
+            "player recommendation",
+            "guild member search",
+            "guild member list"
+          ]
+        },
+        {
+          "id": "guild.chests",
+          "terms": [
+            "guild loot chests",
+            "guild loot chest",
+            "loot chest validity"
+          ]
+        },
+        {
+          "id": "guild.gifts",
+          "terms": [
+            "legendary guild gifts",
+            "legendary guild gift",
+            "gift anonymously",
+            "guild gifts"
+          ]
+        },
+        {
+          "id": "guild.direct_gifts",
+          "terms": [
+            "festival gifts",
+            "direct gifts",
+            "personal gifts",
+            "gift to friends"
+          ]
+        },
+        {
+          "id": "guild.vouchers",
+          "terms": [
+            "guild voucher earning",
+            "guild research donation",
+            "earn guild vouchers"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "guild.joining",
+          "all": [
+            "guild|alliance|gilde|συμμαχι",
+            "join|invitation|apply|create|benefits|beitreten|einladung"
+          ]
+        },
+        {
+          "id": "guild.leaving",
+          "all": [
+            "guild|alliance|gilde|συμμαχι",
+            "leave|quit|switch|change guild|rejoin|verlassen|wechseln|αποχωρ"
+          ]
+        },
+        {
+          "id": "guild.shadowfront_exit",
+          "all": [
+            "shadowfront",
+            "leave|quit|exit|switch|verlassen|αποχωρ"
+          ]
+        },
+        {
+          "id": "guild.cancel_rally",
+          "all": [
+            "r4|r5|officer|guild",
+            "rally|rallies",
+            "cancel|stop|abbrechen|ακυρ"
+          ]
+        },
+        {
+          "id": "guild.removal",
+          "all": [
+            "guild|alliance|gilde",
+            "remove|kick|expel|removal|entfernen",
+            "member|50|limit"
+          ]
+        },
+        {
+          "id": "guild.disband",
+          "all": [
+            "guild|alliance|gilde",
+            "disband|dissolv|auflos|διαλυσ"
+          ]
+        },
+        {
+          "id": "guild.rankings",
+          "all": [
+            "guild|commerce guild",
+            "leaderboard|ranking|rankings"
+          ]
+        },
+        {
+          "id": "guild.polls",
+          "all": [
+            "guild|alliance|gilde",
+            "poll|voting|announcement|abstimm|ψηφοφορ"
+          ]
+        },
+        {
+          "id": "guild.recruitment",
+          "all": [
+            "guild|gilde",
+            "recruit|search.*member|find.*member|member.*search"
+          ]
+        },
+        {
+          "id": "guild.chests",
+          "all": [
+            "guild|loot chest",
+            "chest",
+            "expire|expiration|valid|last|duration|days|ablauf"
+          ]
+        },
+        {
+          "id": "guild.gifts",
+          "all": [
+            "guild",
+            "gift",
+            "anonymous|chat|notification|privacy"
+          ]
+        },
+        {
+          "id": "guild.direct_gifts",
+          "all": [
+            "gift|gifting|geschenk",
+            "friend|weekly limit|per week|other trader|another player|φιλο"
+          ]
+        },
+        {
+          "id": "guild.vouchers",
+          "all": [
+            "guild voucher",
+            "earn|farm|get|donat"
+          ]
+        },
+        {
+          "id": "guild.vouchers",
+          "all": [
+            "guild research|guild technology",
+            "donat|contribut"
           ]
         }
       ]
