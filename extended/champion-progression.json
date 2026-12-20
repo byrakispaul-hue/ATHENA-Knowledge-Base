@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.1.1",
   "dataset": "ATHENA Champion Progression and Weapons",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
-  "status": "supplementary_staged_not_connected",
-  "scope": "General mechanics and dated price examples. Not yet retrieved by the live named-Champion filter. Does not replace existing TXT knowledge.",
+  "status": "supplementary_connected",
+  "scope": "General mechanics and dated price examples. Connected to ATHENA supplementary retrieval where configured. Does not replace existing TXT knowledge.",
   "verification_labels": {
     "officially_documented": "Reported by the game developer; not necessarily verified in the current client or server.",
     "community_cross_referenced": "Consistent across distinct community sites; not an official confirmation.",
@@ -59,20 +59,20 @@
       "history": [
         {
           "patch": "1.1.11",
-          "published_at": "2026-04-01",
-          "server_age_days": 90,
+          "patch_notes_date": "2026-04-01",
+          "server_relative_unlock_rule": "After 90 days since server opening.",
           "access": "Eternal Forge",
           "status": "superseded"
         },
         {
           "patch": "1.1.36",
-          "published_at": "2026-04-29",
-          "server_week": 12,
-          "weekday": "Monday",
+          "patch_notes_date": "2026-04-29",
+          "server_relative_unlock_rule": "On Monday of each individual server's twelfth week since opening, according to the game's server-week schedule.",
           "status": "newer documented rule"
         }
       ],
-      "server_verified": false
+      "server_verified": false,
+      "answering_note": "The date April 29, 2026 is the patch-note date (a Wednesday), not the unlock date. Monday refers only to the server-relative week 12 schedule. Do not combine them or calculate a calendar unlock date without the server's own schedule."
     },
     {
       "id": "progression.named_fragments",
