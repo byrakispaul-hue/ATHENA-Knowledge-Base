@@ -1,10 +1,10 @@
 {
-  "version": "0.6",
+  "version": "0.7",
   "language": "en",
   "files": [
     {
       "file": "combat.txt",
-      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP",
+      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP, War Frenzy, Glory Decay, combat timing, Command Point advantage, counterattack",
       "status": "community_unverified"
     },
     {
@@ -19,7 +19,7 @@
     },
     {
       "file": "fleets.txt",
-      "topics": "Fleet composition, escorts, repair, formation, fleet power, fleet configuration, survivability, Auto-Raid, fleet optimization",
+      "topics": "Fleet composition, escorts, repair, formation, fleet power, fleet configuration, survivability, Auto-Raid, fleet optimization, Combat Craft tiers T1–T7, Shipyard, Hangar, fleet logistics, major damage, rally mechanics, craft losses",
       "status": "community_unverified"
     },
     {
