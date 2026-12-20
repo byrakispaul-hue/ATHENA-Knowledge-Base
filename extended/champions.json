@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.6.0",
+  "dataset_version": "0.7.0",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -100,6 +100,13 @@
       "url": "https://fgfdeck.com/guides/universal-champion-shards",
       "checked_at": "2026-12-20",
       "note": "Community guide with example shop and event reward screens."
+    },
+    "teresa_update": {
+      "kind": "community_guide",
+      "title": "MURPO — November 9 update and Teresa Lopez skills",
+      "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
+      "checked_at": "2026-12-20",
+      "note": "Community report includes developer-attributed announcement; numerical ability values not stated."
     }
   },
   "records": [
@@ -230,8 +237,8 @@
         "base_def",
         "base_int",
         "stat_level_reference",
-        "promotion_costs",
-        "exact_skill_multipliers"
+        "officially_verified_promotion_costs",
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -794,8 +801,8 @@
         "base_def",
         "base_int",
         "stat_level_reference",
-        "promotion_costs",
-        "exact_skill_multipliers"
+        "officially_verified_promotion_costs",
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -854,7 +861,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -915,7 +922,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -984,7 +991,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -1058,7 +1065,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -1186,7 +1193,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -1320,6 +1327,14 @@
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_skill_details",
+          "value": "Emergency Intervention postpones part of received damage and removes a portion of the stored damage at expiration. Vital Barrier boosts Beam formation DEF. Cellular Regeneration heals over time based on formation DEF during Emergency Intervention activation. Experimental Therapy reduces incoming champion ability damage. Percentages, duration and awakening thresholds are not stated.",
+          "verification": "community_unverified",
+          "sources": [
+            "teresa_update"
           ]
         }
       ],
