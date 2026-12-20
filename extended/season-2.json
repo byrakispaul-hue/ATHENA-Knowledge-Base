@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Season 2",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Season 2 Siwenna, magnetic resistance, map, activities and settlement. Historical evidence only; server rollout and eligibility vary.",
+  "verification_labels": {
+    "officially_documented": "Developer publication, not live verification on Server #1130.",
+    "community_unverified": "Community observation or guide; verify current in-game details.",
+    "developer_faq_republished": "Developer-attributed FAQ reproduced by third-party sites; primary post not independently retrieved, not live server verification."
+  },
+  "sources": {
+    "launch": {
+      "kind": "developer_announcement",
+      "title": "FunPlus — Season Two announcement",
+      "url": "https://funplus.com/foundation-galactic-frontier-soars-into-season-two/",
+      "checked_at": "2026-12-20"
+    },
+    "trailer": {
+      "kind": "developer_video",
+      "title": "Foundation: Galactic Frontier — Season 2 gameplay",
+      "url": "https://www.youtube.com/watch?v=1Pzh0dTLvq4",
+      "checked_at": "2026-12-20"
+    },
+    "map": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Season 2 map preview",
+      "url": "https://fgfwiki.com/en/news/season2-new-map",
+      "checked_at": "2026-12-20"
+    },
+    "guide": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Siwenna Province guide",
+      "url": "https://fgfwiki.com/de/guides/season2-siwenna-guide",
+      "checked_at": "2026-12-20"
+    },
+    "gameplay": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Season 2 gameplay",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2",
+      "checked_at": "2026-12-20"
+    },
+    "faq": {
+      "kind": "developer_faq_republished",
+      "title": "Frontier News — Season 2 Settlement FAQ (republication)",
+      "url": "https://murpo.com/news/klara-dev-feedback-5fb93babd23e4afbbdf3",
+      "checked_at": "2026-12-20"
+    },
+    "faq2": {
+      "kind": "developer_faq_republished",
+      "title": "FoundationGF_EN — Settlement FAQ (social post mirror)",
+      "url": "https://www.sotwe.com/FoundationGF_EN?lang=en",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "season.overview",
+      "kind": "season_mechanic",
+      "name": "Season 2: The Usurper",
+      "aliases": [
+        "season 2",
+        "season two",
+        "the usurper",
+        "usurper rebellion",
+        "saison 2",
+        "temporada 2",
+        "stagione 2",
+        "σεζον 2",
+        "δευτερη σεζον"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "launch",
+        "trailer"
+      ],
+      "detail": "The new province is Siwenna (called Sivana in the launch press release). The Ascendancy Court controls it, with its emperor as the final antagonist. Seasonal content includes magnetic storms, individual and guild objectives, and Aromabloom Trade War. The initial developer-announced launch was 14 September 2026 for servers 1–16; this is not a universal launch or end date. Check the season event page for your server.",
+      "server_verified": false,
+      "missing_fields": [
+        "Server #1130 dates and eligibility"
+      ]
+    },
+    {
+      "id": "season.map",
+      "kind": "season_mechanic",
+      "name": "Siwenna map and Orun",
+      "aliases": [
+        "siwenna",
+        "sivana",
+        "orun",
+        "ascendancy hall",
+        "border region",
+        "core region",
+        "ascendancy emperor",
+        "siwenna map",
+        "grenzregion",
+        "kernregion",
+        "χαρτης siwenna"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "map",
+        "trailer"
+      ],
+      "detail": "The community map preview identifies border systems as levels 8–9, core systems as 10–12, and Orun as level 12 with the Ascendancy Hall and emperor. The official gameplay trailer identifies Orun as the destination, but does not state its level.",
+      "server_verified": false,
+      "missing_fields": [
+        "current access gates",
+        "exact port occupation requirements"
+      ],
+      "border_system_levels": [
+        8,
+        9
+      ],
+      "core_system_levels": [
+        10,
+        11,
+        12
+      ],
+      "reported_orun_level": 12
+    },
+    {
+      "id": "season.storm",
+      "kind": "season_mechanic",
+      "name": "Magnetic storm mechanics",
+      "aliases": [
+        "magnetic storm",
+        "magnetic storms",
+        "magnetic resistance",
+        "magnetic storm resistance",
+        "magnetsturm",
+        "magnetsturme",
+        "μαγνητικη αντισταση",
+        "μαγνητικες καταιγιδες"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "launch"
+      ],
+      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact damage equation",
+        "enemy resistance thresholds"
+      ]
+    },
+    {
+      "id": "season.rally",
+      "kind": "season_mechanic",
+      "name": "Solo combat and rally resistance",
+      "aliases": [
+        "rally resistance",
+        "rally leader resistance",
+        "solo resistance",
+        "magnetic resistance rally",
+        "sammel resistenz",
+        "sammel angriff",
+        "αντισταση rally"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide",
+        "gameplay"
+      ],
+      "detail": "The wiki reports that solo combat compares the player's resistance to the enemy's, and insufficient resistance reduces outgoing damage and increases exposure to severe damage. Rally members reportedly use the initiating leader's resistance. Choose a high-resistance rally leader where this rule applies; do not treat it as a verified PvP rule.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact damage multipliers",
+        "current rally implementation"
+      ]
+    },
+    {
+      "id": "season.buildings",
+      "kind": "season_mechanic",
+      "name": "Seasonal resistance buildings and materials",
+      "aliases": [
+        "electromagnetic shield tower",
+        "shield tower",
+        "ore refinery",
+        "ore refineries",
+        "magnetic ore",
+        "magnetite ore",
+        "resistance crystal",
+        "resistance crystals",
+        "anti magnetic devices",
+        "anti magnetic device",
+        "abschirmturm",
+        "widerstandskristalle",
+        "μαγνητικο μεταλλευμα",
+        "κρυσταλλοι αντιστασης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "gameplay",
+        "guide"
+      ],
+      "detail": "The Shield Tower increases resistance and is upgraded with Resistance Crystals. Ore Refineries process season ore into crystals; exploration and first defeats of distinct Ascendancy minion levels are reported material sources. Open crystal crates before upgrading. Guild exchanges of anti-magnetic devices are another reported resistance source. Higher refinery levels reportedly increase output and capacity.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact upgrade costs",
+        "production rates",
+        "device exchange limits"
+      ]
+    },
+    {
+      "id": "season.aromabloom",
+      "kind": "season_mechanic",
+      "name": "Aromabloom Trade War",
+      "aliases": [
+        "aromabloom",
+        "aromabloom trade war",
+        "aromabloom event",
+        "aromabloom handelskrieg"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "launch",
+        "trailer"
+      ],
+      "detail": "A guild PvE activity where members use clues to locate treasures, analyze them at their station, and defend them from NPC Ascendancy fleets.",
+      "server_verified": false,
+      "missing_fields": [
+        "event schedule",
+        "reward tables",
+        "exact wave requirements"
+      ]
+    },
+    {
+      "id": "season.occupation",
+      "kind": "season_mechanic",
+      "name": "Occupation Points and seasonal ranking",
+      "aliases": [
+        "occupation points",
+        "occupation point",
+        "season ranking",
+        "seasonal ranking",
+        "port occupation",
+        "besatzungspunkte",
+        "ποντοι κατοχης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "map"
+      ],
+      "detail": "Guilds accumulate occupation score by controlling ports in Siwenna. Final season standings are based on that score, with rewards for leading guilds.",
+      "server_verified": false,
+      "missing_fields": [
+        "points per port",
+        "tie-breaking rules",
+        "current ranking rewards"
+      ]
+    },
+    {
+      "id": "season.settlement_buildings",
+      "kind": "season_mechanic",
+      "name": "Season settlement buildings and Power",
+      "aliases": [
+        "season buildings removal",
+        "season building removal",
+        "seasonal buildings removal",
+        "season power loss",
+        "470000 power",
+        "470 000 power",
+        "seasonal power",
+        "settlement buildings"
+      ],
+      "verification": "developer_faq_republished",
+      "sources": [
+        "faq",
+        "faq2"
+      ],
+      "detail": "The republished settlement FAQ says the electromagnetic tower and all ore refineries are removed while ordinary buildings remain; compensation arrives by mail. Fully upgraded seasonal buildings reportedly account for about 470,000 Power, so the loss varies with their levels.",
+      "server_verified": false,
+      "missing_fields": [
+        "settlement compensation amounts",
+        "Server #1130 end date"
+      ],
+      "reported_max_building_power_loss": 470000
+    },
+    {
+      "id": "season.settlement_currency",
+      "kind": "season_mechanic",
+      "name": "Season settlement resources and medals",
+      "aliases": [
+        "siwenna medal",
+        "siwenna medals",
+        "trader medal",
+        "trader medals",
+        "season currency",
+        "seasonal currencies",
+        "season resources",
+        "seasonal resources",
+        "resistance crystals expire",
+        "magnetic ore expire",
+        "siwenna medaillen",
+        "handler medaillen",
+        "μεταλλια siwenna"
+      ],
+      "verification": "developer_faq_republished",
+      "sources": [
+        "faq",
+        "faq2"
+      ],
+      "detail": "At settlement unused season ore and resistance crystals are cleared. Each Siwenna Medal is exchanged automatically for 10 Galactic Coins; Trader Medals carry over for later seasons.",
+      "server_verified": false,
+      "missing_fields": [
+        "current shop inventory",
+        "Server #1130 settlement date"
+      ],
+      "siwenna_medal_galactic_coin_rate": 10
+    },
+    {
+      "id": "season.settlement_map",
+      "kind": "season_mechanic",
+      "name": "Season end: map and resistance reset",
+      "aliases": [
+        "season settlement",
+        "seasonal settlement",
+        "season end",
+        "season reset",
+        "season ends",
+        "season 2 end",
+        "season 2 ends",
+        "end of season 2",
+        "saisonende",
+        "saison 2 ende",
+        "τελος σεζον",
+        "ληξη σεζον"
+      ],
+      "verification": "developer_faq_republished",
+      "sources": [
+        "faq",
+        "faq2"
+      ],
+      "detail": "The FAQ says players remain in Siwenna after settlement; seasonal storms disappear along with both player and monster storm resistance. Season 2 does not repeat on that server. Ending times differ among servers; the first group (1–16) was scheduled to finish 7 December 2026.",
+      "server_verified": false,
+      "missing_fields": [
+        "Server #1130 end date"
+      ]
+    },
+    {
+      "id": "season.settlement_rewards",
+      "kind": "season_mechanic",
+      "name": "Season objectives and guild settlement rewards",
+      "aliases": [
+        "season objectives",
+        "seasonal objectives",
+        "personal objectives",
+        "guild objectives",
+        "season rewards",
+        "seasonal rewards",
+        "distribution stage",
+        "settlement rewards",
+        "saisonbelohnungen",
+        "εποχικες ανταμοιβες"
+      ],
+      "verification": "developer_faq_republished",
+      "sources": [
+        "faq",
+        "faq2"
+      ],
+      "detail": "The FAQ distinguishes seasonal objective rewards (claim manually before deadline; no mail recovery) from guild settlement rewards (chairman allocates rewards during the distribution phase; remaining rewards are allocated automatically and sent by mail).",
+      "server_verified": false,
+      "missing_fields": [
+        "exact claim deadlines",
+        "allocation rules and reward quantities"
+      ]
+    }
+  ],
+  "missing": [
+    "Live Server #1130 season dates and status",
+    "Exact resistance scaling and unlock requirements",
+    "Full seasonal shop and rewards tables"
+  ]
+}
