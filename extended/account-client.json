@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Account and Client Support",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access.",
+  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access. Steam achievement conditions, story and Reputation objective progression; no verified mobile achievement catalogue.",
   "verification_labels": {
     "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
     "developer_attributed": "Developer material reported by a third party, not live verified.",
@@ -134,6 +134,64 @@
       "url": "https://www.macworld.com/article/2967969/foundation-galactic-frontier-review.html",
       "checked_at": "2026-12-20",
       "note": "Review mentions VIP levels but does not publish an actual level/points table; no current system verified."
+    },
+    "achievement_list": {
+      "kind": "community_steam_reference",
+      "title": "FGF Guide — 34 Steam achievements, conditions compiled November 17, 2026",
+      "url": "https://foundationgalacticfrontierguide.wiki/data/achievement-list/",
+      "checked_at": "2026-12-20",
+      "note": "Historical conditions; unlock percentages omitted because they change. Hidden entry disclosed only by this community reference."
+    },
+    "achievement_second": {
+      "kind": "community_steam_reference",
+      "title": "TrueSteamAchievements — Foundation: Galactic Frontier achievements",
+      "url": "https://truesteamachievements.com/game/Foundation-Galactic-Frontier/achievements",
+      "checked_at": "2026-12-20",
+      "note": "Search-indexed listing corroborates research, equip, Power and completion milestones; direct re-open unavailable."
+    },
+    "achievement_charts": {
+      "kind": "community_steam_reference",
+      "title": "GameCharts — Foundation: Galactic Frontier Steam achievements",
+      "url": "https://charts.game/games/4223760-foundation-galactic-frontier/achievements",
+      "checked_at": "2026-12-20",
+      "note": "November 13 snapshot; one condition hidden; not live international game achievement verification."
+    },
+    "mission_video": {
+      "kind": "community_video",
+      "title": "Oracle Station — Getting Started, May 29, 2025",
+      "url": "https://www.youtube.com/watch?v=OLk5w0kMllo",
+      "checked_at": "2026-12-20",
+      "note": "Video chapter index labels Reputation at 11:16 (left side menu), Dailies & Chapters at 22:27. Exact screens/rewards unverified."
+    },
+    "mission_guide": {
+      "kind": "community_guide",
+      "title": "BlueStacks — Foundation: Galactic Frontier Progression Guide",
+      "url": "https://www.bluestacks.com/blog/game-guides/foundation/fgtf-progression-guide-en.html",
+      "checked_at": "2026-12-20"
+    },
+    "mission_resources": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Resources and Reputation objective example",
+      "url": "https://fgfdeck.com/guides/resources",
+      "checked_at": "2026-12-20"
+    },
+    "mission_daily": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Daily Tasks and What They Pay",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks",
+      "checked_at": "2026-12-20"
+    },
+    "mission_transition": {
+      "kind": "developer_faq_republished",
+      "title": "Frontier News — Season 2 Follow-Up FAQ, September 7, 2026 announcement",
+      "url": "https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e",
+      "checked_at": "2026-12-20"
+    },
+    "mission_settlement": {
+      "kind": "developer_faq_republished",
+      "title": "Frontier News — Season 2 Settlement FAQ, November 30, 2026",
+      "url": "https://murpo.com/news/klara-dev-feedback-5fb93babd23e4afbbdf3",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -373,9 +431,227 @@
         "whether pass perks persist after expiration",
         "exact pass reset and claim rules"
       ]
+    },
+    {
+      "id": "account.achievements",
+      "name": "Steam achievement milestone catalogue",
+      "aliases": [
+        "steam achievement",
+        "achievements",
+        "achievement list",
+        "achievement conditions",
+        "flagships of dawn",
+        "flagships of noon",
+        "flagships of dusk",
+        "starfaring flagships",
+        "welcome aboard",
+        "earth born",
+        "imperial citizen",
+        "foundationer",
+        "standard deployment phalanx",
+        "local superiority matrix",
+        "firepower deterrence front",
+        "spaceship economy",
+        "art of space war",
+        "zen and the art of battleship maintenance",
+        "interstellar navigator",
+        "galactic conqueror",
+        "roam the stars",
+        "per aspera ad astra",
+        "since we re here",
+        "make our splash",
+        "be remembered by the universe"
+      ],
+      "kind": "account_client",
+      "verification": "community_unverified",
+      "sources": [
+        "steam",
+        "achievement_list",
+        "achievement_second",
+        "achievement_charts"
+      ],
+      "detail": "The developer's Steam store listing confirms 34 Steam achievements. The conditions below are a historical community transcription of the Steam catalogue, grouped by identifiers; not verified against the live achievement implementation on Server #1130 or standalone/mobile clients. Steam unlock percentage is a global statistic that changes, not a reward or server ranking; no percentages imported. Conditions are achievement milestones, NOT necessarily prerequisites for unlocking the feature, current stage caps, current costs or in-game rewards. For the three Combat Craft milestones equip the listed tier count on ONE flagship, not the combined count across several flagships. Energy Core level is not flagship level. Power milestones refer to Power, not Command Points or fleet damage. The hidden Discount Shop condition is reported by the FGF Guide and not independently established by listings that hide it. Do not spend just to test it; check the current client. No universal rewards for unlocking Steam achievements documented.",
+      "columns": [
+        "achievement",
+        "community_reported_condition"
+      ],
+      "rows": [
+        [
+          "Flagships of Dawn",
+          "Energy Core: level 16"
+        ],
+        [
+          "Flagships of Noon",
+          "Energy Core: level 19"
+        ],
+        [
+          "Flagships of Dusk",
+          "Energy Core: level 25"
+        ],
+        [
+          "Starfaring Flagships",
+          "Energy Core: level 29"
+        ],
+        [
+          "Make Our Splash!",
+          "Become a Commerce Guild member"
+        ],
+        [
+          "Welcome Aboard",
+          "Own five Champions"
+        ],
+        [
+          "Earth-born",
+          "Raise one Champion to level 85"
+        ],
+        [
+          "Imperial Citizen",
+          "Raise one Champion to level 115"
+        ],
+        [
+          "Foundationer",
+          "Raise one Champion to level 130"
+        ],
+        [
+          "Die Another Day",
+          "Finish chapter 4 of the story"
+        ],
+        [
+          "The Merchant Princes",
+          "Finish chapter 10 of the story"
+        ],
+        [
+          "Mortal, After All",
+          "Finish chapter 18 of the story"
+        ],
+        [
+          "Start of a Long Journey",
+          "Finish chapter 26 of the story"
+        ],
+        [
+          "Hello, Korell",
+          "Reach 150 exploration progress in a level 1 star system"
+        ],
+        [
+          "Arrival in the Core Region",
+          "Reach 150 exploration progress in a level 5 star system"
+        ],
+        [
+          "Korellian Stars’ End",
+          "Reach 150 exploration progress in a level 9 star system"
+        ],
+        [
+          "Interstellar Trade Survey (v1.0)",
+          "Analyze 45 planets in total"
+        ],
+        [
+          "I, Trader",
+          "Finish one Trade Shipping order"
+        ],
+        [
+          "Resource Reclamation & Reuse",
+          "Finish an Epic-tier Ruins excavation"
+        ],
+        [
+          "Thank You, Trader!",
+          "Finish every Prime Radiant stage in Zone 8"
+        ],
+        [
+          "Traders Help Traders",
+          "Defeat a level 160 Ascendancy Shrine"
+        ],
+        [
+          "Since We're Here…",
+          "Community-disclosed hidden condition: buy all Discount Shop items together in one go; other listings mark hidden, not independently confirmed"
+        ],
+        [
+          "Per Aspera Ad Astra",
+          "Earn all achievements"
+        ],
+        [
+          "Be Remembered by the Universe, Perhaps",
+          "Change the player name"
+        ],
+        [
+          "Let Me Solo The Ascendancy",
+          "Finish every Strikeback stage in Chapter 8"
+        ],
+        [
+          "Standard Deployment Phalanx",
+          "Equip one flagship with five or more T4 Combat Craft"
+        ],
+        [
+          "Local Superiority Matrix",
+          "Equip one flagship with five or more T5 Combat Craft"
+        ],
+        [
+          "Firepower Deterrence Front",
+          "Equip one flagship with five or more T6 Combat Craft"
+        ],
+        [
+          "Spaceship Economy",
+          "Research Cutting-Edge Instruments IV to level 5"
+        ],
+        [
+          "Art of Space War",
+          "Research Hull Modification VI to level 3"
+        ],
+        [
+          "Zen and the Art of Battleship Maintenance",
+          "Research Kinetic Weapon Modification to level 1"
+        ],
+        [
+          "Interstellar Navigator",
+          "Power: 13,000,000"
+        ],
+        [
+          "Galactic Conqueror",
+          "Power: 17,000,000"
+        ],
+        [
+          "Roam the Stars",
+          "Power: 30,000,000"
+        ]
+      ],
+      "steam_listed_count": 34,
+      "server_verified": false
+    },
+    {
+      "id": "account.missions",
+      "name": "Story, daily missions and Reputation objectives",
+      "aliases": [
+        "reputation",
+        "reputation levels",
+        "reputation progression",
+        "mission progression",
+        "quest chain",
+        "chapter mission",
+        "story mission",
+        "main mission"
+      ],
+      "kind": "account_client",
+      "verification": "community_unverified",
+      "sources": [
+        "tips",
+        "mission_video",
+        "mission_guide",
+        "mission_resources",
+        "mission_daily",
+        "mission_transition",
+        "mission_settlement"
+      ],
+      "detail": "Distinguish main story/chapter missions, the visible Reputation objective chain, repeatable daily activity, seasonal/event objectives, and platform achievements. A historical May 2025 community tutorial's chapter index shows Reputation in the left-side menu at 11:16 and Dailies & Chapters at 22:27; current UI may differ. The BlueStacks guide describes story advancement as a gate for fleet combat, recruitment, mothership modules and economic features, not a guaranteed fixed day or Power level. For blocked progression, read the current chapter/objective exact wording, required system, level, target, quantities and claim button, then prioritize that dependency. FGF Deck's concrete Reputation example requests Galactic Coin earned via Trade/Trader Commissions: select and complete a Coin-rewarding commission through the Trade/Trader Network. Do not assume unrelated Coin from ordinary Trade Shipping, production or purchasing counts toward this specific objective. A complete current Reputation ladder, reputation level thresholds, faction standing mechanics, rewards, reset rules, max level and exact links to other unlocks were not found in reliable sources; do not invent them. Daily activity points differ from combat AP and Reputation; one historical pre-S2 community example reports 5 Activity Chests unlocked by 140 total activity points, not a guaranteed current threshold. September 7 developer-attributed Season 2 transition FAQ says unfinished Season 1 main story, Strikeback and exploration content cannot be continued after entering S2; corresponding rewards are issued, not blanket completion of all Steam achievements. November 30 Season 2 settlement FAQ separately says unlocked personal and guild objective rewards must be manually claimed by their deadlines, otherwise they are not sent by mail. Do not confuse this season-end objective rule with the S1-to-S2 compensation. The official in-game reference is Profile → Encyclopedia Galactica. Check mission/reputation screens and current server-specific rules. No live Server #1130 verification.",
+      "server_verified": false,
+      "missing_fields": [
+        "complete Reputation level and point table",
+        "individual mission rewards and unlock requirements",
+        "all mission resets and claim deadlines",
+        "live Server #1130 screens"
+      ]
     }
   ],
   "missing": [
-    "No live verification of Steam cross-save, account recovery eligibility, login-provider availability, or Server #1130 account status."
+    "No live verification of Steam cross-save, account recovery eligibility, login-provider availability, or Server #1130 account status.",
+    "Full in-game (non-Steam) achievement rewards, Reputation progression ladder and mission rewards by level, live Server #1130 unlocks and timers."
   ]
 }
