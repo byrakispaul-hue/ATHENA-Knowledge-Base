@@ -2,6 +2,17 @@ ATHENA Knowledge Base v0.2 | Events
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+DOMINION WARZONE STRONGHOLDS — QUICK REFERENCE
+
+Historical community guide; current seasonal rules and Server #1130 have not been verified.
+The community guide describes the first player to station a fleet in a Garrison Stronghold as setting its maximum rally capacity. Outside combat, only the Trader Prince or Military Counselor may reassign the Garrison Leader.
+In the older six-day Dominion Warzone cycle, strongholds appear near the home Fortress and can be upgraded during days 1–5. On day 6, the attacking side's strongholds relocate to the defending side's Fortress area. Check current season rules before relying on this schedule.
+The community guide reports that upgrading offensive strongholds shortens their automatic attack cooldown and increases automatic damage. The guide describes the benefits as lasting within the event; persistence outside the event is not established.
+The community guide lists defensive stronghold upgrades granting extra HP (examples +20% or +50%) and +20% damage reduction. If the opposing server occupies a defensive stronghold, its bonuses are temporarily lost. Exact level effects and live seasonal rules must be checked.
+The older community guide reports that idle fleets not assigned to Auto Rally may be temporarily hidden; attacking fleets idle too long on the opposing server are automatically returned home. The precise inactivity threshold is not established.
+The older event guide lists the preparation phase starting Monday at 00:05 UTC and ending Saturday at 00:00 UTC, with the battle phase starting Saturday at 00:05 UTC. The guide reports no overall participant cap; this is separate from the individual Energy Core level 15 jump requirement. Battle phase start is not the same as the actual fortress attack window. Season 2 rules and schedules may differ.
+Community source: https://fgfwiki.com/en/events/dominion_war_zone
+
 TRADER PRINCE AND PROVINCE GOVERNANCE — QUICK REFERENCE
 
 Developer version 1.1.21: only the officially appointed Trader Prince can issue Prince's Commendations. The Acting Prince designation or Guild officer rank alone does not grant this ability.
