@@ -2,6 +2,19 @@ ATHENA Knowledge Base v0.2 | Strategy
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+SOCIAL FEATURES AND INTERFACE — QUICK REFERENCE
+
+Friends: developer version 1.1.111 added the ability to add traders as friends and organize friend lists. Maximum friend count and cross-server friendship eligibility are not specified.
+Chat Settings: developer release notes document minimum level requirements for incoming private messages and friendship requests to reduce spam. The available thresholds are not stated.
+Reporting: version 1.0.27 introduced reports of inappropriate names, custom avatar images and chat content. The official guide also recommends blocking disruptive traders. Exact menu steps and sanctions are not documented.
+Encyclopedia Galactica: the official guide directs players to Profile → Encyclopedia Galactica for game information.
+Character Management: version 1.1.36 displays the three most recently accessed characters first; others are sorted by ascending server number. A close control was also added for scrolling notifications.
+Sources:
+https://www.foundation.game/en/news/official-guide-10-tips-you-must-know
+https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad
+https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599?platform=mac
+These are documented developer features, not separately verified live on Server #1130.
+
 ACCOUNT AND CLIENT SUPPORT — QUICK REFERENCE
 
 Official developer guide: Settings → Account is where players bind their game account. The official FAQ documents shared progress on Windows, macOS, Android and iOS when using the same account. Do not treat Steam cross-platform multiplayer as proof of Steam cross-save.
