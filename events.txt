@@ -199,3 +199,11 @@ https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599
 
 Official Season 2 gameplay presentation:
 https://www.youtube.com/watch?v=1Pzh0dTLvq4
+
+PORT RAID — DISTINCT FROM PORT OCCUPATION (2026-12-20)
+
+Community guides report a 45-minute Commerce Guild Assault damage-buff window during Port Raid. The Port Commander's armor break applies a defense debuff for 3 minutes, following collective damage milestones. These are ground-combat event mechanics, separate from the official Port Occupation rule requiring an assault to begin within one hour after the declaration timer ends. Neither Port Raid duration has been live-verified on Server #1130. The damage multiplier and threshold values are not established.
+
+Community sources:
+https://clashiverse.com/foundation-galactic-frontie-ground-attack/
+https://www.foundationgalactic-frontier.wiki/en/heroes/foundation-galactic-frontier-best-ground-team
