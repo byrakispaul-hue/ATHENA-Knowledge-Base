@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Flagship Knowledge",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -10,7 +10,8 @@
   "verification_labels": {
     "officially_documented": "Developer-documented; current server availability or values may differ.",
     "community_unverified": "Community material; check the current client.",
-    "community_cross_referenced": "Consistent across distinct community guides; not official confirmation."
+    "community_cross_referenced": "Consistent across distinct community guides; not official confirmation.",
+    "regional_publisher_documented": "Published on the Chinese regional edition's official site; current international version and Server #1130 are unverified."
   },
   "sources": {
     "official_fleet": {
@@ -71,6 +72,32 @@
       "title": "FGF Deck — Fleet Formations",
       "url": "https://fgfdeck.com/guides/fleet-formations",
       "checked_at": "2026-12-20"
+    },
+    "official_epoch": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Epoch of Fusion Seed: Lv35 Buildings & 4th Battle Queue",
+      "url": "https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue",
+      "checked_at": "2026-12-20"
+    },
+    "dm_core": {
+      "kind": "community_guide",
+      "title": "DonatMania — Energy Core levels 1–30",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/energoyadro",
+      "checked_at": "2026-12-20"
+    },
+    "gamewith": {
+      "kind": "sponsored_third_party_report",
+      "title": "GameWith — Japanese launch report hosted on the official Foundation site",
+      "url": "https://www.foundation.game/ja/news/gamewith%E5%AE%87%E5%AE%99sf%E6%88%A6%E7%95%A5rpg%E9%8A%80%E6%B2%B3%E9%85%8D%E4%BF%A1%E9%96%8B%E5%A7%8B",
+      "checked_at": "2026-12-20",
+      "note": "Published 2026-03-30; identifies Galactic Coins as the level-up currency and Energy Core as the level cap."
+    },
+    "cn_flagship": {
+      "kind": "regional_publisher_guide",
+      "title": "Foundation Chinese regional edition — Flagship introductory guide (精品攻略 | 旗舰入门全方位解析！)",
+      "url": "https://jidi.haowancheng.cn/news/%E7%B2%BE%E5%93%81%E6%94%BB%E7%95%A5-%E6%97%97%E8%88%B0%E5%85%A5%E9%97%A8%E5%85%A8%E6%96%B9%E4%BD%8D%E8%A7%A3%E6%9E%90",
+      "checked_at": "2026-12-20",
+      "note": "Published 2026-06-30, Chinese regional edition; exact applicability to the international version and Server #1130 is unverified."
     }
   },
   "records": [
@@ -342,7 +369,7 @@
         "wiki_flagships",
         "wiki_promotion"
       ],
-      "detail": "Community table; the separate promotion guide did not establish official exact requirements. Do not treat this table as confirmed for every ship or current server.",
+      "detail": "Community-reported hull blueprint costs to reach each listed promotion rank from the preceding rank; the separate promotion guide did not establish official exact requirements. To estimate a promotion from an already reached rank, sum only subsequent ranks through the target (or subtract cumulative totals). These are examples, not verified universal costs for every hull or Server #1130. Hull blueprints are distinct from component blueprints, and promotion is distinct from Galactic Coin level upgrades.",
       "server_verified": false,
       "examples": [
         {
@@ -376,7 +403,19 @@
           "cumulative_blueprints": 3300
         }
       ],
-      "total_example_blueprints": 3300
+      "total_example_blueprints": 3300,
+      "calculation_examples": [
+        {
+          "from_rank": 2,
+          "to_rank": 4,
+          "additional_blueprints": 1000
+        },
+        {
+          "from_rank": 3,
+          "to_rank": 6,
+          "additional_blueprints": 2600
+        }
+      ]
     },
     {
       "id": "flagship.daybreak",
@@ -516,12 +555,142 @@
       },
       "server_verified": false,
       "scope": "Historical community offer; live price, odds, stock and ship eligibility may differ."
+    },
+    {
+      "id": "flagship.level_progression",
+      "kind": "mechanic",
+      "topic": "Flagship levels, Energy Core cap and upgrade currency",
+      "aliases": [
+        "flagship level",
+        "flagship level cap",
+        "flagship progression",
+        "flagship level upgrade",
+        "flagship leveling",
+        "flagship level cost"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official_epoch",
+        "dm_core",
+        "gamewith",
+        "cn_flagship"
+      ],
+      "detail": "Flagship level cannot exceed the Energy Core level. The official Epoch of Fusion Seed guide confirms that completing Fusion Power Systems unlocks Energy Core level 35, with each full Core level from 31 to 35 raising the flagship cap by one. DonatMania shows the matching caps for Core levels 1–30. Flagship leveling consumes Galactic Coins and improves fleet attributes and available Combat Craft slots, as reported by GameWith (hosted on the official site) and the Chinese regional publisher guide. Fusion Seeds are used for building upgrade stages at 31–35; Metal/Water costs in the Energy Core building table are not the flagship's own leveling costs. Do not equate flagship level with hull promotion rank or component upgrade level.",
+      "examples": [
+        {
+          "energy_core_level": 20,
+          "flagship_level_cap": 20
+        },
+        {
+          "energy_core_level": 30,
+          "flagship_level_cap": 30
+        },
+        {
+          "energy_core_level": 35,
+          "flagship_level_cap": 35,
+          "prerequisite": "Fusion Power Systems completed; Energy Core fully upgraded to 35"
+        }
+      ],
+      "upgrade_currency": "Galactic Coins",
+      "missing_fields": [
+        "Exact Galactic Coin cost at each flagship level",
+        "Any separate hull-specific level costs",
+        "Current availability beyond level 35"
+      ],
+      "server_verified": false,
+      "scope": "Official cap applies to unlocked Epoch of Fusion Seed content; availability and current values on Server #1130 are not live-verified."
+    },
+    {
+      "id": "flagship.craft_capacity",
+      "kind": "mechanic",
+      "topic": "Combat Craft capacity by flagship level",
+      "aliases": [
+        "flagship craft slots",
+        "flagship craft capacity",
+        "combat craft capacity",
+        "flagship capacity",
+        "how many combat craft"
+      ],
+      "verification": "regional_publisher_documented",
+      "sources": [
+        "cn_flagship"
+      ],
+      "detail": "The Chinese regional publisher's introductory guide gives the number of Combat Craft a flagship can carry based on its level. This is fleet craft capacity, not the number produced, stored, or available through the Hangar. Do not assume the table is current in the international edition or on Server #1130.",
+      "examples": [
+        {
+          "min_level": 1,
+          "max_level": 2,
+          "combat_craft": 2
+        },
+        {
+          "min_level": 3,
+          "max_level": 4,
+          "combat_craft": 3
+        },
+        {
+          "min_level": 5,
+          "max_level": 6,
+          "combat_craft": 4
+        },
+        {
+          "min_level": 7,
+          "max_level": 8,
+          "combat_craft": 5
+        },
+        {
+          "min_level": 9,
+          "max_level": 10,
+          "combat_craft": 6
+        },
+        {
+          "min_level": 11,
+          "max_level": 12,
+          "combat_craft": 7
+        },
+        {
+          "min_level": 13,
+          "max_level": 15,
+          "combat_craft": 8
+        },
+        {
+          "min_level": 16,
+          "max_level": 17,
+          "combat_craft": 9
+        },
+        {
+          "min_level": 18,
+          "max_level": null,
+          "combat_craft": 10
+        }
+      ],
+      "server_verified": false,
+      "scope": "Chinese regional edition guide dated 2026-06-30. Its last row is 'level 18 and above'; no independent later-level international capacity or additional-bonus table is established."
+    },
+    {
+      "id": "flagship.promotion_skills",
+      "kind": "mechanic",
+      "topic": "Flagship promotion and ability slot unlocks",
+      "aliases": [
+        "flagship skill slots",
+        "flagship ability slots",
+        "flagship abilities unlock",
+        "flagship management terminal"
+      ],
+      "verification": "regional_publisher_documented",
+      "sources": [
+        "cn_flagship"
+      ],
+      "detail": "The Chinese regional publisher guide describes four ability slots per flagship; two abilities are initially available and two further abilities plus additional effects unlock through hull blueprint fragment promotion. Promotion also improves attributes. It reports management terminal access through the campaign milestone named 反攻行动 2-3 in that regional client; the international English label and exact unlock ranks are unverified.",
+      "server_verified": false,
+      "scope": "Regional guide; no verified rank-by-rank ability unlock table for the international version."
     }
   ],
   "missing": [
     "Complete ship roster verified in current game",
     "Exact level-by-level and rank-by-rank ship statistics",
     "Exact costs for each ship and each module",
-    "Server #1130 in-game verification"
+    "Server #1130 in-game verification",
+    "Full Galactic Coin cost table for flagship level upgrades",
+    "International confirmation of regional craft capacity and ability slots"
   ]
 }
