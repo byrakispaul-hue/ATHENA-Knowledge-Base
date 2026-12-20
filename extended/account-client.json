@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Account and Client Support",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access.",
+  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access.",
   "verification_labels": {
     "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
     "developer_attributed": "Developer material reported by a third party, not live verified.",
@@ -66,6 +66,74 @@
       "title": "FunPlus — Google Play support listing",
       "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.games.foundation",
       "checked_at": "2026-12-20"
+    },
+    "membership_guild": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity (Server #1142) — Community Spending Guide",
+      "url": "https://friguides.com/spending-guide.html",
+      "checked_at": "2026-12-20",
+      "note": "Historical player/guild examples; USD quotes only, not current prices or guarantees. Source ranks purchases subjectively; no rankings imported."
+    },
+    "membership_clash": {
+      "kind": "community_guide",
+      "title": "Clashiverse — Beginner guide",
+      "url": "https://clashiverse.com/foundation-galactic-frontier-wiki-beginners-guide/",
+      "checked_at": "2026-12-20",
+      "note": "Historical collective membership perks, exact card-specific quantities not established."
+    },
+    "membership_tutorial": {
+      "kind": "developer_release_notes_republished",
+      "title": "Frontier News — November 23, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-87cad761f50073ed1c1b",
+      "checked_at": "2026-12-20"
+    },
+    "membership_app": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20",
+      "note": "The December 2 store listing reproduces the tutorial/voucher change from the November 23 update notice."
+    },
+    "membership_shrine": {
+      "kind": "community_video",
+      "title": "Krypton — The Immortal Ascendancy Shrine Is Here! (May 13, 2026)",
+      "url": "https://www.youtube.com/watch?v=jCTp44ib3y0",
+      "checked_at": "2026-12-20",
+      "note": "FunPlus-sponsored creator report, not an official reward table; reset period unspecified."
+    },
+    "membership_review": {
+      "kind": "community_guide",
+      "title": "Packsify — Black Card and Monthly Pass",
+      "url": "https://www.packsify.com/blogs/foundation-galactic-frontier-black-card-monthly-pass",
+      "checked_at": "2026-12-20",
+      "note": "Commercial top-up site's overview; use only attributed reports, not purchase recommendations."
+    },
+    "membership_weapon": {
+      "kind": "developer_release_notes_republished",
+      "title": "Frontier News — October 20, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841",
+      "checked_at": "2026-12-20"
+    },
+    "membership_season": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Season 2 gameplay summary",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2",
+      "checked_at": "2026-12-20",
+      "note": "Recorded historical account; not a current pass entitlement."
+    },
+    "membership_season_detail": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Wiki — Season 2 gameplay",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-season-2",
+      "checked_at": "2026-12-20",
+      "note": "November 17, 2026 historical creator-session summary; same gameplay context, not independent evidence."
+    },
+    "membership_vip": {
+      "kind": "community_review",
+      "title": "Macworld — Foundation: Galactic Frontier review",
+      "url": "https://www.macworld.com/article/2967969/foundation-galactic-frontier-review.html",
+      "checked_at": "2026-12-20",
+      "note": "Review mentions VIP levels but does not publish an actual level/points table; no current system verified."
     }
   },
   "records": [
@@ -228,6 +296,83 @@
       ],
       "detail": "Use official in-game support for account or client problems. The Google Play publisher listing provides fnd.support@funplus.com. The official tips guide describes reporting inappropriate behavior in-game. Share relevant player ID, server and issue details privately; never share passwords or verification codes. No recovery guarantee.",
       "server_verified": false
+    },
+    {
+      "id": "account.membership",
+      "kind": "account_client",
+      "name": "VIP and monthly membership cards",
+      "aliases": [
+        "vip membership",
+        "vip levels",
+        "vip points",
+        "membership card",
+        "black card",
+        "black membership card",
+        "monthly value card",
+        "value monthly",
+        "monthly pass",
+        "monthly card",
+        "privilege monthly card",
+        "half price monthly card",
+        "second research queue",
+        "second research slot",
+        "second build queue",
+        "monatskarte",
+        "μηνιαια καρτα"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "membership_guild",
+        "membership_clash",
+        "membership_tutorial",
+        "membership_app",
+        "membership_shrine",
+        "membership_season_detail",
+        "membership_review",
+        "membership_vip",
+        "faq"
+      ],
+      "detail": "The developer FAQ describes core gameplay as free-to-play; membership purchases are optional. A review mentions VIP levels, but no verified current VIP points, tier/unlock chart, or complete benefits table is available; distinguish actual membership cards and other passes from an assumed cumulative VIP system. The [FR] Infinity guild community guide (Server #1142) describes two different monthly products. Black Card Monthly Membership: historical listed price USD 20/month; extra research queue (two simultaneous research jobs when eligible), additional excavation, plunder and Shrine attempts and a weekly free selection in the Discount Store. The guide says this card does not provide daily AP income; it reports a first-purchase half-price offer. The exact further attempt counts, duration, stacking, availability, currency/price, expiry behavior and renewal conditions are not verified; two queues do not guarantee twice the actual progress if prerequisites/resources/idle time limit work. Distinct from a separate one-time second construction/build queue: the same historical guild guide quotes USD 5 for that one-time purchase, not the Black Card research queue. Monthly Value Card (also Value Monthly Pass): historical guild guide lists USD 10/month, initial random Gram blueprint chest plus 10,000 Credits; daily 100 AP plus random Credits, gold (source terminology) and speed-up chests. Random chest maximum rolls, drop probabilities and total guaranteed payouts are not established. Do not equate random rewards with guaranteed daily income. If exactly 100 AP is claimable on each of 30 days, 3,000 AP is a conditional calculation, not a current duration guarantee. Other community reports mention extra shop refreshes; exact card and counts remain unverified. Separate monthly card benefits may coexist according to community reports; confirm current store screen. No universal automatic renewal, refund, stacking or guaranteed recovery of missed claims established. Verify actual local price, duration, purchase/renewal terms, expiry, claim rules, quotas and reward previews before purchase. The official November 23 update notice, also reflected in the App Store release history, introduced a tutorial on the Privilege Monthly Card page: first completion grants a Half-Price Monthly Card Voucher. This documents the tutorial reward, not an unconditional 50% discount on all cards, a recurring voucher, or a permanent first-purchase promotion. For Shrine benefits: Krypton's May 13, 2026 sponsored historical Immortal Ascendancy Shrine video reports 3 full reward claims plus 1 with the black membership card (4), then 2,500 Guild Vouchers for each of the next 10 qualifying defeats; reset period unspecified. A November Season 2 community gameplay summary also reports one extra ordinary Ascendancy Shrine attempt per day for black card holders. Do not transfer Immortal event limits/reset conditions to normal Shrines or claim a current benefit on Server #1130.",
+      "server_verified": false,
+      "missing_fields": [
+        "current VIP tiers/points",
+        "exact card prices and duration on Server #1130",
+        "renewal/expiry/missed claims",
+        "all card-specific quotas, stacking and chest probabilities"
+      ]
+    },
+    {
+      "id": "account.weekly_passes",
+      "kind": "account_client",
+      "name": "Weekly passes, Champion and Weapon Pass, and Season 2 pass",
+      "aliases": [
+        "weekly pass",
+        "season pass",
+        "weekly season pass",
+        "champion pass",
+        "beacon pass",
+        "prismatic core pass",
+        "weapon pass",
+        "weekly value card",
+        "weekly card"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "membership_guild",
+        "membership_weapon",
+        "membership_review",
+        "membership_season",
+        "membership_season_detail",
+        "faq"
+      ],
+      "detail": "Monthly memberships, independent weekly passes and seasonal offers differ. The October 20, 2026 developer-attributed release notes announced weekly Weapon Pass rotation alongside other passes, improvements to other pass rewards taking effect in their next cycle, and Champion Weapon packs in Limited Time Value Packs. They do not establish an exact current weekly rotation order, price or item list. A Server #1142 community guide reports Champion/Beacon/Prismatic Core weekly variants; one historical Champion pass example lists 42 Legendary plus 75 Epic Champion fragments, extra resources and speed-ups. Other pass variants substitute their featured materials, but exact quantities and tiers unverified. Community Season 2 recorded weekly paid Season Pass example: one extra Ore Refinery, +300 Magnetic Resistance and +3% Building Speed, initial crystal reward described as 3,000 plus three stacks of 10,000 and further daily crystal drops over seven days. These are historical account-specific reported rewards, not a permanent entitlement, guaranteed current offer or mandatory unlock. A separate historical commercial-site summary reports players estimating 5,700 resistance without the pass and 6,000 with it; this was not developer-confirmed and later balance updates changed the season. Do not assert a hard present resistance cap, required purchase or fixed damage penalty; check current season rules, Shield Tower, resistance display and pass preview. The official FAQ says core gameplay is free-to-play. Use the actual reward track, duration and eligibility; no universal current pricing, schedule or benefit table.",
+      "server_verified": false,
+      "missing_fields": [
+        "current pass prices, contents and rotation",
+        "current season pass bonuses and resistance cap",
+        "whether pass perks persist after expiration",
+        "exact pass reset and claim rules"
+      ]
     }
   ],
   "missing": [
