@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.26.0",
+  "catalog_version": "0.27.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4806,6 +4806,89 @@
             "enter warzone battlefield",
             "warzone player cap",
             "warzone participant limit"
+          ]
+        }
+      ],
+      "rules": []
+    },
+    {
+      "id": "champion-recruitment",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/champion-recruitment.json",
+      "topic": "Venturous and Starry Recruitment, Recruitment Hall, Memory sources, guarantee thresholds and milestones",
+      "entities": [
+        {
+          "id": "recruit.unlock",
+          "terms": [
+            "recruitment hall",
+            "unlock venturous recruitment",
+            "unlock summoning",
+            "recruitment unlock",
+            "recruitment chapter"
+          ]
+        },
+        {
+          "id": "recruit.pity",
+          "terms": [
+            "venturous recruitment guarantee",
+            "venturous guarantee",
+            "venturous pity",
+            "recruitment pity",
+            "summoning pity",
+            "legendary guarantee",
+            "guaranteed legendary",
+            "guaranteed epic",
+            "venturous recruitment pity",
+            "venturous recruitment guarantees",
+            "venturous guarantees",
+            "recruitment guarantees",
+            "summoning guarantees"
+          ]
+        },
+        {
+          "id": "recruit.memory",
+          "terms": [
+            "venturous memory",
+            "venturous memories",
+            "starry memory",
+            "starry memories",
+            "recruitment currency",
+            "recruitment currencies"
+          ]
+        },
+        {
+          "id": "recruit.starry_pool",
+          "terms": [
+            "starry recruitment",
+            "starry banner",
+            "featured recruit",
+            "featured recruitment",
+            "starry free claim",
+            "starry free draw",
+            "starry recruitment switch"
+          ]
+        },
+        {
+          "id": "recruit.starry_milestones",
+          "terms": [
+            "starry recruitment milestones",
+            "starry milestones",
+            "starry reward track",
+            "starry cumulative",
+            "starry recruitment reward track",
+            "starry recruitment rewards",
+            "starry recruitment cap",
+            "starry memory milestones",
+            "starry memory reward"
+          ]
+        },
+        {
+          "id": "recruit.pool",
+          "terms": [
+            "venturous recruitment",
+            "venturous pool",
+            "pool details",
+            "regular recruitment",
+            "regular recruit pool"
           ]
         }
       ],
