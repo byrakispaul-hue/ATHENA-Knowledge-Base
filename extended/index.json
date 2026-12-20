@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.21.0",
+  "catalog_version": "0.22.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4300,6 +4300,145 @@
           "all": [
             "duel league",
             "reward|valor|prismatic|payout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-economy",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/daily-economy.json",
+      "topic": "Daily income, Activity Chests, Unity Points, Tribute Vessel and excavation credit examples, daily Guild Port claims",
+      "entities": [
+        {
+          "id": "daily.activity",
+          "terms": [
+            "daily activity points",
+            "daily activity chest",
+            "daily activity chests",
+            "active quest chests",
+            "daily quest chests",
+            "140 activity points"
+          ]
+        },
+        {
+          "id": "daily.unity",
+          "terms": [
+            "unity points",
+            "unity point",
+            "unity chest",
+            "unity chests",
+            "prince donation",
+            "donate unity"
+          ]
+        },
+        {
+          "id": "daily.tribute",
+          "terms": [
+            "daily tribute vessel rallies",
+            "tribute vessel daily rewards",
+            "tribute vessel daily limit",
+            "tribute vessel reward cap",
+            "daily tribute rallies",
+            "tribute vessel credits"
+          ]
+        },
+        {
+          "id": "daily.excavation",
+          "terms": [
+            "legendary excavation",
+            "legendary excavations",
+            "daily legendary excavations",
+            "excavation credits",
+            "daily excavation income"
+          ]
+        },
+        {
+          "id": "daily.network",
+          "terms": [
+            "trader network daily quests",
+            "daily trader network",
+            "home port dividend",
+            "trader network dividend",
+            "daily network quests"
+          ]
+        },
+        {
+          "id": "daily.port",
+          "terms": [
+            "guild port income",
+            "guild port earnings",
+            "guild port claim",
+            "port resource earnings",
+            "home port daily reward",
+            "claim port income"
+          ]
+        },
+        {
+          "id": "daily.total",
+          "terms": [
+            "daily income",
+            "daily rewards total",
+            "daily free credits",
+            "free credits per day",
+            "daily routine rewards",
+            "daily resource total",
+            "daily speedups"
+          ]
+        },
+        {
+          "id": "daily.routine",
+          "terms": [
+            "daily routine",
+            "daily checklist",
+            "daily tasks",
+            "daily missions",
+            "daily login routine",
+            "daily progression"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "daily.activity",
+          "all": [
+            "daily|activity|active quest",
+            "chest|milestone",
+            "points|unlock|how many"
+          ]
+        },
+        {
+          "id": "daily.unity",
+          "all": [
+            "unity",
+            "point|donat|chest"
+          ]
+        },
+        {
+          "id": "daily.tribute",
+          "all": [
+            "tribute vessel|tribute rally",
+            "daily|per day|credits|maximum reward|reward cap"
+          ]
+        },
+        {
+          "id": "daily.excavation",
+          "all": [
+            "legendary excavation|legendary ruin",
+            "daily|credits|income|five|5 "
+          ]
+        },
+        {
+          "id": "daily.port",
+          "all": [
+            "guild port|home port",
+            "income|earnings|claim|daily reward|dividend"
+          ]
+        },
+        {
+          "id": "daily.total",
+          "all": [
+            "daily|per day",
+            "free credits|credits.*earn|earn.*credits|speedup|speed up|total income"
           ]
         }
       ]
