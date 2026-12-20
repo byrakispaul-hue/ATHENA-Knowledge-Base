@@ -105,3 +105,48 @@ https://www.foundation.game/en/news/official-guide-mastering-fleet-power
 Community references:
 https://fgfwiki.com/en/guides/fleet-power
 https://fgfwiki.com/en/champions
+
+CHAMPION WEAPONS — NAMED WEAPONS AND AVAILABILITY
+Updated 2026-12-20. Historical documentation; not live-verified on Server #1130.
+
+Aliya and Eva exclusive weapon availability
+[officially_documented] Version 1.1.140 (August 26, 2026) lists Champion-exclusive weapons for Fist of Luminism — Aliya and Warden — Eva von Trier, available to servers open at least 27 weeks. This is separate from the earlier general Champion Weapon system unlock. Fragment descriptions were updated to show compatible role and Style.
+Sources:
+https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599
+
+Stellar Edict — Eva von Trier signature pistol
+[community_unverified] July preview material names Eva's exclusive pistol Stellar Edict. The ground skill Unbroken Edict is described as a team INT buff following her tactical cast. The space skill Pain Protocol gives a movement-speed effect and an INT bonus associated with formation HP loss while active. Preview statistics were placeholders, not final values.
+Sources:
+https://murpo.com/news/exclusive-aliya-and-eva-weapons-preview
+https://fgfwiki.com/en/news/celestial-transmission-july-14-2026
+
+Glimmer Oathkeeper — Aliya signature chakram
+[community_unverified] July preview names Aliya's exclusive chakram Glimmer Oathkeeper. Ground skill Beacon of Courage is a team ATK buff following a tactical cast. Space skill Walk in the Light improves healing received and later gives a shield based on damage suffered while the effect was active. Numerical preview placeholders are not valid live statistics.
+Sources:
+https://murpo.com/news/exclusive-aliya-and-eva-weapons-preview
+https://fgfwiki.com/en/news/celestial-transmission-july-14-2026
+
+Reported free Arena Store route for Aliya and Eva weapons
+[developer_attributed] A July 21 community news article attributes to the developer a plan for the new Eva and Aliya weapons to appear in the Arena Store after its monthly refresh. This is historical attributed information; the current currency, price, stock and exact refresh schedule are unverified.
+Sources:
+https://murpo.com/news/free-ways-to-obtain-the-new-wepaons-for-eva-and-aliya
+
+Particle Counterflow weapon compatibility
+[community_unverified] A community weapon guide identifies Particle Counterflow as Ion Support. Phade is a reported compatible user; its restricted skill is reported inactive when equipped by Jodie Béart. Check current role, Style and ground/space tooltips.
+Sources:
+https://fgfdeck.com/guides/champion-progression
+
+Particle Storm and Radiant Aurora weapon effects
+[community_unverified] Particle Storm is reported to be an Ion Attack weapon: Jodie, Lily and Kama Moai can use its cast-triggered damage effect. Radiant Aurora is described as setting up an ally's ability damage if Jodie acts before the ally. These are different roles, not a confirmed universal ranking. Exact values are not available.
+Sources:
+https://fgfdeck.com/guides/champion-progression
+
+Shock Force compatibility and effect
+[community_unverified] The guide lists Shock Force as a Kinetic Attack weapon with a space cast-triggered extra-damage effect tied to formation INT. Exact scaling, compatible current champions and comparative performance are not established.
+Sources:
+https://fgfdeck.com/guides/champion-progression
+
+Weapon Pass rotation and limited packs
+[developer_attributed] October 20, 2026 update notes announced a Weapon Pass on a weekly rotation with other passes and announced weapon packs in Limited Time Value Packs. Prices, contents and current schedule are not established.
+Sources:
+https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841
