@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Disciple Hunting Grounds",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -40,6 +40,12 @@
       "kind": "community_guild_guide",
       "title": "SonneARK member guide — Server 1155 example, page 7",
       "url": "https://sonneark.eu/downloads/sonneark-guide-en.pdf#page=7",
+      "checked_at": "2026-12-20"
+    },
+    "patch_jump": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (later changes)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
       "checked_at": "2026-12-20"
     }
   },
@@ -112,9 +118,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "patch"
+        "patch",
+        "patch_jump"
       ],
-      "detail": "Version 1.0.27 developer notes removed the event-specific War Frenzy and slow effect associated with being flanked. The ordinary War Frenzy system is used instead. This does not mean the event has no War Frenzy: standard restrictions on recall, teleportation and repair still apply when it is active.",
+      "detail": "Version 1.0.27 developer notes removed the event-specific War Frenzy and slow effect associated with being flanked. The ordinary War Frenzy system is used instead. This does not mean the event has no War Frenzy: standard restrictions on recall, teleportation and repair still apply when it is active. The March 23, 2026 update also disallows star-system jumps by flagships in active War Frenzy; the event-specific removal did not waive ordinary restrictions.",
       "special_flank_effect_removed": true,
       "standard_war_frenzy_applies": true,
       "missing_fields": [
@@ -122,7 +129,8 @@
         "total War Frenzy duration"
       ],
       "kind": "hunting_grounds_mechanic",
-      "server_verified": false
+      "server_verified": false,
+      "star_system_jumps_allowed": false
     },
     {
       "id": "hunt.rewards",
