@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Guilds and Alliances",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Game-wide Commerce Guild mechanisms only; not internal AOTA/SOL policies or live server configuration.",
+  "verification_labels": {
+    "officially_documented": "Developer documented; historical values may differ on the current server.",
+    "community_unverified": "Community source, not official or server-verified."
+  },
+  "sources": {
+    "official": {
+      "kind": "developer_guide",
+      "title": "FunPlus — 10 Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "anonymous": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store gift settings update",
+      "url": "https://apps.apple.com/ye/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "change": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Changing Guilds",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-change-guild",
+      "checked_at": "2026-12-20"
+    },
+    "vouchers": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Universal Champion Shards",
+      "url": "https://fgfdeck.com/guides/universal-champion-shards",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "guild.joining",
+      "kind": "guild_mechanic",
+      "name": "Guild membership and joining",
+      "aliases": [
+        "join a guild",
+        "guild invitation",
+        "guild application",
+        "create a guild"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official"
+      ],
+      "detail": "Guild membership enables shared benefits, coordinated battles and member-only events. Players may apply to an existing guild, request an invitation or establish their own.",
+      "server_verified": false,
+      "missing_fields": [
+        "entry restrictions",
+        "creation cost",
+        "membership cap by level"
+      ]
+    },
+    {
+      "id": "guild.leaving",
+      "kind": "guild_mechanic",
+      "name": "Changing guilds",
+      "aliases": [
+        "change guild",
+        "leave guild",
+        "quit guild",
+        "switch guild",
+        "rejoin guild"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "change"
+      ],
+      "detail": "A community walkthrough shows the Guild interface, bottom-right feature menu, Manage, then Quit and confirmation. Apply to the destination guild or obtain an invitation. Returning to the former guild depends on available space and acceptance. Check event restrictions before leaving.",
+      "server_verified": false,
+      "missing_fields": [
+        "rejoin cooldown",
+        "leader transfer procedure",
+        "current user interface"
+      ]
+    },
+    {
+      "id": "guild.shadowfront_exit",
+      "kind": "guild_mechanic",
+      "name": "Shadowfront membership restriction",
+      "aliases": [
+        "shadowfront battle day"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "The developer documented that members cannot exit a Commerce Guild on Shadowfront Battle Day. This is a day-specific restriction, not a confirmed permanent inability to leave.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server schedule",
+        "other eligibility restrictions"
+      ]
+    },
+    {
+      "id": "guild.cancel_rally",
+      "kind": "guild_mechanic",
+      "name": "Guild officer rally cancellation",
+      "aliases": [
+        "r4 r5 rally",
+        "cancel guild rally",
+        "cancel rally deployment"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Rank R4 and R5 guild officers received the ability to cancel rally deployments begun by members.",
+      "server_verified": false,
+      "missing_fields": [
+        "complete rank permission matrix"
+      ],
+      "eligible_ranks": [
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "guild.removal",
+      "kind": "guild_mechanic",
+      "name": "Daily member removal cap",
+      "aliases": [
+        "member removal",
+        "member removals",
+        "guild kick limit",
+        "kick guild members"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "For Commerce Guilds of level 7 or higher, the documented cap is 50 member removals per day.",
+      "server_verified": false,
+      "missing_fields": [
+        "limits below guild level 7",
+        "daily reset time"
+      ],
+      "minimum_guild_level": 7,
+      "daily_removal_limit": 50
+    },
+    {
+      "id": "guild.disband",
+      "kind": "guild_mechanic",
+      "name": "Guild dissolution rules",
+      "aliases": [
+        "disband guild",
+        "guild disbandment",
+        "disband a guild",
+        "dissolve guild"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "At guild level 9 and above, membership must be emptied before dissolution. A guild without a Commerce Guild Duel matchup may disband normally; do not assume that exception waives the membership rule.",
+      "server_verified": false,
+      "missing_fields": [
+        "matched guild restrictions",
+        "dissolution UI and exact permissions"
+      ],
+      "minimum_level_for_empty_membership": 9
+    },
+    {
+      "id": "guild.rankings",
+      "kind": "guild_mechanic",
+      "name": "Internal guild rankings",
+      "aliases": [
+        "guild leaderboards",
+        "guild rankings",
+        "technology donations ranking"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Internal guild rankings track Power, Glory and technology contributions.",
+      "server_verified": false,
+      "missing_fields": [
+        "ranking reset intervals",
+        "rewards"
+      ]
+    },
+    {
+      "id": "guild.polls",
+      "kind": "guild_mechanic",
+      "name": "Guild polls and announcements",
+      "aliases": [
+        "guild polls",
+        "guild poll",
+        "guild announcements",
+        "urgent announcements",
+        "anonymous voting"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Commerce Guild Technology enables polls and urgent notices. Announcements allow reactions and comments. Later improvements add secret voting that hides each player's choice, and administrators can post polls or announcements into the guild channel.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact technology unlock level",
+        "complete admin permission list"
+      ]
+    },
+    {
+      "id": "guild.logs",
+      "kind": "guild_mechanic",
+      "name": "Guild activity log",
+      "aliases": [
+        "guild log",
+        "guild activity log"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "The documented guild log covers member PvP on the world map, roster changes and routine administration.",
+      "server_verified": false,
+      "missing_fields": [
+        "log retention",
+        "visibility settings"
+      ]
+    },
+    {
+      "id": "guild.recruitment",
+      "kind": "guild_mechanic",
+      "name": "Guild recruitment and member search",
+      "aliases": [
+        "guild recruitment",
+        "player recommendation",
+        "guild member search",
+        "guild member list"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "The recruitment interface recommends unaffiliated players every day. Later notes add searching the member list by player name.",
+      "server_verified": false,
+      "missing_fields": [
+        "recommendation count",
+        "refresh time"
+      ]
+    },
+    {
+      "id": "guild.chests",
+      "kind": "guild_mechanic",
+      "name": "Guild loot chest expiry",
+      "aliases": [
+        "guild loot chests",
+        "guild loot chest",
+        "loot chest validity"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "The developer adjusted the shelf life of loot chests earned by guild members to three days; chests from other paid sources retain seven days.",
+      "server_verified": false,
+      "missing_fields": [
+        "claim timer details",
+        "specific chest exceptions"
+      ],
+      "guild_loot_chest_days": 3,
+      "other_paid_chest_days": 7
+    },
+    {
+      "id": "guild.gifts",
+      "kind": "guild_mechanic",
+      "name": "Guild gifts and anonymous donation",
+      "aliases": [
+        "legendary guild gifts",
+        "legendary guild gift",
+        "gift anonymously",
+        "guild gifts"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release",
+        "anonymous"
+      ],
+      "detail": "Legendary Guild Gift notices can appear in guild chat. A later update suppresses those chat notices for donations made using the anonymous gift setting. This is distinct from direct gifts sent to another player.",
+      "server_verified": false,
+      "missing_fields": [
+        "gift quantities",
+        "claim limit",
+        "weekly direct gift limit"
+      ]
+    },
+    {
+      "id": "guild.direct_gifts",
+      "kind": "guild_mechanic",
+      "name": "Direct trader gifting",
+      "aliases": [
+        "festival gifts",
+        "direct gifts",
+        "personal gifts",
+        "gift to friends"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Developer notes introduced festival gifting between traders and made some rare items eligible for gifts. No verified weekly quantity or universal friendship/guild restriction is established by these notes; check the current item gift screen.",
+      "server_verified": false,
+      "missing_fields": [
+        "weekly gift limit",
+        "friend eligibility",
+        "guild membership eligibility",
+        "eligible items"
+      ]
+    },
+    {
+      "id": "guild.vouchers",
+      "kind": "guild_mechanic",
+      "name": "Guild Voucher earning",
+      "aliases": [
+        "guild voucher earning",
+        "guild research donation",
+        "earn guild vouchers"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "vouchers"
+      ],
+      "detail": "A community guide recommends contributing to guild research and participating in eligible Ascendancy Shrine and Tribute Vessel battles to accumulate vouchers. Reward amounts and eligibility should be checked in the game.",
+      "server_verified": false,
+      "missing_fields": [
+        "daily donation cap",
+        "voucher amount per donation"
+      ]
+    }
+  ],
+  "missing": [
+    "Guild level-by-level member caps",
+    "Complete rank permission matrix",
+    "Leadership transfer constraints",
+    "Assistance times and quotas",
+    "Donation costs and limits",
+    "Direct gift eligibility and weekly limits"
+  ]
+}
