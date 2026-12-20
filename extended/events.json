@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Events and Game Modes",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -238,9 +238,10 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "dominion"
+        "dominion",
+        "patch2"
       ],
-      "detail": "The guide describes a refund of 30% of combat craft lost in combat against opposing-server traders, with related resources and shipbuilding speedups. This is not a general refund for all losses. Defensive garrisons have reported fleet HP and damage-reduction buffs; occupation can disable defensive bonuses.",
+      "detail": "The guide describes a refund of 30% of combat craft lost in combat against opposing-server traders, with related resources and shipbuilding speedups. This is not a general refund for all losses. Defensive garrisons have reported fleet HP and damage-reduction buffs; occupation can disable defensive bonuses. A worked arithmetic example: 100 qualifying craft losses × 30% = 30 craft in the historical refund table, not a guarantee of how fractional losses round or a confirmed 30% of each resource. This compensation is distinct from HP/damage repair, and does not apply to ordinary server battles. The May 27 developer notes (v1.1.59) added Consume Repair Materials and Destroy Combat Craft scoring tasks; check current points and eligibility.",
       "server_verified": false,
       "missing_fields": [
         "live refund rules",
@@ -369,7 +370,7 @@
         "shadow",
         "shadowwiki"
       ],
-      "detail": "Occupy vaults with fleets. Guides report eight smaller and two central vaults, with Awakening granting large ownership bonuses. A defeated fleet reportedly respawns at the outpost; manual repairs are unavailable. Rewards may include modules, vouchers, speedups and Valor. Coordinate vault assignments rather than treating damage alone as the objective. [FR] Infinity (Server 1142) reports a roughly 30-minute session and describes qualification, squad assignment, occupation, then Awakening. Vaults reportedly enter Brief Awakening every five minutes for 4 minutes 30 seconds; holding one at the end yields extra points. In its Combat Points explanation, capturing a vault grants 5,000 to each on-field participant and landing the final hit on an opposing garrison grants 50,000. Admins appoint three commanders able to mark attack, defend or rally objectives. These are historical community-described mechanics; the meaning and exact live point totals should be confirmed in the event.",
+      "detail": "Occupy vaults with fleets. Guides report eight smaller and two central vaults, with Awakening granting large ownership bonuses. A defeated fleet reportedly respawns at the outpost; older community guidance describes ordinary manual repairs as unavailable; later official notes document spawn-zone Rapid Recovery and Minor Damage node healing, not unrestricted regular repair. Rewards may include modules, vouchers, speedups and Valor. Coordinate vault assignments rather than treating damage alone as the objective. [FR] Infinity (Server 1142) reports a roughly 30-minute session and describes qualification, squad assignment, occupation, then Awakening. Vaults reportedly enter Brief Awakening every five minutes for 4 minutes 30 seconds; holding one at the end yields extra points. In its Combat Points explanation, capturing a vault grants 5,000 to each on-field participant and landing the final hit on an opposing garrison grants 50,000. Admins appoint three commanders able to mark attack, defend or rally objectives. These are historical community-described mechanics; the meaning and exact live point totals should be confirmed in the event.",
       "server_verified": false,
       "missing_fields": [
         "live capture formula",
@@ -401,13 +402,18 @@
         "patch3",
         "release_mirror2"
       ],
-      "detail": "Developer notes restrict guild departure on Battle Day. During Brief Awakening, 6–9 resource nodes can appear; gathering them restores only minor flagship damage. Version 1.1.154 (September 24, 2026) documented an increase to Commerce Guild rewards in Shadowfront; the size and item breakdown of the increase are not specified.",
+      "detail": "Developer release history restricts guild departure on Battle Day. Version 1.0.101 (March 11, 2026) introduced rapid recovery in the Shadowfront spawn zone; the notes do not state recovery amount, cost or cooldown. Version 1.1.36 (April 29, 2026) explains that 6–9 resource nodes appear upon any Vault entering Brief Awakening. Collecting a node restores HP to the collecting Flagship, Minor Damage only; no evidence of restoration of Major Damage, other fleets or destroyed Craft by these nodes. Version 1.1.188 (October 21, 2026) documents increased Commerce Guild rewards in Shadowfront; the size and item breakdown are unspecified. These are historical release notes, not live Server #1130 verification.",
       "server_verified": false,
       "missing_fields": [
-        "live implementation"
+        "live implementation",
+        "rapid recovery exact rate, duration, cost and cooldown",
+        "node HP restoration amount"
       ],
       "reported_nodes_min": 6,
-      "reported_nodes_max": 9
+      "reported_nodes_max": 9,
+      "minor_damage_only": true,
+      "heal_scope": "collecting flagship only",
+      "rapid_recovery_location": "spawn zone"
     },
     {
       "id": "event.arms",
