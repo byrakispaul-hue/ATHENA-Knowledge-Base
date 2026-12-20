@@ -17,6 +17,7 @@ The guide estimates 572,000 Magnetic Ore for one refinery's level 25 to 28 upgra
 
 The chart reports 642 Resistance Crystals per hour for a level 30 refinery. The estimated cost from level 28 to 30 is about 516,000 Magnetic Ore per refinery, adding 101 Crystals/hour. Four level 30 refineries at that example rate produce 2,568 per hour before any other modifiers. Level 30 is the chart's maximum level, not proof of the current live cap.
 Community source: https://fgfdeck.com/guides/ore-refinery
+The November 9, 2026 update summary reports higher Shield Tower resistance and optimized refinery requirements and ore output; exact numerical changes are unspecified. These data are community examples whose relationship to the new balance version is unverified. Source: https://murpo.com/news/klara-game-news-c017d5caf658734ff131
 
 RECRUITMENT HALL — QUICK REFERENCE
 
