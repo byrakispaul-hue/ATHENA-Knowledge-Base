@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.4.0",
+  "dataset_version": "0.5.0",
   "dataset": "ATHENA Resources and Shops",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -176,6 +176,19 @@
       "title": "Top Game Strategies — Amusement Park Defense guide, November 8, 2026 capture",
       "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-amusement-park-defense-event-guide-2026",
       "checked_at": "2026-12-20"
+    },
+    "repair_cabin_chart": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Repair Cabin level 1–30 historical table (v1.1.233)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/remontnyy-otsek",
+      "checked_at": "2026-12-20",
+      "note": "Values previously transcribed into ATHENA; page could not be re-opened during this pass. Formula is arithmetic on historical chart, not direct live verification."
+    },
+    "repair_home": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Home Port Self-Repair (Snakebite, Server #1003)",
+      "url": "https://fgfwiki.com/en/guides/home-port-repair",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -260,10 +273,15 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "resources"
+        "resources",
+        "repair_cabin_chart",
+        "repair_home"
       ],
-      "detail": "Computational Components are research inputs available in some excavation and Tribute Vessel rewards. Repair Modules restore damaged fleets; compare Rapid Production, Repair Cabin and available refill options. Exact costs not established.",
-      "server_verified": false
+      "detail": "Computational Components are research inputs available in some excavation and Tribute Vessel rewards. Repair Modules restore damaged fleets; compare Rapid Production, Repair Cabin and available refill options. Exact costs not established. In the historical FGF Deck interface: Fleet → + next to Repair Modules → Rapid Production or From Repair Cabin; shop/direct refill alternatives and module chests may exist. Compare current quantity and cost. One historical L30 Repair Cabin produces 2,088 modules/hour and holds 150,336 (theoretical empty-to-full 72h with unmodified continuous production); L20 gives 1,728/hour and 124,416. All historical L1–30 rows have storage 72 times hourly output. Module production/storage is not repair speed, HP restored per module, or craft replacement. Some active fleets reportedly recover passively at Home Port, not trade/hangar fleets. No live module-to-HP conversion or guaranteed offline rate.",
+      "server_verified": false,
+      "reported_level30_repair_cabin_modules_per_hour": 2088,
+      "reported_level30_repair_cabin_storage": 150336,
+      "theoretical_unmodified_fill_hours": 72
     },
     {
       "id": "economy.guild_earn",
