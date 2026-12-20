@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Exploration and Ruins",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -113,6 +113,13 @@
       "title": "Official Season 2 Follow-Up FAQ, September 7, 2026",
       "url": "https://imginn.com/p/Dc_K0vTDVnL/",
       "checked_at": "2026-12-20"
+    },
+    "audit_dec8": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — December 8, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-31b5c980e96ddca7d54c",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed summary; not live verification."
     }
   },
   "records": [
@@ -194,14 +201,17 @@
       "name": "Ascendancy Shrine loot",
       "aliases": [
         "shrine loot",
-        "shrine drops"
+        "shrine drops",
+        "shrine reward attempts",
+        "remaining shrine reward attempts"
       ],
       "verification": "community_unverified",
       "sources": [
         "shrine",
-        "modules"
+        "modules",
+        "audit_dec8"
       ],
-      "detail": "Community guides report random legendary component blueprint fragments, epic and blue components and blue upgrade materials from Lv. 150 Shrines. Lv. 120 and Lv. 150 reward previews can contain purple blueprints. Do not assume one legendary piece per kill or a guaranteed drop.",
+      "detail": "Community guides report random legendary component blueprint fragments, epic and blue components and blue upgrade materials from Lv. 150 Shrines. Lv. 120 and Lv. 150 reward previews can contain purple blueprints. Do not assume one legendary piece per kill or a guaranteed drop. December 8 update added display of remaining reward attempts to Ascendancy Shrine and other enemy information screens; it did not disclose a changed numerical cap.",
       "server_verified": false,
       "missing_fields": [
         "drop probabilities",
