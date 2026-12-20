@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.28.0",
+  "catalog_version": "0.29.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4981,6 +4981,104 @@
         }
       ],
       "rules": []
+    },
+    {
+      "id": "champion-skills",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/champion-skills.json",
+      "topic": "Selected space skill numerical coefficients and star promotion examples",
+      "entities": [
+        {
+          "id": "skill.bee",
+          "terms": [
+            "corrosive swarm",
+            "hive will",
+            "killer bee skill values",
+            "killer bee skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.evan",
+          "terms": [
+            "evan rogers skill values",
+            "evan rogers skill multipliers",
+            "evan awakening",
+            "evan laser",
+            "evan lasers"
+          ]
+        },
+        {
+          "id": "skill.eva",
+          "terms": [
+            "tough love",
+            "kinetic overload",
+            "eva skill values",
+            "eva skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.lily",
+          "terms": [
+            "rupture effect",
+            "lily skill values",
+            "lily skill multipliers",
+            "lily explosions"
+          ]
+        },
+        {
+          "id": "skill.stars",
+          "terms": [
+            "champion star costs",
+            "champion star cost",
+            "champion star levels",
+            "champion promotion costs",
+            "champion promotion table",
+            "champion skill caps",
+            "champion skill cap",
+            "champion awakening levels",
+            "legendary star costs",
+            "killer bee star costs",
+            "eva star costs"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "skill.bee",
+          "all": [
+            "killer bee",
+            "skill|awaken|multiplier|coefficient|trigger|passive|explosion|laser|rockets|swarm"
+          ]
+        },
+        {
+          "id": "skill.evan",
+          "all": [
+            "evan rogers|\\bevan\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|explosion|laser|rockets|swarm"
+          ]
+        },
+        {
+          "id": "skill.eva",
+          "all": [
+            "eva von trier|\\beva\\b|\\bwarden\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|explosion|laser|rockets|swarm"
+          ]
+        },
+        {
+          "id": "skill.lily",
+          "all": [
+            "\\blily\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|explosion|laser|rockets|swarm"
+          ]
+        },
+        {
+          "id": "skill.stars",
+          "all": [
+            "killer bee|eva von trier|\\beva\\b",
+            "star|stars",
+            "fragment|shard|cost|cap|promotion"
+          ]
+        }
+      ]
     }
   ]
 }
