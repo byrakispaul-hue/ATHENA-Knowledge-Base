@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Social Features and Game Interface",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Friends, communication controls, reporting and player interface utilities.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "tips": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Official 10 Tips You Must Know",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "release": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — App Store release history (iPad)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "mac": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — App Store release history (Mac)",
+      "url": "https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "social.friends",
+      "name": "Friends system and friend list",
+      "aliases": [
+        "friends system",
+        "friend list",
+        "friends list",
+        "add friends",
+        "add a friend",
+        "manage friends",
+        "friendship system",
+        "freundesliste",
+        "λιστα φιλων",
+        "προσθηκη φιλου"
+      ],
+      "kind": "social_interface",
+      "verification": "officially_documented",
+      "sources": [
+        "mac"
+      ],
+      "detail": "Version 1.1.111 introduced the ability for traders to add friends and organize their friend lists. The release notes do not establish maximum friends, cross-server eligibility or pending request limits.",
+      "server_verified": false,
+      "missing_fields": [
+        "friend cap",
+        "cross-server friendship eligibility"
+      ]
+    },
+    {
+      "id": "social.chat_privacy",
+      "name": "Chat Settings and communication level filters",
+      "aliases": [
+        "chat settings",
+        "private messages",
+        "private message",
+        "friend requests",
+        "friend request",
+        "minimum chat level",
+        "chat level requirement",
+        "private messaging",
+        "chat privacy",
+        "chat einstellungen",
+        "freundschaftsanfragen",
+        "ιδιωτικα μηνυματα",
+        "αιτηματα φιλιας"
+      ],
+      "kind": "social_interface",
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Developer release history documents Chat Settings with minimum-level filters for incoming private messages and friendship requests to reduce spam or unwanted contacts. The feature is explained in the Encyclopedia Galactica. Available thresholds and defaults are not specified.",
+      "server_verified": false,
+      "missing_fields": [
+        "minimum level choices",
+        "default value"
+      ]
+    },
+    {
+      "id": "social.reporting",
+      "name": "Reporting and blocking disruptive players",
+      "aliases": [
+        "reporting system",
+        "report a player",
+        "report player",
+        "report inappropriate avatars",
+        "report an avatar",
+        "inappropriate avatar",
+        "inappropriate avatars",
+        "inappropriate name",
+        "inappropriate names",
+        "report chat",
+        "block player",
+        "block a player",
+        "spieler melden",
+        "spieler blockieren",
+        "αναφορα παικτη",
+        "μπλοκαρισμα παικτη"
+      ],
+      "kind": "social_interface",
+      "verification": "officially_documented",
+      "sources": [
+        "release",
+        "tips"
+      ],
+      "detail": "Version 1.0.27 introduced in-game reports for inappropriate character names, custom avatar images and chat content. The developer's official guide also recommends blocking disruptive traders or reporting serious issues. Exact menu steps and reporting outcomes are not specified.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact report menu",
+        "sanction process"
+      ]
+    },
+    {
+      "id": "social.encyclopedia",
+      "name": "Encyclopedia Galactica access",
+      "aliases": [
+        "encyclopedia galactica",
+        "in game encyclopedia",
+        "game encyclopedia",
+        "galactic encyclopedia",
+        "ενκυκλοπαιδεια galactica",
+        "enzyklopadie galactica"
+      ],
+      "kind": "social_interface",
+      "verification": "officially_documented",
+      "sources": [
+        "tips"
+      ],
+      "detail": "The developer guide locates the in-game knowledge hub at Profile → Encyclopedia Galactica. It covers game mechanics, missions, champions, fleets, guilds, maps, events and progression.",
+      "server_verified": false,
+      "missing_fields": []
+    },
+    {
+      "id": "social.character_sort",
+      "name": "Character Management sorting",
+      "aliases": [
+        "character management",
+        "character list sorting",
+        "recent characters",
+        "most recently logged in",
+        "sort my characters",
+        "character sorting",
+        "charakterverwaltung",
+        "διαχειριση χαρακτηρων"
+      ],
+      "kind": "social_interface",
+      "verification": "officially_documented",
+      "sources": [
+        "mac"
+      ],
+      "detail": "Version 1.1.36 changed Character Management ordering: the three characters with the latest logins are shown first, and remaining entries are ordered by ascending server number. This describes display order, not transfer or deletion behavior.",
+      "server_verified": false,
+      "missing_fields": []
+    },
+    {
+      "id": "social.notifications",
+      "name": "Scrolling notification controls",
+      "aliases": [
+        "scrolling notifications",
+        "scrolling notification",
+        "close notifications",
+        "notification close button",
+        "scrollende benachrichtigungen"
+      ],
+      "kind": "social_interface",
+      "verification": "officially_documented",
+      "sources": [
+        "mac"
+      ],
+      "detail": "Version 1.1.36 added a close control to scrolling notifications. It does not establish a permanent global notification-disable setting.",
+      "server_verified": false,
+      "missing_fields": [
+        "permanent notification disable setting"
+      ]
+    }
+  ],
+  "missing": [
+    "No current Server #1130 screen verification. Direct-gift rules remain in guilds-alliances; no verified weekly gifts or friend maximum is asserted."
+  ]
+}
