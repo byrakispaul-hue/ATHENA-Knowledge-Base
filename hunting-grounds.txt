@@ -65,3 +65,5 @@ Information may change following game updates.
 Do not invent missing mechanics, rewards or statistics.
 
 WAR FRENZY: Developer notes removed the special Hunting Grounds flanking variant, but ordinary War Frenzy remains. While active, affected flagships cannot recall, repair, teleport or (since the March 23, 2026 update) jump between star systems. Source: https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad . Check the live Server #1130 state and abide by server and AOTA rules.
+
+December 15, 2026 update: roaming NPC enemies stop spawning in the Season 2 Hunting Ground Star System to reduce lag. Not removal of event or local player rules. Source: https://murpo.com/news/klara-patch-notes-70f3b4e32167bdd1dda4
