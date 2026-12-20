@@ -5,7 +5,9 @@
 // Commit both extended/index.json and extended/routing.json.
 // Two shards, same dataset/retrieval caps. Keep champions and flagships in shard 1.
 // ATHENA2 uses conservative three-character anchors and exact matching in Kite;
-// anchors only reject impossible matches. Unsupported patterns use fallback rows.
+// Anchors only reject impossible matches. Unsupported patterns use fallback rows.
+// Share moderately frequent anchors to reduce header size and parsing overhead.
+// Exact matcher semantics are preserved; redundant literal OR terms are removed at compile time.
 // Kite matchers understand the legacy JSON shards as well as this format.
 const fs=require('node:fs');
 const path=require('node:path');
@@ -22,12 +24,13 @@ function compilePart(ds,v,m,l){
  };
  const remember=s=>{const g=grams(s);for(const t of g)freq[t]=(freq[t]||0)+1;return g;};
  for(let i=0;i<ds.length;i++)for(const [id,terms] of ds[i][1]){
-  const ts=terms.filter(t=>t.length>=3);
+  const ts=[...new Set(terms.filter(t=>t.length>=3))];
   if(ts.length){rows.push([i,id,ts]);anchors.push([ts.map(t=>remember(t))]);}
  }
  const a=rows.length;
  for(let i=0;i<ds.length;i++)for(const [id,all] of ds[i][2]){
-  const groups=all.map(g=>g.split("|").filter(Boolean));
+  const isLiteral=t=>!/[\\.*+?()[\]{}^$]/.test(t)&&!t.startsWith("@");
+  const groups=all.map(g=>{const ts=[...new Set(g.split("|").filter(Boolean))];return ts.filter(t=>!isLiteral(t)||!ts.some(u=>u!==t&&isLiteral(u)&&t.includes(u)));});
   rows.push([i,id,groups]);anchors.push(groups.map(g=>g.map(t=>remember(literal(t)))));
  }
  const b=Object.create(null),fallback=[];
@@ -35,7 +38,7 @@ function compilePart(ds,v,m,l){
    let best=null,score=Infinity;
    for(const g of anchors[i]){
     if(!g.length||g.some(t=>!t.length))continue;
-    const keys=[...new Set(g.map(ts=>ts.reduce((x,y)=>freq[x]<=freq[y]?x:y)))];
+    const keys=[...new Set(g.map(ts=>ts.reduce((x,y)=>Math.abs(freq[x]-24)<=Math.abs(freq[y]-24)?x:y)))];
     const cost=keys.reduce((s,t)=>s+freq[t],0);
     if(cost<score){best=keys;score=cost;}
    }
