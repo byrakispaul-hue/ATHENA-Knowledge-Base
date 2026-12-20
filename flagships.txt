@@ -1,7 +1,7 @@
 ATHENA Knowledge Base v0.2 | Flagships
 Game: Foundation: Galactic Frontier
-Updated: 2026-12-16
-Status: Community reference. Verify current in-game statistics.
+Updated: 2026-12-20
+Status: Mixed developer and community references. Verify current in-game statistics.
 
 1. FLAGSHIP FUNDAMENTALS
 
@@ -20,7 +20,7 @@ Primary role: Sustained combat, healing and mobility.
 Primary scaling: INT (Intelligence).
 
 Reported abilities:
-- Relentless Strike: Healing and champion energy regeneration.
+- Relentless Strike: One community video describes INT-based healing and champion energy recovery; another guide describes repeated strikes. Exact current effect is unresolved.
 - Blitz Assault: Reported 15% movement speed bonus.
 - Get the Jump: Passive attribute improvements.
 
@@ -46,6 +46,7 @@ Weaknesses:
 - Limited defensive capabilities compared with more durable builds.
 
 Suitable for aggressive fleets and burst damage strategies.
+- FGF Deck reports Tracking Missile follow-ups after champion casts, with ATK buffs supporting them. Promotion rank 3 adds one extra missile to the follow-up. Base count and damage coefficient are not documented. Community-reported, not Server #1130 verified.
 
 4. DEMERZEL
 
@@ -105,7 +106,9 @@ Rank 6: 1200
 
 Reported cumulative requirement: 3300 blueprints.
 
-Verify requirements before spending resources.
+This is a community example, not a confirmed universal cost table for every flagship. Verify requirements before spending resources.
+
+Valor Shop named Gram and Opportunity hull blueprint chests (community example): 800 Valor each; minimum 5 blueprints, mean 8.02, 95% of rolls contain 5–10. Approximate long-run cost 99.75 Valor per blueprint. Do not treat the mean as a guaranteed payout or confuse hull blueprints with component blueprints. Check current offer.
 
 8. COMPONENTS AND MODULES
 
@@ -122,11 +125,7 @@ Choose components according to:
 
 9. PRISMATIC CORES AND BREAKTHROUGHS
 
-Prismatic Cores are required for module breakthroughs.
-
-A community guide reports an initial success probability of 4%, with guaranteed success on attempt 40 for the described upgrade cycle.
-
-Higher breakthrough stages may have different probabilities and resource costs.
+Prismatic Cores are used for component Empowerment. Ordinary Breakthrough is distinct. An older wiki describes a 4% starting chance and a 40th-attempt guarantee for an unspecified chance-based upgrade cycle; do not apply this as a universal guarantee. Use stage-specific Empowerment tables and the current in-game guarantee counter.
 
 A balanced progression strategy is to improve several flagships through stages 3, 6 and 9 rather than exhausting resources on one ship.
 
@@ -169,6 +168,12 @@ https://www.allclash.com/all-flagship-formations-in-foundation-galactic-frontier
 
 Flagship Strategy:
 https://foundationgalacticfrontiergame.wiki/tier-list/flagships/
+
+FGF Deck Fleet Formations:
+https://fgfdeck.com/guides/fleet-formations
+
+FGF Deck Valor Shop:
+https://fgfdeck.com/guides/valor-shop
 
 12. ACCURACY NOTES
 
