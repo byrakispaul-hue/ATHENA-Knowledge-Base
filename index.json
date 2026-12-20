@@ -1,5 +1,5 @@
 {
-  "version": "0.18",
+  "version": "0.19",
   "language": "en",
   "files": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "file": "resources.txt",
-      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search",
+      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search, Daily Economy, daily Activity Chests and points, Unity Chests and Unity Points, daily Tribute Vessel and legendary excavation Credits, daily income and Guild Port income claims, Home Port dividend",
       "status": "community_unverified"
     },
     {
