@@ -1,10 +1,10 @@
 {
-  "version": "0.14",
+  "version": "0.15",
   "language": "en",
   "files": [
     {
       "file": "combat.txt",
-      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP, War Frenzy, Glory Decay, combat timing, Command Point advantage, counterattack",
+      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP, War Frenzy, Glory Decay, combat timing, Command Point advantage, counterattack, Glory Arena, Valor Arena, Holo Arena, Peerless Master, arena defense and counterattack scoring",
       "status": "community_unverified"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "file": "events.txt",
-      "topics": "Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards, Aromabloom Trade War, seasonal objectives, Season 2 rewards, season settlement, Event Calendar, Guild Mobilization, Stand Down, Drill Cruisers, Tithe Collectors, United Tithe Fleet, Elite Judicators, Deliverer Arks, Amusement Park Defense, Xarnas, server titles, Research Counselor, Construction Counselor, Military Counselor, Combat Lab Boss Rush",
+      "topics": "Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards, Aromabloom Trade War, seasonal objectives, Season 2 rewards, season settlement, Event Calendar, Guild Mobilization, Stand Down, Drill Cruisers, Tithe Collectors, United Tithe Fleet, Elite Judicators, Deliverer Arks, Amusement Park Defense, Xarnas, server titles, Research Counselor, Construction Counselor, Military Counselor, Combat Lab Boss Rush, Arena settlement, seasonal Arena Like Rewards, PvP leaderboards",
       "status": "community_unverified"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "file": "strategy.txt",
-      "topics": "Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice, Interstellar Migration, server transfer eligibility, Migration Permits, new character server selection, server groups, Trader Era, server progression and Hyperspace Teleport, Prime Radiant, Strikeback and story campaign milestones",
+      "topics": "Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice, Interstellar Migration, server transfer eligibility, Migration Permits, new character server selection, server groups, Trader Era, server progression and Hyperspace Teleport, Prime Radiant, Strikeback and story campaign milestones, Arena matchmaking and lineup strategy",
       "status": "community_unverified"
     },
     {
