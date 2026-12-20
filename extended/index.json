@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.1.0",
+  "catalog_version": "0.2.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -304,6 +304,215 @@
           "id": "flagship.champion_resonance",
           "all": [
             "champion synergy|champion resonance|matching champion|same energy type|gleichen energietyp|ιδι.*ενεργ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buildings",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/buildings.json",
+      "topic": "Mothership buildings, Energy Core, advanced production and research gates",
+      "entities": [
+        {
+          "id": "building.energy_core",
+          "terms": [
+            "energy core",
+            "energiekern",
+            "πυρηνας ενεργειας",
+            "ενεργειακος πυρηνας",
+            "nucleo de energia",
+            "nucleo energetico",
+            "coeur energetique"
+          ]
+        },
+        {
+          "id": "building.crew_cabins",
+          "terms": [
+            "crew cabins",
+            "crew cabin",
+            "mannschaftskabinen",
+            "mannschaftskabine",
+            "καμπινες πληρωματος",
+            "cabinas de tripulacion"
+          ]
+        },
+        {
+          "id": "building.cargo_holds",
+          "terms": [
+            "cargo holds",
+            "cargo hold",
+            "frachtraum",
+            "frachtraume",
+            "χωρος φορτιου",
+            "bodegas de carga"
+          ]
+        },
+        {
+          "id": "building.repair_cabins",
+          "terms": [
+            "repair cabins",
+            "repair cabin",
+            "reparaturkabine",
+            "reparaturkabinen",
+            "καμπινες επισκευης",
+            "cabina de reparacion"
+          ]
+        },
+        {
+          "id": "building.research_office",
+          "terms": [
+            "research office",
+            "research center",
+            "research centre",
+            "forschungsburo",
+            "forschungszentrum",
+            "κεντρο ερευνας",
+            "ερευνητικο κεντρο",
+            "centro de investigacion"
+          ]
+        },
+        {
+          "id": "building.hangar",
+          "terms": [
+            "hangar",
+            "hangars",
+            "υποστεγο"
+          ]
+        },
+        {
+          "id": "building.epoch_unlock",
+          "terms": [
+            "epoch of fusion seed",
+            "fusion seed research",
+            "fusion seed tech tree",
+            "fusion power systems",
+            "epoch fusion seed"
+          ]
+        },
+        {
+          "id": "building.fusion_refinery",
+          "terms": [
+            "fusion seed refinery",
+            "fusion refinery",
+            "fusion reactor",
+            "fusion reactors",
+            "fusion seed raffinerie",
+            "διυλιστηριο fusion seed",
+            "αντιδραστηρες συντηξης"
+          ]
+        },
+        {
+          "id": "building.energy_slots",
+          "terms": [
+            "building level 31 35 upgrades",
+            "energy slot",
+            "energy slots",
+            "building level 31",
+            "building levels 31 to 35",
+            "upgrade stages",
+            "ενεργειακες θεσεις"
+          ]
+        },
+        {
+          "id": "building.fourth_queue",
+          "terms": [
+            "fourth battle queue",
+            "4th battle queue",
+            "fourth fleet",
+            "4th fleet",
+            "four fleets",
+            "vierte flotte",
+            "vierte kampfwarteschlange",
+            "τεταρτος στολος",
+            "τεταρτη ουρα μαχης"
+          ]
+        },
+        {
+          "id": "building.specialization",
+          "terms": [
+            "specialization technologies",
+            "kinetic specialization",
+            "beam specialization",
+            "ion specialization",
+            "ionic specialization",
+            "specialization tech"
+          ]
+        },
+        {
+          "id": "building.bulletin_board",
+          "terms": [
+            "bulletin board",
+            "schwarzes brett",
+            "πινακας ανακοινωσεων"
+          ]
+        },
+        {
+          "id": "building.priority",
+          "terms": [
+            "building upgrade priority",
+            "building priorities",
+            "upgrade order",
+            "construction priority",
+            "bauprioritat",
+            "σειρα αναβαθμισεων",
+            "προτεραιοτητα κτιριων"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "building.epoch_unlock",
+          "all": [
+            "fusion seed|fusion saat|fusion samen|σπορ.*συντηξ|epoch",
+            "unlock|gate|require|week|freischalt|voraussetz|ξεκλειδ|προυποθ|εβδομαδ"
+          ]
+        },
+        {
+          "id": "building.epoch_unlock",
+          "all": [
+            "combat craft modification",
+            "60|80|epoch|fusion seed"
+          ]
+        },
+        {
+          "id": "building.specialization",
+          "all": [
+            "combat craft modification",
+            "80|specializ|spezialis|εξειδικ"
+          ]
+        },
+        {
+          "id": "building.energy_slots",
+          "all": [
+            "building|gebaude|κτιρι|κτιρ|αναβαθμ|upgrade",
+            "31|32|33|34|35|energy slot|fusion seed"
+          ]
+        },
+        {
+          "id": "building.fourth_queue",
+          "all": [
+            "fourth|4th|vierte|τεταρτ",
+            "fleet|queue|flotte|warteschlange|στολ|ουρα"
+          ]
+        },
+        {
+          "id": "building.energy_core",
+          "all": [
+            "power generation|power consumption|water consumption|stromverbrauch|καταναλωσ.*νερ"
+          ]
+        },
+        {
+          "id": "building.fusion_refinery",
+          "all": [
+            "fusion seed|fusion saat|fusion samen|σπορ.*συντηξ",
+            "production|produce|refin|reactor|produktion|reaktor|παραγωγ|αντιδραστηρ"
+          ]
+        },
+        {
+          "id": "building.priority",
+          "all": [
+            "building|gebaude|κτιρι|κτιρ",
+            "priority|priorit|first|προτεραιο|πρωτ|upgrade order|build order"
           ]
         }
       ]
