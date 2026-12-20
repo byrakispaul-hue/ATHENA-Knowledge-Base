@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Glory Arena and PvP Rankings",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Arena settlement, defense, scoring and ranking updates; distinguishes Glory Arena, Valor Arena and Holo Arena terminology; does not replace existing resource price or fleet combat records.",
+  "verification_labels": {
+    "officially_documented": "Developer material, historical, not checked live on Server #1130.",
+    "developer_attributed": "Developer announcement republished by a third party; not live verified.",
+    "community_unverified": "Player observation or strategy; not verified on Server #1130."
+  },
+  "sources": {
+    "aug": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation — 25 August 2026 maintenance announcement (archived social post)",
+      "url": "https://imginn.com/p/DcbHtfdjBd_/",
+      "checked_at": "2026-12-20"
+    },
+    "aug_archive": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — August 25 patch notes (archive heading has inconsistent year; announcement dated 2026)",
+      "url": "https://murpo.com/news/patch-notes-25th-august-2025",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=watch",
+      "checked_at": "2026-12-20"
+    },
+    "counter": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history — version 1.1.36",
+      "url": "https://apps.apple.com/hr/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "nov": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — November 23, 2026 developer announcement",
+      "url": "https://murpo.com/news/klara-patch-notes-87cad761f50073ed1c1b",
+      "checked_at": "2026-12-20"
+    },
+    "feedback": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — October 30, 2026 Developer Feedback",
+      "url": "https://murpo.com/news/klara-dev-feedback-8712fdd3ee447f8f2a8c",
+      "checked_at": "2026-12-20"
+    },
+    "oct": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history — October 21 Arena and leaderboard updates",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "arena_guide": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Combat Guide, Arena section",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-attacking-combat-guide",
+      "checked_at": "2026-12-20"
+    },
+    "valor_video": {
+      "kind": "community_video",
+      "title": "Cukuplah Bang — Valor Arena Winning Guide Part 2 (February 2026)",
+      "url": "https://www.youtube.com/watch?v=1Bxpzh4X2WI",
+      "checked_at": "2026-12-20"
+    },
+    "setup_video": {
+      "kind": "community_video",
+      "title": "Krypton — Example Arena Setup (September 2026)",
+      "url": "https://www.youtube.com/watch?v=-1VQuNOaB9o",
+      "checked_at": "2026-12-20"
+    },
+    "holo": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Snakebite comprehensive guide",
+      "url": "https://fgfdeck.com/guides/snakebite",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "arena.settlement",
+      "kind": "arena_ranking_mechanic",
+      "name": "Glory Arena settlement and initiation restrictions",
+      "aliases": [
+        "glory arena",
+        "glory arena settlement",
+        "arena settlement",
+        "arena season end",
+        "ruhm arena",
+        "αρενα δοξας"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "aug",
+        "aug_archive"
+      ],
+      "detail": "The maintenance announcement dated August 25, 2026 states that no new Glory Arena challenge may be launched in the final 15 minutes before settlement, so outstanding battles can finish before the leaderboard closes. This does not establish a universal clock time or season length.",
+      "server_verified": false,
+      "missing_fields": [
+        "current settlement time",
+        "current eligibility",
+        "exact season duration"
+      ],
+      "pre_settlement_no_new_battles_minutes": 15
+    },
+    {
+      "id": "arena.defense",
+      "kind": "arena_ranking_mechanic",
+      "name": "Glory Arena defense lineup persistence and vacant slots",
+      "aliases": [
+        "arena defense lineup",
+        "arena defensive lineup",
+        "arena defence lineup",
+        "glory arena defense"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "aug",
+        "patch",
+        "nov"
+      ],
+      "detail": "The August announcement says defensive formations are retained into the next Glory Arena season rather than cleared. November developer notes add an interface warning for unfilled flagship positions in the defensive formation. Check the defense screen after progression or roster changes.",
+      "server_verified": false,
+      "missing_fields": [
+        "number of defense slots by progression",
+        "current lineup condition"
+      ],
+      "defense_lineup_carries_to_next_season": true,
+      "vacant_flagship_reminder": true
+    },
+    {
+      "id": "arena.counterattack",
+      "kind": "arena_ranking_mechanic",
+      "name": "Glory Arena failed counterattack scoring",
+      "aliases": [
+        "arena counterattack",
+        "failed counterattack",
+        "glory arena scoring"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "counter"
+      ],
+      "detail": "Developer release notes for version 1.1.36 specify that when a Glory Arena counterattack fails, both participants receive zero points from that counterattack. This is not a blanket rule for all lost challenges, normal attacks or defensive defeats.",
+      "server_verified": false,
+      "missing_fields": [
+        "scoring formula for successful counterattacks",
+        "normal attack scoring"
+      ],
+      "failed_counterattack_points_attacker": 0,
+      "failed_counterattack_points_defender": 0
+    },
+    {
+      "id": "arena.peerless",
+      "kind": "arena_ranking_mechanic",
+      "name": "Peerless Master defense points",
+      "aliases": [
+        "peerless master",
+        "peerless master tier",
+        "peerless master defense"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "aug",
+        "aug_archive"
+      ],
+      "detail": "August maintenance notes increased the points deducted for losing on defense at Peerless Master tier to bring the attacker's and defender's score changes closer together. They do not publish the exact numeric penalty, thresholds or point formula.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact penalty",
+        "tier thresholds"
+      ]
+    },
+    {
+      "id": "arena.like",
+      "kind": "arena_ranking_mechanic",
+      "name": "Glory Arena Like rewards",
+      "aliases": [
+        "arena like rewards",
+        "glory arena like",
+        "arena top three",
+        "arena top 3"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "nov",
+        "patch"
+      ],
+      "detail": "The November 23 developer announcement describes a Like reward feature: a player can collect the associated reward by liking one of the season's three highest-ranked Glory Arena players. Reward contents, frequency and whether extra Likes give more rewards were not specified.",
+      "server_verified": false,
+      "missing_fields": [
+        "reward amount",
+        "claim frequency",
+        "reset time"
+      ],
+      "eligible_top_rank_count": 3
+    },
+    {
+      "id": "arena.valor_match",
+      "kind": "arena_ranking_mechanic",
+      "name": "Valor Arena matchmaking feedback",
+      "aliases": [
+        "valor arena",
+        "valor arena matchmaking",
+        "arena matchmaking",
+        "arena repeated opponents"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "feedback"
+      ],
+      "detail": "The October 30, 2026 developer feedback acknowledged complaints about repeated opponents and large strength differences in Valor Arena and several guild events. The specifically announced November 9 matchmaking update was for Commerce Guild Duel League; do not assume that those changes also applied to Valor Arena.",
+      "server_verified": false,
+      "missing_fields": [
+        "current matchmaking algorithm",
+        "power gap limit",
+        "refresh rules"
+      ]
+    },
+    {
+      "id": "arena.valor_cycle",
+      "kind": "arena_ranking_mechanic",
+      "name": "Valor Arena historical cycle example",
+      "aliases": [
+        "valor arena cycle",
+        "valor arena season length"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "valor_video"
+      ],
+      "detail": "A February 2026 player video from Server #1062 describes a 13-day Valor Arena cycle and matches in Peerless Master. This is a historical player observation, not an official duration for all servers or Glory Arena.",
+      "server_verified": false,
+      "missing_fields": [
+        "current duration",
+        "reset time",
+        "reward table"
+      ],
+      "reported_cycle_days": 13,
+      "reported_server": "1062"
+    },
+    {
+      "id": "arena.strategy",
+      "kind": "arena_ranking_mechanic",
+      "name": "Arena lineup and matchup strategy",
+      "aliases": [
+        "arena setup",
+        "arena formation",
+        "arena fleet",
+        "arena strategy",
+        "arena team"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "arena_guide",
+        "setup_video",
+        "valor_video"
+      ],
+      "detail": "Compare the opponent's fleet styles, the quality of your own developed craft and champion skills, and the order in which fleets engage. Player examples use defensive, utility and damage-focused formations. A larger displayed Fleet Rating does not ensure a win, and a sample lineup is not a universal best team. Test alternatives with your actual roster.",
+      "server_verified": false,
+      "missing_fields": [
+        "universal best lineup",
+        "full matchmaking and damage formulas"
+      ]
+    },
+    {
+      "id": "arena.core_rank",
+      "kind": "arena_ranking_mechanic",
+      "name": "Energy Core leaderboard tie-breaker",
+      "aliases": [
+        "energy core leaderboard",
+        "energy core ranking",
+        "core level leaderboard"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Developer release history states that when players share an Energy Core level, the one with more progress toward the next level is ranked higher on the Energy Core leaderboard. An additional tie-breaker for identical progress is not documented.",
+      "server_verified": false,
+      "missing_fields": [
+        "tie-breaker for identical level progress"
+      ]
+    },
+    {
+      "id": "arena.weapon_rank",
+      "kind": "arena_ranking_mechanic",
+      "name": "Champion Weapon leaderboards",
+      "aliases": [
+        "champion weapon leaderboard",
+        "champion weapons leaderboard",
+        "champion weapon ranking",
+        "weapon leaderboard"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "oct"
+      ],
+      "detail": "The October 21 developer release notes introduced a leaderboard category for Champion Weapons. They do not establish its scoring formula, eligibility or prizes.",
+      "server_verified": false,
+      "missing_fields": [
+        "ranking formula",
+        "rewards",
+        "server eligibility"
+      ]
+    },
+    {
+      "id": "arena.holo",
+      "kind": "arena_ranking_mechanic",
+      "name": "Holo Arena and terminology boundaries",
+      "aliases": [
+        "holo arena",
+        "arena attempts",
+        "arena daily attempts",
+        "arena attempt cost"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "holo",
+        "arena_guide"
+      ],
+      "detail": "Community guidance names Holo Arena as part of daily play and advises selecting beatable opponents and checking the attempt price before paying Credits. The available evidence does not establish that Holo, Valor and Glory Arena are interchangeable labels, nor a reliable daily attempt count, price or complete reward table. Follow the actual mode's in-game description.",
+      "server_verified": false,
+      "missing_fields": [
+        "daily attempts",
+        "refresh cost",
+        "unlock",
+        "rewards",
+        "relationship of mode names"
+      ]
+    }
+  ],
+  "missing": [
+    "Arena unlock levels and full current reward tables",
+    "Exact free/paid attempt limits and prices",
+    "Complete matchmaking, tier scoring and season reset rules",
+    "Current Server #1130 leaderboard data"
+  ]
+}
