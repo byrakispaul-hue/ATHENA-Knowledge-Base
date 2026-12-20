@@ -2,6 +2,16 @@ ATHENA Knowledge Base v0.2 | Events
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+TRADER PRINCE AND PROVINCE GOVERNANCE — QUICK REFERENCE
+
+Developer version 1.1.21: only the officially appointed Trader Prince can issue Prince's Commendations. The Acting Prince designation or Guild officer rank alone does not grant this ability.
+Developer version 1.1.36: the number of Prince's Decree uses was increased (new count not specified). When Paths to Dominance begins, existing decree buffs and cooldowns no longer reset; bounty effects still clear at reset.
+Official developer source: https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad
+Community-reported title bonuses: Acting Prince +12.5% each to building, research and shipbuilding speed; Strategic Counselor +5% damage and +20% repair speed; Internal Affairs +50% resource output and +10% trade speed. The 24-hour title-retain-or-transfer decision window is not the total reign duration. Auto-accept queues may rotate every five minutes; construction initiated with a title is reported to retain its benefit after the title is lost. Check current title screen and queue settings.
+Community source: https://fgfwiki.com/de/events/dominance
+Additional community guide: https://friguides.com/paths-to-dominance.html
+No title holder, bonus value, decree count or queue timing has been independently verified live on Server #1130.
+
 DAILY ACTIVITY AND UNITY CHESTS — QUICK REFERENCE
 
 Community player example (pre-Season 2): all five daily Activity Chests unlock at 140 Activity Points in total. Activity Points in the daily quest track are distinct from Action Points (AP) spent in combat.
