@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.32.0",
+  "catalog_version": "0.33.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -892,7 +892,9 @@
             "breakthrough",
             "durchbruch",
             "αναβαθμιση οριου",
-            "component level cap"
+            "component level cap",
+            "component level 70",
+            "quick craft"
           ]
         },
         {
@@ -944,7 +946,15 @@
             "atlas mk2",
             "component slot",
             "setbonus",
-            "μπονους σετ"
+            "μπονους σετ",
+            "legendary set",
+            "atlas legendary",
+            "thor gen6",
+            "galaxy zero",
+            "omni radar",
+            "composite armor",
+            "thruster",
+            "railgun"
           ]
         },
         {
@@ -979,6 +989,14 @@
             "flaggschiffkomponenten",
             "εξαρτηματα ναυαρχιδας",
             "εξαρτηματα ναυαρχιδων"
+          ]
+        },
+        {
+          "id": "component.potent_empowerment",
+          "terms": [
+            "potent empowerment",
+            "catalyst device",
+            "potent empower"
           ]
         }
       ],
@@ -1037,6 +1055,20 @@
           "all": [
             "component|komponent|εξαρτημ",
             "set bonus|setbonus|set effect|σετ"
+          ]
+        },
+        {
+          "id": "component.set",
+          "all": [
+            "legendary|epic|legendar|επικ",
+            "five pieces|three pieces|five matching|three matching|5 pieces|3 pieces|5 piece|3 piece|5 components|3 components|command points|set bonus"
+          ]
+        },
+        {
+          "id": "component.breakthrough",
+          "all": [
+            "component|komponent|εξαρτημ",
+            "level 70|lvl 70|stufe 70|επιπεδ.*70"
           ]
         }
       ]
