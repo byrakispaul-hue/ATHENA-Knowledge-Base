@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.3.0",
+  "catalog_version": "0.3.1",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -661,7 +661,7 @@
         {
           "id": "research.overview",
           "all": [
-            "research tree|technology tree|research cent(er|re)|forschungsbaum|forschungszentrum|δεντρ.*ερευν|κεντρ.*ερευν"
+            "research tree|technology tree|research center|research centre|forschungsbaum|forschungszentrum|δεντρ.*ερευν|κεντρ.*ερευν"
           ]
         },
         {
