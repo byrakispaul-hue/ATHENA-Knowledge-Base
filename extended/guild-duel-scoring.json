@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "guild-duel-scoring",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Commerce Guild Duel League rewards, rank and task examples, weapon scoring, War Prism protection and Warzone Mobilization.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/st/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "league": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Commerce Guild Duel League Rewards Guide",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-commerce-guild-duel",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "duel.weapon_prisms",
+      "name": "Weapon Prism and Weapon Energy Core scoring",
+      "aliases": [
+        "weapon prism scoring",
+        "weapon prism points",
+        "weapon prisms",
+        "weapon energy core points",
+        "weapon energy cores scoring",
+        "weapon energy cores duel"
+      ],
+      "kind": "event_mechanic",
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Developer notes added scoring for Weapon Prism consumption on Tuesday and Friday and lowered point awards for Weapon Energy Cores. Matchmaking was adjusted to account for access to Champion Weapon features, and a Quick Open option was added for Super Chests. Exact point values are not provided.",
+      "scoring_days": [
+        "Tuesday",
+        "Friday"
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "duel.shelter",
+      "name": "War Prism attack removes Interstellar Shelter",
+      "aliases": [
+        "war prism shelter",
+        "interstellar shelter",
+        "war prism protection",
+        "war prism shield"
+      ],
+      "kind": "event_mechanic",
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Developer notes state that attacking a War Prism removes the attacker's Interstellar Shelter status automatically. This applies to Duel Day; the notes do not establish the duration of protection or a new general rule for other targets.",
+      "server_verified": false
+    },
+    {
+      "id": "duel.league_access",
+      "name": "Duel League access and reward tracks",
+      "aliases": [
+        "duel league tab",
+        "duel league access",
+        "duel league reward track",
+        "duel league individual rewards",
+        "duel league guild rewards"
+      ],
+      "kind": "event_mechanic",
+      "verification": "community_unverified",
+      "sources": [
+        "league"
+      ],
+      "detail": "A player walkthrough describes the Duel League as a seasonal layer in the Guild vs Guild interface. Open the Duel League tab in the bottom menu. Personal achievement milestones and guild final-placement rewards are separate. Check the live season panel for access and claims.",
+      "server_verified": false
+    },
+    {
+      "id": "duel.valiant_gold",
+      "name": "Valiant Gold League rank example",
+      "aliases": [
+        "valiant gold",
+        "duel league starting points",
+        "duel league rank points",
+        "duel league rank threshold"
+      ],
+      "kind": "event_mechanic",
+      "verification": "community_unverified",
+      "sources": [
+        "league"
+      ],
+      "detail": "In a recorded first-season example, a guild began with 21,000 rank points, within the reported Valiant Gold bracket of 18,000–21,999. Higher tiers shown include Platinum, Diamond and Master, but their thresholds and later-season placement formula are not established.",
+      "example_start_points": 21000,
+      "example_valiant_gold_min": 18000,
+      "example_valiant_gold_max": 21999,
+      "server_verified": false
+    },
+    {
+      "id": "duel.league_tasks",
+      "name": "Individual Duel League task examples",
+      "aliases": [
+        "duel league assists",
+        "duel league donations",
+        "duel league glory",
+        "duel league tasks",
+        "duel league individual points"
+      ],
+      "kind": "event_mechanic",
+      "verification": "community_unverified",
+      "sources": [
+        "league"
+      ],
+      "detail": "The observed first-season reward panel included round victories, a 200,000 Glory target, assist targets of 90 and 120, and donation milestones of 100, 180 and 240. These are sample task requirements, not fixed point multipliers or a guarantee of current tasks.",
+      "server_verified": false
+    },
+    {
+      "id": "duel.league_rewards",
+      "name": "Historical Duel League reward examples",
+      "aliases": [
+        "duel league reward",
+        "duel league rewards",
+        "duel league valor",
+        "duel league prismatic cores",
+        "duel league milestone"
+      ],
+      "kind": "event_mechanic",
+      "verification": "community_unverified",
+      "sources": [
+        "league"
+      ],
+      "detail": "In the reported first-season example, an early personal reward offered 1,000 Valor and 100 Prismatic Cores. A later guild-placement example for the top tier mentioned approximately 350 Valor and 350 Prismatic Cores plus other rewards. These are different tracks and not verified current payouts.",
+      "server_verified": false
+    },
+    {
+      "id": "duel.warzone_mobilization",
+      "name": "Warzone Mobilization and preparation requirements",
+      "aliases": [
+        "warzone mobilization",
+        "dominion warzone mobilization",
+        "warzone preparation points",
+        "warzone preparation requirements"
+      ],
+      "kind": "event_mechanic",
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Developer notes announced an accompanying Warzone Mobilization event and reduced daily point thresholds in Dominion Warzone preparation. Exact thresholds, rewards and current availability are not documented in this entry.",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Live server #1130 league tasks, reward tables and scoring values",
+    "Current league placement formula and higher rank thresholds"
+  ]
+}
