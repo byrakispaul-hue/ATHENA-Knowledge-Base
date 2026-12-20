@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Guilds and Alliances",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -59,6 +59,18 @@
       "title": "FGF Deck — Where to Get Resources",
       "url": "https://fgfdeck.com/where-to-get",
       "checked_at": "2026-12-20"
+    },
+    "season_transition": {
+      "kind": "developer_faq_republished",
+      "title": "FunPlus — Season 2 Follow-Up FAQ, September 7, 2026 (Frontier News summary)",
+      "url": "https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e",
+      "checked_at": "2026-12-20"
+    },
+    "season_transition_mirror": {
+      "kind": "developer_faq_republished",
+      "title": "FunPlus — Season 2 Follow-Up FAQ (Instagram post mirror)",
+      "url": "https://imginn.com/p/Dc_K0vTDVnL/",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -75,9 +87,11 @@
       "verification": "officially_documented",
       "sources": [
         "official",
-        "change"
+        "change",
+        "season_transition",
+        "season_transition_mirror"
       ],
-      "detail": "Guild membership enables shared benefits, coordinated battles and member-only events. Players may apply to an existing guild, request an invitation or establish their own. A community guide interpreting a screenshot in the official 10 Tips article reports an example level 15 guild with 105 of 132 membership slots occupied. This is a historical example (community_unverified), not proof of a universal level 15 capacity or a complete level-by-level table.",
+      "detail": "Guild membership enables shared benefits, coordinated battles and member-only events. Players may apply to an existing guild, request an invitation or establish their own. A community guide interpreting a screenshot in the official 10 Tips article reports an example level 15 guild with 105 of 132 membership slots occupied. This is a historical example (community_unverified), not proof of a universal level 15 capacity or a complete level-by-level table. The September 7 developer Season 2 Follow-Up FAQ (republished) confirms that the S1-to-S2 transition preserves guild membership, guild level and existing guild research; it is not a disband or a server merge. The guild leader establishes the Guild Hub, after which members can teleport there. This is the announced transition rule, not a live Server #1130 check.",
       "server_verified": false,
       "missing_fields": [
         "entry restrictions",
