@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "language": "en",
   "files": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "file": "planets.txt",
-      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset",
+      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges",
       "status": "community_unverified"
     },
     {
