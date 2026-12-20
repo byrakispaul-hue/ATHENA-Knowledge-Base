@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Dominion Warzone Strongholds",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Supplementary historical Dominion Warzone stronghold mechanics and preparation; not a current Season 2 timetable.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "wiki": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Dominion Warzone",
+      "url": "https://fgfwiki.com/en/events/dominion_war_zone",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "warzone.garrison_leader",
+      "name": "Garrison Leader permissions and rally capacity",
+      "aliases": [
+        "garrison leader",
+        "reassign garrison leader",
+        "change garrison leader",
+        "stronghold rally capacity",
+        "garrison rally capacity"
+      ],
+      "kind": "dominion_warzone",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki"
+      ],
+      "detail": "The community guide describes the first player to station a fleet in a Garrison Stronghold as setting its maximum rally capacity. Outside combat, only the Trader Prince or Military Counselor may reassign the Garrison Leader.",
+      "server_verified": false,
+      "missing_fields": [
+        "current reassignment restrictions",
+        "capacity formula"
+      ]
+    },
+    {
+      "id": "warzone.stronghold_transport",
+      "name": "Stronghold placement between phases",
+      "aliases": [
+        "garrison strongholds",
+        "garrison stronghold",
+        "stronghold teleport",
+        "attacker strongholds",
+        "stronghold relocation"
+      ],
+      "kind": "dominion_warzone",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki"
+      ],
+      "detail": "In the older six-day Dominion Warzone cycle, strongholds appear near the home Fortress and can be upgraded during days 1–5. On day 6, the attacking side's strongholds relocate to the defending side's Fortress area. Check current season rules before relying on this schedule.",
+      "server_verified": false,
+      "missing_fields": [
+        "current season placement"
+      ]
+    },
+    {
+      "id": "warzone.offensive",
+      "name": "Offensive Stronghold upgrades",
+      "aliases": [
+        "offensive stronghold",
+        "offensive strongholds",
+        "offensive garrison",
+        "stronghold automated damage",
+        "stronghold cooldown"
+      ],
+      "kind": "dominion_warzone",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki"
+      ],
+      "detail": "The community guide reports that upgrading offensive strongholds shortens their automatic attack cooldown and increases automatic damage. The guide describes the benefits as lasting within the event; persistence outside the event is not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact cooldown and damage scaling"
+      ]
+    },
+    {
+      "id": "warzone.defensive",
+      "name": "Defensive Stronghold bonuses and capture",
+      "aliases": [
+        "defensive stronghold",
+        "defensive strongholds",
+        "defensive garrison",
+        "stronghold hp",
+        "stronghold damage reduction",
+        "defensive stronghold occupied"
+      ],
+      "kind": "dominion_warzone",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki"
+      ],
+      "detail": "The community guide lists defensive stronghold upgrades granting extra HP (examples +20% or +50%) and +20% damage reduction. If the opposing server occupies a defensive stronghold, its bonuses are temporarily lost. Exact level effects and live seasonal rules must be checked.",
+      "server_verified": false,
+      "missing_fields": [
+        "precise upgrade-level mapping",
+        "current occupation behavior"
+      ]
+    },
+    {
+      "id": "warzone.idle",
+      "name": "Idle fleets during Dominion Warzone",
+      "aliases": [
+        "idle attacking fleet",
+        "idle attacking fleets",
+        "idle fleet enemy server",
+        "idle fleets enemy server",
+        "warzone idle fleet",
+        "warzone idle fleets",
+        "warzone auto rally"
+      ],
+      "kind": "dominion_warzone",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki"
+      ],
+      "detail": "The older community guide reports that idle fleets not assigned to Auto Rally may be temporarily hidden; attacking fleets idle too long on the opposing server are automatically returned home. The precise inactivity threshold is not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "idle timeout"
+      ]
+    },
+    {
+      "id": "warzone.battle_entry",
+      "name": "Historical battle-stage start and participation",
+      "aliases": [
+        "warzone battle stage",
+        "warzone battle start",
+        "warzone preparation stage",
+        "enter warzone battlefield",
+        "warzone player cap",
+        "warzone participant limit"
+      ],
+      "kind": "dominion_warzone",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki"
+      ],
+      "detail": "The older event guide lists the preparation phase starting Monday at 00:05 UTC and ending Saturday at 00:00 UTC, with the battle phase starting Saturday at 00:05 UTC. The guide reports no overall participant cap; this is separate from the individual Energy Core level 15 jump requirement. Battle phase start is not the same as the actual fortress attack window. Season 2 rules and schedules may differ.",
+      "server_verified": false,
+      "missing_fields": [
+        "current timetable",
+        "current participant limits"
+      ]
+    }
+  ],
+  "missing": [
+    "Current Server #1130 event format, upgrade tables, inactivity timer and rules are not verified. Historical guide may describe a different season."
+  ]
+}
