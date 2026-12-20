@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Guilds and Alliances",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -71,6 +71,20 @@
       "title": "FunPlus — Season 2 Follow-Up FAQ (Instagram post mirror)",
       "url": "https://imginn.com/p/Dc_K0vTDVnL/",
       "checked_at": "2026-12-20"
+    },
+    "audit_dec8": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — December 8, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-31b5c980e96ddca7d54c",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed summary; not live verification."
+    },
+    "audit_nov17": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — November 17, 2026 update notice",
+      "url": "https://imginn.com/p/DfzhTCkmW60/",
+      "checked_at": "2026-12-20",
+      "note": "Developer social post mirror; guild gift chest stack cap 999."
     }
   },
   "records": [
@@ -247,13 +261,19 @@
         "guild poll",
         "guild announcements",
         "urgent announcements",
-        "anonymous voting"
+        "anonymous voting",
+        "guild marks",
+        "guild mark countdown",
+        "guild announcement pin",
+        "guild mark timer",
+        "guild quick welcome"
       ],
       "verification": "officially_documented",
       "sources": [
-        "release"
+        "release",
+        "audit_dec8"
       ],
-      "detail": "Commerce Guild Technology enables polls and urgent notices. Announcements allow reactions and comments. Later improvements add secret voting that hides each player's choice, and administrators can post polls or announcements into the guild channel. Developer release notes also describe a Guild To-Do List interface and entry points that show the event schedule.",
+      "detail": "Commerce Guild Technology enables polls and urgent notices. Announcements allow reactions and comments. Later improvements add secret voting that hides each player's choice, and administrators can post polls or announcements into the guild channel. Developer release notes also describe a Guild To-Do List interface and entry points that show the event schedule. The December 8 update added countdown timers to Guild Marks with expiry reminders for members, pinning of ordinary guild announcements and attaching marks to an announcement to show locations; it also introduced a Hub welcome effect and quick-welcome in Guild Chat for new members.",
       "server_verified": false,
       "missing_fields": [
         "exact technology unlock level",
@@ -307,13 +327,16 @@
       "aliases": [
         "guild loot chests",
         "guild loot chest",
-        "loot chest validity"
+        "loot chest validity",
+        "guild loot chest stack",
+        "guild chest stack"
       ],
       "verification": "officially_documented",
       "sources": [
-        "release"
+        "release",
+        "audit_nov17"
       ],
-      "detail": "The developer adjusted the shelf life of loot chests earned by guild members to three days; chests from other paid sources retain seven days.",
+      "detail": "The developer adjusted the shelf life of loot chests earned by guild members to three days; chests from other paid sources retain seven days. November 17 patch increased the maximum stack size of Commerce Guild Gift Loot Chests to 999; this does not establish a total inventory cap or alter their expiry.",
       "server_verified": false,
       "missing_fields": [
         "claim timer details",
@@ -330,14 +353,17 @@
         "legendary guild gifts",
         "legendary guild gift",
         "gift anonymously",
-        "guild gifts"
+        "guild gifts",
+        "guild gift level",
+        "guild gift points"
       ],
       "verification": "officially_documented",
       "sources": [
         "release",
-        "anonymous"
+        "anonymous",
+        "audit_dec8"
       ],
-      "detail": "Legendary Guild Gift notices can appear in guild chat. A later update suppresses those chat notices for donations made using the anonymous gift setting. This is distinct from direct gifts sent to another player.",
+      "detail": "Legendary Guild Gift notices can appear in guild chat. A later update suppresses those chat notices for donations made using the anonymous gift setting. This is distinct from direct gifts sent to another player. December 8 update: Guild Gifts display a Gift Level determined by the previous day's total Guild Gift points, not necessarily today's current points. Exact thresholds not published.",
       "server_verified": false,
       "missing_fields": [
         "gift quantities",
