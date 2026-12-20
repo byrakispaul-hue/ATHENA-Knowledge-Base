@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -79,6 +79,27 @@
       "published_at": "2025-10-21",
       "checked_at": "2026-12-20",
       "note": "Cinematic video; description confirms story roles only, not combat statistics."
+    },
+    "official_app_history": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20",
+      "note": "Historical version notes; check current server eligibility before treating any schedule as current."
+    },
+    "deck_valor": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Valor Shop",
+      "url": "https://fgfdeck.com/guides/valor-shop",
+      "checked_at": "2026-12-20",
+      "note": "Shop prices are examples from displayed offers, not permanent or server-verified."
+    },
+    "deck_shards": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Universal Champion Shards",
+      "url": "https://fgfdeck.com/guides/universal-champion-shards",
+      "checked_at": "2026-12-20",
+      "note": "Community guide with example shop and event reward screens."
     }
   },
   "records": [
@@ -443,6 +464,22 @@
             "wiki_champions",
             "deck_recruitment"
           ]
+        },
+        {
+          "field": "weapon_synergy",
+          "value": "Radiant Aurora is reported to create a damage opportunity for a following teammate; Jodie before Lily is a community-recommended example when that weapon is active.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "weapon_compatibility",
+          "value": "Particle Storm is reported to work with Jodie's Ion attack role; Particle Counterflow's Ion support skill reportedly remains inactive on her. Check the live weapon tooltip.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
         }
       ],
       "missing_fields": [
@@ -500,6 +537,51 @@
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_history",
+          "value": {
+            "patch": "1.0.50",
+            "published_at": "2025-12-17",
+            "detail": "Release notes introduced Lily's named fragments to the Valor Shop; current stock not confirmed."
+          },
+          "verification": "officially_documented",
+          "sources": [
+            "official_app_history"
+          ]
+        },
+        {
+          "field": "fragment_shop_price_example",
+          "value": {
+            "shop": "Valor Shop",
+            "item": "Lily named fragment",
+            "currency": "Valor",
+            "unit_cost": 200,
+            "example_quantity": 40,
+            "example_total_cost": 8000,
+            "scope": "60% discount example; availability, discount, stock and reset can change; not a promotion cost or a fixed current price."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "deck_valor"
+          ]
+        },
+        {
+          "field": "promotion_materials",
+          "value": "Once Lily is unlocked, generic Legendary Champion Fragments can supplement her own named fragments for promotion; exact star costs are unknown.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_shards",
+            "deck_valor"
+          ]
+        },
+        {
+          "field": "weapon_compatibility",
+          "value": "Particle Storm is reported to provide a bonus hit on ability activation for compatible Ionic attackers such as Lily.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
           ]
         }
       ],
@@ -604,6 +686,15 @@
           "sources": [
             "official_app_patch"
           ]
+        },
+        {
+          "field": "space_skill_synergy",
+          "value": "Beam Sync is reported to set up Ramos Moai's attack when Aliya casts first.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment",
+            "deck_progression"
+          ]
         }
       ],
       "missing_fields": [
@@ -687,6 +778,14 @@
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_skill_detail",
+          "value": "Warm Up! is reported to heal based on formation ATK; Party Time! reportedly reduces counterattack damage briefly after casting when unlocked. Exact coefficients and levels not verified.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
           ]
         }
       ],
@@ -938,6 +1037,19 @@
           "sources": [
             "deck_progression"
           ]
+        },
+        {
+          "field": "space_skill_detail",
+          "value": {
+            "skill": "Hot Pursuit",
+            "missile_count": 5,
+            "skill_level": null,
+            "scope": "Community worked formation example at champion Lv.75, 3/5 yellow stars and no champion weapons; skill level itself not specified, not a base-level stat."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
         }
       ],
       "missing_fields": [
@@ -995,6 +1107,14 @@
         {
           "field": "recruitment_hint",
           "value": "Check the current Venturous Recruitment pool.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "weapon_compatibility",
+          "value": "Particle Storm is reported compatible with Kama's Ion attack role.",
           "verification": "community_unverified",
           "sources": [
             "deck_progression"
