@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.1.0-pilot",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
-  "status": "pilot_not_connected",
-  "scope": "Small original selection of public game facts; not a full roster or a mirror of any source. Complements existing champions.txt; does not replace it.",
+  "status": "supplementary_connected",
+  "scope": "Selected public game facts in original summaries; incomplete roster. Complements existing champions.txt; does not replace it.",
   "verification_labels": {
     "officially_documented": "Reported by the game developer; not necessarily verified in the current client or server.",
     "community_cross_referenced": "Consistent across distinct community sites; not an official confirmation.",
@@ -49,6 +49,21 @@
       "title": "FGF Deck — Champion progression",
       "url": "https://fgfdeck.com/guides/champion-progression",
       "checked_at": "2026-12-20"
+    },
+    "official_steam_launch": {
+      "kind": "developer_publication",
+      "title": "FunPlus — Steam launch announcement (30 October 2026)",
+      "url": "https://steamcommunity.com/app/4223760/allnews/",
+      "published_at": "2026-10-30",
+      "checked_at": "2026-12-20",
+      "note": "Launch-period rewards are not guaranteed on every server or at later dates."
+    },
+    "official_app_patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store version history, 1.1.140",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20",
+      "note": "Weapon availability is described at the time of this patch, not confirmed in current client."
     }
   },
   "records": [
@@ -224,6 +239,39 @@
           "sources": [
             "official_eva"
           ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Kinetic support; the developer's launch announcement identifies Warden as SSR.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch",
+            "official_app_patch"
+          ]
+        },
+        {
+          "field": "space_skill_synergy",
+          "value": "Kinetic Overload improves the damage dealt by Kinetic champions in her fleet; Tough Love works with Zora's Unyielding Decree. Exact magnitude not stated.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "recruitment_history",
+          "value": "The Steam launch announcement advertised Warden as an eight-day activity reward. Verify the current reward track.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "exclusive_weapon_release",
+          "value": "Version 1.1.140 notes introduce an exclusive weapon for Warden; eligibility at release required a server age of 27 weeks or more.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_app_patch"
+          ]
         }
       ],
       "missing_fields": [
@@ -285,6 +333,41 @@
           "verification": "officially_documented",
           "sources": [
             "official_eva"
+          ]
+        },
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "SSR damage champion; her Unyielding Decree can benefit from Warden's support.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "recruitment_history",
+          "value": "First-purchase reward in the advertised Steam launch promotion; current availability not guaranteed.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "formation_example",
+          "value": [
+            "Eva von Trier",
+            "Cocoon"
+          ],
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
           ]
         }
       ],
@@ -402,6 +485,196 @@
         {
           "field": "recruitment_hint",
           "value": "Check availability in the Valor Shop.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.cocoon",
+      "name": "Cocoon",
+      "aliases": [
+        "Unyielding Loyalty"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "SSR defense champion.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "formation_example",
+          "value": [
+            "Eva von Trier",
+            "Zora Dominii"
+          ],
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "recruitment_history",
+          "value": "Early activity quests supplied recruitment items in the Steam launch promotion.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_steam_launch"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Danger Awareness gives a formation-DEF-scaled shield and temporary damage mitigation.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.aliya",
+      "name": "Aliya",
+      "aliases": [
+        "Fist of Luminism"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Beam Sync supports allied Beam damage; consider casting before Evan.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "exclusive_weapon_release",
+          "value": "Version 1.1.140 introduced a champion-exclusive weapon for Aliya, initially available after 27 weeks of server age.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_app_patch"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.killer_bee",
+      "name": "Killer Bee",
+      "aliases": [],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Corrosive Swarm can prepare a target for Zora's follow-up.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check featured Starry Recruitment rotation.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.ajita",
+      "name": "Ajita",
+      "aliases": [],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Ionic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Provides healing for an Ionic fleet.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check current Champion Packs for named fragments.",
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
