@@ -2,6 +2,21 @@ ATHENA Knowledge Base v0.2 | Strategy
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+ACCOUNT AND CLIENT SUPPORT — QUICK REFERENCE
+
+Official developer guide: Settings → Account is where players bind their game account. The official FAQ documents shared progress on Windows, macOS, Android and iOS when using the same account. Do not treat Steam cross-platform multiplayer as proof of Steam cross-save.
+Official account guide: https://www.foundation.game/en/news/official-guide-10-tips-you-must-know
+Official FAQ: https://www.foundation.game/en/news/frequently-asked-questions
+Official standalone Windows client: https://www.foundation.game/en/landing-pc
+Steam: November 2026 community reports describe problems accessing existing mobile accounts through Steam. This is not a verified current developer policy. Use the supported official standalone client and confirm with FunPlus before linking or spending through Steam.
+Community report: https://steamcommunity.com/app/4223760/discussions/0/565924824838351093/
+Device changes: bind the original account before switching, record player ID and server, sign in with the identical account, and verify that the original character appears. Do not delete the original character or disclose passwords or codes.
+Client repair: the developer release history documents a Repair button on both the login screen and in Settings for corrupted local game resources. This is not fleet repair or account recovery. On Windows and macOS, Enter focuses chat input.
+Developer release history: https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv
+Official support: use in-game support or the publisher-listed fnd.support@funplus.com for account or client issues; recovery is not guaranteed.
+Publisher listing: https://play.google.com/store/apps/details?gl=us&hl=en&id=com.games.foundation
+No current account or client behavior has been verified live on Server #1130.
+
 DAILY ACTIVITY AND UNITY CHESTS — QUICK REFERENCE
 
 Community player example (pre-Season 2): all five daily Activity Chests unlock at 140 Activity Points in total. Activity Points in the daily quest track are distinct from Action Points (AP) spent in combat.
