@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.19.1",
+  "catalog_version": "0.20.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -201,6 +201,130 @@
           "all": [
             "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ",
             "level cap|maximum level|max level|energy core|energiekern|stufenlimit|hochste stufe|οριο επιπεδ|πυρην.*ενεργ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "champion-weapons",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/champion-weapons.json",
+      "topic": "Named Champion Weapons, exclusive unlocks, compatibility, skills, Arena Store and Weapon Pass",
+      "entities": [
+        {
+          "id": "weapon.exclusive_unlock",
+          "terms": [
+            "champion exclusive weapons",
+            "exclusive champion weapons",
+            "fist of luminism",
+            "warden eva",
+            "aliya exclusive weapon",
+            "eva exclusive weapon"
+          ]
+        },
+        {
+          "id": "weapon.stellar",
+          "terms": [
+            "stellar edict",
+            "eva weapon",
+            "eva von trier weapon",
+            "eva exclusive weapon",
+            "unbroken edict",
+            "pain protocol"
+          ]
+        },
+        {
+          "id": "weapon.glimmer",
+          "terms": [
+            "glimmer oathkeeper",
+            "aliya weapon",
+            "aliya exclusive weapon",
+            "beacon of courage",
+            "walk in the light"
+          ]
+        },
+        {
+          "id": "weapon.arena_route",
+          "terms": [
+            "aliya weapon arena store",
+            "eva weapon arena store",
+            "stellar edict arena",
+            "glimmer oathkeeper arena",
+            "free exclusive weapons",
+            "arena weapon shop"
+          ]
+        },
+        {
+          "id": "weapon.particle_counterflow",
+          "terms": [
+            "particle counterflow",
+            "phade weapon",
+            "particle counterflow weapon"
+          ]
+        },
+        {
+          "id": "weapon.particle_storm",
+          "terms": [
+            "particle storm",
+            "radiant aurora",
+            "jodie weapon",
+            "lily weapon",
+            "kama moai weapon"
+          ]
+        },
+        {
+          "id": "weapon.shock_force",
+          "terms": [
+            "shock force",
+            "shock force weapon"
+          ]
+        },
+        {
+          "id": "weapon.pass",
+          "terms": [
+            "weapon pass",
+            "champion weapon pass",
+            "weapon pass rotation",
+            "weapon pass weekly",
+            "champion weapon packs"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "weapon.exclusive_unlock",
+          "all": [
+            "aliya|eva von trier|\\beva\\b|stellar edict|glimmer oathkeeper",
+            "weapon|stellar edict|glimmer oathkeeper",
+            "unlock|available|server age|weeks|exclusive"
+          ]
+        },
+        {
+          "id": "weapon.stellar",
+          "all": [
+            "eva von trier|\\beva\\b",
+            "weapon|stellar edict|signature"
+          ]
+        },
+        {
+          "id": "weapon.glimmer",
+          "all": [
+            "aliya",
+            "weapon|glimmer oathkeeper|signature"
+          ]
+        },
+        {
+          "id": "weapon.arena_route",
+          "all": [
+            "stellar edict|glimmer oathkeeper|aliya|\\beva\\b",
+            "weapon|stellar edict|glimmer oathkeeper",
+            "arena|shop|store|free|obtain"
+          ]
+        },
+        {
+          "id": "weapon.pass",
+          "all": [
+            "weapon pass",
+            "rotation|weekly|cycle|refresh|pack"
           ]
         }
       ]
