@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.34.0",
+  "catalog_version": "0.35.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -603,6 +603,16 @@
             "σειρα αναβαθμισεων",
             "προτεραιοτητα κτιριων"
           ]
+        },
+        {
+          "id": "building.engine",
+          "terms": [
+            "mothership engine",
+            "flagship engine",
+            "engine upgrade",
+            "engine level",
+            "motorraum"
+          ]
         }
       ],
       "rules": [
@@ -659,6 +669,20 @@
           "all": [
             "building|gebaude|κτιρι|κτιρ",
             "priority|priorit|first|προτεραιο|πρωτ|upgrade order|build order"
+          ]
+        },
+        {
+          "id": "building.energy_core_costs",
+          "all": [
+            "energy core|energiekern|πυρην.*ενεργ|nucleo de energia|coeur energetique",
+            "cost|price|time|how much|how long|metal|water|upgrade|kosten|dauer|metall|wasser|κοστ|χρον|μεταλλ|νερ|αναβαθμ"
+          ]
+        },
+        {
+          "id": "building.engine",
+          "all": [
+            "\\bengine\\b|\\bantrieb\\b|κινητηρ",
+            "cost|level|speed|upgrade|stufe|kosten|geschwindigkeit|κοστ|επιπεδ|ταχυτ"
           ]
         }
       ]
