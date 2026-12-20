@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.5.0",
+  "dataset_version": "0.6.0",
   "dataset": "ATHENA Season 2",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Season 2 Siwenna, magnetic resistance, map, activities and settlement. Historical evidence only; server rollout and eligibility vary.",
+  "scope": "Season 2 Siwenna, magnetic resistance, map, activities and settlement. Historical evidence only; server rollout and eligibility vary. Pathbreaker Operation and Nexus Star/Star Overlord are separately qualified historical reports.",
   "verification_labels": {
     "officially_documented": "Developer publication, not live verification on Server #1130.",
     "community_unverified": "Community observation or guide; verify current in-game details.",
@@ -127,6 +127,41 @@
       "url": "https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-season-2",
       "checked_at": "2026-12-20",
       "note": "November 17, 2026 historical creator-session summary; same gameplay context, not independent evidence."
+    },
+    "pathbreaker_calendar": {
+      "kind": "developer_announcement_republished",
+      "title": "FunPlus — September 11, 2026 Calendar Update Announcement (official account post mirror)",
+      "url": "https://imginn.com/p/DdJd_ksjTOK/",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed social post: initial schedule for servers 1001–1016 only; Pathbreaker Operation and Aromabloom Trade War unlock as the season progresses. Not a current #1130 schedule."
+    },
+    "pathbreaker_preview": {
+      "kind": "community_guide",
+      "title": "TOPUPlive — September 18, 2026 Season 2 overview",
+      "url": "https://www.topuplive.com/news/foundation-galactic-frontier-season-2.html",
+      "checked_at": "2026-12-20",
+      "note": "Commercial-site historical preview discussing a test build. Only described mechanics are used; no promotional advice or claim of current implementation. Sole located source for Nexus Star/Star Overlord association."
+    },
+    "pathbreaker_deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Event Calendar Guide",
+      "url": "https://fgfdeck.com/guides/event-calendar",
+      "checked_at": "2026-12-20",
+      "note": "Recommends checking Magnetic Storm Resistance before Pathbreaker Operation; does not establish exact event rules or threshold."
+    },
+    "pathbreaker_video": {
+      "kind": "sponsored_community_video",
+      "title": "Krypton — First Spawn in Siwenna. What to Do? (November 9, 2026)",
+      "url": "https://www.youtube.com/watch?v=527XArVHL2k",
+      "checked_at": "2026-12-20",
+      "note": "The video description explicitly lists Pathbreaker Operation at 08:02; not proof of specific values or reward tables."
+    },
+    "star_treasure_older": {
+      "kind": "community_video",
+      "title": "Mirandus Plays — Our First Star Treasure! (November 9, 2025)",
+      "url": "https://www.youtube.com/watch?v=tvJtPh4Vf-U",
+      "checked_at": "2026-12-20",
+      "note": "Older creator description reports a Star Treasure benefit associated with the leader holding a Border Lord title; not a Season 2 Nexus Star rule."
     }
   },
   "records": [
@@ -502,11 +537,68 @@
         "exact claim deadlines",
         "allocation rules and reward quantities"
       ]
+    },
+    {
+      "id": "season.pathbreaker",
+      "kind": "season_mechanic",
+      "name": "Pathbreaker Operation — Ascendancy Vanguard",
+      "aliases": [
+        "pathbreaker operation",
+        "pathbreaker",
+        "path breaker operation",
+        "path breaker",
+        "ascendancy vanguard",
+        "vanguard operation"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "pathbreaker_calendar",
+        "pathbreaker_preview",
+        "pathbreaker_deck",
+        "pathbreaker_video"
+      ],
+      "detail": "The developer-attributed September 11, 2026 Calendar Update Announcement, reproduced by a social-post mirror, named Pathbreaker Operation and Aromabloom Trade War as Season 2 featured events that would open as the season advances. Its initial schedule concerned servers 1001–1016; there is no universal dated schedule. A September 18, 2026 community preview describes Pathbreaker Operation as fighting Ascendancy Vanguard forces while opening routes deeper into Siwenna. The FGF Deck Event Calendar Guide recommends checking Magnetic Storm Resistance before participating. Krypton's November 9 sponsored creator video description includes a Pathbreaker Operation segment at 08:02; the description alone does not establish additional mechanics. Distinct from Aromabloom Trade War (treasure defence), ordinary Ascendancy Minions, Ascendancy Shrine and Port Wars. Current start conditions, difficulty, resistance thresholds, exact objectives, AP costs, scoring, spawn rules, attempt limits, rewards and how route unlocks are awarded have not been independently verified. Do not treat general seasonal resistance values or other event mechanics as Pathbreaker-specific. Check the current in-game calendar, event rules and target/reward preview on Server #1130.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact stage schedule and unlock conditions",
+        "target levels, spawn and participation rules",
+        "required resistance and AP cost",
+        "route unlock mechanics",
+        "scoring, attempts and reward table"
+      ]
+    },
+    {
+      "id": "season.nexus_star",
+      "kind": "season_mechanic",
+      "name": "Nexus Star — Star Overlord and Star Treasure",
+      "aliases": [
+        "nexus star",
+        "nexus stern",
+        "star overlord",
+        "star treasure"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "pathbreaker_preview",
+        "star_treasure_older",
+        "map",
+        "launch"
+      ],
+      "detail": "The September 18, 2026 TOPUPlive Season 2 preview describes Nexus Star as a strategically important location reached later in the season, and reports that its controlling Commerce Guild can obtain the Star Overlord title with benefits including access to Star Treasure. This is a historical third-party test-build/season preview: no independent developer rule table or current international-client confirmation was located for this particular association. Do not equate Nexus Star with Orun, Ascendancy Hall, ordinary Star Port Overlord nomination or Trader Prince without evidence. The official launch description identifies the Ascendancy Emperor as the season's final boss, and the community map preview calls Orun the central level-12 system; neither confirms that Nexus Star is the same objective. An older November 9, 2025 creator description links Star Treasure to a guild leader holding a Border Lord position, so Star Treasure cannot safely be described as exclusive to Nexus Star or as an entirely new Season 2 reward. Exact capture requirements, title holder/assignment, duration, eligible guild members, title buffs, treasure contents, claim limits, schedules and reward values are not established. Verify the current season map, title description and reward preview for Server #1130.",
+      "server_verified": false,
+      "missing_fields": [
+        "live availability and actual location/relationship to Orun",
+        "occupation requirements and competition rules",
+        "title holder and benefits",
+        "Star Treasure eligibility, reward contents and claim timing"
+      ]
     }
   ],
   "missing": [
     "Live Server #1130 season dates and status",
     "Exact resistance scaling and unlock requirements",
-    "Full seasonal shop and rewards tables"
+    "Full seasonal shop and rewards tables",
+    "Pathbreaker Operation current stages, AP, resistance thresholds, routes, rewards and eligibility.",
+    "Nexus Star live map/occupation mechanics, Star Overlord title and Star Treasure rewards; preview only."
   ]
 }
