@@ -207,3 +207,34 @@ Community guides report a 45-minute Commerce Guild Assault damage-buff window du
 Community sources:
 https://clashiverse.com/foundation-galactic-frontie-ground-attack/
 https://www.foundationgalactic-frontier.wiki/en/heroes/foundation-galactic-frontier-best-ground-team
+
+COMMERCE GUILD DUEL LEAGUE — DETAILED RULES
+Historical documentation and community examples; not live-verified on Server #1130. Updated 2026-12-20.
+
+Weapon Prism and Weapon Energy Core scoring
+[officially_documented] Developer notes added scoring for Weapon Prism consumption on Tuesday and Friday and lowered point awards for Weapon Energy Cores. Matchmaking was adjusted to account for access to Champion Weapon features, and a Quick Open option was added for Super Chests. Exact point values are not provided.
+Source: https://apps.apple.com/st/app/foundation-galactic-frontier/id6737595599
+
+War Prism attack removes Interstellar Shelter
+[officially_documented] Developer notes state that attacking a War Prism removes the attacker's Interstellar Shelter status automatically. This applies to Duel Day; the notes do not establish the duration of protection or a new general rule for other targets.
+Source: https://apps.apple.com/st/app/foundation-galactic-frontier/id6737595599
+
+Duel League access and reward tracks
+[community_unverified] A player walkthrough describes the Duel League as a seasonal layer in the Guild vs Guild interface. Open the Duel League tab in the bottom menu. Personal achievement milestones and guild final-placement rewards are separate. Check the live season panel for access and claims.
+Source: https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-commerce-guild-duel
+
+Valiant Gold League rank example
+[community_unverified] In a recorded first-season example, a guild began with 21,000 rank points, within the reported Valiant Gold bracket of 18,000–21,999. Higher tiers shown include Platinum, Diamond and Master, but their thresholds and later-season placement formula are not established.
+Source: https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-commerce-guild-duel
+
+Individual Duel League task examples
+[community_unverified] The observed first-season reward panel included round victories, a 200,000 Glory target, assist targets of 90 and 120, and donation milestones of 100, 180 and 240. These are sample task requirements, not fixed point multipliers or a guarantee of current tasks.
+Source: https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-commerce-guild-duel
+
+Historical Duel League reward examples
+[community_unverified] In the reported first-season example, an early personal reward offered 1,000 Valor and 100 Prismatic Cores. A later guild-placement example for the top tier mentioned approximately 350 Valor and 350 Prismatic Cores plus other rewards. These are different tracks and not verified current payouts.
+Source: https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-commerce-guild-duel
+
+Warzone Mobilization and preparation requirements
+[officially_documented] Developer notes announced an accompanying Warzone Mobilization event and reduced daily point thresholds in Dominion Warzone preparation. Exact thresholds, rewards and current availability are not documented in this entry.
+Source: https://apps.apple.com/st/app/foundation-galactic-frontier/id6737595599
