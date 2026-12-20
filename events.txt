@@ -408,3 +408,5 @@ Snowlit Starry Sky 2025: Dec 17 release announcement; #1062 Dec 25 video lists G
 Sources: https://apptopia.com/google-play/app/com.games.foundation/about ; https://www.youtube.com/watch?v=4_ASsnJYZe8 ; https://www.youtube.com/watch?v=v_3_afx4jQk
 Aurora Christmas Eve 2026: announced Dec 20; servers 1001–1016 Dec 23–30; 1017–1328 (including #1130) Dec 25, 2026–Jan 1, 2027. Daily login gifts, Christmas Ornaments/tree milestones, Christmas Artistry (2048), Gift Points quests, Bingo Bash, Starshine Shop (exchange Christmas Tokens before closure); no known unused-token conversion or exact UTC times. Announced, not live verified.
 Source: https://www.sotwe.com/FoundationGF_EN?lang=en
+
+Thanksgiving #1130: Nov 25–Dec 1, 2026 (announced); Harvest Farm, Harvest Pass, Celebration Tour, Thanksgiving Bazaar, commissions. Community Awards 2026: skin vote Dec 11–17, community event Dec 17–24, festival Dec 24–31. Galactic Banquet apple contest Nov 11–23. Full details/sources: extended/early-festivals.json.
