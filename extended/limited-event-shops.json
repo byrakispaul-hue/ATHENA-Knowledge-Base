@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Limited-Time Event Shops and Festival Mechanics",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Temporary event currencies, reward tracks, exchange examples and festival mechanics. Historical examples are not live shop offers.",
+  "verification_labels": {
+    "developer_attributed": "Developer material republished by another website; not live verified.",
+    "community_unverified": "Community example; not verified on Server #1130."
+  },
+  "sources": {
+    "deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Limited-Time Event Shops Guide",
+      "url": "https://fgfdeck.com/guides/event-shops",
+      "checked_at": "2026-12-20"
+    },
+    "hidden": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation official account — Hidden Object Hunt announcement (October 25, 2026)",
+      "url": "https://imginn.com/p/De635gsF2i9/",
+      "checked_at": "2026-12-20"
+    },
+    "hiddenGuide": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Hidden Object Hunt",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-hidden-object-hunt",
+      "checked_at": "2026-12-20"
+    },
+    "park": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation Galactic Frontier Guides — Interstellar Amusement Park event announcement summary",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-amusement-park-defense",
+      "checked_at": "2026-12-20"
+    },
+    "thanks": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation official account — Bountiful Ark Thanksgiving announcement (archived)",
+      "url": "https://www.instalker.org/FoundationGF_EN/status/2124865556310376645",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "limited.depot_milestones",
+      "name": "Deep Space Supply Depot bonus milestones",
+      "aliases": [
+        "deep space supply depot",
+        "supply voucher bonus",
+        "supply voucher milestones",
+        "depot bonus rewards",
+        "supply voucher points"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck"
+      ],
+      "detail": "Observed bonus track awards Legendary Champion Fragments at listed point milestones. Spending a voucher yields one point; check the current Bonus Rewards screen and do not assume milestone rewards are cumulative or claimable again beyond the displayed track.",
+      "example_milestones": [
+        {
+          "points": 2000,
+          "fragments": 10
+        },
+        {
+          "points": 5000,
+          "fragments": 15
+        },
+        {
+          "points": 10000,
+          "fragments": 20
+        },
+        {
+          "points": 30000,
+          "fragments": 30
+        },
+        {
+          "points": 60000,
+          "fragments": 60
+        }
+      ],
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "limited.depot_prices",
+      "name": "Supply Depot example exchange prices",
+      "aliases": [
+        "deep space supply depot",
+        "supply voucher prices",
+        "supply vouchers",
+        "depot exchange",
+        "depot daily deals"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck"
+      ],
+      "detail": "Observed unit or bundle costs in Supply Vouchers; prices and stock may rotate. Community guide reports limited deals refreshed at 00:00 UTC. Unspent vouchers were reported to convert at 10 Credits each; confirm the current Conversion Notice.",
+      "observed_prices": [
+        {
+          "item": "Universal Legendary Champion Fragment",
+          "quantity": 1,
+          "vouchers": 100
+        },
+        {
+          "item": "Echo of Deep Space",
+          "quantity": 1,
+          "vouchers": 100
+        },
+        {
+          "item": "Universal Speed-up",
+          "quantity": "1 hour",
+          "vouchers": 25
+        },
+        {
+          "item": "Deep Space Beacon",
+          "quantity": 1,
+          "vouchers": 20
+        },
+        {
+          "item": "Echo Module",
+          "quantity": 5,
+          "vouchers": 5
+        },
+        {
+          "item": "Galactic Coin",
+          "quantity": 40000,
+          "vouchers": 15
+        },
+        {
+          "item": "AP Potion",
+          "quantity": "10 AP",
+          "vouchers": 10
+        },
+        {
+          "item": "Endless Whisper Fragment",
+          "quantity": 10,
+          "vouchers": 1000
+        }
+      ],
+      "example_unused_voucher_credits": 10,
+      "reported_refresh_utc": "00:00",
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "limited.thanksgiving",
+      "name": "Thanksgiving Bazaar Wheat Coin example",
+      "aliases": [
+        "thanksgiving bazaar",
+        "wheat coin",
+        "wheat coins",
+        "thanksgiving celebration",
+        "harvest bazaar"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck"
+      ],
+      "detail": "In one observed exchange a choice reward costs 2,000 Wheat Coins, a bundle of 300 tokens costs 600, and a chest costs 400. Three bundles cost 1,800 and provide 900 tokens. With 2,400 coins, reserving 2,000 leaves 400 for a chest if desired. Neither present stock nor conversion rate is established.",
+      "example_choice_reward_cost": 2000,
+      "example_token_bundle_quantity": 300,
+      "example_token_bundle_cost": 600,
+      "example_chest_cost": 400,
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "limited.bountiful",
+      "name": "Bountiful Ark Demerzel skin",
+      "aliases": [
+        "bountiful ark",
+        "demerzel thanksgiving skin",
+        "thanksgiving skin",
+        "demerzel wheat skin"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "thanks"
+      ],
+      "detail": "The developer-attributed Thanksgiving advertisement describes a Demerzel skin exchangeable for Wheat Coins or received as a gift, and advertises a 5% formation ATK increase when equipped. The source does not establish a current skin price or ongoing availability.",
+      "equipped_formation_atk_bonus_percent": 5,
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "limited.hidden_conversion",
+      "name": "Hidden Object Hunt leftover item conversion",
+      "aliases": [
+        "hidden object hunt",
+        "hidden object tickets",
+        "hidden object ticket",
+        "time extension hourglass",
+        "time extension hourglasses",
+        "hidden object conversion"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "hidden",
+        "hiddenGuide"
+      ],
+      "detail": "An October 25, 2026 developer announcement for the anniversary event reports conversion at event close: leftover Hidden Object Tickets yield Water; leftover Time Extension Hourglasses yield Credits. Claim free daily tickets while available because missed claims cannot be restored; unfinished chapter rewards may be lost at close.",
+      "water_per_unused_hidden_object_ticket": 5000,
+      "credits_per_unused_time_extension_hourglass": 10,
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "limited.hidden_progress",
+      "name": "Hidden Object Hunt gameplay and retries",
+      "aliases": [
+        "hidden object hunt",
+        "hidden object retry",
+        "hidden object stage",
+        "hidden object chapters",
+        "hidden object pass",
+        "hidden objects"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "hidden",
+        "hiddenGuide"
+      ],
+      "detail": "Find three objects per set from clues, then advance to the next set within the stage timer. Hints reveal one missed object; hourglasses extend the timer and can be obtained by exchanging tickets. Tickets open chapters; completing all stages of a chapter gives its rewards and increases pass level by one. Failed stages can be retried without payment; cleared stages remain cleared.",
+      "objects_per_set": 3,
+      "retry_cost": 0,
+      "cleared_stage_progress_retained": true,
+      "pass_levels_per_completed_chapter": 1,
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "limited.park",
+      "name": "Interstellar Amusement Park tickets and tower defense",
+      "aliases": [
+        "interstellar amusement park",
+        "souvenir shop",
+        "castle of wonder",
+        "space wonderland park",
+        "amusement park tickets"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "park"
+      ],
+      "detail": "A historical announcement summary describes defending against enemy waves, earning gold, and selecting one of three random cards at defense nodes to deploy or strengthen Champions. It advises spending tickets at the Souvenir Shop before event closure. The conversion rate for unused tickets and current event schedule are not established.",
+      "cards_per_draw": 3,
+      "card_choices_per_draw": 1,
+      "kind": "limited_event_mechanic",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Current event availability, current offers and purchase limits, conversion rules not specifically documented"
+  ]
+}
