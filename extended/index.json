@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.12.0",
+  "catalog_version": "0.13.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1100,7 +1100,8 @@
           "id": "economy.ap_shop",
           "all": [
             "\\bap\\b|action point|aktionspunkt",
-            "shop|price|cost|potion|preis|kost|κοστ|τιμ"
+            "shop|price|cost|potion|preis|kost|κοστ|τιμ",
+            "^(?!.*shrine)(?!.*tribute vessel)(?!.*tribute rally).*|shop|potion|refill"
           ]
         },
         {
@@ -2884,6 +2885,202 @@
           "all": [
             "guild research|guild technology",
             "donat|contribut"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exploration-ruins",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/exploration-ruins.json",
+      "topic": "Exploration, ruins, shrines and map targets",
+      "entities": [
+        {
+          "id": "explore.shrine_modules",
+          "terms": [
+            "shrine defeat rewards",
+            "shrine blue modules",
+            "shrine modules"
+          ]
+        },
+        {
+          "id": "explore.shrine_assist",
+          "terms": [
+            "shrine assist",
+            "shrine assists",
+            "shrine assistance"
+          ]
+        },
+        {
+          "id": "explore.shrine_spawn",
+          "terms": [
+            "trader era path 14",
+            "trader era phase 3",
+            "shrine spawn"
+          ]
+        },
+        {
+          "id": "explore.shrine_loot",
+          "terms": [
+            "shrine loot",
+            "shrine drops"
+          ]
+        },
+        {
+          "id": "explore.shrine_teleport",
+          "terms": [
+            "shrine teleport",
+            "shrine teleport count"
+          ]
+        },
+        {
+          "id": "explore.tribute_modules",
+          "terms": [
+            "ordinary tribute vessel modules",
+            "ordinary tribute vessel reward",
+            "tribute vessel green modules"
+          ]
+        },
+        {
+          "id": "explore.ruins_raiders",
+          "terms": [
+            "ruins raiders",
+            "ruin raiders"
+          ]
+        },
+        {
+          "id": "explore.ruins_fusion",
+          "terms": [
+            "ruins fusion seed",
+            "fusion seed excavation"
+          ]
+        },
+        {
+          "id": "explore.exploration_progress",
+          "terms": [
+            "hello korell",
+            "arrival in the core region",
+            "korellian stars end",
+            "exploration progress",
+            "exploration achievement"
+          ]
+        },
+        {
+          "id": "explore.planet_survey",
+          "terms": [
+            "interstellar trade survey",
+            "planet analysis achievement",
+            "planets analysed",
+            "planets analyzed"
+          ]
+        },
+        {
+          "id": "explore.ruins_achievement",
+          "terms": [
+            "resource reclamation reuse",
+            "epic ruins excavation",
+            "epic ruin excavation"
+          ]
+        },
+        {
+          "id": "explore.prime_achievement",
+          "terms": [
+            "thank you trader",
+            "traders help traders",
+            "prime radiant zone 8",
+            "level 160 ascendancy shrine",
+            "lv 160 ascendancy shrine",
+            "lvl 160 ascendancy shrine"
+          ]
+        },
+        {
+          "id": "explore.chrono_points",
+          "terms": [
+            "chrono map search",
+            "chrono map",
+            "chronomap"
+          ]
+        },
+        {
+          "id": "explore.map_rally_claim",
+          "terms": [
+            "map rally rewards",
+            "map rally reward",
+            "sacred tribute vessel chest",
+            "prince s treasure"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "explore.shrine_modules",
+          "all": [
+            "ascendancy shrine|shrine",
+            "medium component|blue module|\\bap\\b|action point|first three|first 3|defeat reward"
+          ]
+        },
+        {
+          "id": "explore.shrine_assist",
+          "all": [
+            "shrine",
+            "guild voucher|assist reward"
+          ]
+        },
+        {
+          "id": "explore.shrine_spawn",
+          "all": [
+            "ascendancy shrine|shrine",
+            "spawn|appear|unlock|where.*find|which.*system|trader era"
+          ]
+        },
+        {
+          "id": "explore.shrine_loot",
+          "all": [
+            "ascendancy shrine|shrine",
+            "loot|drop|legendary|purple blueprint|epic blueprint"
+          ]
+        },
+        {
+          "id": "explore.shrine_teleport",
+          "all": [
+            "ascendancy shrine|shrine",
+            "teleport|recharge interval"
+          ]
+        },
+        {
+          "id": "explore.tribute_modules",
+          "all": [
+            "tribute vessel|tribute rally",
+            "green module|small component|\\bap\\b|action point",
+            "^(?!.*sacred tribute)(?!.*united tithe).*"
+          ]
+        },
+        {
+          "id": "explore.ruins_fusion",
+          "all": [
+            "ruins excavation|ruin excavation",
+            "fusion seed|reward|speed up|speedup"
+          ]
+        },
+        {
+          "id": "explore.exploration_progress",
+          "all": [
+            "exploration",
+            "150|achievement|star system"
+          ]
+        },
+        {
+          "id": "explore.planet_survey",
+          "all": [
+            "planet",
+            "analyz|analys",
+            "achievement|how many|survey"
+          ]
+        },
+        {
+          "id": "explore.ruins_achievement",
+          "all": [
+            "epic ruin",
+            "achievement"
           ]
         }
       ]
