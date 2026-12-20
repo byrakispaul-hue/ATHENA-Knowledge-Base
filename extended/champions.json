@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.5.0",
+  "dataset_version": "0.6.0",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -410,7 +410,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -488,7 +488,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -650,7 +650,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -702,8 +702,8 @@
         "base_def",
         "base_int",
         "stat_level_reference",
-        "promotion_costs",
-        "exact_skill_multipliers"
+        "officially_verified_promotion_costs",
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
@@ -1127,7 +1127,7 @@
         "base_int",
         "stat_level_reference",
         "promotion_costs",
-        "exact_skill_multipliers"
+        "complete_official_skill_multipliers"
       ],
       "game_version": null,
       "server_verified": false
