@@ -1,0 +1,447 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Resources and Shops",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Game resources and observed shop examples; not a current stock or price feed.",
+  "verification_labels": {
+    "officially_documented": "Developer describes general resource mechanics; not current server verification.",
+    "community_unverified": "Historical community examples, not current prices, availability or guaranteed rewards."
+  },
+  "sources": {
+    "official": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Ten Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "resources": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Resources",
+      "url": "https://fgfdeck.com/guides/resources",
+      "checked_at": "2026-12-20"
+    },
+    "guild": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Guild Shop",
+      "url": "https://fgfdeck.com/guides/guild-shop",
+      "checked_at": "2026-12-20"
+    },
+    "glory": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Glory Shop",
+      "url": "https://fgfdeck.com/guides/glory-shop",
+      "checked_at": "2026-12-20"
+    },
+    "valor": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Valor Shop",
+      "url": "https://fgfdeck.com/guides/valor-shop",
+      "checked_at": "2026-12-20"
+    },
+    "intel": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Intel Exchange",
+      "url": "https://fgfdeck.com/guides/intel-exchange",
+      "checked_at": "2026-12-20"
+    },
+    "speed": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Speed-up Guide",
+      "url": "https://fgfdeck.com/guides/earning-speed-ups",
+      "checked_at": "2026-12-20"
+    },
+    "ap": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Action Points",
+      "url": "https://fgfdeck.com/guides/action-points",
+      "checked_at": "2026-12-20"
+    },
+    "finder": {
+      "kind": "community_tool",
+      "title": "FGF Deck — Item Finder",
+      "url": "https://fgfdeck.com/where-to-get?item=ap-potion",
+      "checked_at": "2026-12-20"
+    },
+    "supply": {
+      "kind": "community_tool",
+      "title": "FGF Deck — Supply Vouchers",
+      "url": "https://fgfdeck.com/where-to-get?item=supply-voucher",
+      "checked_at": "2026-12-20"
+    },
+    "renewal": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Renewal & Appearance Shops",
+      "url": "https://fgfdeck.com/guides/renewal-appearance-shops",
+      "checked_at": "2026-12-20"
+    },
+    "wiki": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Economy & Recycling",
+      "url": "https://fgfwiki.com/de/guides/economy-recycling-guide",
+      "checked_at": "2026-12-20"
+    },
+    "recycle": {
+      "kind": "community_news",
+      "title": "Frontier Signal — Recycling Shop",
+      "url": "https://murpo.com/news/recycle-shop",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "economy.basics",
+      "kind": "resource_shop",
+      "name": "Primary resources and currency",
+      "aliases": [
+        "primary resources",
+        "basic resources",
+        "resource farming",
+        "ressourcen farmen",
+        "βασικοι ποροι"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official"
+      ],
+      "detail": "Food, Water, Metal and Galactic Coin support construction, upgrades and champion promotion. Credits are a separate currency used for certain purchases and timer acceleration.",
+      "server_verified": false
+    },
+    {
+      "id": "economy.farming",
+      "kind": "resource_shop",
+      "name": "Resource acquisition by type",
+      "aliases": [
+        "galactic coin",
+        "food processing room",
+        "trader commissions",
+        "resource production",
+        "ruins excavation",
+        "galaktische munzen",
+        "γαλαξιακα νομισματα"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "resources"
+      ],
+      "detail": "Food: production and Tribute Vessel rewards. Water: production, pickups and commissions. Metal: production, pickups, port earnings and excavations. Coin: commissions, shipping and port income. Operation Blackout can provide Food and Coin when active.",
+      "server_verified": false
+    },
+    {
+      "id": "economy.materials",
+      "kind": "resource_shop",
+      "name": "Research and repair materials",
+      "aliases": [
+        "computational components",
+        "repair modules",
+        "repair module",
+        "computational component",
+        "reparaturmodule",
+        "υλικα επισκευης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "resources"
+      ],
+      "detail": "Computational Components are research inputs available in some excavation and Tribute Vessel rewards. Repair Modules restore damaged fleets; compare Rapid Production, Repair Cabin and available refill options. Exact costs not established.",
+      "server_verified": false
+    },
+    {
+      "id": "economy.guild_earn",
+      "kind": "resource_shop",
+      "name": "Guild Voucher earning",
+      "aliases": [
+        "guild voucher income",
+        "guild vouchers",
+        "guild voucher",
+        "gildengutscheine",
+        "κουπονια συμμαχιας",
+        "shrine assist"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "finder"
+      ],
+      "detail": "Reported eligible Shrine assists give 2,500 Guild Vouchers each, capped at 10 assists daily after Defeat Rewards; 25,000 per day or 175,000 over seven days from those assists alone.",
+      "server_verified": false,
+      "unit_reward_guild_vouchers": 2500,
+      "eligible_assists_daily_cap": 10,
+      "maximum_daily_total": 25000,
+      "maximum_seven_day_total": 175000
+    },
+    {
+      "id": "economy.guild_speed",
+      "kind": "resource_shop",
+      "name": "Guild Shop weekly speed-ups",
+      "aliases": [
+        "guild shop",
+        "weekly speed ups",
+        "technology speed ups",
+        "technology speedups",
+        "building speedups",
+        "shipbuilding speedups",
+        "gildenshop"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guild"
+      ],
+      "detail": "Observed 50% discounts: each one-hour Technology, Building or Shipbuilding speed-up costs 13,300 Guild Vouchers. Technology and Building rows each contain 10 hours (133,000 per row); Shipbuilding totals 20 hours (266,000). All 40 hours cost 532,000 Vouchers; no discount would cost 1,064,000.",
+      "server_verified": false,
+      "currency": "Guild Vouchers",
+      "per_hour_discounted": 13300,
+      "technology_10_hours_total": 133000,
+      "building_10_hours_total": 133000,
+      "shipbuilding_20_hours_total": 266000,
+      "all_40_hours_total": 532000
+    },
+    {
+      "id": "economy.guild_crew",
+      "kind": "resource_shop",
+      "name": "Guild Shop crew offers",
+      "aliases": [
+        "guild beacons",
+        "echo modules",
+        "echo of deep space",
+        "echoes of deep space"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guild"
+      ],
+      "detail": "Observed weekly Guild Shop: Deep Space Beacon 6,600 Vouchers at 50% off; 20 = 132,000, 30 = 198,000. Echo Module 600 and Echo of Deep Space 66,600 Vouchers each. Check actual stock.",
+      "server_verified": false,
+      "beacon_unit": 6600,
+      "beacons_20_total": 132000,
+      "beacons_30_total": 198000,
+      "echo_module_unit": 600,
+      "echo_of_deep_space_unit": 66600
+    },
+    {
+      "id": "economy.glory",
+      "kind": "resource_shop",
+      "name": "Glory Shop offers and expiration",
+      "aliases": [
+        "glory shop",
+        "glory reset",
+        "glory expiration",
+        "ruhmshop",
+        "ruhm laden"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "glory"
+      ],
+      "detail": "Observed Weekly Special: 50 Medium Component Modules at 3,125 Glory each (75% off), TOTAL 156,250. Monthly chest examples: 30,000 or 40,000 per chest; 50 cost 1.5m or 2m. Some shop banners indicate excess Glory above 5 million expires; follow the live banner, not a universal rule.",
+      "server_verified": false,
+      "currency": "Glory",
+      "module_unit": 3125,
+      "module_quantity": 50,
+      "module_total": 156250,
+      "chest_unit_examples": [
+        30000,
+        40000
+      ],
+      "reported_balance_cap": 5000000
+    },
+    {
+      "id": "economy.valor",
+      "kind": "resource_shop",
+      "name": "Valor Shop offers",
+      "aliases": [
+        "valor shop",
+        "lily fragments",
+        "lily champion fragments",
+        "tapferkeit shop",
+        "valor laden"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "valor"
+      ],
+      "detail": "Observed offers: named Lily fragments 200 Valor each, 40 cost 8,000 (60% off); generic Legendary fragments 100 each, 10 cost 1,000 (50% off); Deep Space Beacons 20 each, 60 cost 1,200 (50% off). Universal speed-up 80 Valor per hour. Generic fragments cannot unlock a new champion.",
+      "server_verified": false,
+      "currency": "Valor",
+      "named_lily_unit": 200,
+      "named_lily_40_total": 8000,
+      "universal_legendary_fragment_unit": 100,
+      "generic_10_total": 1000,
+      "beacon_unit": 20,
+      "beacons_60_total": 1200,
+      "universal_speedup_1h": 80
+    },
+    {
+      "id": "economy.intel",
+      "kind": "resource_shop",
+      "name": "Intel Exchange examples",
+      "aliases": [
+        "intel exchange",
+        "intel shop",
+        "legendary training manuals",
+        "intel austausch",
+        "εγχειριδια εκπαιδευσης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "intel"
+      ],
+      "detail": "Observed cheapest pack: 5 Legendary Training Manuals for 250 Intel (90% off), 50 per manual. Ten packs: 50 manuals for TOTAL 2,500 Intel. Other five-pack prices: 500, 1,250, 2,500. Featured named fragment example: 800 Intel; Beacon example: 320 Intel.",
+      "server_verified": false,
+      "currency": "Intel",
+      "manual_pack_count": 5,
+      "manual_pack_price": 250,
+      "manual_unit_price": 50,
+      "manuals_50_total": 2500,
+      "featured_fragment_unit": 800,
+      "beacon_unit": 320
+    },
+    {
+      "id": "economy.speedups",
+      "kind": "resource_shop",
+      "name": "Speed-up exchange comparisons",
+      "aliases": [
+        "speed up",
+        "speed ups",
+        "speedup",
+        "speedups",
+        "speed up costs",
+        "zeitbeschleuniger",
+        "επιταχυνσεις"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "speed"
+      ],
+      "detail": "Observed Credit offers: Universal 800 per hour regular, discounted nine-hour bundle 4,320 total (480/hour, 40% off); queue-specific 400/hour at 50% off. Blackout exchange example: 10 Collector Orders for 15 minutes Universal = 40 Orders per hour. Use the actual matching queue.",
+      "server_verified": false,
+      "credit_regular_universal_per_hour": 800,
+      "credit_discount_universal_9h_total": 4320,
+      "credit_discount_universal_per_hour": 480,
+      "credit_specialized_hour": 400,
+      "collector_orders_per_15_minutes": 10,
+      "collector_orders_per_hour": 40
+    },
+    {
+      "id": "economy.ap",
+      "kind": "resource_shop",
+      "name": "Action Point recovery and refills",
+      "aliases": [
+        "action points",
+        "ap refill",
+        "ap potion",
+        "ap potions",
+        "aktionspunkte",
+        "ποντοι δρασης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "finder"
+      ],
+      "detail": "Reported natural recovery below cap: 20 AP/hour, potentially 480 per 24h if never capped. Three daily direct refills of 100 AP at 500, 1,000 and 1,500 Credits respectively (3,000 total for 300 AP). Blue potion = 10 AP; purple = 100. Verify the in-game timer and refill offers.",
+      "server_verified": false,
+      "natural_ap_hourly": 20,
+      "natural_ap_24h_if_below_cap": 480,
+      "direct_refill_ap_each": 100,
+      "direct_refill_prices_credits": [
+        500,
+        1000,
+        1500
+      ],
+      "all_three_refills_total_credits": 3000
+    },
+    {
+      "id": "economy.ap_shop",
+      "kind": "resource_shop",
+      "name": "AP Potion shop examples",
+      "aliases": [
+        "ap potion price",
+        "purple ap potion",
+        "collector orders",
+        "ap shop"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "ap"
+      ],
+      "detail": "Examples for 100 AP: Guild 30,000 Vouchers at 70% off, Glory 12,500 at 50% off, Blackout 150 Collector Orders. Discount Shop example: 200 AP for 1,800 Credits. Blackout also shows 3 Orders per 4,000 Galactic Coin. All limited by current stock.",
+      "server_verified": false,
+      "guild_vouchers_per_100_ap": 30000,
+      "glory_per_100_ap": 12500,
+      "collector_orders_per_100_ap": 150,
+      "credit_200_ap_total": 1800
+    },
+    {
+      "id": "economy.renewal",
+      "kind": "resource_shop",
+      "name": "Renewal Shop and Loopback Tokens",
+      "aliases": [
+        "renewal shop",
+        "recycling shop",
+        "recycle shop",
+        "loopback token",
+        "loopback tokens",
+        "erneuerungsshop",
+        "καταστημα ανακυκλωσης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "wiki",
+        "recycle",
+        "renewal"
+      ],
+      "detail": "Community guide reports eligibility at server age 5 weeks, then earn the first Loopback Token by recycling an eligible surplus item. Access via the Trade Center shop. Tokens reportedly persist through resets. Preserve copies needed for future upgrades; weekly/monthly stock changes.",
+      "server_verified": false,
+      "reported_min_server_age_weeks": 5,
+      "community_reported_token_expiration": false,
+      "first_token_required": true
+    },
+    {
+      "id": "economy.appearance",
+      "kind": "resource_shop",
+      "name": "Appearance Shop and passive bonuses",
+      "aliases": [
+        "appearance shop",
+        "appearance tokens",
+        "luminous expedition",
+        "kill effects",
+        "aussehensshop",
+        "aussehens tokens"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "renewal",
+        "wiki"
+      ],
+      "detail": "Trade Center shop sells rotating cosmetics. Appearance Tokens reportedly persist. Gram Luminous Expedition example: +5% ATK for its equipped formation and +2% ATK passive to all fleets; these are distinct bonuses. Check permanent versus time-limited status and preview.",
+      "server_verified": false,
+      "example_gram_luminous_equipped_atk_percent": 5,
+      "example_gram_luminous_all_fleet_passive_atk_percent": 2
+    },
+    {
+      "id": "economy.supply",
+      "kind": "resource_shop",
+      "name": "Supply Vouchers",
+      "aliases": [
+        "supply voucher",
+        "supply vouchers",
+        "deep space supply depot"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "supply"
+      ],
+      "detail": "Community example: event daily quests award vouchers; each spent voucher earns one bonus-reward point. Unused vouchers reportedly convert to 10 Credits each at event end. Check current Conversion Notice.",
+      "server_verified": false,
+      "example_score_per_voucher_spent": 1,
+      "example_credits_per_unused_voucher": 10
+    }
+  ],
+  "missing": [
+    "Live prices and shop stock for Server #1130",
+    "Exhaustive item exchange and resource drop tables",
+    "Current server-specific access, refresh and expiration rules"
+  ]
+}
