@@ -255,3 +255,7 @@ https://fgfdeck.com/guides/resources
 https://sonneark.eu/guide.php?lang=eu
 
 SEASON 2 MAGNETIC RESISTANCE: Historical gameplay showed a level 5 Electromagnetic Shield Tower providing 550 resistance. The November 9 update summary reports higher tower resistance; the current level-5 value is unknown. This is a seasonal building mechanic, not necessarily a normal research technology. Sources: https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2 ; https://murpo.com/news/klara-game-news-c017d5caf658734ff131
+
+BLACK CARD AND RESEARCH QUEUE — 2026-12-20
+[FR] Infinity's historical community guide (Server #1142) associates Black Card Monthly Membership with a second research queue, not the separate one-time second construction queue. Two simultaneously active queues can advance parallel eligible research, but resources, prerequisite chains and uptime constrain actual progression. Current duration, expiry behavior and pricing are not independently verified on Server #1130. The November 23, 2026 developer-attributed patch notes added a tutorial to the Privilege Monthly Card page; first completion grants a Half-Price Monthly Card Voucher. Check the current offer and eligibility.
+Sources: https://friguides.com/spending-guide.html ; https://murpo.com/news/klara-patch-notes-87cad761f50073ed1c1b
