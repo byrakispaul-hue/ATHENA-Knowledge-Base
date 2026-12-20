@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.25.0",
+  "catalog_version": "0.26.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4734,6 +4734,78 @@
             "title launch rule",
             "title buff after leaving",
             "titelschlange"
+          ]
+        }
+      ],
+      "rules": []
+    },
+    {
+      "id": "warzone-strongholds",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/warzone-strongholds.json",
+      "topic": "Dominion Warzone Garrison Leaders, offensive and defensive strongholds, relocation, idle fleets and stage timings",
+      "entities": [
+        {
+          "id": "warzone.garrison_leader",
+          "terms": [
+            "garrison leader",
+            "reassign garrison leader",
+            "change garrison leader",
+            "stronghold rally capacity",
+            "garrison rally capacity"
+          ]
+        },
+        {
+          "id": "warzone.stronghold_transport",
+          "terms": [
+            "garrison strongholds",
+            "garrison stronghold",
+            "stronghold teleport",
+            "attacker strongholds",
+            "stronghold relocation"
+          ]
+        },
+        {
+          "id": "warzone.offensive",
+          "terms": [
+            "offensive stronghold",
+            "offensive strongholds",
+            "offensive garrison",
+            "stronghold automated damage",
+            "stronghold cooldown"
+          ]
+        },
+        {
+          "id": "warzone.defensive",
+          "terms": [
+            "defensive stronghold",
+            "defensive strongholds",
+            "defensive garrison",
+            "stronghold hp",
+            "stronghold damage reduction",
+            "defensive stronghold occupied"
+          ]
+        },
+        {
+          "id": "warzone.idle",
+          "terms": [
+            "idle attacking fleet",
+            "idle attacking fleets",
+            "idle fleet enemy server",
+            "idle fleets enemy server",
+            "warzone idle fleet",
+            "warzone idle fleets",
+            "warzone auto rally"
+          ]
+        },
+        {
+          "id": "warzone.battle_entry",
+          "terms": [
+            "warzone battle stage",
+            "warzone battle start",
+            "warzone preparation stage",
+            "enter warzone battlefield",
+            "warzone player cap",
+            "warzone participant limit"
           ]
         }
       ],
