@@ -235,3 +235,44 @@ Star 5 passive: Ionic formation INT +6.2–12%; at star 20 +12.2–18%. Star 10 
 Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/kama-moai
 
 Aliya's community star-cost table also matches the Killer Bee and Eva examples above; not universal or a recruitment cost. Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/aliya
+
+NUMERIC CHAMPION SKILLS — THIRD BATCH (2026-12-20)
+Community chart v1.1.233; not verified on Server #1130. Coefficients are skill-level endpoints, not actual damage or healing. An unawakened level-30 coefficient may be unreachable because stars cap skill levels.
+Ajita numerical space skills
+{"skill":"Warm Up!","healing_pct_formation_ATK_before_awakening_range":[630,1500],"healing_pct_formation_ATK_after_awakening_range":[840,2000],"awakening_star_level":15}
+Star 5 passive: Ionic formation ATK +9.56–20%; awakened at star 20 +19.56–30%. Star 10 passive (Party Time!): counterattack damage reduction 6.3–15% for 3 seconds on cast; at star 25 +10.5–25% reduction. Star 30 signature: incoming champion ability damage reduced 10%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/adzhita
+
+Doug Rockwell numerical space skills
+{"skill":"Crisis Response","healing_pct_formation_DEF_per_second_before_awakening_range":[189,450],"healing_pct_formation_DEF_per_second_after_awakening_range":[231,550],"duration_seconds":3,"awakening_star_level":15,"note":"Per-second healing, not a single cast total."}
+Star 5 passive: Beam formation DEF +9.56–20%; star 20 +19.56–30%. Star 10 passive: normal-attack damage reduction 8.4–20% for 3 seconds when casting; star 25 12.6–30%. Star 30 signature: incoming champion ability damage reduced 10%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/dag-rokuell
+
+Lani Verita numerical space skills
+{"skill":"Hot Pursuit","projectiles_before_awakening":5,"projectiles_after_awakening":6,"damage_per_projectile_pct_formation_ATK_range":[84,200],"awakening_star_level":15}
+Star 5 passive: Kinetic formation ATK +6.2–12%; star 20 +12.2–18%. Star 10 passive: active projectile damage +4.2–10%; star 25 +6.3–15%. Star 30 signature: formation champion ability damage +5%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/lani-verita
+
+Riian Dessos numerical space skills
+{"kinetic_rocket_count":4,"damage_per_rocket_pct_formation_ATK_before_awakening_range":[84,200],"damage_per_rocket_pct_formation_ATK_after_awakening_range":[105,250],"awakening_star_level":15}
+Star 5 passive: Kinetic formation ATK +6.2–12%; star 20 +12.2–18%. Star 10 passive: normal attack damage +8.4–20% for 3 seconds on cast; star 25 +10.5–25%. Star 30 signature: champion ability damage +2.5% and incoming champion ability damage reduced 2.5%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/rian-dessos
+
+Lucius Pullo numerical space skills
+{"beam_cannon_count":1,"duration_seconds":2,"tick_interval_seconds":0.5,"damage_per_tick_pct_formation_ATK_before_awakening_range":[100.8,240],"damage_per_tick_pct_formation_ATK_after_awakening_range":[121.8,290],"awakening_star_level":15}
+Star 5 passive: Beam formation ATK +6.2–12%; star 20 +12.2–18%. Star 10 passive: normal attack damage +10.5–25% for 2 seconds on cast; star 25 +12.6–30%. Star 30 signature: champion ability damage +5%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/luciy-pullo
+
+Klara numerical space skills
+{"healing_pct_formation_INT_before_awakening_range":[378,900],"healing_pct_formation_INT_after_awakening_range":[411.6,980],"awakening_star_level":15}
+Star 5 passive: Beam formation INT +6.2–12%; star 20 +12.2–18%. Star 10 passive: normal-attack damage reduction 10.5–25% for 2 seconds on cast; star 25 12.6–30%. Star 30 signature: incoming champion ability damage reduced 5%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/klara
+
+Phade numerical space skills
+{"healing_pct_formation_ATK_before_awakening_range":[378,900],"healing_pct_formation_ATK_after_awakening_range":[411.6,980],"awakening_star_level":15}
+Star 5 passive: Ionic formation DEF +6.2–12%; star 20 +12.2–18%. Star 10 passive: counterattack damage reduction 8.4–20% for 2 seconds on cast; star 25 12.6–30%. Star 30 signature: incoming champion ability damage reduced 2.5%.
+Source: https://donatmania.com/wiki/foundation-galactic-frontier/heroes/feyd
+
+Ajita and Doug's reported promotion tables also match the earlier Killer Bee, Eva and Aliya examples. Not universal or a recruitment cost.
+Ramos Moai: Final Radiance does more damage at lower target HP; exact scaling unknown. https://fgfdeck.com/guides/champion-progression
+Teresa Lopez: Emergency Intervention delays a portion of incoming damage and cancels a share of stored damage at expiry. Vital Barrier boosts Beam DEF; Cellular Regeneration provides DEF-based recurring healing on activation; Experimental Therapy mitigates champion ability damage. Exact coefficients, durations, star thresholds not stated. https://murpo.com/news/klara-game-news-c017d5caf658734ff131
