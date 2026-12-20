@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.27.0",
+  "catalog_version": "0.28.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4889,6 +4889,94 @@
             "pool details",
             "regular recruitment",
             "regular recruit pool"
+          ]
+        }
+      ],
+      "rules": []
+    },
+    {
+      "id": "ore-refinery",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/ore-refinery.json",
+      "topic": "Ore Refinery level costs, Magnetic Ore budgets and Resistance Crystal hourly production",
+      "entities": [
+        {
+          "id": "ore.early",
+          "terms": [
+            "ore refinery level 1",
+            "ore refinery lv 1",
+            "refinery level 1",
+            "refinery lv 1",
+            "ore refinery level 9",
+            "ore refinery lv 9",
+            "refinery level 9",
+            "refinery lv 9",
+            "ore refinery early upgrades",
+            "refinery slot unlock"
+          ]
+        },
+        {
+          "id": "ore.mid",
+          "terms": [
+            "ore refinery level 15",
+            "ore refinery level 16",
+            "refinery level 15",
+            "refinery level 16",
+            "refinery lv 15",
+            "refinery lv 16",
+            "15 to 16 refinery",
+            "refinery 15 to 16"
+          ]
+        },
+        {
+          "id": "ore.step21",
+          "terms": [
+            "ore refinery level 20",
+            "ore refinery level 21",
+            "refinery level 20",
+            "refinery level 21",
+            "refinery lv 20",
+            "refinery lv 21",
+            "refinery 20 to 21",
+            "20 to 21 refinery"
+          ]
+        },
+        {
+          "id": "ore.strategy16",
+          "terms": [
+            "ore refinery upgrade strategy",
+            "ore refinery upgrade order",
+            "refinery upgrade strategy",
+            "refinery upgrade order",
+            "refinery 16 to 25",
+            "refineries level 16",
+            "four refineries level 16",
+            "refinery level 25",
+            "849000 ore",
+            "849 000 ore"
+          ]
+        },
+        {
+          "id": "ore.strategy25",
+          "terms": [
+            "refinery 25 to 28",
+            "refinery level 28",
+            "refinery lv 28",
+            "refineries level 25",
+            "572000 ore",
+            "572 000 ore",
+            "refinery late upgrades"
+          ]
+        },
+        {
+          "id": "ore.max",
+          "terms": [
+            "ore refinery level 30",
+            "refinery level 30",
+            "refinery lv 30",
+            "refinery 28 to 30",
+            "refinery maximum output",
+            "refinery max production",
+            "fully upgraded refinery"
           ]
         }
       ],
