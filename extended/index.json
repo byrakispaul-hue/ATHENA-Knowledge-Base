@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.30.0",
+  "catalog_version": "0.31.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -125,7 +125,8 @@
           "terms": [
             "ramos moai",
             "ramos",
-            "barbarian s son"
+            "barbarian s son",
+            "final radiance"
           ]
         },
         {
@@ -133,7 +134,11 @@
           "terms": [
             "teresa lopez",
             "teresa",
-            "shadow doctor"
+            "shadow doctor",
+            "emergency intervention",
+            "vital barrier",
+            "cellular regeneration",
+            "experimental therapy"
           ]
         }
       ],
@@ -5038,7 +5043,9 @@
             "legendary star costs",
             "killer bee star costs",
             "eva star costs",
-            "aliya star costs"
+            "aliya star costs",
+            "ajita star costs",
+            "doug rockwell star costs"
           ]
         },
         {
@@ -5086,6 +5093,65 @@
             "kama skill multipliers",
             "kama ionic spheres"
           ]
+        },
+        {
+          "id": "skill.ajita",
+          "terms": [
+            "warm up",
+            "ajita healing",
+            "ajita skill multipliers",
+            "ajita party time"
+          ]
+        },
+        {
+          "id": "skill.doug",
+          "terms": [
+            "crisis response",
+            "veteran s rally",
+            "doug healing",
+            "doug rockwell skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.lani",
+          "terms": [
+            "hot pursuit",
+            "lani missiles",
+            "lani skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.riian",
+          "terms": [
+            "riian rockets",
+            "riian skill multipliers",
+            "riian normal attack bonus"
+          ]
+        },
+        {
+          "id": "skill.lucius",
+          "terms": [
+            "lucius skill multipliers",
+            "lucius beam cannon",
+            "lucius normal attack bonus"
+          ]
+        },
+        {
+          "id": "skill.klara",
+          "terms": [
+            "klara healing",
+            "klara nano repair",
+            "klara nanorepair",
+            "klara skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.phade",
+          "terms": [
+            "phade healing",
+            "phade skill multipliers",
+            "phade counterattack reduction"
+          ]
         }
       ],
       "rules": [
@@ -5120,7 +5186,7 @@
         {
           "id": "skill.stars",
           "all": [
-            "killer bee|eva von trier|\\beva\\b|\\baliya\\b",
+            "killer bee|eva von trier|\\beva\\b|\\baliya\\b|\\bajita\\b|\\bdoug\\b",
             "star|stars",
             "fragment|shard|cost|cap|promotion"
           ]
@@ -5158,6 +5224,55 @@
           "all": [
             "\\bkama\\b",
             "skill|awaken|multiplier|coefficient|trigger|passive|shield|heal|missile|projectile|rocket|discharge|sphere|resonance|beam sync"
+          ]
+        },
+        {
+          "id": "skill.ajita",
+          "all": [
+            "\\bajita\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
+          ]
+        },
+        {
+          "id": "skill.doug",
+          "all": [
+            "\\bdoug\\b|doug rockwell",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
+          ]
+        },
+        {
+          "id": "skill.lani",
+          "all": [
+            "\\blani\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
+          ]
+        },
+        {
+          "id": "skill.riian",
+          "all": [
+            "\\briian\\b|rian dessos",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
+          ]
+        },
+        {
+          "id": "skill.lucius",
+          "all": [
+            "\\blucius\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
+          ]
+        },
+        {
+          "id": "skill.klara",
+          "all": [
+            "\\bklara\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
+          ]
+        },
+        {
+          "id": "skill.phade",
+          "all": [
+            "\\bphade\\b|\\bfeyd\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|heal|missile|projectile|rocket|cannon|counterattack|normal attack|repair"
           ]
         }
       ]
