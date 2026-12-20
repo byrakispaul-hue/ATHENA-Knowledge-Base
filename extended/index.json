@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.17.0",
+  "catalog_version": "0.18.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -3827,6 +3827,135 @@
           "all": [
             "hunting grounds|disciple hunting",
             "rules|friendly|passive|safe|pvp zone|server 1130|\\bgu\\b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limited-event-shops",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/limited-event-shops.json",
+      "topic": "Limited-time event shops, supply depot, Thanksgiving Bazaar, Hidden Object Hunt and Amusement Park",
+      "entities": [
+        {
+          "id": "limited.depot_milestones",
+          "terms": [
+            "deep space supply depot",
+            "supply voucher bonus",
+            "supply voucher milestones",
+            "depot bonus rewards",
+            "supply voucher points"
+          ]
+        },
+        {
+          "id": "limited.depot_prices",
+          "terms": [
+            "deep space supply depot",
+            "supply voucher prices",
+            "supply vouchers",
+            "depot exchange",
+            "depot daily deals"
+          ]
+        },
+        {
+          "id": "limited.thanksgiving",
+          "terms": [
+            "thanksgiving bazaar",
+            "wheat coin",
+            "wheat coins",
+            "thanksgiving celebration",
+            "harvest bazaar"
+          ]
+        },
+        {
+          "id": "limited.bountiful",
+          "terms": [
+            "bountiful ark",
+            "demerzel thanksgiving skin",
+            "thanksgiving skin",
+            "demerzel wheat skin"
+          ]
+        },
+        {
+          "id": "limited.hidden_conversion",
+          "terms": [
+            "hidden object hunt",
+            "hidden object tickets",
+            "hidden object ticket",
+            "time extension hourglass",
+            "time extension hourglasses",
+            "hidden object conversion"
+          ]
+        },
+        {
+          "id": "limited.hidden_progress",
+          "terms": [
+            "hidden object hunt",
+            "hidden object retry",
+            "hidden object stage",
+            "hidden object chapters",
+            "hidden object pass",
+            "hidden objects"
+          ]
+        },
+        {
+          "id": "limited.park",
+          "terms": [
+            "interstellar amusement park",
+            "souvenir shop",
+            "castle of wonder",
+            "space wonderland park",
+            "amusement park tickets"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "limited.depot_milestones",
+          "all": [
+            "supply voucher|supply depot",
+            "milestone|points|bonus|legendary fragment|reward track"
+          ]
+        },
+        {
+          "id": "limited.depot_prices",
+          "all": [
+            "supply voucher|supply depot",
+            "cost|price|exchange|beacon|echo|speed up|refresh|conversion|unused|credits"
+          ]
+        },
+        {
+          "id": "limited.thanksgiving",
+          "all": [
+            "thanksgiving|wheat coin",
+            "price|cost|bundle|chest|choice|bazaar"
+          ]
+        },
+        {
+          "id": "limited.bountiful",
+          "all": [
+            "demerzel|thanksgiving",
+            "bountiful|skin.*attack|skin.*atk"
+          ]
+        },
+        {
+          "id": "limited.hidden_conversion",
+          "all": [
+            "hidden object|hourglass",
+            "conversion|convert|unused|leftover|water|credits|missed|daily"
+          ]
+        },
+        {
+          "id": "limited.hidden_progress",
+          "all": [
+            "hidden object",
+            "retry|failed|stage|chapter|timer|hint|pass|progress"
+          ]
+        },
+        {
+          "id": "limited.park",
+          "all": [
+            "amusement park|souvenir shop",
+            "ticket|card|gold|reward|shop|castle"
           ]
         }
       ]
