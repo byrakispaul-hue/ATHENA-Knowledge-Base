@@ -1,10 +1,10 @@
 {
-  "version": "0.37.0",
+  "version": "0.38.0",
   "language": "en",
   "files": [
     {
       "file": "resources.txt",
-      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Daily Activity Points, all five daily Activity Chests, Active Quest Chests, Unity Points, Unity Chests, Prince donations, daily activity rewards, daily economy (different from combat Action Points/AP). Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search, Daily Economy, daily Activity Chests and points, Unity Chests and Unity Points, daily Tribute Vessel and legendary excavation Credits, daily income and Guild Port income claims, Home Port dividend; resource production and storage fill time, gross vs net Water, per-room output, historical Trader Network green/blue/legendary commission payout examples, daily chest reward totals",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Daily Activity Points, all five daily Activity Chests, Active Quest Chests, Unity Points, Unity Chests, Prince donations, daily activity rewards, daily economy (different from combat Action Points/AP). Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search, Daily Economy, daily Activity Chests and points, Unity Chests and Unity Points, daily Tribute Vessel and legendary excavation Credits, daily income and Guild Port income claims, Home Port dividend; resource production and storage fill time, gross vs net Water, per-room output, historical Trader Network green/blue/legendary commission payout examples, daily chest reward totals, Siwenna Supply Depot, Trader Treasury, season medal earning and settlement, November 9 refinery balance",
       "status": "community_unverified"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "file": "research.txt",
-      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities, Epoch research costs and prerequisites, Mastery specialization, Kinetic and Beam technology levels, Computational Components and base research time",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities, Epoch research costs and prerequisites, Mastery specialization, Kinetic and Beam technology levels, Computational Components and base research time, historical level-5 Shield Tower resistance and November 9 balance change",
       "status": "community_unverified"
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "file": "planets.txt",
-      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges, star-system exploration progress, planet analysis achievements; single-port settlement limit 200, maximum guild port ownership 24, Home Port level comparison, first-time port occupation rewards September and November 2026 Season 2 changes, neutral port and Trade Era restrictions, port garrison and War Frenzy",
+      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges, star-system exploration progress, planet analysis achievements; single-port settlement limit 200, maximum guild port ownership 24, Home Port level comparison, first-time port occupation rewards September and November 2026 Season 2 changes, neutral port and Trade Era restrictions, port garrison and War Frenzy, Season 2 server eligibility 90 days, independent phased rollout, automatic transition, unfinished Season 1 compensation, guild preservation and separate Siwenna maps",
       "status": "community_unverified"
     },
     {
       "file": "guilds.txt",
-      "topics": "Guilds, Commerce Guilds, trade, Guild Vouchers, commerce, ports, Guild store, Guild assistance, collective development, Guild rewards, guild gifts, loot chest expiry, research donations, member removal, disbandment, invitations, joining and leaving, guild logs and polls, Commerce Guild progression, guild level membership capacity example, R4 and R5 management, Commerce Guild Hub, guild event member minimums, Shrine assist voucher income",
+      "topics": "Guilds, Commerce Guilds, trade, Guild Vouchers, commerce, ports, Guild store, Guild assistance, collective development, Guild rewards, guild gifts, loot chest expiry, research donations, member removal, disbandment, invitations, joining and leaving, guild logs and polls, Commerce Guild progression, guild level membership capacity example, R4 and R5 management, Commerce Guild Hub, guild event member minimums, Shrine assist voucher income, guild membership level and research carryover at Season 2 transition, Guild Hub regrouping",
       "status": "community_unverified"
     },
     {
