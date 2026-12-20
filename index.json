@@ -1,5 +1,5 @@
 {
-  "version": "0.35.0",
+  "version": "0.36.0",
   "language": "en",
   "files": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "file": "planets.txt",
-      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges, star-system exploration progress, planet analysis achievements",
+      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges, star-system exploration progress, planet analysis achievements; single-port settlement limit 200, maximum guild port ownership 24, Home Port level comparison, first-time port occupation rewards September and November 2026 Season 2 changes, neutral port and Trade Era restrictions, port garrison and War Frenzy",
       "status": "community_unverified"
     },
     {
