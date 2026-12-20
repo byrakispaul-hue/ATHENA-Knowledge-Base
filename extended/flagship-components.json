@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.1.1",
   "dataset": "ATHENA Flagship Components",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -123,7 +123,7 @@
         "empower",
         "older"
       ],
-      "detail": "Observed standard cost from zero Luck. Early success can lower totals. Above +5 use the client's displayed price and attempts remaining. An alternative wiki reports 4% and a 40th-try guarantee for an unspecified cycle; not interchangeable with these stage-specific budgets.",
+      "detail": "Observed standard cost from zero Luck. Early success can lower totals. Above +5 use the client's displayed price and attempts remaining. An alternative wiki reports 4% and a 40th-try guarantee for an unspecified cycle; not interchangeable with these stage-specific budgets. For a whole fleet, add the single Core Component subtotal to four other-slot subtotals. The single-core +0 to +3 subtotal is 192; the all-five total is 704.",
       "server_verified": false,
       "columns": [
         "from_plus",
@@ -199,29 +199,32 @@
       "sources": [
         "empower"
       ],
-      "detail": "Worst-case standard-attempt budget, all five pieces on one fleet, starting at zero Luck for every step. Calculated from the documented per-step costs; actual spend may be lower.",
+      "detail": "For ALL FIVE components from +0 to +3, the worst-case zero-Luck fleet TOTAL is 704 Prismatic Cores (192 for the single Core Component + 4 × 128 for the other four slots). 192 is ONLY the single Core Component subtotal, NOT the fleet total. From +0 to +5, fleet TOTAL is 2,558 = 642 + 4 × 479. From +3 to +5, fleet TOTAL is 1,854 = 450 + 4 × 351. Early successes can reduce costs. Community examples, not current server verification.",
       "server_verified": false,
       "budget_prismatic_cores": [
         {
-          "from": 0,
-          "to": 3,
-          "core": 192,
-          "each_other": 128,
-          "total": 704
+          "from_plus": 0,
+          "to_plus": 3,
+          "all_five_components_TOTAL": 704,
+          "single_core_component_subtotal": 192,
+          "each_of_four_other_components_subtotal": 128,
+          "number_of_other_components": 4
         },
         {
-          "from": 0,
-          "to": 5,
-          "core": 642,
-          "each_other": 479,
-          "total": 2558
+          "from_plus": 0,
+          "to_plus": 5,
+          "all_five_components_TOTAL": 2558,
+          "single_core_component_subtotal": 642,
+          "each_of_four_other_components_subtotal": 479,
+          "number_of_other_components": 4
         },
         {
-          "from": 3,
-          "to": 5,
-          "core": 450,
-          "each_other": 351,
-          "total": 1854
+          "from_plus": 3,
+          "to_plus": 5,
+          "all_five_components_TOTAL": 1854,
+          "single_core_component_subtotal": 450,
+          "each_of_four_other_components_subtotal": 351,
+          "number_of_other_components": 4
         }
       ]
     },
