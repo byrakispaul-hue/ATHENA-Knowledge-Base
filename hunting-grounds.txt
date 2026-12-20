@@ -1,6 +1,6 @@
 ATHENA Knowledge Base v0.2 | Hunting Grounds
 Game: Foundation: Galactic Frontier
-Updated: 2026-12-16
+Updated: 2026-12-20
 Status: Community reference; verify current in-game details.
 
 1. EVENT OVERVIEW
@@ -22,6 +22,12 @@ Players can earn Glory Points through PvP combat during the event.
 Friendly PvP between consenting players is another community-reported method of earning Glory Points.
 
 Always respect applicable server rules and alliance agreements.
+
+3A. WAR FRENZY (DEVELOPER RELEASE NOTES)
+
+Version 1.0.27 (November 13, 2025) discontinued the special flank-triggered War Frenzy and Slow effects for this event. Standard War Frenzy mechanics apply instead, including temporary restrictions on recall, teleportation and repair while active. This historical change has not been verified live on Server #1130.
+
+Source: https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=vision
 
 4. REWARDS
 
