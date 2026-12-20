@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Champion Progression and Weapons",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -151,18 +151,33 @@
       "examples": [
         {
           "difficulty": "I",
-          "full_track_gold": 4
+          "full_track_gold": 4,
+          "level16_epic_universal": 8
         },
         {
           "difficulty": "II",
-          "full_track_gold": 5
+          "full_track_gold": 5,
+          "level16_epic_universal": 10
         },
         {
           "difficulty": "III",
-          "full_track_gold": 7
+          "full_track_gold": 7,
+          "level16_gold": 2,
+          "level24_gold": 5,
+          "level28_deep_space_beacons": 27
+        },
+        {
+          "difficulty": "IX",
+          "level16_gold": 6,
+          "full_track_gold": null
+        },
+        {
+          "difficulty": "X",
+          "level16_gold": 6,
+          "full_track_gold": null
         }
       ],
-      "scope": "Guide's observed reward previews; check event version on the current server."
+      "scope": "Guide's observed reward previews; check event version on the current server. Difficulty III's 27 Deep Space Beacons are a Level 28 milestone example, not Legendary fragments. Exact IV–VIII rewards and IX/X full-track totals remain unknown."
     },
     {
       "id": "progression.level_cap",
