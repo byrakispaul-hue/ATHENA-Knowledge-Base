@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Season 2",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -60,6 +60,48 @@
       "title": "Frontier News — Aromabloom Trade War: weekly defence event",
       "url": "https://murpo.com/news/aromabloom-trade-war-your-commerce-guild-s-new-weekly-defence-event-explained",
       "checked_at": "2026-12-20"
+    },
+    "launch_faq": {
+      "kind": "developer_faq_republished",
+      "title": "FunPlus — Official Season 2 FAQ (September 5, 2026; Instagram post mirror)",
+      "url": "https://imginn.com/p/Dc55mb-FK3y/",
+      "checked_at": "2026-12-20"
+    },
+    "transition_faq": {
+      "kind": "developer_faq_republished",
+      "title": "FunPlus — Season 2 Follow-Up FAQ, September 7, 2026 (Frontier News summary)",
+      "url": "https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e",
+      "checked_at": "2026-12-20"
+    },
+    "transition_mirror": {
+      "kind": "developer_faq_republished",
+      "title": "FunPlus — Season 2 Follow-Up FAQ (Instagram post mirror)",
+      "url": "https://imginn.com/p/Dc_K0vTDVnL/",
+      "checked_at": "2026-12-20"
+    },
+    "nov_balance": {
+      "kind": "community_update_summary",
+      "title": "Frontier News — November 9, 2026 balance update",
+      "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
+      "checked_at": "2026-12-20"
+    },
+    "shops": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Season 2 currencies, shops and rewards",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-season-2-guide/",
+      "checked_at": "2026-12-20"
+    },
+    "medal_video": {
+      "kind": "sponsored_community_video",
+      "title": "Krypton — How to Spend Siwenna/Trader Medals in S2! (November 13, 2026; mirrored video description)",
+      "url": "https://zolotube.com/watch?v=BFKKk04XGlU",
+      "checked_at": "2026-12-20"
+    },
+    "refinery_deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Ore Refinery upgrade guide",
+      "url": "https://fgfdeck.com/guides/ore-refinery",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -78,16 +120,32 @@
         "σεζον 2",
         "δευτερη σεζον"
       ],
-      "verification": "officially_documented",
+      "verification": "developer_faq_republished",
       "sources": [
         "launch",
-        "trailer"
+        "trailer",
+        "launch_faq",
+        "transition_faq",
+        "transition_mirror"
       ],
-      "detail": "The new province is Siwenna (called Sivana in the launch press release). The Ascendancy Court controls it, with its emperor as the final antagonist. Seasonal content includes magnetic storms, individual and guild objectives, and Aromabloom Trade War. The initial developer-announced launch was 14 September 2026 for servers 1–16; this is not a universal launch or end date. Check the season event page for your server.",
+      "detail": "The new province is Siwenna (called Sivana in the launch press release). The Ascendancy Court controls it, with its emperor as the final antagonist. Seasonal content includes magnetic storms, individual and guild objectives, and Aromabloom Trade War. The initial developer-announced launch was 14 September 2026 for servers 1–16; this is not a universal launch or end date. Check the season event page for your server. The September 2026 developer FAQs, reproduced by third-party sites, stated that servers open for at least 90 days would become eligible for wider rollout once validation was complete, with launch dates announced separately. The initial servers 1–16 were scheduled from September 14 through December 7, 2026. Other servers begin independently at phase 1; four phases are initial exploration, movement toward the central systems, cross-server competition including Dominion Warzone, and settlement/celebration. Entry into Siwenna occurs automatically at login; regular account progression (including champions and ships) remains. Unfinished Season 1 story, Strikeback and exploration cannot be continued, but corresponding rewards are compensated, including rewards for unfinished portions. Guilds stay intact: membership, existing guild research and guild levels carry over without needing to restart. Each server has its own separate map; the four starting regions are within a server's map, not a server merger. Players start in random outer regions, can travel to regroup, and can teleport to the Guild Hub after the Guild Leader establishes it. The launch FAQ described a pre-season Interstellar Migration event and suspension of migration during the season, including between S1 and S2 servers. These are historical announced transition rules, not a live check for Server #1130.",
       "server_verified": false,
       "missing_fields": [
-        "Server #1130 dates and eligibility"
-      ]
+        "Server #1130 dates and eligibility",
+        "current migration status"
+      ],
+      "reported_rollout_eligibility_min_server_age_days": 90,
+      "reported_phases": [
+        "Initial exploration",
+        "Advance toward the core",
+        "Cross-server competition",
+        "Settlement and celebration"
+      ],
+      "guild_membership_retained": true,
+      "guild_level_retained": true,
+      "guild_research_retained": true,
+      "permanent_account_progression_retained": true,
+      "season_2_is_server_merge": false
     },
     {
       "id": "season.map",
@@ -109,9 +167,11 @@
       "verification": "community_unverified",
       "sources": [
         "map",
-        "trailer"
+        "trailer",
+        "transition_faq",
+        "transition_mirror"
       ],
-      "detail": "The community map preview identifies border systems as levels 8–9, core systems as 10–12, and Orun as level 12 with the Ascendancy Hall and emperor. The official gameplay trailer identifies Orun as the destination, but does not state its level.",
+      "detail": "The community map preview identifies border systems as levels 8–9, core systems as 10–12, and Orun as level 12 with the Ascendancy Hall and emperor. The official gameplay trailer identifies Orun as the destination, but does not state its level. The September follow-up developer FAQ, republished by Frontier News, confirms one Siwenna map per server and four randomly assigned outer starting regions within that map. Guildmates can travel across the interconnected outer regions to regroup, or teleport to a Guild Hub established by their leader. Do not equate the four regions with four merged servers.",
       "server_verified": false,
       "missing_fields": [
         "current access gates",
@@ -144,9 +204,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "launch"
+        "launch",
+        "nov_balance"
       ],
-      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty.",
+      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty. Frontier News reports that the November 9, 2026 balance update increased shield-tower resistance and eased the difficulty of level 1 Tribute Vessels. Exact changes were not published in the summary; older numerical values must not be presented as current guarantees.",
       "server_verified": false,
       "missing_fields": [
         "exact damage equation",
@@ -201,15 +262,29 @@
       "verification": "community_unverified",
       "sources": [
         "gameplay",
-        "guide"
+        "guide",
+        "nov_balance",
+        "refinery_deck",
+        "launch_faq"
       ],
-      "detail": "The Shield Tower increases resistance and is upgraded with Resistance Crystals. Ore Refineries process season ore into crystals; exploration and first defeats of distinct Ascendancy minion levels are reported material sources. Open crystal crates before upgrading. Guild exchanges of anti-magnetic devices are another reported resistance source. Higher refinery levels reportedly increase output and capacity.",
+      "detail": "The Shield Tower increases resistance and is upgraded with Resistance Crystals. Ore Refineries process season ore into crystals; exploration and first defeats of distinct Ascendancy minion levels are reported material sources. Open crystal crates before upgrading. Guild exchanges of anti-magnetic devices are another reported resistance source. Higher refinery levels reportedly increase output and capacity. A historical gameplay example reports level 5 Shield Tower giving 550 resistance, two of five daily anti-magnetic-device exchanges completed, and a paid season pass offering one additional refinery, 300 resistance and 3% construction speed. These are examples from that recorded configuration, not guaranteed bonuses or limits. FGF Deck publishes historical per-refinery level 1–30 example costs and output (see dedicated ore-refinery dataset). Frontier News reports November 9 changes increasing tower resistance and optimizing refinery requirements and ore output, with no numerical amounts stated. The Shield Tower's exact current resistance table and refinery unlock gates remain unverified. Magnetic Ore and Resistance Crystals are separate from base Water/Metal; they must be obtained through the season and are cleared at its settlement according to the launch/settlement FAQs.",
       "server_verified": false,
       "missing_fields": [
-        "exact upgrade costs",
-        "production rates",
-        "device exchange limits"
-      ]
+        "complete current shield tower resistance and upgrade cost table",
+        "current refinery unlock gates and costs",
+        "current device exchange caps and season pass benefits"
+      ],
+      "reported_historical_example": {
+        "shield_tower_level": 5,
+        "shield_tower_resistance": 550,
+        "device_exchange_progress": "2 of 5 daily in recorded example",
+        "paid_season_pass_extra_refineries": 1,
+        "paid_season_pass_resistance": 300,
+        "paid_season_pass_construction_speed_percent": 3,
+        "verification": "community_unverified",
+        "source": "gameplay",
+        "note": "Configuration in older gameplay; later balance updates changed the tower. Check current client."
+      }
     },
     {
       "id": "season.aromabloom",
@@ -269,9 +344,11 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "map"
+        "map",
+        "medal_video",
+        "shops"
       ],
-      "detail": "Guilds accumulate occupation score by controlling ports in Siwenna. Final season standings are based on that score, with rewards for leading guilds.",
+      "detail": "Guilds accumulate occupation score by controlling ports in Siwenna. Final season standings are based on that score, with rewards for leading guilds. A November 13 sponsored community guide identifies occupation-point ranking as a route to Trader Medals, spent in the Trader Treasury. Neither source establishes precise medal quantities or the current ranking brackets.",
       "server_verified": false,
       "missing_fields": [
         "points per port",
@@ -328,9 +405,11 @@
       "verification": "developer_faq_republished",
       "sources": [
         "faq",
-        "faq2"
+        "faq2",
+        "shops",
+        "medal_video"
       ],
-      "detail": "At settlement unused season ore and resistance crystals are cleared. Each Siwenna Medal is exchanged automatically for 10 Galactic Coins; Trader Medals carry over for later seasons.",
+      "detail": "At settlement unused season ore and resistance crystals are cleared. Each Siwenna Medal is exchanged automatically for 10 Galactic Coins; Trader Medals carry over for later seasons. Community guide and November 13 sponsored gameplay identify Siwenna Supply Depot as the Siwenna Medal exchange and Trader Treasury as the Trader Medal exchange. Seasonal objectives and Tribute Vessel rewards are reported Siwenna Medal sources; guild occupation ranking is reported as a Trader Medal source. These shop and earning observations are community reports distinct from the developer FAQ's settlement conversion rules. Live shop prices, stock refresh rules and medal reward thresholds are unverified.",
       "server_verified": false,
       "missing_fields": [
         "current shop inventory",
