@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.36.0",
+  "catalog_version": "0.37.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -148,7 +148,31 @@
       "id": "champion-progression",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/champion-progression.json",
       "topic": "Champion development, fragments and weapons",
-      "entities": [],
+      "entities": [
+        {
+          "id": "progression.food_costs",
+          "terms": [
+            "champion food cost",
+            "champion leveling cost",
+            "champion levelling cost"
+          ]
+        },
+        {
+          "id": "progression.star_costs",
+          "terms": [
+            "champion star cost",
+            "champion star fragments",
+            "champion promotion fragments"
+          ]
+        },
+        {
+          "id": "progression.manual_costs",
+          "terms": [
+            "champion skill manual cost",
+            "space skill manual cost"
+          ]
+        }
+      ],
       "rules": [
         {
           "id": "progression.weapon_unlock",
@@ -206,6 +230,51 @@
           "all": [
             "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ",
             "level cap|maximum level|max level|energy core|energiekern|stufenlimit|hochste stufe|οριο επιπεδ|πυρην.*ενεργ"
+          ]
+        },
+        {
+          "id": "progression.food_costs",
+          "all": [
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|defender",
+            "food|nahrung|essen|nahrungsmittel|trof|τροφη|τροφιμ|comida|alimento|cibo|nourriture",
+            "level|lvl|stufe|nivel|livell|επιπεδ|upgrade|cost|bedarf|ποσο"
+          ]
+        },
+        {
+          "id": "progression.food_costs",
+          "all": [
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|defender",
+            "level cap|maximum level|max level|energy core|energiekern|οριο επιπεδ"
+          ]
+        },
+        {
+          "id": "progression.star_costs",
+          "all": [
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|defender",
+            "star|stern|estrell|stella|αστερ",
+            "fragment|shard|splitter|bruchst|fragmento|θραυσ|κομματι|cost|cap|limit|unlock|awaken|freischalt|promotion|εξελιξ|ξεκλειδ|ποσο"
+          ]
+        },
+        {
+          "id": "progression.star_costs",
+          "all": [
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|defender",
+            "star promotion|star upgrade|star level|sternstufe|αστερ.*επιπεδ"
+          ]
+        },
+        {
+          "id": "progression.manual_costs",
+          "all": [
+            "training manual|skill manual|trainingshandbuch|handbuch|manual|εγχειριδ",
+            "skill|ability|abilities|fahigkeit|fertigkeit|ικανoτη|ικανοτη|level|lvl|stufe|επιπεδ|upgrade"
+          ]
+        },
+        {
+          "id": "progression.manual_costs",
+          "all": [
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|defender",
+            "skill|ability|abilities",
+            "cost|upgrade|manual|expense|kosten|κοστος"
           ]
         }
       ]
