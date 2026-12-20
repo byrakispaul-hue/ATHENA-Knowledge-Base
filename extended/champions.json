@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "0.1.0-pilot",
+  "dataset": "ATHENA Extended Knowledge — Champions",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "pilot_not_connected",
+  "scope": "Small original selection of public game facts; not a full roster or a mirror of any source. Complements existing champions.txt; does not replace it.",
+  "verification_labels": {
+    "officially_documented": "Reported by the game developer; not necessarily verified in the current client or server.",
+    "community_cross_referenced": "Consistent across distinct community sites; not an official confirmation.",
+    "community_unverified": "Reported in community material; verify in-game before relying on precise values."
+  },
+  "limitations": [
+    "No current in-game inspection or patch-level confirmation.",
+    "Season, server, star level and recruitment rotation can affect availability and values.",
+    "Unknown fields are intentionally not populated. No exact base stats, costs or skill multipliers are inferred."
+  ],
+  "sources": {
+    "official_evan": {
+      "kind": "developer_publication",
+      "title": "Official Evan Rogers champion spotlight",
+      "url": "https://www.youtube.com/watch?v=pVjcGLEKZR0",
+      "published_at": "2025-01-31",
+      "checked_at": "2026-12-20"
+    },
+    "official_eva": {
+      "kind": "developer_publication",
+      "title": "Official Foundation: Galactic Frontier channel post introducing Eva von Trier",
+      "url": "https://www.youtube.com/@Foundation_GalacticFrontier",
+      "checked_at": "2026-12-20",
+      "note": "Channel post surfaced in search; direct post URL not established."
+    },
+    "wiki_champions": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Champions",
+      "url": "https://fgfwiki.com/en/champions",
+      "checked_at": "2026-12-20"
+    },
+    "deck_recruitment": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Legendary Champion recruitment",
+      "url": "https://fgfdeck.com/guides/legendary-recruitment",
+      "checked_at": "2026-12-20"
+    },
+    "deck_progression": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Champion progression",
+      "url": "https://fgfdeck.com/guides/champion-progression",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "champion.evan_rogers",
+      "name": "Evan Rogers",
+      "aliases": [
+        "Evan"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "officially_documented",
+          "sources": [
+            "official_evan"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "ground_combat",
+          "value": "A transformed ground attack has four melee hits.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_evan"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "A fully awakened effect increases fleet attack damage for six seconds; magnitude not established.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_evan"
+          ]
+        },
+        {
+          "field": "formation_example",
+          "value": [
+            "Doug Rockwell",
+            "Klara"
+          ],
+          "verification": "officially_documented",
+          "sources": [
+            "official_evan"
+          ]
+        },
+        {
+          "field": "alternative_formation_example",
+          "value": [
+            "Lucius Pullo",
+            "Aliya"
+          ],
+          "verification": "officially_documented",
+          "sources": [
+            "official_evan"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.doug_rockwell",
+      "name": "Doug Rockwell",
+      "aliases": [
+        "Doug"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Fleet healing scales with formation DEF; also provides defensive support for Beam fleets.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "ground_combat",
+          "value": "Applies a weakening effect to enemies; the progression guide describes it as Vulnerability.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check Venturous Recruitment pool details.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.eva_von_trier",
+      "name": "Eva von Trier",
+      "aliases": [
+        "Eva",
+        "Warden"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "officially_documented",
+          "sources": [
+            "official_eva"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Applies Overheating; placing Zora after Eva improves Zora's ability damage.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_eva"
+          ]
+        },
+        {
+          "field": "ground_combat",
+          "value": "Provides allied protection and HP recovery.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_eva"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.zora_dominii",
+      "name": "Zora Dominii",
+      "aliases": [
+        "Zora",
+        "Zora Domini"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Missile damage scales with INT.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "ground_combat",
+          "value": "Can draw enemies into a group before an attack.",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "deck_recruitment",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "formation_order",
+          "value": "Place after Eva von Trier when using their documented synergy.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_eva"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.jodie_beart",
+      "name": "Jodie Béart",
+      "aliases": [
+        "Jodie Beart",
+        "Jodie"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Ionic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Trace Pursuit has ATK-based damage and applies Ion Resonance.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check Venturous Recruitment pool details.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "stat_priority",
+          "value": "Community guides use different stat recommendations or descriptions. Do not infer the best build without current skills and in-game stats.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.lily",
+      "name": "Lily",
+      "aliases": [],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Ionic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Rupture Effect produces three explosions that scale with ATK.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "ground_combat",
+          "value": "Can damage and slow groups of enemies.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check availability in the Valor Shop.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    }
+  ]
+}
