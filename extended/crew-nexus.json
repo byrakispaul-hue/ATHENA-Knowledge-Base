@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Crew and Nexus",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -71,6 +71,20 @@
       "title": "FGF Wiki — July 2026 Celestial Transmission",
       "url": "https://fgfwiki.com/en/news/celestial-transmission-july-14-2026",
       "checked_at": "2026-12-20"
+    },
+    "chrono_forum": {
+      "kind": "community_player_report",
+      "title": "Player discussion — Chrono Map Search",
+      "url": "https://www.reddit.com/r/FoundationGFrontier/comments/1r0aoa6/whats_chrono_map/",
+      "checked_at": "2026-12-20",
+      "note": "Player reports from February 2026; menu location and random reward conditions not independently verified."
+    },
+    "stellar_release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/bz/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20",
+      "note": "v1.1.154 improved item-source information and Quick Use for Stellar Fragment."
     }
   },
   "records": [
@@ -354,6 +368,58 @@
         "current recruitment pool"
       ],
       "reported_min_server_age_weeks": 27
+    },
+    {
+      "id": "crew.raych_fragments",
+      "kind": "crew_mechanic",
+      "name": "Raych Stellar Fragment chests",
+      "aliases": [
+        "raych",
+        "raych stellar fragment",
+        "stellar fragment",
+        "stellar fragment chest",
+        "raych fragment choice chest"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "valor"
+      ],
+      "detail": "Observed Valor Shop offers: the choice chest costs 1,000 Valor and lets the player choose one specific Raych Stellar Fragment I–V; the random chest costs 800 Valor and gives one random fragment, with 20% probability for each of the five types in the observed preview. A random chest can yield a duplicate of an owned type. If just one type is missing, the choice chest avoids this uncertainty; at the captured equal odds the expected cost of repeatedly buying random chests to get that specific type is 4,000 Valor, assuming independent rolls and unchanged odds, not a guaranteed spend. Shop stock, prices and odds are not live verified.",
+      "examples": {
+        "choice_chest_valor": 1000,
+        "random_chest_valor": 800,
+        "fragment_types": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V"
+        ],
+        "random_each_type_probability_percent": 20,
+        "expected_random_valor_for_one_specified_type": 4000
+      },
+      "server_verified": false
+    },
+    {
+      "id": "crew.chrono_map",
+      "kind": "crew_mechanic",
+      "name": "Chrono Map Search and Raych Stellar Fragments",
+      "aliases": [
+        "chrono map",
+        "chrono map search",
+        "chronomap",
+        "raych chrono map"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "chrono_forum",
+        "release",
+        "stellar_release"
+      ],
+      "detail": "Historical player reports place the Chrono Map interface in the second tab of Crew Recruitment and describe completing a set of five different Raych Stellar Fragments to perform a search for random rewards. Exact current rewards, quantities and repeat conditions are not established. Developer release history documents 180,000 base Commerce Guild Duel points for Chrono Map Search; v1.1.154 improves Stellar Fragment source display and Quick Use. These release-note changes do not confirm the community menu/fragment details or live server rules.",
+      "distinct_fragments_reported": 5,
+      "documented_duel_base_points": 180000,
+      "server_verified": false
     }
   ],
   "missing": [
