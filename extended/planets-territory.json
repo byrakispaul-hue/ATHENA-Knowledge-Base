@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Planets and Territory",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Planet Ports, Star Ports, settlement, territorial benefits and conquest mechanics; historical developer guides and release history. Season 2-specific rules remain in season-2.json. Not a current Server #1130 territorial map.",
+  "verification_labels": {
+    "officially_documented": "Developer documented; historical values may differ on the current server.",
+    "community_unverified": "Community source, not official or server-verified."
+  },
+  "sources": {
+    "home": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Home Port guide (2025-10-21)",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "occupation": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Port Occupation guide (2025-10-21)",
+      "url": "https://www.foundation.game/en/news/official-guide-port-occupation",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=vision",
+      "checked_at": "2026-12-20"
+    },
+    "patch_ipad": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (iPad)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "community": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Port occupation",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-port-occupation",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "territory.home_settlement",
+      "kind": "territory_mechanic",
+      "name": "Home Port selection and settlement",
+      "aliases": [
+        "home port settlement",
+        "set home port",
+        "change home port",
+        "heimathafen",
+        "λιμανι βασης"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home"
+      ],
+      "detail": "A trader may designate only one Home Port at once, choosing a suitable neutral planet in the initial star system or one held by their guild. Choose the planet on the map and select its Port action to settle. Energy Core progression determines which levels are eligible. Star Ports cannot be designated as a Home Port; they are garrison-only.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact Energy Core threshold for each port level"
+      ],
+      "maximum_active_home_ports_per_trader": 1,
+      "star_port_can_be_home_port": false
+    },
+    {
+      "id": "territory.home_recall",
+      "kind": "territory_mechanic",
+      "name": "Home Port travel and commissions",
+      "aliases": [
+        "home port teleport",
+        "home port recall charges",
+        "recall charge regeneration",
+        "trader commissions refresh"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home",
+        "patch"
+      ],
+      "detail": "Home Port recall moves a fleet into the area near the chosen Home Port. Its teleport charges replenish at 15-minute intervals in the original guide; a defeated fleet redeploys nearby. Trader Commissions refresh in the Home Port system and higher port tiers improve available trade opportunities and range. War Frenzy can block recall and teleport.",
+      "server_verified": false,
+      "missing_fields": [
+        "maximum recall charges",
+        "exact current cooldown on Server #1130"
+      ],
+      "documented_recall_charge_regeneration_minutes": 15
+    },
+    {
+      "id": "territory.neutral",
+      "kind": "territory_mechanic",
+      "name": "Neutral ports and regional access",
+      "aliases": [
+        "neutral port",
+        "neutral ports",
+        "neutral planetary port",
+        "neutrale hafen",
+        "ουδετερα λιμανια"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home"
+      ],
+      "detail": "In the original guide, neutral ports exist in systems through level 5 and do not provide guild Resource Earnings. Access to settling on neutral ports depends on one's starting region or the guild holding ports in that region. In higher-level systems, settlement is restricted to guilds with local planet territory; seasonal rules may introduce further restrictions.",
+      "server_verified": false,
+      "missing_fields": [
+        "season-specific access exceptions",
+        "current neutral-port distribution"
+      ],
+      "documented_neutral_system_max_level": 5,
+      "neutral_guild_resource_income": false
+    },
+    {
+      "id": "territory.planet_benefits",
+      "kind": "territory_mechanic",
+      "name": "Planet Port ownership benefits",
+      "aliases": [
+        "planet port benefits",
+        "planetary port benefits",
+        "planet ownership",
+        "owning a planet",
+        "planet conquest benefits",
+        "planetenbesitz",
+        "οφελη πλανητη",
+        "κατοχη πλανητη"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home",
+        "occupation"
+      ],
+      "detail": "Holding a Planet Port creates guild resource earnings, contributes occupation score for guild rankings, and enables members to settle a Home Port where eligible. Port access expands with Trade Era progression. Personal settlement benefits differ from guild ownership rewards.",
+      "server_verified": false,
+      "missing_fields": [
+        "resource income by planet/level",
+        "occupation points per port",
+        "current ownership"
+      ]
+    },
+    {
+      "id": "territory.home_buffs",
+      "kind": "territory_mechanic",
+      "name": "Home Port level bonuses",
+      "aliases": [
+        "home port buffs",
+        "home port bonuses",
+        "home port trade attempts",
+        "home port building speed",
+        "heimathafen bonus"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home",
+        "occupation"
+      ],
+      "detail": "Historical developer table: port tier controls maximum listed trade attempts, construction speed bonus and daily chest tier. The listed daily chest tier equals the port level. Higher than L9 is not covered by this 2025 table.",
+      "server_verified": false,
+      "missing_fields": [
+        "level 10–12 home port bonuses",
+        "current server values"
+      ],
+      "home_port_level_table": [
+        {
+          "level": 1,
+          "trade_attempts": 10,
+          "building_speed_bonus_percent": 2,
+          "daily_reward_tier": 1
+        },
+        {
+          "level": 2,
+          "trade_attempts": 16,
+          "building_speed_bonus_percent": 3,
+          "daily_reward_tier": 2
+        },
+        {
+          "level": 3,
+          "trade_attempts": 20,
+          "building_speed_bonus_percent": 3,
+          "daily_reward_tier": 3
+        },
+        {
+          "level": 4,
+          "trade_attempts": 26,
+          "building_speed_bonus_percent": 4,
+          "daily_reward_tier": 4
+        },
+        {
+          "level": 5,
+          "trade_attempts": 30,
+          "building_speed_bonus_percent": 5,
+          "daily_reward_tier": 5
+        },
+        {
+          "level": 6,
+          "trade_attempts": 36,
+          "building_speed_bonus_percent": 5,
+          "daily_reward_tier": 6
+        },
+        {
+          "level": 7,
+          "trade_attempts": 40,
+          "building_speed_bonus_percent": 6,
+          "daily_reward_tier": 7
+        },
+        {
+          "level": 8,
+          "trade_attempts": 40,
+          "building_speed_bonus_percent": 7,
+          "daily_reward_tier": 8
+        },
+        {
+          "level": 9,
+          "trade_attempts": 40,
+          "building_speed_bonus_percent": 8,
+          "daily_reward_tier": 9
+        }
+      ]
+    },
+    {
+      "id": "territory.capacity",
+      "kind": "territory_mechanic",
+      "name": "Guild port ownership caps",
+      "aliases": [
+        "port ownership limit",
+        "port capacity",
+        "maximum ports",
+        "guild port limit",
+        "planet port capacity",
+        "star port capacity"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home",
+        "occupation"
+      ],
+      "detail": "The October 2025 guides specify an upper limit of 24 controlled ports in total: 16 Planet Ports after research, plus 8 Star Ports. This is the documented maximum, not the starting guild cap. Prefer retaining a Planet Port in each system with a guild-held Star Port.",
+      "server_verified": false,
+      "missing_fields": [
+        "starting port cap",
+        "technology unlock steps",
+        "possible later seasonal caps"
+      ],
+      "max_total_ports": 24,
+      "max_planet_ports_with_research": 16,
+      "max_star_ports": 8
+    },
+    {
+      "id": "territory.settlers",
+      "kind": "territory_mechanic",
+      "name": "Single-port settlement capacity",
+      "aliases": [
+        "settling limit",
+        "settlement capacity",
+        "port settlement limit",
+        "settler limit",
+        "players per port"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch",
+        "patch_ipad"
+      ],
+      "detail": "Developer release history records an increase in the number of people who may settle at one port from 150 to 200. This is the single-port settlement limit, not the guild's total number of owned ports or its membership limit.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server-specific maximum"
+      ],
+      "previous_settlers_per_port": 150,
+      "new_documented_settlers_per_port": 200
+    },
+    {
+      "id": "territory.declaration",
+      "kind": "territory_mechanic",
+      "name": "Port War declaration authority and prerequisites",
+      "aliases": [
+        "port war declaration",
+        "declare war on a port",
+        "declare war on a star port",
+        "declare war on a planet port",
+        "port occupation requirements",
+        "first planet port",
+        "level 1 planet port"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation"
+      ],
+      "detail": "Only the Commerce Guild Chairman and Executive Manager roles can start a Port War. The normal prerequisite for attacking a Planet Port is a guild-held Star Port in the target system or a neighboring system; the initial attack on an L1 Planet Port needs no such territory. A Star Port declaration requires ownership of a Planet Port in that exact system. The first declaring guild sets the battle time if several declare; daily declarations are limited.",
+      "server_verified": false,
+      "missing_fields": [
+        "number of permitted declarations per day",
+        "later seasonal gates"
+      ],
+      "authorized_roles": [
+        "Chairman",
+        "Executive Manager"
+      ],
+      "first_level_1_planet_requires_prior_territory": false,
+      "star_port_requires_planet_port_in_same_system": true
+    },
+    {
+      "id": "territory.battle",
+      "kind": "territory_mechanic",
+      "name": "Port battle victory and timing",
+      "aliases": [
+        "port battle",
+        "port occupation battle",
+        "fortress hp",
+        "port final blow",
+        "port assault window"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation",
+        "patch"
+      ],
+      "detail": "When the declaration timer finishes, the attacker must begin the in-game assault within one hour. Capture involves defeating defending garrison fleets; in a multi-guild contest, the fleet whose hit removes the last Fortress HP secures the port for its guild, not necessarily the guild with the most damage. Developer release history also added assault-status indicators.",
+      "server_verified": false,
+      "missing_fields": [
+        "fortress HP per level",
+        "required fleet power",
+        "time allowed to finish combat"
+      ],
+      "assault_start_window_minutes": 60,
+      "victory_rule": "final Fortress HP hit"
+    },
+    {
+      "id": "territory.protection",
+      "kind": "territory_mechanic",
+      "name": "Port protection and losing a port",
+      "aliases": [
+        "port protection",
+        "port shield",
+        "lose a port",
+        "losing a planet port"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation"
+      ],
+      "detail": "A defended or captured port becomes temporarily protected after the battle; it cannot be attacked or targeted with a new declaration while that protection lasts. Loss of control removes related territory benefits and trade advantages.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact protection duration",
+        "current loss/reassignment rules"
+      ]
+    },
+    {
+      "id": "territory.rewards",
+      "kind": "territory_mechanic",
+      "name": "Port occupation rewards",
+      "aliases": [
+        "port occupation rewards",
+        "first occupation rewards",
+        "port participation rewards",
+        "port resource earnings"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation",
+        "home"
+      ],
+      "detail": "Successful capture gives guild-wide resource bonuses; participating members earn battle-related rewards and the initial capture offers an additional participation reward. Planet Ports open Home Port settlement opportunities, and Star Ports supply their own guild bonuses. Guild port Resource Earnings are claimed through Guild > Ports > Claim.",
+      "server_verified": false,
+      "missing_fields": [
+        "reward quantities per port or season",
+        "precise resource yield formulas"
+      ]
+    },
+    {
+      "id": "territory.star_trade",
+      "kind": "territory_mechanic",
+      "name": "Star Port trade benefits and settlement restriction",
+      "aliases": [
+        "star port trade bonus",
+        "star port benefits",
+        "star port home port",
+        "star port settlement",
+        "sternhafen bonus"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation",
+        "home"
+      ],
+      "detail": "A guild-owned Star Port grants its members a documented 20% trade bonus on travel into its system from their Home Port. A Star Port can be garrisoned, but cannot become a trader's Home Port. Stellar Halo adds another guild-wide buff.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact trade bonus calculation",
+        "level-specific or later changes"
+      ],
+      "documented_trade_bonus_percent": 20,
+      "settlement_allowed": false
+    },
+    {
+      "id": "territory.halo",
+      "kind": "territory_mechanic",
+      "name": "Stellar Halo bonuses by Star Port level",
+      "aliases": [
+        "stellar halo bonus",
+        "stellar halo bonuses",
+        "stellar halo level",
+        "stellar halo buff",
+        "stellar halo",
+        "stellare halo"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation"
+      ],
+      "detail": "The documented 2025 Stellar Halo table applies to guild members globally; owning more than one Star Port of the same level gives that level's bonus only once. The figures below are individual port-level entries, not a confirmed combined stacking formula for distinct levels or other buffs.",
+      "server_verified": false,
+      "missing_fields": [
+        "level 10–12 buffs",
+        "different-level aggregation formula",
+        "current values"
+      ],
+      "star_port_level_table": [
+        {
+          "level": 1,
+          "ATK_percent": 2,
+          "INT_percent": 0,
+          "DEF_percent": 0
+        },
+        {
+          "level": 2,
+          "ATK_percent": 0,
+          "INT_percent": 3,
+          "DEF_percent": 0
+        },
+        {
+          "level": 3,
+          "ATK_percent": 0,
+          "INT_percent": 0,
+          "DEF_percent": 4
+        },
+        {
+          "level": 4,
+          "ATK_percent": 5,
+          "INT_percent": 0,
+          "DEF_percent": 0
+        },
+        {
+          "level": 5,
+          "ATK_percent": 0,
+          "INT_percent": 5,
+          "DEF_percent": 0
+        },
+        {
+          "level": 6,
+          "ATK_percent": 0,
+          "INT_percent": 0,
+          "DEF_percent": 7
+        },
+        {
+          "level": 7,
+          "ATK_percent": 7,
+          "INT_percent": 0,
+          "DEF_percent": 7
+        },
+        {
+          "level": 8,
+          "ATK_percent": 0,
+          "INT_percent": 7,
+          "DEF_percent": 7
+        },
+        {
+          "level": 9,
+          "ATK_percent": 10,
+          "INT_percent": 10,
+          "DEF_percent": 0
+        }
+      ],
+      "duplicate_same_level_stacks": false
+    },
+    {
+      "id": "territory.overlord",
+      "kind": "territory_mechanic",
+      "name": "Overlord positions and buffs",
+      "aliases": [
+        "overlord system",
+        "overlord bonus",
+        "overlord positions",
+        "overlord nomination",
+        "overlord"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "occupation"
+      ],
+      "detail": "Controlling a Star Port allows the guild to nominate an Overlord, with an attack bonus of 10% given as an example in the 2025 guide. The province has five positions: four quadrant positions and one at the center. A guild is limited to one Overlord per quadrant.",
+      "server_verified": false,
+      "missing_fields": [
+        "appointment prerequisites beyond Star Port",
+        "current title-specific bonuses",
+        "central Overlord eligibility"
+      ],
+      "positions_total": 5,
+      "quadrant_positions": 4,
+      "central_positions": 1,
+      "maximum_per_guild_per_quadrant": 1,
+      "example_ATK_bonus_percent": 10
+    },
+    {
+      "id": "territory.garrison",
+      "kind": "territory_mechanic",
+      "name": "Port garrison defense and War Frenzy propagation",
+      "aliases": [
+        "port garrison",
+        "garrisoned fleets",
+        "garrison defense bonus",
+        "port defense bonus"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch",
+        "occupation"
+      ],
+      "detail": "Developer update history adds an inherent defense buff for stationed fleets. If one fleet stationed at a port triggers War Frenzy, the other fleets stationed there receive that effect. Leaving a rally or garrison during War Frenzy briefly blocks rejoining. The exact defense percentage is not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "defense bonus percentage",
+        "rejoin lock duration"
+      ],
+      "default_defense_bonus": true,
+      "war_frenzy_shared_with_all_garrisoned_fleets": true
+    },
+    {
+      "id": "territory.claim",
+      "kind": "territory_mechanic",
+      "name": "Claiming Home Port and territorial rewards",
+      "aliases": [
+        "trade network events",
+        "claim port rewards",
+        "guild ports claim"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home",
+        "occupation"
+      ],
+      "detail": "Daily Home Port rewards are obtained by completing Trade Network events. To collect guild Resource Earnings from territory, enter Guild, then Ports, and use Claim. These are separate reward mechanisms.",
+      "server_verified": false,
+      "missing_fields": [
+        "claim reset timing",
+        "exact unclaimed reward expiry"
+      ]
+    }
+  ],
+  "missing": [
+    "live ownership of planets and ports",
+    "exact current level 10–12 port benefits",
+    "required fleet power/HP and per-port resource income",
+    "daily declaration limits and exact protection duration"
+  ]
+}
