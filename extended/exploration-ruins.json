@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Exploration and Ruins",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Star-system exploration, Shrine and ordinary Tribute rewards, excavation, achievements and selected map-related mechanics.",
+  "scope": "Star-system exploration, Shrine and ordinary Tribute rewards, excavation, achievements and selected map-related mechanics. Also fleet navigation, speed, portal access and distinctions among teleport mechanisms.",
   "verification_labels": {
     "officially_documented": "Developer documented; historical values may differ on the current server.",
     "community_unverified": "Community source, not official or server-verified."
@@ -76,6 +76,42 @@
       "kind": "community_guide",
       "title": "Top Game Strategies — Map and Exploration",
       "url": "https://topgamestrategies.com/games/foundation-galactic-frontier/beginner-to-pro/foundation-galactic-frontier-map-exploration-guide",
+      "checked_at": "2026-12-20"
+    },
+    "tips": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Official guide: 10 Tips You Must Know (October 21, 2025)",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "home": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Official Home Port Guide (October 21, 2025)",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "region": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Change Server and Region Moves",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-change-server",
+      "checked_at": "2026-12-20"
+    },
+    "gram": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Gram flagship build (video summary)",
+      "url": "https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-gram",
+      "checked_at": "2026-12-20"
+    },
+    "engine": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Engine levels 1–30",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/dvigatel",
+      "checked_at": "2026-12-20"
+    },
+    "s2hub": {
+      "kind": "developer_announcement_republished",
+      "title": "Official Season 2 Follow-Up FAQ, September 7, 2026",
+      "url": "https://imginn.com/p/Dc_K0vTDVnL/",
       "checked_at": "2026-12-20"
     }
   },
@@ -393,12 +429,56 @@
         "current UI layout",
         "claim timers"
       ]
+    },
+    {
+      "id": "explore.travel",
+      "kind": "exploration_mechanic",
+      "name": "Fleet movement, Jump Portals, movement speed and teleport distinctions",
+      "aliases": [
+        "jump portal",
+        "jump portals",
+        "warp point",
+        "warp points",
+        "fleet movement",
+        "fleet travel",
+        "movement speed",
+        "travel speed",
+        "fleet speed",
+        "star system jump",
+        "flottenbewegung",
+        "ταχυτητα στολου"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "tips",
+        "map",
+        "home",
+        "region",
+        "gram",
+        "engine",
+        "patch",
+        "patch_earlier",
+        "s2hub"
+      ],
+      "detail": "Ordinary movement changes a fleet's physical position; a Jump Portal connects accessible star systems or map regions. In the original Province map the four starting Border Regions are separate early areas of ONE server; inward routes unlock gradually with Trader Era server-wide progression. The official 10 Tips guide identifies Jump Portal timers; the December 1, 2026 TGS navigation guide explains that locked portals may be gated by server-wide objectives and timers in the Chronicles Gallery. Inspect the intended route in Province view, its portal lock/timer and Chronicles Gallery; stronger combat power alone cannot unlock a server-progression gate. No complete verified current route atlas, automatic pathfinding details or universal jump travel-time/cooldown table. Ordinary travel to an unlocked system does not inherently change regional affiliation or Home Port. Movement speed: DonatMania's game-version 1.1.233 chart labels the Engine room's movement speed increase in m/s: Level 1 20,000; L4 35,000; L20 43,000; L30 48,000. From L4–30 the chart increases by 500 m/s per level. Upgrading L20→L30 raises the listed modifier by 5,000 m/s, not confirmed total fleet speed. A historical Gram video summary reports Blitz Assault gives +15% movement speed alongside Engine upgrades. Its exact activation rank, formula and whether Gram remains fastest with the current roster are not established; trade shipping speed modifiers are separate, not ordinary fleet travel. No verified base speed, combined speed formula, fuel cost, acceleration, travel-distance scale or actual ETA formula. Home Port Recall returns a fleet near its settlement with charges historically regenerating every 15 minutes; defeated fleets redeploy nearby. Developer v1.0.41 notes changed Ascendancy Shrine-specific teleport-count recharge from 30 to 3 minutes, a separate counter. The original region-transfer interface uses Storage → Hyperspace Teleport → Use to change affiliation within a Province, not server number; historical requirements Energy Core 8+, all fleets standby and no Commerce Guild membership. Official 10 Tips says repeat transfers cost more; exact prices unknown. Ensure destination and eligible settlement before leaving a guild. Shadowfront Battle Day departure restrictions may prevent satisfying the no-guild requirement; check live eligibility. Successful regional transfer does not prove eligibility for a Neutral Port outside the starting region. Interstellar Migration is the separate event for changing server. S2 follow-up FAQ says interconnected outer areas allow guild members to regroup by ordinary travel or teleport after the leader establishes a Guild Hub; does not merge servers. War Frenzy can block recall and teleport, and later notes also prohibit star-system jumps; the 20-second documented Slow duration does not establish total Frenzy duration. Check live fleet status and relevant timer, portal and map UI. These historical details are not live verified for Server #1130.",
+      "server_verified": false,
+      "engine_example_m_per_s": {
+        "level_1": 20000,
+        "level_4": 35000,
+        "level_20": 43000,
+        "level_30": 48000,
+        "level_20_to_30_difference": 5000
+      },
+      "reported_gram_blitz_assault_movement_speed_percent": 15,
+      "historical_home_port_recall_recharge_minutes": 15,
+      "historical_shrine_teleport_recharge_minutes": 3
     }
   ],
   "missing": [
     "Full ruins excavation and plunder mechanics, costs, and loot by tier",
     "Complete shrine and tribute reward and spawn tables",
     "Chrono Map acquisition and search mechanics",
-    "Live server #1130 verification"
+    "Live server #1130 verification",
+    "Live route connections, portal gates and timers, combined fleet movement speed, actual travel-time formula, teleport cost and cooldown tables."
   ]
 }
