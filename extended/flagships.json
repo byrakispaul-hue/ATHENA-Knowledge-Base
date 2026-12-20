@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Flagship Knowledge",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -98,6 +98,12 @@
       "url": "https://jidi.haowancheng.cn/news/%E7%B2%BE%E5%93%81%E6%94%BB%E7%95%A5-%E6%97%97%E8%88%B0%E5%85%A5%E9%97%A8%E5%85%A8%E6%96%B9%E4%BD%8D%E8%A7%A3%E6%9E%90",
       "checked_at": "2026-12-20",
       "note": "Published 2026-06-30, Chinese regional edition; exact applicability to the international version and Server #1130 is unverified."
+    },
+    "allclash_formations": {
+      "kind": "community_guide",
+      "title": "AllClash — All Flagship Formations",
+      "url": "https://www.allclash.com/all-flagship-formations-in-foundation-galactic-frontier/",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -158,6 +164,16 @@
           "sources": [
             "wiki_flagships"
           ]
+        },
+        {
+          "field": "formation_context",
+          "value": "Assign hull according to its ability upgrades, promotions and compatible installed core/Combat Craft, not a permanent Beam/Kinetic/Ionic restriction. Historical high-investment wiki example uses Beam Gram alongside Kinetic Gungnir.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations",
+            "wiki_gungnir",
+            "allclash_formations"
+          ]
         }
       ],
       "missing_fields": [
@@ -200,6 +216,14 @@
             "deck_formations"
           ],
           "scope": "One additional missile at promotion rank 3, not three missiles or a confirmed total. Base missile count, damage coefficient, exact trigger cooldown and current server behavior are unknown."
+        },
+        {
+          "field": "formation_context",
+          "value": "Tracking Missile follows Champion casts; community guide suggests ATK-buff synergy and an extra missile at promotion rank 3. Choose by actual ability rank, not a fixed style.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
+          ]
         }
       ],
       "missing_fields": [
@@ -254,6 +278,14 @@
           "verification": "community_unverified",
           "sources": [
             "wiki_flagships"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "Rank 1 Tactical Oppression reduces enemy ATK and INT per community guide; useful when enemy output suppression matters. Compare available hull promotions and components rather than enforce one energy style.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
           ]
         }
       ],
@@ -315,6 +347,15 @@
           "verification": "community_unverified",
           "sources": [
             "wiki_gungnir"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "Historical high-investment example uses Kinetic Gungnir with Killer Bee (and Beam Gram). This is an energy-management/formation example, not a required pairing or universally optimal assignment; compare hull rank, components and actual Champion investments.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_gungnir",
+            "deck_formations"
           ]
         }
       ],
