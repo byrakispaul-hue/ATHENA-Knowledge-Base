@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Planets and Territory",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -41,6 +41,25 @@
       "title": "Foundation Galactic Frontier Guides — Port occupation",
       "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-port-occupation",
       "checked_at": "2026-12-20"
+    },
+    "season_patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history, September 24, 2026 update",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "november_balance": {
+      "kind": "developer_attributed_community_news",
+      "title": "Frontier News — November 9, 2026 update",
+      "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
+      "checked_at": "2026-12-20",
+      "note": "Community reporting on developer-announced changes; numerical reward breakdown not supplied."
+    },
+    "trade_comparison": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Commissions and Trade Attempts",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-commissions",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -59,7 +78,7 @@
       "sources": [
         "home"
       ],
-      "detail": "A trader may designate only one Home Port at once, choosing a suitable neutral planet in the initial star system or one held by their guild. Choose the planet on the map and select its Port action to settle. Energy Core progression determines which levels are eligible. Star Ports cannot be designated as a Home Port; they are garrison-only.",
+      "detail": "A trader may designate only one Home Port at once, choosing a suitable neutral planet in the initial star system or one held by their guild. Choose the planet on the map and select its Port action to settle. Energy Core progression determines which levels are eligible. Star Ports cannot be designated as a Home Port; they are garrison-only. The official guide's interface directions: select the eligible planet in the system map, open Port, then settle; use the Home Port icon to locate your base. A player should check eligible port tier as Energy Core increases. This is a choice of eligible settlement, not a confirmed independent Home Port upgrade-cost table.",
       "server_verified": false,
       "missing_fields": [
         "exact Energy Core threshold for each port level"
@@ -80,9 +99,10 @@
       "verification": "officially_documented",
       "sources": [
         "home",
-        "patch"
+        "patch",
+        "season_patch"
       ],
-      "detail": "Home Port recall moves a fleet into the area near the chosen Home Port. Its teleport charges replenish at 15-minute intervals in the original guide; a defeated fleet redeploys nearby. Trader Commissions refresh in the Home Port system and higher port tiers improve available trade opportunities and range. War Frenzy can block recall and teleport.",
+      "detail": "Home Port recall moves a fleet into the area near the chosen Home Port. Its teleport charges replenish at 15-minute intervals in the original guide; a defeated fleet redeploys nearby. Trader Commissions refresh in the Home Port system and higher port tiers improve available trade opportunities and range. War Frenzy can block recall and teleport. The developer later restricted inter-system jumps for a flagship under War Frenzy, in addition to the earlier teleport, recall and repair restrictions. The original 15-minute regeneration applies to Home Port recall charges, not the separate Ascendancy Shrine teleport counter.",
       "server_verified": false,
       "missing_fields": [
         "maximum recall charges",
@@ -105,7 +125,7 @@
       "sources": [
         "home"
       ],
-      "detail": "In the original guide, neutral ports exist in systems through level 5 and do not provide guild Resource Earnings. Access to settling on neutral ports depends on one's starting region or the guild holding ports in that region. In higher-level systems, settlement is restricted to guilds with local planet territory; seasonal rules may introduce further restrictions.",
+      "detail": "In the original guide, neutral ports exist in systems through level 5 and do not provide guild Resource Earnings. Access to settling on neutral ports depends on one's starting region or the guild holding ports in that region. In higher-level systems, settlement is restricted to guilds with local planet territory; seasonal rules may introduce further restrictions. The Home Port guide separately discusses occupying Ports above level 5: both approaches require guild membership. For a non-neutral Port, nearby guild-controlled territory is required; for a neutral Port, the guild must already hold a Planetary Port in that system. This wording refers to port eligibility and should not be confused with the statement about neutral Ports only appearing in systems up to level 5; the guide does not establish a universal conversion between port level and system level. Check the actual target and applicable seasonal gates.",
       "server_verified": false,
       "missing_fields": [
         "season-specific access exceptions",
@@ -155,9 +175,10 @@
       "verification": "officially_documented",
       "sources": [
         "home",
-        "occupation"
+        "occupation",
+        "trade_comparison"
       ],
-      "detail": "Historical developer table: port tier controls maximum listed trade attempts, construction speed bonus and daily chest tier. The listed daily chest tier equals the port level. Higher than L9 is not covered by this 2025 table.",
+      "detail": "Historical developer table: port tier controls maximum listed trade attempts, construction speed bonus and daily chest tier. The listed daily chest tier equals the port level. Higher than L9 is not covered by this 2025 table. In the historical table, Trade Attempts plateau at 40 for levels 7, 8 and 9; building speed continues from +6% to +7% and +8%, with daily reward tier progressing from 7 to 9. Level 5 versus level 1 adds 20 attempts (30 vs 10) and 3 percentage points of Building Speed (5% vs 2%); level 9 versus level 5 adds 10 attempts and 3 percentage points. These are arithmetic comparisons of table entries, not a claim about actual net build duration or commission quotas.",
       "server_verified": false,
       "missing_fields": [
         "level 10–12 home port bonuses",
@@ -218,7 +239,14 @@
           "building_speed_bonus_percent": 8,
           "daily_reward_tier": 9
         }
-      ]
+      ],
+      "derived_examples": {
+        "first_level_with_40_trade_attempts": 7,
+        "level_5_vs_1_additional_trade_attempts": 20,
+        "level_9_vs_5_additional_trade_attempts": 10,
+        "level_9_vs_7_additional_trade_attempts": 0,
+        "level_9_vs_7_additional_building_speed_percentage_points": 2
+      }
     },
     {
       "id": "territory.capacity",
@@ -237,7 +265,7 @@
         "home",
         "occupation"
       ],
-      "detail": "The October 2025 guides specify an upper limit of 24 controlled ports in total: 16 Planet Ports after research, plus 8 Star Ports. This is the documented maximum, not the starting guild cap. Prefer retaining a Planet Port in each system with a guild-held Star Port.",
+      "detail": "The October 2025 guides specify an upper limit of 24 controlled ports in total: 16 Planet Ports after research, plus 8 Star Ports. This is the documented maximum, not the starting guild cap. Prefer retaining a Planet Port in each system with a guild-held Star Port. The initial capacity and research-node thresholds are unknown; neither the number of guild members nor the number of settlers in a single port equals the guild's territorial cap.",
       "server_verified": false,
       "missing_fields": [
         "starting port cap",
@@ -262,15 +290,18 @@
       "verification": "officially_documented",
       "sources": [
         "patch",
-        "patch_ipad"
+        "patch_ipad",
+        "trade_comparison",
+        "season_patch"
       ],
-      "detail": "Developer release history records an increase in the number of people who may settle at one port from 150 to 200. This is the single-port settlement limit, not the guild's total number of owned ports or its membership limit.",
+      "detail": "Developer release history records an increase in the number of people who may settle at one port from 150 to 200. This is the single-port settlement limit, not the guild's total number of owned ports or its membership limit. Community patch-history summary attributes the increase to the February 10, 2026 version 1.0.88; the figure is explicitly in FunPlus's release log. It adds 50 available settlement places compared with the earlier limit (about a 33.3% increase). This is not a verified requirement for launching an occupation.",
       "server_verified": false,
       "missing_fields": [
         "current server-specific maximum"
       ],
       "previous_settlers_per_port": 150,
-      "new_documented_settlers_per_port": 200
+      "new_documented_settlers_per_port": 200,
+      "calculated_added_settlement_places": 50
     },
     {
       "id": "territory.declaration",
@@ -287,9 +318,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "occupation"
+        "occupation",
+        "home"
       ],
-      "detail": "Only the Commerce Guild Chairman and Executive Manager roles can start a Port War. The normal prerequisite for attacking a Planet Port is a guild-held Star Port in the target system or a neighboring system; the initial attack on an L1 Planet Port needs no such territory. A Star Port declaration requires ownership of a Planet Port in that exact system. The first declaring guild sets the battle time if several declare; daily declarations are limited.",
+      "detail": "Only the Commerce Guild Chairman and Executive Manager roles can start a Port War. The normal prerequisite for attacking a Planet Port is a guild-held Star Port in the target system or a neighboring system; the initial attack on an L1 Planet Port needs no such territory. A Star Port declaration requires ownership of a Planet Port in that exact system. The first declaring guild sets the battle time if several declare; daily declarations are limited. The official Home Port guide notes that Planet Ports unlock according to Trade Era progression, whereas Star Ports are ordinarily open for occupation declarations subject to eligibility and protection. First-time L1 exception waives territorial prerequisites only; it does not waive all progression, capacity, declaration authority, battle strength, active protection or AOTA/diplomatic rules. There is no verified universal minimum number of guild members or required fleet power for taking the first L1 Planet Port.",
       "server_verified": false,
       "missing_fields": [
         "number of permitted declarations per day",
@@ -362,14 +394,27 @@
       "verification": "officially_documented",
       "sources": [
         "occupation",
-        "home"
+        "home",
+        "season_patch",
+        "november_balance"
       ],
-      "detail": "Successful capture gives guild-wide resource bonuses; participating members earn battle-related rewards and the initial capture offers an additional participation reward. Planet Ports open Home Port settlement opportunities, and Star Ports supply their own guild bonuses. Guild port Resource Earnings are claimed through Guild > Ports > Claim.",
+      "detail": "Successful capture gives guild-wide resource bonuses; participating members earn battle-related rewards and the initial capture offers an additional participation reward. Planet Ports open Home Port settlement opportunities, and Star Ports supply their own guild bonuses. Guild port Resource Earnings are claimed through Guild > Ports > Claim. The September 24, 2026 developer release notes document improved rewards specifically for first-time Port occupation in Season 2. A later November 9 community report of the balance announcement describes another adjustment to Commerce Guild first-occupation rewards; it does not provide the exact amounts or direction of the later change. Do not copy older screenshot amounts as current rewards. The original participation/first-occupation distinction remains documented but individual/chest quantities must be checked.",
       "server_verified": false,
       "missing_fields": [
         "reward quantities per port or season",
         "precise resource yield formulas"
-      ]
+      ],
+      "official_season_2_first_occupation_reward_change": {
+        "date": "2026-09-24",
+        "effect": "improved rewards for first-time Port occupation in S2",
+        "amounts_documented": false
+      },
+      "community_reported_followup": {
+        "date": "2026-11-09",
+        "effect": "adjustment to Commerce Guild first Port occupation rewards",
+        "verification": "developer_attributed_community_report",
+        "amounts_documented": false
+      }
     },
     {
       "id": "territory.star_trade",
@@ -387,7 +432,7 @@
         "occupation",
         "home"
       ],
-      "detail": "A guild-owned Star Port grants its members a documented 20% trade bonus on travel into its system from their Home Port. A Star Port can be garrisoned, but cannot become a trader's Home Port. Stellar Halo adds another guild-wide buff.",
+      "detail": "A guild-owned Star Port grants its members a documented 20% trade bonus on travel into its system from their Home Port. A Star Port can be garrisoned, but cannot become a trader's Home Port. Stellar Halo adds another guild-wide buff. The 20% applies to qualifying trips into the guild-held Star Port's system, not a blanket 20% increase in all trades or 20 extra Trade Attempts. Do not apply a second bonus on top of a displayed payout without knowing whether already included.",
       "server_verified": false,
       "missing_fields": [
         "exact trade bonus calculation",
@@ -518,16 +563,19 @@
       "verification": "officially_documented",
       "sources": [
         "patch",
-        "occupation"
+        "occupation",
+        "season_patch"
       ],
-      "detail": "Developer update history adds an inherent defense buff for stationed fleets. If one fleet stationed at a port triggers War Frenzy, the other fleets stationed there receive that effect. Leaving a rally or garrison during War Frenzy briefly blocks rejoining. The exact defense percentage is not established.",
+      "detail": "Developer update history adds an inherent defense buff for stationed fleets. If one fleet stationed at a port triggers War Frenzy, the other fleets stationed there receive that effect. Leaving a rally or garrison during War Frenzy briefly blocks rejoining. The exact defense percentage is not established. In the historical release notes, War Frenzy applied when fleets attacked other traders; it restricted teleport, recall, repair, and later star system jumps. The notes also document an earlier reduction of the Slow effect duration from 60 seconds to 20 seconds; this is the Slow duration, not a stated complete War Frenzy duration or garrison rejoin interval. Check current status timers in game.",
       "server_verified": false,
       "missing_fields": [
         "defense bonus percentage",
         "rejoin lock duration"
       ],
       "default_defense_bonus": true,
-      "war_frenzy_shared_with_all_garrisoned_fleets": true
+      "war_frenzy_shared_with_all_garrisoned_fleets": true,
+      "documented_historical_slow_seconds_before": 60,
+      "documented_historical_slow_seconds_after": 20
     },
     {
       "id": "territory.claim",
@@ -555,6 +603,7 @@
     "live ownership of planets and ports",
     "exact current level 10–12 port benefits",
     "required fleet power/HP and per-port resource income",
-    "daily declaration limits and exact protection duration"
+    "daily declaration limits and exact protection duration",
+    "Updated first-occupation reward quantities following S2 balance changes; exact starting guild cap, research prerequisites, Energy Core by port level and minimum membership for a port war."
   ]
 }
