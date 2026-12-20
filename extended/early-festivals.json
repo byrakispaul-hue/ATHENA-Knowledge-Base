@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Early Seasonal Festivals",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Historical seasonal events and mechanics, plus separately identified future developer-announced schedules. Current eligibility, rewards and conversions require current in-game confirmation.",
+  "scope": "Historical seasonal festivals and community campaigns, plus separately identified future developer-announced schedules. Current eligibility, rewards and conversions require current in-game confirmation.",
   "verification_labels": {
     "developer_attributed": "Developer material republished by another website; not live verified.",
     "community_unverified": "Community example; not verified on Server #1130."
@@ -81,6 +81,62 @@
       "url": "https://www.sotwe.com/FoundationGF_EN?lang=en",
       "checked_at": "2026-12-20",
       "note": "Official account announcement reproduced by third-party social mirror; checked Dec 20, before the event. Schedule expressly includes server range 1017–1328; no exact reset times or direct live verification."
+    },
+    "thanks_notice": {
+      "kind": "developer_announcement_republished",
+      "title": "FGF Operations Team — November 17, 2026 hot update (Instagram mirror)",
+      "url": "https://imginn.com/p/DfzhTCkmW60/",
+      "checked_at": "2026-12-20",
+      "note": "Announced Thanksgiving Celebration as upcoming; not itself the start date."
+    },
+    "thanks_dates": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — Bountiful Ark Thanksgiving announcement (November 2026, Instalker mirror)",
+      "url": "https://www.instalker.org/FoundationGF_EN/status/2124865556310376645",
+      "checked_at": "2026-12-20",
+      "note": "Published server groups and event date ranges, Wheat Coins exchange and gifting, and +5% equipped ATK. No exact UTC times or current live confirmation."
+    },
+    "thanks_end": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — Thanksgiving event feedback/closure announcement (December 2026, Instalker mirror)",
+      "url": "https://www.instalker.org/FoundationGF_EN/status/2128127043971784955",
+      "checked_at": "2026-12-20",
+      "note": "Developer lists activities and currencies in feedback request after event ended; no settlement rates."
+    },
+    "thanks_video": {
+      "kind": "community_video",
+      "title": "FGF tutoriales en español — Thanksgiving Celebration event guide (November 25, 2026)",
+      "url": "https://www.youtube.com/watch?v=hhYgu_cSUks",
+      "checked_at": "2026-12-20",
+      "note": "Sponsored creator; visible Spanish auto-transcript checked 0:00–6:51. Historical single-account values; automatically captioned names and some drop values ambiguous. Server not identified by the transcript."
+    },
+    "banquet_contest": {
+      "kind": "developer_announcement_republished",
+      "title": "Nyx — Make it with Apples: A Galactic Banquet! (November 12, 2026 repost)",
+      "url": "https://www.nyxguild.com/news/fgf-1570034653551657042",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed Discord contest notice, eligibility/format and exact UTC dates."
+    },
+    "banquet_results": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — The Galactic Fest Banquet is ready! (November 26, 2026)",
+      "url": "https://murpo.com/news/klara-community-news-862de712c831753d58b0",
+      "checked_at": "2026-12-20",
+      "note": "Winner announcement, 72-hour dispatch window, public gift code validity. Does not specify individual reward quantities or claim expiry."
+    },
+    "community_awards": {
+      "kind": "developer_announcement_republished",
+      "title": "Nyx — Foundation Community Awards 2026 (December 11, 2026)",
+      "url": "https://www.nyxguild.com/news/fgf-1580935518554955817",
+      "checked_at": "2026-12-20",
+      "note": "Archived community notice with three advertised voting periods and official Discord first-round links. Not a current vote count or winners announcement."
+    },
+    "community_awards_social": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — Foundation Community Awards 2026 (Sotwe mirror)",
+      "url": "https://www.sotwe.com/foundationgf_en",
+      "checked_at": "2026-12-20",
+      "note": "Official-account post confirms dates and community voting; exact opening/closing times not stated."
     }
   },
   "records": [
@@ -336,6 +392,153 @@
         "exact UTC start/end, rotation, task quantities and shop prices",
         "cosmetic stats, token settlement and reward odds",
         "live event interface before start"
+      ]
+    },
+    {
+      "id": "festival.thanksgiving",
+      "kind": "limited_event_mechanic",
+      "name": "Thanksgiving Celebration 2026 — announced schedule and historical activity mechanics",
+      "aliases": [
+        "thanksgiving celebration",
+        "thanksgiving event",
+        "thanksgiving 2026",
+        "harvest farm",
+        "harvest pass",
+        "celebration tour",
+        "thanksgiving commissions",
+        "lucky meal vouchers",
+        "lucky meal voucher",
+        "harvest points",
+        "lucky meal"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "thanks_notice",
+        "thanks_dates",
+        "thanks_end",
+        "thanks_video"
+      ],
+      "detail": "The Nov 17, 2026 update announced Thanksgiving Celebration. A developer-attributed Bountiful Ark notice lists servers 1001–1016 November 18–24, 2026 and 1017–1290 November 25–December 1, 2026 (includes #1130); exact UTC reset times were not specified. A later official account post stated the event had ended and listed Harvest Farm, Harvest Pass, Celebration Tour, Thanksgiving Bazaar and Thanksgiving Commissions, along with Wheat Coins, Lucky Meal Vouchers and Harvest Points. The advertised Demerzel Bountiful Ark skin could be exchanged using Wheat Coins or gifted and provides +5% ATK to the formation when equipped, not an established passive ownership buff. Additional historical examples from a Nov 25 sponsored Spanish creator: daily login rewards through day 5 (day-one three dice), free two dice per day in Harvest Packs, advancing on Harvest Farm board by dice; Wish Dice selected movement and tiles changed after a lap, with lap rewards. One tile gave 5 Wheat Coins. Farm progress of 2,000 Harvest Points reportedly gave 3 Lucky Meal Vouchers; normal tiles gave harvest progress; advanced and deluxe Harvest Pass also existed. Thanksgiving Commissions ran for 3 days with up to 10 dice reported in reward milestones; special Trader Network orders counted. Celebration Tour had five days of daily tasks, cumulative chest milestones reported at 5, 15, 30, 45, 70, with 10 Lucky Meal Vouchers at 70. Lucky Meal used vouchers for draws, with a reported 50-voucher spending milestone of 100 Wheat Coins, a 100-voucher milestone of 200 appearance tokens, and a 1,000-voucher milestone for Bountiful Ark. These numbers are historical creator observations, not developer-guaranteed or #1130 verified; transcript may confuse localized item names. The source does not establish exact shop price for Bountiful Ark, draw odds, exchange settlement or future recurrence. For separately documented Bazaar example prices, see limited.thanksgiving.",
+      "announced_schedule": [
+        {
+          "server_min": 1001,
+          "server_max": 1016,
+          "start": "2026-11-18",
+          "end": "2026-11-24"
+        },
+        {
+          "server_min": 1017,
+          "server_max": 1290,
+          "start": "2026-11-25",
+          "end": "2026-12-01"
+        }
+      ],
+      "reported_example": {
+        "logins_days": 5,
+        "day_one_dice": 3,
+        "harvest_packs_free_daily_dice": 2,
+        "harvest_points_example": 2000,
+        "reward_lucky_meal_vouchers": 3,
+        "commissions_days": 3,
+        "commissions_reported_max_dice": 10,
+        "celebration_tour_milestones": [
+          5,
+          15,
+          30,
+          45,
+          70
+        ],
+        "milestone_70_vouchers": 10,
+        "meal_draw_spend_milestones": [
+          {
+            "vouchers": 50,
+            "reward_wheat_coins": 100
+          },
+          {
+            "vouchers": 100,
+            "reward_appearance_tokens": 200
+          },
+          {
+            "vouchers": 1000,
+            "reward": "Bountiful Ark skin"
+          }
+        ]
+      },
+      "missing_fields": [
+        "exact UTC times and live event eligibility",
+        "voucher odds, exact price and currency conversion",
+        "verified localization, task quantities and full reward/market tables"
+      ]
+    },
+    {
+      "id": "festival.galactic_banquet",
+      "kind": "community_campaign",
+      "name": "Make it with Apples — Galactic Banquet contest and Galactic Fest reward announcement, November 2026",
+      "aliases": [
+        "galactic fest banquet",
+        "galactic banquet",
+        "make it with apples",
+        "apple contest"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "banquet_contest",
+        "banquet_results"
+      ],
+      "detail": "The community creative contest was scheduled from November 11, 2026 13:00 UTC until November 23, 2026 13:00 UTC. Entries needed an apple-themed harvest dish idea, but did not require cooking it. A written recipe, image, drawing, illustration, video or another creative format was allowed, submitted via official Discord; apple reactions were encouraged. The November 26 winner notice said rewards would be sent within the following 72 hours; that is a delivery estimate, NOT a mail claim deadline or assurance that every eligible person received the reward. A separate public code, GALACTICFEAST, was announced valid November 25 until December 8, 2026 at 23:59 UTC and is expired by its announced date. Reward contents or an individual prize claim window were not stated. Distinguish this community creative contest from in-game Thanksgiving Celebration/Bazaar. It has ended; not live redemption or Server #1130 verification.",
+      "announced_schedule": {
+        "contest_start_utc": "2026-11-11T13:00:00Z",
+        "contest_end_utc": "2026-11-23T13:00:00Z",
+        "winner_notice_date": "2026-11-26",
+        "announced_delivery_hours": 72,
+        "code_valid_from": "2026-11-25",
+        "code_valid_until_utc": "2026-12-08T23:59:00Z"
+      },
+      "missing_fields": [
+        "full judging rules and exact individual prize values",
+        "mail claim deadline and actual delivery verification"
+      ]
+    },
+    {
+      "id": "festival.community_awards",
+      "kind": "community_campaign",
+      "name": "Foundation Community Awards 2026 — Discord community voting periods",
+      "aliases": [
+        "foundation community awards",
+        "community awards 2026",
+        "community awards",
+        "foundation 2026 hall of fame",
+        "best flagship skin",
+        "best community event",
+        "best in game festival event",
+        "best in-game festival event"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "community_awards",
+        "community_awards_social"
+      ],
+      "detail": "The December 11 announcement invited players to vote for their favorites in three community-award categories: Best Flagship Skin December 11–17, 2026; Best Community Event December 17–24, 2026; Best In-Game Festival Event December 24–31, 2026. On December 20, the announced second voting period (Best Community Event) covers the current date; the final voting period is upcoming, not live verified. The announcement pointed to official Discord for voting instructions (https://discord.com/channels/1275441685031157902/1580870968388231199) and the FIRST round vote channel (https://discord.com/channels/1275441685031157902/1580874315736555650). Do not assume the first-round channel is the active vote for other rounds; use the current official Discord instructions. Exact UTC times, voting limits, later round channels, winners and participation rewards were not specified in the cited notice. Developers suggested results might influence 2027 content, not a binding promise to repeat a winner. This is a community vote, distinct from in-game ranking competitions; no Server #1130-specific live verification.",
+      "announced_schedule": [
+        {
+          "category": "Best Flagship Skin",
+          "start": "2026-12-11",
+          "end": "2026-12-17"
+        },
+        {
+          "category": "Best Community Event",
+          "start": "2026-12-17",
+          "end": "2026-12-24"
+        },
+        {
+          "category": "Best In-Game Festival Event",
+          "start": "2026-12-24",
+          "end": "2026-12-31"
+        }
+      ],
+      "missing_fields": [
+        "exact UTC opening/closing hours, vote limits and later round channels",
+        "winners and reward details"
       ]
     }
   ],
