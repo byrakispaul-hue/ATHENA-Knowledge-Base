@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.1.1",
   "dataset": "ATHENA Buildings and Mothership Development",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -17,13 +17,14 @@
       "title": "FunPlus — Epoch of Fusion Seed",
       "url": "https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue",
       "checked_at": "2026-12-20",
-      "note": "Published 2026-09-09. Use this over conflicting earlier community gates."
+      "note": "Published 2026-09-09. Original Epoch gate of 60% was lowered to 40% in subsequent developer release notes; other documented mechanics are retained."
     },
     "app": {
       "kind": "developer_release_notes",
       "title": "FunPlus — App Store release history",
-      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=mac",
-      "checked_at": "2026-12-20"
+      "url": "https://apps.apple.com/mg/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20",
+      "note": "Developer release history explicitly lowers the Epoch of Fusion Seed Combat Craft Modification prerequisite from 60% to 40%."
     },
     "home": {
       "kind": "developer_guide",
@@ -66,7 +67,7 @@
         "epoch",
         "home"
       ],
-      "detail": "Supplies operational Power to rooms, consuming Water. Core upgrades raise maximum Power output; room upgrades raise consumption. Core level affects eligible Home Port tiers. With Fusion Power Systems complete, the cap reaches 35.",
+      "detail": "Supplies operational Power to rooms, consuming Water. Core upgrades raise maximum Power output; room upgrades raise consumption. Core level affects eligible Home Port tiers. With Fusion Power Systems complete, the cap reaches 35. Energy Core level 33 unlocks the fourth Battle Queue.",
       "server_verified": false,
       "power_system_version": "1.0.88",
       "advanced_core_levels": [
@@ -81,7 +82,8 @@
       "scope": "Cap increments explicitly documented for levels 31–35; operating Power is not fleet combat Power.",
       "missing_fields": [
         "exact per-level costs, prerequisites, water consumption and Power output"
-      ]
+      ],
+      "fourth_battle_queue_core_level": 33
     },
     {
       "id": "building.crew_cabins",
@@ -214,15 +216,17 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "epoch"
+        "epoch",
+        "app"
       ],
-      "detail": "Availability requires both server week 27 or later and 60% progress in Combat Craft Modification. Completing Fusion Power Systems raises the Energy Core cap to level 35.",
+      "detail": "The original developer guide specifies server week 27 or later. Subsequent official release notes reduce the Combat Craft Modification prerequisite from 60% to 40%. Completing Fusion Power Systems raises the Energy Core cap to level 35.",
       "server_verified": false,
       "server_week": 27,
-      "combat_craft_modification_percent": 60,
+      "combat_craft_modification_percent": 40,
       "final_technology": "Fusion Power Systems",
       "unlocked_core_cap": 35,
-      "scope": "Developer guide supersedes community claims of an 80% Epoch gate. Current server eligibility unverified."
+      "scope": "Use 40%, not the superseded 60% or the separate 80% Specialization gate. Current server eligibility unverified.",
+      "previous_combat_craft_modification_percent": 60
     },
     {
       "id": "building.fusion_refinery",
@@ -319,9 +323,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "epoch"
+        "epoch",
+        "app"
       ],
-      "detail": "The three style-focused technology trees become available at 80% Combat Craft Modification progress. This is separate from the 60% Epoch threshold.",
+      "detail": "Three style-focused technology trees become available at 80% Combat Craft Modification progress. This is separate from the amended 40% Epoch threshold (originally 60%).",
       "server_verified": false,
       "combat_craft_modification_percent": 80,
       "styles": [
