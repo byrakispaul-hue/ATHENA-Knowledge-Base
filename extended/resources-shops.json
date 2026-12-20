@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Resources and Shops",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -139,6 +139,42 @@
       "kind": "developer_announcement_republished",
       "title": "Foundation official account — Bountiful Ark Thanksgiving announcement (archived)",
       "url": "https://www.instalker.org/FoundationGF_EN/status/2124865556310376645",
+      "checked_at": "2026-12-20"
+    },
+    "historical_port": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Official Home Port Guide (October 21, 2025)",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "territory_buffs": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Official Port Occupation Guide (October 21, 2025)",
+      "url": "https://www.foundation.game/en/news/official-guide-port-occupation",
+      "checked_at": "2026-12-20"
+    },
+    "status_release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history, War Frenzy, Interstellar Shelter and Prince's Decree changes",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=watch",
+      "checked_at": "2026-12-20"
+    },
+    "title_buffs": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Paths to Dominance (French edition)",
+      "url": "https://fgfwiki.com/fr/events/dominance",
+      "checked_at": "2026-12-20"
+    },
+    "region_item": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Change Server and Region Moves",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-change-server",
+      "checked_at": "2026-12-20"
+    },
+    "park_buffs": {
+      "kind": "community_gameplay_guide",
+      "title": "Top Game Strategies — Amusement Park Defense guide, November 8, 2026 capture",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-amusement-park-defense-event-guide-2026",
       "checked_at": "2026-12-20"
     }
   },
@@ -395,7 +431,7 @@
       "sources": [
         "speed"
       ],
-      "detail": "Observed Credit offers: Universal 800 per hour regular, discounted nine-hour bundle 4,320 total (480/hour, 40% off); queue-specific 400/hour at 50% off. Blackout exchange example: 10 Collector Orders for 15 minutes Universal = 40 Orders per hour. Use the actual matching queue.",
+      "detail": "Observed Credit offers: Universal 800 per hour regular, discounted nine-hour bundle 4,320 total (480/hour, 40% off); queue-specific 400/hour at 50% off. Blackout exchange example: 10 Collector Orders for 15 minutes Universal = 40 Orders per hour. Use the actual matching queue. Speed-up items remove specified time from an eligible active queue; Building, Technology and Shipbuilding speed-ups are queue-specific, whereas Universal speed-ups can be allocated to eligible queues. Compare remaining timer and the event's Points list, because not every type scores in every stage. Do not equate consuming a speed-up with activating a timed speed multiplier.",
       "server_verified": false,
       "credit_regular_universal_per_hour": 800,
       "credit_discount_universal_9h_total": 4320,
@@ -418,9 +454,10 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "finder"
+        "finder",
+        "ap"
       ],
-      "detail": "Reported natural recovery below cap: 20 AP/hour, potentially 480 per 24h if never capped. Three daily direct refills of 100 AP at 500, 1,000 and 1,500 Credits respectively (3,000 total for 300 AP). Blue potion = 10 AP; purple = 100. Verify the in-game timer and refill offers.",
+      "detail": "Reported natural recovery below cap: 20 AP/hour, potentially 480 per 24h if never capped. Three daily direct refills of 100 AP at 500, 1,000 and 1,500 Credits respectively (3,000 total for 300 AP). Blue potion = 10 AP; purple = 100. Verify the in-game timer and refill offers. FGF Deck reports that direct refill daily purchase limit does not prevent use of saved AP Potions; the guide mentions possible AP Potions in Home Port Dividends and qualifying event rewards, not guaranteed drops. This is separate from natural AP recovery pausing at its cap; a universal potion overflow rule is not established.",
       "server_verified": false,
       "natural_ap_hourly": 20,
       "natural_ap_24h_if_below_cap": 480,
@@ -541,6 +578,39 @@
       "server_verified": false,
       "example_score_per_voucher_spent": 1,
       "example_credits_per_unused_voucher": 10
+    },
+    {
+      "id": "economy.consumables",
+      "kind": "resource_shop",
+      "name": "Consumables, timed buffs and conditional bonuses: mechanics and limits",
+      "aliases": [
+        "consumables",
+        "temporary buffs",
+        "temporary bonuses",
+        "timed buffs",
+        "temporary boosts",
+        "buff duration",
+        "buff stacking",
+        "boost duration",
+        "verbrauchsgegenstande",
+        "αναλωσιμα",
+        "προσωρινα μπονους"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "finder",
+        "ap",
+        "speed",
+        "resources",
+        "historical_port",
+        "territory_buffs",
+        "status_release",
+        "title_buffs",
+        "region_item",
+        "park_buffs"
+      ],
+      "detail": "Distinguish disposable inventory items (AP Potions restore the listed points; speed-ups remove matching task time; Repair Modules are repair inputs; Hyperspace Teleport changes regional affiliation subject to eligibility) from time-limited, event-limited or conditional buffs and cooldowns. AP purchases have a reported three direct refills/day; saved potions can still be used after that purchase limit, subject to live item rules. Do not conflate AP refill purchase limit with balance cap or assume overflow. A speed-up is not an ongoing speed multiplier: use a matching queue and check event scoring. A Hyperspace Teleport is not a guaranteed server migration or ordinary tactical recall: reported regional move prerequisites are Energy Core 8+, not in a Commerce Guild, all fleets on standby. Conditional buffs: Home Port settlement benefits depend on chosen port, not timed inventory consumables; official Stellar Halo buffs of the same level do not stack. Historical title guide says hold a Counselor title before starting a construction/research task; construction benefit persists on that started task even if title later changes, but exact rules for each modifier or already-running tasks require verification. Version 1.1.36 states decree buffs and cooldowns no longer reset at start of Paths to Dominance while bounties still clear on reset. War Frenzy is a triggered PvP status, not a purchased consumable; it restricts recall, teleport, repair and (later release) star-system jumps. The 60-to-20 second change concerns Slow, not the total Frenzy timer. Aug 26 release notes state attacking a War Prism cancels Interstellar Shelter automatically; no verified universal shelter duration or purchasable shield inventory. Event buffs can be restricted to a stage/run: November 8 Amusement Park Defense Heartstring capture shows random cards and a tradeoff on Overclock Crit DMG (+35% ATK/INT, drains 50 energy every 5 seconds). Check actual buff tooltip, trigger, duration, eligible task, stacking rule, cooldown and expiry. There is no verified universal consumable list, combat-boost duration, activation cap, or additive/multiplicative stacking formula; no live #1130 check.",
+      "server_verified": false
     }
   ],
   "missing": [
@@ -548,6 +618,7 @@
     "Exhaustive item exchange and resource drop tables",
     "Current server-specific access, refresh and expiration rules",
     "Live production modifiers, actual net Water consumption, overall inventory and protection rules; exact offline accumulation behavior.",
-    "Complete cosmetic catalog, exact individual frame/skin stats, current prices, acquisition availability, and verified stacking formula."
+    "Complete cosmetic catalog, exact individual frame/skin stats, current prices, acquisition availability, and verified stacking formula.",
+    "Full timed combat boost inventory, activation/expiration durations, cooldowns, potion overflow and stacking rules for individual effects."
   ]
 }
