@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.13.0",
+  "catalog_version": "0.13.1",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -277,7 +277,8 @@
         {
           "id": "flagship.component_sources",
           "all": [
-            "flagship component|flaggschiff.*komponent|εξαρτημ.*ναυαρχ|ascendancy shrine|tribute vessel"
+            "flagship component|flaggschiff.*komponent|εξαρτημ.*ναυαρχ|ascendancy shrine|tribute vessel",
+            "^(?!.*shrine.*module)(?!.*module.*shrine)(?!.*tribute.*module)(?!.*module.*tribute).*|where.*flagship component|source.*flagship component"
           ]
         },
         {
