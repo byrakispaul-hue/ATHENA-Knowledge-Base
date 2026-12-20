@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Champion Weapons and Weapon Passes",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Named Champion Weapons, Style and role compatibility, exclusive availability and pass rotation; not a current stat or price table.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history, version 1.1.140",
+      "url": "https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "preview": {
+      "kind": "community_preview",
+      "title": "Frontier News — Exclusive Aliya and Eva Weapons Preview, July 2026",
+      "url": "https://murpo.com/news/exclusive-aliya-and-eva-weapons-preview",
+      "checked_at": "2026-12-20"
+    },
+    "wiki": {
+      "kind": "community_preview",
+      "title": "FGF Wiki — The Oathkeeper and the Stellar Edict",
+      "url": "https://fgfwiki.com/en/news/celestial-transmission-july-14-2026",
+      "checked_at": "2026-12-20"
+    },
+    "free": {
+      "kind": "developer_attributed_community_report",
+      "title": "Frontier News — Free Eva and Aliya Weapons, Arena Store availability",
+      "url": "https://murpo.com/news/free-ways-to-obtain-the-new-wepaons-for-eva-and-aliya",
+      "checked_at": "2026-12-20"
+    },
+    "deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Champion progression and weapon compatibility",
+      "url": "https://fgfdeck.com/guides/champion-progression",
+      "checked_at": "2026-12-20"
+    },
+    "oct": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — October 20, 2026 update notes",
+      "url": "https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "weapon.exclusive_unlock",
+      "name": "Aliya and Eva exclusive weapon availability",
+      "aliases": [
+        "champion exclusive weapons",
+        "exclusive champion weapons",
+        "fist of luminism",
+        "warden eva",
+        "aliya exclusive weapon",
+        "eva exclusive weapon"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Version 1.1.140 (August 26, 2026) lists Champion-exclusive weapons for Fist of Luminism — Aliya and Warden — Eva von Trier, available to servers open at least 27 weeks. This is separate from the earlier general Champion Weapon system unlock. Fragment descriptions were updated to show compatible role and Style.",
+      "minimum_server_age_weeks": 27,
+      "release_version": "1.1.140",
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.stellar",
+      "name": "Stellar Edict — Eva von Trier signature pistol",
+      "aliases": [
+        "stellar edict",
+        "eva weapon",
+        "eva von trier weapon",
+        "eva exclusive weapon",
+        "unbroken edict",
+        "pain protocol"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "preview",
+        "wiki"
+      ],
+      "detail": "July preview material names Eva's exclusive pistol Stellar Edict. The ground skill Unbroken Edict is described as a team INT buff following her tactical cast. The space skill Pain Protocol gives a movement-speed effect and an INT bonus associated with formation HP loss while active. Preview statistics were placeholders, not final values.",
+      "missing_fields": [
+        "exact multipliers",
+        "duration",
+        "current upgrade costs"
+      ],
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.glimmer",
+      "name": "Glimmer Oathkeeper — Aliya signature chakram",
+      "aliases": [
+        "glimmer oathkeeper",
+        "aliya weapon",
+        "aliya exclusive weapon",
+        "beacon of courage",
+        "walk in the light"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "preview",
+        "wiki"
+      ],
+      "detail": "July preview names Aliya's exclusive chakram Glimmer Oathkeeper. Ground skill Beacon of Courage is a team ATK buff following a tactical cast. Space skill Walk in the Light improves healing received and later gives a shield based on damage suffered while the effect was active. Numerical preview placeholders are not valid live statistics.",
+      "missing_fields": [
+        "exact multipliers",
+        "duration",
+        "shield formula",
+        "current upgrade costs"
+      ],
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.arena_route",
+      "name": "Reported free Arena Store route for Aliya and Eva weapons",
+      "aliases": [
+        "aliya weapon arena store",
+        "eva weapon arena store",
+        "stellar edict arena",
+        "glimmer oathkeeper arena",
+        "free exclusive weapons",
+        "arena weapon shop"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "free"
+      ],
+      "detail": "A July 21 community news article attributes to the developer a plan for the new Eva and Aliya weapons to appear in the Arena Store after its monthly refresh. This is historical attributed information; the current currency, price, stock and exact refresh schedule are unverified.",
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.particle_counterflow",
+      "name": "Particle Counterflow weapon compatibility",
+      "aliases": [
+        "particle counterflow",
+        "phade weapon",
+        "particle counterflow weapon"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck"
+      ],
+      "detail": "A community weapon guide identifies Particle Counterflow as Ion Support. Phade is a reported compatible user; its restricted skill is reported inactive when equipped by Jodie Béart. Check current role, Style and ground/space tooltips.",
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.particle_storm",
+      "name": "Particle Storm and Radiant Aurora weapon effects",
+      "aliases": [
+        "particle storm",
+        "radiant aurora",
+        "jodie weapon",
+        "lily weapon",
+        "kama moai weapon"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck"
+      ],
+      "detail": "Particle Storm is reported to be an Ion Attack weapon: Jodie, Lily and Kama Moai can use its cast-triggered damage effect. Radiant Aurora is described as setting up an ally's ability damage if Jodie acts before the ally. These are different roles, not a confirmed universal ranking. Exact values are not available.",
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.shock_force",
+      "name": "Shock Force compatibility and effect",
+      "aliases": [
+        "shock force",
+        "shock force weapon"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck"
+      ],
+      "detail": "The guide lists Shock Force as a Kinetic Attack weapon with a space cast-triggered extra-damage effect tied to formation INT. Exact scaling, compatible current champions and comparative performance are not established.",
+      "kind": "champion_weapon",
+      "server_verified": false
+    },
+    {
+      "id": "weapon.pass",
+      "name": "Weapon Pass rotation and limited packs",
+      "aliases": [
+        "weapon pass",
+        "champion weapon pass",
+        "weapon pass rotation",
+        "weapon pass weekly",
+        "champion weapon packs"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "oct"
+      ],
+      "detail": "October 20, 2026 update notes announced a Weapon Pass on a weekly rotation with other passes and announced weapon packs in Limited Time Value Packs. Prices, contents and current schedule are not established.",
+      "reported_pass_rotation_days": 7,
+      "kind": "champion_weapon",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Live weapon values, upgrade cost tables, acquisition prices and stock, weapon pass live schedule"
+  ]
+}
