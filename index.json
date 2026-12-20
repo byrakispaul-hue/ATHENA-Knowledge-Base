@@ -1,10 +1,10 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "language": "en",
   "files": [
     {
       "file": "resources.txt",
-      "topics": "Daily Activity Points, all five daily Activity Chests, Active Quest Chests, Unity Points, Unity Chests, Prince donations, daily activity rewards, daily economy (different from combat Action Points/AP). Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search, Daily Economy, daily Activity Chests and points, Unity Chests and Unity Points, daily Tribute Vessel and legendary excavation Credits, daily income and Guild Port income claims, Home Port dividend",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Daily Activity Points, all five daily Activity Chests, Active Quest Chests, Unity Points, Unity Chests, Prince donations, daily activity rewards, daily economy (different from combat Action Points/AP). Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search, Daily Economy, daily Activity Chests and points, Unity Chests and Unity Points, daily Tribute Vessel and legendary excavation Credits, daily income and Guild Port income claims, Home Port dividend",
       "status": "community_unverified"
     },
     {
@@ -39,12 +39,12 @@
     },
     {
       "file": "buildings.txt",
-      "topics": "Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed, Electromagnetic Shield Tower, Ore Refinery, seasonal building removal",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed, Electromagnetic Shield Tower, Ore Refinery, seasonal building removal",
       "status": "community_unverified"
     },
     {
       "file": "research.txt",
-      "topics": "Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities",
       "status": "community_unverified"
     },
     {
