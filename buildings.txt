@@ -1,4 +1,4 @@
-ATHENA Knowledge Base v0.2 | Buildings
+ATHENA Knowledge Base v0.3 | Buildings
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
@@ -153,7 +153,7 @@ Modification 40% (original 60% superseded by developer patch notes).
 Completing Fusion Power Systems raises the Energy Core cap to 35.
 Energy Core level 33 unlocks the fourth Battle Queue (fourth fleet).
 Fusion Seed Refinery: maximum six reactors (one initially, two from
-research and three from refinery upgrades).
+research and three from refinery upgrades). From completed Core 30 to 33 requires 15 Energy Slots; 30 to 35 requires 25, and 31 to 35 requires 20, excluding prerequisite rooms. No dependable exact Seed price table is established.
 Specialization technologies unlock at 80% Combat Craft Modification,
 separately from the Epoch requirement. No live Server #1130 verification.
 
@@ -173,3 +173,47 @@ https://donatmania.com/wiki/foundation-galactic-frontier/ship/energoyadro
 https://donatmania.com/wiki/foundation-galactic-frontier/ship/angar
 https://donatmania.com/wiki/foundation-galactic-frontier/ship/nauchnyy-centr
 https://donatmania.com/wiki/foundation-galactic-frontier/ship/dvigatel
+
+
+ADDITIONAL BASE ROOM TABLES (GAME VERSION 1.1.233)
+
+DonatMania lists 19 base room types, now covered by level tables in extended/buildings.json. Costs are per room and individual level transition, timers before bonuses; sum only levels above the starting level through the target. English room labels are descriptive translations. Not official or verified in the current Server #1130 client. The community chart's 19 room types do not count later buildings and do not necessarily equal total room instances.
+
+Examples for a SINGLE room from Level 29 to 30:
+Crew Cabin: 1,231,800 Metal, 2,874,000 Water; 1d 17h 17m; reported construction time reduction at Lv30 is 4,400 seconds (1h 13m 20s). Two cabin instances are reported; precise stacking unknown.
+Cargo Hold: 1,847,600 Metal, 4,311,000 Water; 2d 13h 56m; +300 reported fleet cargo capacity, not a percent or guaranteed payout.
+Repair Cabin: 28,740,000 Metal, 19,160,000 Water; 4d 22h 55m; produces 2,088 Repair Modules/hour and stores 150,336 according to the chart, not direct heal amount.
+Recruitment Hall: 1,847,600 Metal, 4,311,000 Water; 2d 13h 56m; reported free-recruitment wait reduction 360 minutes, not final cooldown.
+Each Kinetic, Beam (Photon) and Ion Shipyard: 21,678,200 Metal, 14,452,100 Water; 7d 10h 22m; reported +15% corresponding craft production speed. The three charts match except Beam level 4 time (80s instead of 75s). A historical community screen report gives Energy Core 31 as prerequisite for Shipyard 30→31; later stage costs are not established.
+Smelter: 4,105,800 Water; 1d 17h 17m; production 32,400 Metal/hour and storage 388,800 Metal.
+Water Circulation System: 4,105,800 Metal; same timer; production 32,400 Water/hour and storage 388,800 Water.
+Galley: 4,105,800 Water; same timer; production 6,480 Food/hour and storage 77,760 Food. The three room charts show one cost material each.
+Guild Communication Office: 5,542,800 Metal, 12,933,000 Water; 7d 17h 48m; reported help time reduction 136 seconds.
+Trade Network: same cost and timer; reported protected resource capacity 559,000; exact protection conditions unknown.
+Main Weapon: 41,057,100 Metal, 27,371,400 Water; 13d 18h 19m; reported flagship +750 ATK and +750 INT.
+Self-Defense Artillery: 9,032,600 Metal, 6,021,800 Water; 3d 2h 19m; +600 DEF and +450 INT for the first room OR +600 DEF and +450 ATK for the second. Cost per room, not both. Gray's Cabin shares this cost/time but its chart does not list a stat benefit. The figures are reported bonuses, not a total fleet stat or guaranteed damage.
+
+Advanced Kinetic Center, Beam Center and Ion Center are reported to improve their matching fleet Style, separate from normal Shipyards and Mastery research. Exact bonus values, power requirements, costs and levels are not established. A historical August 2026 unaffiliated configuration upload describes two Fusion Reactor upgrade cost types: three Metal variant slots and three Water variant slots; actual numeric upgrade tables are not readable in its public preview, and live applicability is unverified. Do not invent Seed costs or exact room prerequisites.
+
+Source: DonatMania — 19 base room tables and calculator:
+https://donatmania.com/wiki/foundation-galactic-frontier/ship
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/artilleriya-dlya-samozaschity
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/gruzovoy-otsek
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/zal-dlya-verbovki
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/ionnaya-verf
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/kambuz
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/kayuta-grey
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/kineticheskaya-verf
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/osnovnoe-orudie
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/otdel-svyazi-gildii
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/otsek-dlya-ekipazha
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/plavilnya
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/remontnyy-otsek
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/sistema-cirkulyacii-vody
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/torgovaya-set
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/fotonnaya-verf
+Advanced sources:
+https://murpo.com/news/core-35-arrives
+https://fgfwiki.com/en/guides/fusion-seed-guide
+https://www.studocu.com/row/document/indian-school-wadi-kabir-international/english/foundation-galactic-frontier-new-research-building-costs-2026/177073955
+https://topgamestrategies.com/guide/foundation-galactic-frontier-troops-army-building-guide
