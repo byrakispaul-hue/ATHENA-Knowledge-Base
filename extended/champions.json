@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.7.0",
+  "dataset_version": "0.8.0",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -107,6 +107,18 @@
       "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
       "checked_at": "2026-12-20",
       "note": "Community report includes developer-attributed announcement; numerical ability values not stated."
+    },
+    "deck_formations": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Fleet Formations",
+      "url": "https://fgfdeck.com/guides/fleet-formations",
+      "checked_at": "2026-12-20"
+    },
+    "kinetic_builds": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Kinetic vs Beam vs Ion",
+      "url": "https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-kinetic-vs-beam-vs-ion",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -315,6 +327,14 @@
           "sources": [
             "official_app_patch"
           ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck fourth-queue two-Kinetic-fleet example: Eva von Trier, Zora Dominii, Killer Bee (unordered); other fleet Riian Dessos, Lani Verita, Cocoon. Protection can be redistributed; not a universal best team.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
+          ]
         }
       ],
       "missing_fields": [
@@ -408,6 +428,14 @@
           "verification": "officially_documented",
           "sources": [
             "official_steam_launch"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck fourth-queue two-Kinetic-fleet example: Eva von Trier, Zora Dominii, Killer Bee (unordered); other fleet Riian Dessos, Lani Verita, Cocoon. Protection can be redistributed; not a universal best team.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
           ]
         }
       ],
@@ -590,6 +618,15 @@
           "sources": [
             "deck_progression"
           ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck Ionic example Ajita → Jodie Béart → Lily; Jodie before Lily when Radiant Aurora is active to benefit from its damage window.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations",
+            "deck_progression"
+          ]
         }
       ],
       "missing_fields": [
@@ -648,6 +685,14 @@
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck early Kinetic trio and fourth-queue second Kinetic fleet example: Riian Dessos, Lani Verita, Cocoon (unordered); first fleet Eva von Trier, Zora Dominii, Killer Bee. Adapt to account investment and protection needs.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
           ]
         }
       ],
@@ -743,6 +788,23 @@
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck fourth-queue two-Kinetic-fleet example: Eva von Trier, Zora Dominii, Killer Bee (unordered); other fleet Riian Dessos, Lani Verita, Cocoon. Protection can be redistributed; not a universal best team.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "Historical damage-oriented Kinetic order: Killer Bee → Eva von Trier → Zora Dominii; protection alternative Killer Bee → Zora → Cocoon. Corrosive Swarm setup before multi-hit damage; actual output depends on skill levels, weapons and opponents.",
+          "verification": "community_unverified",
+          "sources": [
+            "kinetic_builds",
+            "deck_progression"
           ]
         }
       ],
@@ -983,6 +1045,14 @@
           "sources": [
             "deck_progression"
           ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck early Kinetic trio and fourth-queue second Kinetic fleet example: Riian Dessos, Lani Verita, Cocoon (unordered); first fleet Eva von Trier, Zora Dominii, Killer Bee. Adapt to account investment and protection needs.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
+          ]
         }
       ],
       "missing_fields": [
@@ -1056,6 +1126,14 @@
           "verification": "community_unverified",
           "sources": [
             "deck_progression"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "FGF Deck early Kinetic trio and fourth-queue second Kinetic fleet example: Riian Dessos, Lani Verita, Cocoon (unordered); first fleet Eva von Trier, Zora Dominii, Killer Bee. Adapt to account investment and protection needs.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
           ]
         }
       ],
@@ -1256,6 +1334,14 @@
           "sources": [
             "deck_recruitment"
           ]
+        },
+        {
+          "field": "formation_context",
+          "value": "Community late-game Beam example: Aliya's Beam Sync before Ramos Moai's Final Radiance; the latter benefits against low-HP opponents. Not universal.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
         }
       ],
       "missing_fields": [
@@ -1335,6 +1421,14 @@
           "verification": "community_unverified",
           "sources": [
             "teresa_update"
+          ]
+        },
+        {
+          "field": "formation_context",
+          "value": "Community protector option alongside a healer; Emergency Intervention defers incoming damage to create healing time, not a guaranteed flat damage reduction.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
           ]
         }
       ],
