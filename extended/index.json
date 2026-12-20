@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.20.0",
+  "catalog_version": "0.21.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4181,6 +4181,125 @@
           "all": [
             "port parade|parade race",
             "skip|stop|quest|reward|blocked"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guild-duel-scoring",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/guild-duel-scoring.json",
+      "topic": "Commerce Guild Duel League tasks, rankings and rewards, Weapon Prism scoring and Interstellar Shelter",
+      "entities": [
+        {
+          "id": "duel.weapon_prisms",
+          "terms": [
+            "weapon prism scoring",
+            "weapon prism points",
+            "weapon prisms",
+            "weapon energy core points",
+            "weapon energy cores scoring",
+            "weapon energy cores duel"
+          ]
+        },
+        {
+          "id": "duel.shelter",
+          "terms": [
+            "war prism shelter",
+            "interstellar shelter",
+            "war prism protection",
+            "war prism shield"
+          ]
+        },
+        {
+          "id": "duel.league_access",
+          "terms": [
+            "duel league tab",
+            "duel league access",
+            "duel league reward track",
+            "duel league individual rewards",
+            "duel league guild rewards"
+          ]
+        },
+        {
+          "id": "duel.valiant_gold",
+          "terms": [
+            "valiant gold",
+            "duel league starting points",
+            "duel league rank points",
+            "duel league rank threshold"
+          ]
+        },
+        {
+          "id": "duel.league_tasks",
+          "terms": [
+            "duel league assists",
+            "duel league donations",
+            "duel league glory",
+            "duel league tasks",
+            "duel league individual points"
+          ]
+        },
+        {
+          "id": "duel.league_rewards",
+          "terms": [
+            "duel league reward",
+            "duel league rewards",
+            "duel league valor",
+            "duel league prismatic cores",
+            "duel league milestone"
+          ]
+        },
+        {
+          "id": "duel.warzone_mobilization",
+          "terms": [
+            "warzone mobilization",
+            "dominion warzone mobilization",
+            "warzone preparation points",
+            "warzone preparation requirements"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "duel.weapon_prisms",
+          "all": [
+            "weapon prism|weapon energy core",
+            "duel|points|scor|tuesday|friday"
+          ]
+        },
+        {
+          "id": "duel.shelter",
+          "all": [
+            "war prism",
+            "shelter|shield|protection"
+          ]
+        },
+        {
+          "id": "duel.league_access",
+          "all": [
+            "duel league",
+            "where|access|open|tab|separate|track"
+          ]
+        },
+        {
+          "id": "duel.valiant_gold",
+          "all": [
+            "duel league",
+            "rank|starting|placement|threshold"
+          ]
+        },
+        {
+          "id": "duel.league_tasks",
+          "all": [
+            "duel league",
+            "assist|donat|glory|task"
+          ]
+        },
+        {
+          "id": "duel.league_rewards",
+          "all": [
+            "duel league",
+            "reward|valor|prismatic|payout"
           ]
         }
       ]
