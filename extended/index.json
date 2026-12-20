@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.19.0",
+  "catalog_version": "0.19.1",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -2995,7 +2995,8 @@
           "id": "territory.battle",
           "all": [
             "port|planet|fortress|hafen",
-            "final blow|last hit|who wins|most damage|one hour|battle time|assault|siegt|τελευταιο.*χτυπ"
+            "final blow|last hit|who wins|most damage|one hour|battle time|assault|siegt|τελευταιο.*χτυπ",
+            "^(?!.*\\bport raid\\b)(?!.*\\bport commander\\b).*|port occupation|fortress|planet port|star port|war declaration"
           ]
         },
         {
