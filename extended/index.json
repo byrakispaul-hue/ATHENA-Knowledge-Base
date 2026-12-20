@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.23.0",
+  "catalog_version": "0.24.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4566,6 +4566,102 @@
           ]
         }
       ]
+    },
+    {
+      "id": "social-interface",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/social-interface.json",
+      "topic": "Friends, chat privacy, reporting, Encyclopedia and character interface",
+      "entities": [
+        {
+          "id": "social.friends",
+          "terms": [
+            "friends system",
+            "friend list",
+            "friends list",
+            "add friends",
+            "add a friend",
+            "manage friends",
+            "friendship system",
+            "freundesliste",
+            "λιστα φιλων",
+            "προσθηκη φιλου"
+          ]
+        },
+        {
+          "id": "social.chat_privacy",
+          "terms": [
+            "chat settings",
+            "private messages",
+            "private message",
+            "friend requests",
+            "friend request",
+            "minimum chat level",
+            "chat level requirement",
+            "private messaging",
+            "chat privacy",
+            "chat einstellungen",
+            "freundschaftsanfragen",
+            "ιδιωτικα μηνυματα",
+            "αιτηματα φιλιας"
+          ]
+        },
+        {
+          "id": "social.reporting",
+          "terms": [
+            "reporting system",
+            "report a player",
+            "report player",
+            "report inappropriate avatars",
+            "report an avatar",
+            "inappropriate avatar",
+            "inappropriate avatars",
+            "inappropriate name",
+            "inappropriate names",
+            "report chat",
+            "block player",
+            "block a player",
+            "spieler melden",
+            "spieler blockieren",
+            "αναφορα παικτη",
+            "μπλοκαρισμα παικτη"
+          ]
+        },
+        {
+          "id": "social.encyclopedia",
+          "terms": [
+            "encyclopedia galactica",
+            "in game encyclopedia",
+            "game encyclopedia",
+            "galactic encyclopedia",
+            "ενκυκλοπαιδεια galactica",
+            "enzyklopadie galactica"
+          ]
+        },
+        {
+          "id": "social.character_sort",
+          "terms": [
+            "character management",
+            "character list sorting",
+            "recent characters",
+            "most recently logged in",
+            "sort my characters",
+            "character sorting",
+            "charakterverwaltung",
+            "διαχειριση χαρακτηρων"
+          ]
+        },
+        {
+          "id": "social.notifications",
+          "terms": [
+            "scrolling notifications",
+            "scrolling notification",
+            "close notifications",
+            "notification close button",
+            "scrollende benachrichtigungen"
+          ]
+        }
+      ],
+      "rules": []
     }
   ]
 }
