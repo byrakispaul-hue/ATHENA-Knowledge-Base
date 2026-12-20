@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Season 2",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -53,6 +53,12 @@
       "kind": "developer_faq_republished",
       "title": "FoundationGF_EN — Settlement FAQ (social post mirror)",
       "url": "https://www.sotwe.com/FoundationGF_EN?lang=en",
+      "checked_at": "2026-12-20"
+    },
+    "aromabloom_guide": {
+      "kind": "community_guide",
+      "title": "Frontier News — Aromabloom Trade War: weekly defence event",
+      "url": "https://murpo.com/news/aromabloom-trade-war-your-commerce-guild-s-new-weekly-defence-event-explained",
       "checked_at": "2026-12-20"
     }
   },
@@ -215,18 +221,38 @@
         "aromabloom event",
         "aromabloom handelskrieg"
       ],
-      "verification": "officially_documented",
+      "verification": "community_unverified",
       "sources": [
         "launch",
-        "trailer"
+        "trailer",
+        "aromabloom_guide"
       ],
-      "detail": "A guild PvE activity where members use clues to locate treasures, analyze them at their station, and defend them from NPC Ascendancy fleets.",
+      "detail": "The developer announced Aromabloom Trade War as a Season 2 guild PvE activity involving treasure discovery, analysis and defence against NPC Ascendancy fleets. A Frontier News community launch guide reports that a Commerce Guild must have at least 20 members and at least one captured, non-neutral planet designated as its Commerce Guild Hub. Trader Commissions increase Chest Analysis; an administrator may launch or schedule the event at 100% or greater analysis, but not while the Hub is under a war declaration. The guide reports one launch and reward claim per week, and unused analysis carries to the next cycle. The event occurs near the Hub with a three-minute preparation phase and up to 30 minutes of defence; it ends when all enemies are defeated, chest integrity falls to zero, or time expires. Reported reward rating thresholds based on remaining chest integrity: C=0%, B=1–49%, A=50–79%, S=80–99%, SS=100% or higher. These detailed requirements and ratings are historical community-reported values, not verified in the live international client on Server #1130. Check the current event eligibility screen.",
       "server_verified": false,
       "missing_fields": [
-        "event schedule",
-        "reward tables",
+        "live event schedule and eligibility",
+        "exact reward amounts",
         "exact wave requirements"
-      ]
+      ],
+      "reported_eligibility": {
+        "minimum_guild_members": 20,
+        "minimum_non_neutral_planets": 1,
+        "planet_must_be_guild_hub": true,
+        "minimum_chest_analysis_percent": 100,
+        "hub_under_war_declaration_allowed": false,
+        "verification": "community_unverified",
+        "source": "aromabloom_guide"
+      },
+      "reported_preparation_minutes": 3,
+      "reported_max_defence_minutes": 30,
+      "reported_launches_per_week": 1,
+      "reported_integrity_ratings": {
+        "C": "0%",
+        "B": "1–49%",
+        "A": "50–79%",
+        "S": "80–99%",
+        "SS": "100% or higher"
+      }
     },
     {
       "id": "season.occupation",
