@@ -131,7 +131,7 @@ ACCURACY AND LIMITATIONS
 Building priorities are recommendations,
 not mandatory progression requirements.
 
-Exact construction costs, upgrade durations,
+Exact official/live construction costs and upgrade durations,
 maximum levels and percentage bonuses
 must be verified in-game.
 
@@ -162,3 +162,14 @@ https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-batt
 
 Developer release history (40% correction):
 https://apps.apple.com/mg/app/foundation-galactic-frontier/id6737595599?platform=ipad
+
+COMMUNITY BUILDING COST TABLES — GAME VERSION 1.1.233 (2026-12-20)
+These numeric examples are from DonatMania, not official/live values. Each price covers the single transition to the listed level; base duration excludes modifiers. For multi-level calculations add only transitions after the starting level up to the target. JSON building records contain level-by-level rows; do not extrapolate to levels 31–35 or invent costs for unseen rooms.
+Energy Core 19→20: 4,862,300 Metal and the same Water, 6 days 42 minutes; 24→25: 22,318,800 each, 19 days 19 hours 5 minutes; 29→30: 82,114,200 each, 41 days 6 hours 57 minutes, champion cap 150, flagship cap 30. Advanced official level 35 unlock remains separate.
+Hangar and Research Center 29→30: each 9,237,900 Metal, 21,555,000 Water, 12 days 21 hours 40 minutes. Research Center level 30 reports +6% research speed. Hangar level 30 reports capacity indicator 60 for Combat Craft; not a verified interpretation of total reserve capacity.
+Engine 29→30: 10,948,600 each Metal and Water, 5 days 12 hours 7 minutes; reported speed increase 48,000 m/s in game display units.
+Sources:
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/energoyadro
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/angar
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/nauchnyy-centr
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/dvigatel
