@@ -1,5 +1,5 @@
 {
-  "version": "0.31.0",
+  "version": "0.32.0",
   "language": "en",
   "files": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "file": "research.txt",
-      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Research, technology, Computing Nexus, resistance, Fusion Seeds, economic research, combat research, Guild technology, research priorities, Epoch research costs and prerequisites, Mastery specialization, Kinetic and Beam technology levels, Computational Components and base research time",
       "status": "community_unverified"
     },
     {
