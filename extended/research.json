@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Research and Technology",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Supplementary research records. Existing research.txt and buildings dataset retained. Not an exhaustive technology database.",
+  "verification_labels": {
+    "officially_documented": "Developer documentation, not a live check of Server #1130.",
+    "community_unverified": "Historical community reports or advice; not official confirmation."
+  },
+  "sources": {
+    "epoch": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Epoch of Fusion Seed",
+      "url": "https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue",
+      "checked_at": "2026-12-20",
+      "note": "Original 60% gate superseded by subsequent official release notes."
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "guide": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Research Guide",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/guide/foundation-galactic-frontier-research-guide",
+      "checked_at": "2026-12-20",
+      "note": "Based on one player's account, historical figures and recommendations, not universally validated."
+    },
+    "troops": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Combat Craft progression",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-troops-army-building-guide",
+      "checked_at": "2026-12-20"
+    },
+    "season": {
+      "kind": "developer_announcement",
+      "title": "FunPlus — Season Two announcement",
+      "url": "https://funplus.com/foundation-galactic-frontier-soars-into-season-two/",
+      "checked_at": "2026-12-20"
+    },
+    "resistance": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Season 2",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "research.overview",
+      "kind": "research_mechanic",
+      "name": "Research Center and research trees",
+      "aliases": [
+        "research center unlock",
+        "research centre unlock",
+        "research trees",
+        "technology trees",
+        "research tree overview",
+        "forschungszentrum freischalten",
+        "forschungsbaume",
+        "δεντρα ερευνας",
+        "κεντρο ερευνας ξεκλειδωμα"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide",
+        "epoch"
+      ],
+      "detail": "A community account describes four earlier branches: Economic Development, Combat Craft, Commerce Guild Duel and Combat Craft Modification. The developer later documented Epoch of Fusion Seed and three style specializations. The exact initial building unlock level and full present-day roster are not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact Research Center unlock level",
+        "complete current tree roster"
+      ]
+    },
+    {
+      "id": "research.economic",
+      "kind": "research_mechanic",
+      "name": "Economic Development",
+      "aliases": [
+        "economic development",
+        "economic research",
+        "resource research",
+        "wirtschaftliche entwicklung",
+        "οικονομικη αναπτυξη",
+        "ricerca economica",
+        "desarrollo economico"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "Research supporting income and development efficiency is a common early-game priority. A community guide reports benefits for research, building, repairs and trade; its suggested completion target is about 70%, not an unlock requirement.",
+      "server_verified": false,
+      "recommended_example_completion_percent": 70,
+      "missing_fields": [
+        "verified per-node costs",
+        "current bonuses by level"
+      ]
+    },
+    {
+      "id": "research.design_instruments",
+      "kind": "research_mechanic",
+      "name": "Cutting-edge Instruments",
+      "aliases": [
+        "cutting edge instruments",
+        "cutting-edge instruments",
+        "research instruments",
+        "instrumente",
+        "οργανα ερευνας"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "A player's guide recommends the second or third level of the advanced instruments tier and reports a research-speed bonus of roughly 15% at that benchmark. Do not treat this as an official per-level bonus.",
+      "server_verified": false,
+      "reported_example_bonus_percent": 15,
+      "missing_fields": [
+        "current per-level bonus",
+        "node prerequisites"
+      ]
+    },
+    {
+      "id": "research.guild_duel",
+      "kind": "research_mechanic",
+      "name": "Commerce Guild Duel research",
+      "aliases": [
+        "commerce guild duel research",
+        "guild duel research",
+        "duel research tree",
+        "nine chests",
+        "9 chests",
+        "ninth chest",
+        "9th chest",
+        "gildenduell forschung",
+        "εννεα σεντουκια",
+        "9 σεντουκια"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "A community guide reports nine reward chests unlocked through three research tiers. One historical example lists 500 Computational Components in the ninth chest alongside other rewards. Reward contents and research requirements may vary.",
+      "server_verified": false,
+      "reported_chests": 9,
+      "reported_ninth_chest_components": 500,
+      "missing_fields": [
+        "current chest contents",
+        "exact tier costs"
+      ]
+    },
+    {
+      "id": "research.mobilization",
+      "kind": "research_mechanic",
+      "name": "Mobilization Expert",
+      "aliases": [
+        "mobilization expert",
+        "mobilisation expert",
+        "mobilisierungsexperte",
+        "ειδικος κινητοποιησης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "One player guide reports that level 15 gives a 75% point bonus toward Commerce Guild Duel chests. This is a historical player-reported benchmark, not an official server-specific guarantee.",
+      "server_verified": false,
+      "reported_level": 15,
+      "reported_point_bonus_percent": 75,
+      "missing_fields": [
+        "verified scaling",
+        "current bonus cap"
+      ]
+    },
+    {
+      "id": "research.combat",
+      "kind": "research_mechanic",
+      "name": "Combat Craft research",
+      "aliases": [
+        "combat craft research",
+        "flagship combat craft",
+        "craft research",
+        "ship combat research",
+        "combat research",
+        "kampfschiff forschung",
+        "ερευνα μαχης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "A community guide describes research for unit HP, command and combat attributes; it prioritizes survivability and the main fleet's Style. This is strategic advice, not a mandatory node order.",
+      "server_verified": false,
+      "missing_fields": [
+        "verified node stats and prerequisite chain"
+      ]
+    },
+    {
+      "id": "research.modification",
+      "kind": "research_mechanic",
+      "name": "Combat Craft Modification",
+      "aliases": [
+        "combat craft modification",
+        "kampfschiffmodifikation",
+        "kampfmodifikation",
+        "τροποποιηση σκαφων μαχης"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch",
+        "patch"
+      ],
+      "detail": "This technology tree gates two distinct advanced research systems: the documented Epoch threshold is now 40%, whereas the original developer guide gives 80% for the three Style specializations. The thresholds are not evidence of a Tier 7 craft unlock.",
+      "server_verified": false,
+      "epoch_progress_percent": 40,
+      "specialization_progress_percent": 80,
+      "missing_fields": [
+        "complete node roster and prerequisites"
+      ]
+    },
+    {
+      "id": "research.t7",
+      "kind": "research_mechanic",
+      "name": "Tier 7 Combat Craft progression",
+      "aliases": [
+        "tier 7",
+        "t7",
+        "tier seven",
+        "stufe 7 kampfschiffe",
+        "tier 7 ships",
+        "σκαφη επιπεδου 7"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide",
+        "troops"
+      ],
+      "detail": "Community guidance links advanced craft availability with Combat Craft Modification and other required research. There is no verified complete official T7 prerequisite chain in these references. Check the locked T7 craft's actual Technology requirement in the game.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact required nodes and levels",
+        "Energy Core or shipyard requirements",
+        "costs"
+      ]
+    },
+    {
+      "id": "research.speed",
+      "kind": "research_mechanic",
+      "name": "Research speed bonuses",
+      "aliases": [
+        "research speed",
+        "research counselor",
+        "construction counselor",
+        "dual crown",
+        "forschungsgeschwindigkeit",
+        "forschungsberater",
+        "ταχυτητα ερευνας"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "A player guide reports Zarthus roles and a cosmetic frame as possible research-speed sources. Example figures: Research Counselor 20%, Construction Counselor 10%, Dual Crown frame 5%. These are unverified on the current server. Do not assume a speed bonus is an equivalent percentage reduction in duration.",
+      "server_verified": false,
+      "reported_examples": [
+        {
+          "name": "Research Counselor",
+          "research_speed_percent": 20
+        },
+        {
+          "name": "Construction Counselor",
+          "research_speed_percent": 10
+        },
+        {
+          "name": "Dual Crown",
+          "research_speed_percent": 5
+        }
+      ],
+      "missing_fields": [
+        "live eligibility",
+        "verified stacking formula"
+      ]
+    },
+    {
+      "id": "research.fusion_power",
+      "kind": "research_mechanic",
+      "name": "Fusion Power Systems",
+      "aliases": [
+        "fusion power systems",
+        "fusion power system",
+        "fusion seed final technology",
+        "final epoch technology",
+        "fusion energy research"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch"
+      ],
+      "detail": "The last technology of Epoch of Fusion Seed enables Energy Core progression up to level 35. Raising the core to 33 then enables the fourth fleet.",
+      "server_verified": false,
+      "energy_core_cap": 35,
+      "fourth_queue_level": 33,
+      "missing_fields": [
+        "individual technology costs and timers"
+      ]
+    },
+    {
+      "id": "research.magnetic",
+      "kind": "research_mechanic",
+      "name": "Season 2 Magnetic Resistance",
+      "aliases": [
+        "magnetic resistance",
+        "magnetic storm resistance",
+        "magnetic storms",
+        "electromagnetic shield tower",
+        "magnetischer widerstand",
+        "magnetsturm",
+        "μαγνητικη αντισταση",
+        "μαγνητικες καταιγιδες"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "season"
+      ],
+      "detail": "Season 2 storms impair fleet performance in PvE. Seasonal activities supply materials for upgrading resistance facilities, which counter the storm penalty. This is a seasonal building mechanic; do not assume there is a specific ordinary research node for it.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server eligibility",
+        "exact thresholds and damage formula"
+      ]
+    },
+    {
+      "id": "research.magnetic_example",
+      "kind": "research_mechanic",
+      "name": "Season 2 resistance building example",
+      "aliases": [
+        "shield tower level 5",
+        "electromagnetic shield tower level 5",
+        "550 resistance"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "resistance"
+      ],
+      "detail": "A community guide records 550 resistance from a level-5 Electromagnetic Shield Tower in one gameplay example. Treat this as an observed historical value only.",
+      "server_verified": false,
+      "reported_level": 5,
+      "reported_resistance": 550,
+      "missing_fields": [
+        "verified upgrade table",
+        "live server values"
+      ]
+    }
+  ],
+  "missing": [
+    "Complete node-by-level cost, duration and prerequisite tables",
+    "Verified Computing Nexus adviser mechanics",
+    "Current Server #1130 progression"
+  ]
+}
