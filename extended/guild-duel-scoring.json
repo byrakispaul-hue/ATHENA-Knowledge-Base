@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "guild-duel-scoring",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Commerce Guild Duel League rewards, rank and task examples, weapon scoring, War Prism protection and Warzone Mobilization.",
+  "scope": "Commerce Guild Duel League rewards, rank and task examples, weapon scoring, War Prism protection and Warzone Mobilization. Historical event-specific Battlefield Showdown travel and return controls.",
   "verification_labels": {
     "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
     "developer_attributed": "Developer material reported by a third party, not live verified.",
@@ -23,6 +23,12 @@
       "kind": "community_guide",
       "title": "FGF fan wiki — Commerce Guild Duel League Rewards Guide",
       "url": "https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-commerce-guild-duel",
+      "checked_at": "2026-12-20"
+    },
+    "fr_travel": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity — Guild vs Guild guide (Server #1142)",
+      "url": "https://www.friguides.com/gvg.html",
       "checked_at": "2026-12-20"
     }
   },
@@ -157,10 +163,37 @@
       ],
       "detail": "Developer notes announced an accompanying Warzone Mobilization event and reduced daily point thresholds in Dominion Warzone preparation. Exact thresholds, rewards and current availability are not documented in this entry.",
       "server_verified": false
+    },
+    {
+      "id": "duel.travel",
+      "kind": "event_mechanic",
+      "name": "Duel Day Battlefield Showdown travel and return",
+      "aliases": [
+        "battlefield showdown",
+        "battlefield showdown teleport",
+        "duel day teleport",
+        "duel day travel",
+        "duel day return home",
+        "guild duel teleport"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "fr_travel",
+        "patch"
+      ],
+      "detail": "The historical [FR] Infinity Server #1142 Guild vs Guild guide describes entering the opposing territory in the event via Battlefield Showdown → View → Teleport, and returning using the Home button above the chat window. This is the event-specific travel interface, not permanent Interstellar Migration, Hyperspace Teleport or Home Port Recall. This guide does not establish current eligibility, travel quota, cooldown, duration, cost, destination availability or that a return is always possible under combat restrictions. Developer notes state War Prism attacks cancel Interstellar Shelter; check the current status and event rules before moving or attacking. Observe Server #1130 and AOTA rules and applicable diplomacy; do not assume event entry authorizes attacks on protected targets. Check current Duel Day interface; no live Server #1130 verification.",
+      "server_verified": false,
+      "reported_entry_path": [
+        "Battlefield Showdown",
+        "View",
+        "Teleport"
+      ],
+      "reported_return_control": "Home button above chat"
     }
   ],
   "missing": [
     "Live server #1130 league tasks, reward tables and scoring values",
-    "Current league placement formula and higher rank thresholds"
+    "Current league placement formula and higher rank thresholds",
+    "Current Battlefield Showdown availability, transport limits, cost, timing and return eligibility."
   ]
 }
