@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Disciple Hunting Grounds",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Disciple Hunting Grounds scheduling, Glory collection, event-specific combat changes and reward context; does not establish server-local rules.",
+  "verification_labels": {
+    "officially_documented": "Developer notes; historical, not checked live on Server #1130.",
+    "community_unverified": "Community information; not verified on Server #1130."
+  },
+  "sources": {
+    "guide": {
+      "kind": "community_guide",
+      "title": "Clashiverse — Foundation Galactic Frontier beginner's guide",
+      "url": "https://clashiverse.com/foundation-galactic-frontier-wiki-beginners-guide/",
+      "checked_at": "2026-12-20"
+    },
+    "video": {
+      "kind": "community_video",
+      "title": "Cukuplah Bang — Top 100 Day 6 gameplay demonstration",
+      "url": "https://www.youtube.com/watch?v=Vy87RB72h5g",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history, version 1.0.27 (November 13, 2025)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=vision",
+      "checked_at": "2026-12-20"
+    },
+    "deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Snakebite comprehensive guide",
+      "url": "https://fgfdeck.com/guides/snakebite",
+      "checked_at": "2026-12-20"
+    },
+    "guild": {
+      "kind": "community_guild_guide",
+      "title": "SonneARK member guide — Server 1155 example, page 7",
+      "url": "https://sonneark.eu/downloads/sonneark-guide-en.pdf#page=7",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "hunt.schedule",
+      "name": "Disciple Hunting Grounds schedule and rotation",
+      "aliases": [
+        "disciple hunting grounds",
+        "hunting grounds",
+        "hunting ground",
+        "disciple hunting",
+        "jagdgrunde",
+        "κυνηγοτοποι",
+        "κυνηγοτοπος"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide"
+      ],
+      "detail": "A historical guide describes a one-day event recurring at two-week intervals, with active combat areas changing every three hours. Check the current event timetable and server eligibility.",
+      "reported_recurrence_days": 14,
+      "reported_event_duration_hours": 24,
+      "reported_zone_rotation_hours": 3,
+      "missing_fields": [
+        "current schedule",
+        "server-specific starting time",
+        "unlock requirement"
+      ],
+      "kind": "hunting_grounds_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "hunt.orbs",
+      "name": "Glory Orbs and Energy Bodies",
+      "aliases": [
+        "glory orb",
+        "glory orbs",
+        "energy body",
+        "energy bodies",
+        "stellar eruption",
+        "stellar eruptions",
+        "erupting stars",
+        "disciple hunting grounds",
+        "hunting grounds"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide",
+        "video"
+      ],
+      "detail": "A community gameplay video demonstrates gathering Energy Bodies (also called Glory Orbs) associated with erupting stars. Collecting these and participating in PvP are reported ways to earn Glory. Orb gathering can be an alternative to initiating PvP. The exact scoring, amount per orb and collection limits are not established.",
+      "missing_fields": [
+        "orb points",
+        "orb collection cap",
+        "eruption spawn schedule"
+      ],
+      "kind": "hunting_grounds_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "hunt.frenzy",
+      "name": "War Frenzy in Disciple Hunting Grounds",
+      "aliases": [
+        "hunting grounds war frenzy",
+        "disciple war frenzy",
+        "hunting grounds slow",
+        "hunting grounds flanked",
+        "special war frenzy"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Version 1.0.27 developer notes removed the event-specific War Frenzy and slow effect associated with being flanked. The ordinary War Frenzy system is used instead. This does not mean the event has no War Frenzy: standard restrictions on recall, teleportation and repair still apply when it is active.",
+      "special_flank_effect_removed": true,
+      "standard_war_frenzy_applies": true,
+      "missing_fields": [
+        "current live implementation",
+        "total War Frenzy duration"
+      ],
+      "kind": "hunting_grounds_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "hunt.rewards",
+      "name": "Hunting Grounds rewards and Top 100 overlap",
+      "aliases": [
+        "hunting grounds rewards",
+        "hunting grounds ranking",
+        "hunting grounds portrait",
+        "disciple hunting rewards",
+        "hunting grounds glory",
+        "top 100 hunting grounds",
+        "galactic showdown hunting grounds"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guide",
+        "video",
+        "deck"
+      ],
+      "detail": "Community guides describe portrait rewards and Glory from the event. A January 2026 gameplay example shows orb collection and consensual PvP contributing during Top 100 Galactic Traders Day 6. Check the live scoring screens for whether Glory counts toward both reward tracks; exact ranking tiers, buff values and score conversion are not verified.",
+      "missing_fields": [
+        "current ranking reward tiers",
+        "portrait eligibility",
+        "current Top 100 scoring multiplier"
+      ],
+      "kind": "hunting_grounds_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "hunt.etiquette",
+      "name": "Hunting Grounds rules and local server agreements",
+      "aliases": [
+        "hunting grounds rules",
+        "hunting grounds etiquette",
+        "hunting grounds passive",
+        "hunting grounds pvp zones",
+        "gu",
+        "epunamun",
+        "apedemak",
+        "kibuka",
+        "friendly pvp",
+        "passive systems"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck",
+        "guild"
+      ],
+      "detail": "Community material recommends respecting local server etiquette and avoiding unwanted fights. One guild's published arrangements for Server 1155 illustrate that local assignments and restrictions vary. They are not rules for Server #1130. For Gu, Epunamun, Apedemak and Kibuka, consult the current approved AOTA/server announcements rather than treating game mechanics as proof of local PvP permission.",
+      "missing_fields": [
+        "current Server #1130 rules",
+        "current permitted zones",
+        "current alliance agreements"
+      ],
+      "kind": "hunting_grounds_mechanic",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Live event schedule, numerical orb rewards, exact ranking rewards and current server-local arrangements"
+  ]
+}
