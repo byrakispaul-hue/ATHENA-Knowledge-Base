@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.2.1",
+  "catalog_version": "0.3.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -513,6 +513,212 @@
           "all": [
             "building|gebaude|κτιρι|κτιρ",
             "priority|priorit|first|προτεραιο|πρωτ|upgrade order|build order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/research.json",
+      "topic": "Research trees, technology priorities, research speed, advanced and seasonal progression",
+      "entities": [
+        {
+          "id": "research.overview",
+          "terms": [
+            "research center unlock",
+            "research centre unlock",
+            "research trees",
+            "technology trees",
+            "research tree overview",
+            "forschungszentrum freischalten",
+            "forschungsbaume",
+            "δεντρα ερευνας",
+            "κεντρο ερευνας ξεκλειδωμα"
+          ]
+        },
+        {
+          "id": "research.economic",
+          "terms": [
+            "economic development",
+            "economic research",
+            "resource research",
+            "wirtschaftliche entwicklung",
+            "οικονομικη αναπτυξη",
+            "ricerca economica",
+            "desarrollo economico"
+          ]
+        },
+        {
+          "id": "research.design_instruments",
+          "terms": [
+            "cutting edge instruments",
+            "research instruments",
+            "instrumente",
+            "οργανα ερευνας"
+          ]
+        },
+        {
+          "id": "research.guild_duel",
+          "terms": [
+            "commerce guild duel research",
+            "guild duel research",
+            "duel research tree",
+            "nine chests",
+            "9 chests",
+            "ninth chest",
+            "9th chest",
+            "gildenduell forschung",
+            "εννεα σεντουκια",
+            "9 σεντουκια"
+          ]
+        },
+        {
+          "id": "research.mobilization",
+          "terms": [
+            "mobilization expert",
+            "mobilisation expert",
+            "mobilisierungsexperte",
+            "ειδικος κινητοποιησης"
+          ]
+        },
+        {
+          "id": "research.combat",
+          "terms": [
+            "combat craft research",
+            "flagship combat craft",
+            "craft research",
+            "ship combat research",
+            "combat research",
+            "kampfschiff forschung",
+            "ερευνα μαχης"
+          ]
+        },
+        {
+          "id": "research.modification",
+          "terms": [
+            "combat craft modification",
+            "kampfschiffmodifikation",
+            "kampfmodifikation",
+            "τροποποιηση σκαφων μαχης"
+          ]
+        },
+        {
+          "id": "research.t7",
+          "terms": [
+            "tier 7",
+            "t7",
+            "tier seven",
+            "stufe 7 kampfschiffe",
+            "tier 7 ships",
+            "σκαφη επιπεδου 7"
+          ]
+        },
+        {
+          "id": "research.speed",
+          "terms": [
+            "research speed",
+            "research counselor",
+            "construction counselor",
+            "dual crown",
+            "forschungsgeschwindigkeit",
+            "forschungsberater",
+            "ταχυτητα ερευνας"
+          ]
+        },
+        {
+          "id": "research.fusion_power",
+          "terms": [
+            "fusion power systems",
+            "fusion power system",
+            "fusion seed final technology",
+            "final epoch technology",
+            "fusion energy research"
+          ]
+        },
+        {
+          "id": "research.magnetic",
+          "terms": [
+            "magnetic resistance",
+            "magnetic storm resistance",
+            "magnetic storms",
+            "electromagnetic shield tower",
+            "magnetischer widerstand",
+            "magnetsturm",
+            "μαγνητικη αντισταση",
+            "μαγνητικες καταιγιδες"
+          ]
+        },
+        {
+          "id": "research.magnetic_example",
+          "terms": [
+            "shield tower level 5",
+            "electromagnetic shield tower level 5",
+            "550 resistance"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "research.overview",
+          "all": [
+            "research tree|technology tree|research cent(er|re)|forschungsbaum|forschungszentrum|δεντρ.*ερευν|κεντρ.*ερευν"
+          ]
+        },
+        {
+          "id": "research.economic",
+          "all": [
+            "research|forschung|ερευν",
+            "early|beginner|first|economic|economy|priority|anfang|wirtschaft|πρωτ|αρχ|οικονομ"
+          ]
+        },
+        {
+          "id": "research.guild_duel",
+          "all": [
+            "commerce guild duel|guild duel|gildenduell|μονομαχ.*συμμαχ",
+            "research|technolog|chest|forschung|truhe|ερευν|σεντουκ"
+          ]
+        },
+        {
+          "id": "research.combat",
+          "all": [
+            "combat craft|flagship combat|kampfschiff|σκαφ.*μαχ",
+            "research|forschung|ερευν",
+            "hp|health|command|priority|stat|lebenspunkte|προτεραιο|ζωη"
+          ]
+        },
+        {
+          "id": "research.modification",
+          "all": [
+            "combat craft modification",
+            "unlock|gate|threshold|progress|40|60|80|freischalt|ξεκλειδ"
+          ]
+        },
+        {
+          "id": "research.speed",
+          "all": [
+            "research|forschung|ερευν",
+            "speed|boost|bonus|faster|geschwindigkeit|ταχυτη|γρηγο"
+          ]
+        },
+        {
+          "id": "research.fusion_power",
+          "all": [
+            "fusion seed|epoch",
+            "last tech|final tech|level cap|cap.*35|τελευται.*τεχνολογ"
+          ]
+        },
+        {
+          "id": "research.magnetic",
+          "all": [
+            "magnetic|magnetisch|μαγνητικ",
+            "resistance|storm|widerstand|sturm|αντιστα|καταιγ"
+          ]
+        },
+        {
+          "id": "research.magnetic_example",
+          "all": [
+            "electromagnetic shield tower|shield tower|abschirmturm|πυργ.*ασπιδ",
+            "level 5|lvl 5|stufe 5|επιπεδ.*5|550"
           ]
         }
       ]
