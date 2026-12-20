@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.7.0",
+  "catalog_version": "0.8.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1722,6 +1722,296 @@
           "all": [
             "commerce guild duel|guild duel",
             "sunday|stand down|loss|friday|war prism|sonntag|κυριακ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combat-mechanics",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/combat-mechanics.json",
+      "topic": "Combat, Combat Craft and fleet mechanics",
+      "entities": [
+        {
+          "id": "combat.counter",
+          "terms": [
+            "energy counter system",
+            "energy counter cycle",
+            "energy matchup",
+            "energy type counter",
+            "damage type counter",
+            "konter system",
+            "κυκλος ενεργειας"
+          ]
+        },
+        {
+          "id": "combat.synergy",
+          "terms": [
+            "matching champion bonus",
+            "champion energy matching",
+            "same energy type bonus",
+            "champion synergy bonus",
+            "energie bonus",
+            "μπονους ιδιας ενεργειας"
+          ]
+        },
+        {
+          "id": "combat.stats",
+          "terms": [
+            "combat attributes",
+            "combat stats meaning",
+            "damage reduction",
+            "schadensreduktion",
+            "χαρακτηριστικα μαχης",
+            "μειωση ζημιας"
+          ]
+        },
+        {
+          "id": "combat.core",
+          "terms": [
+            "fleet damage style",
+            "fleet combat style",
+            "style damage bonus",
+            "style counter bonus"
+          ]
+        },
+        {
+          "id": "combat.order",
+          "terms": [
+            "champion activation order",
+            "skill activation order",
+            "left to right",
+            "skill sequence",
+            "reihenfolge der fahigkeiten",
+            "σειρα ενεργοποιησης"
+          ]
+        },
+        {
+          "id": "combat.formations",
+          "terms": [
+            "fleet formation examples",
+            "example beam fleet",
+            "example kinetic fleet",
+            "example ionic fleet",
+            "best beam trio",
+            "best kinetic trio",
+            "best ionic trio"
+          ]
+        },
+        {
+          "id": "combat.timeline",
+          "terms": [
+            "combat timeline",
+            "combat timing",
+            "normal attack interval",
+            "counterattack timing",
+            "champion attack interval"
+          ]
+        },
+        {
+          "id": "combat.cp",
+          "terms": [
+            "command point advantage",
+            "command points advantage",
+            "command point difference",
+            "command point bonus",
+            "cp advantage",
+            "cp difference",
+            "command points",
+            "kommandopunkte",
+            "ποντοι διοικησης"
+          ]
+        },
+        {
+          "id": "combat.craft_early",
+          "terms": [
+            "maia",
+            "spindle k93",
+            "double edged sword",
+            "beggar",
+            "gazer g21",
+            "garrison craft",
+            "flagellant 56",
+            "solar flare t32",
+            "raven craft",
+            "army ant gi",
+            "sunspot zu",
+            "nyx 96"
+          ]
+        },
+        {
+          "id": "combat.craft_t5",
+          "terms": [
+            "t5 combat craft",
+            "tier 5 combat craft",
+            "misfortune craft",
+            "scarab craft",
+            "erebus 67",
+            "misfortune",
+            "scarab"
+          ]
+        },
+        {
+          "id": "combat.craft_late",
+          "terms": [
+            "star fountain",
+            "fortune craft",
+            "judgment craft",
+            "tier 7 combat craft",
+            "t7 combat craft",
+            "tier 6 combat craft",
+            "t6 combat craft"
+          ]
+        },
+        {
+          "id": "combat.frenzy",
+          "terms": [
+            "war frenzy",
+            "war frenzy restrictions",
+            "kriegsraserei",
+            "πολεμικη φρενιτιδα"
+          ]
+        },
+        {
+          "id": "combat.home_logistics",
+          "terms": [
+            "home port logistics",
+            "major damage",
+            "home port recall",
+            "home port teleport",
+            "fleet recall",
+            "fleet redeploy"
+          ]
+        },
+        {
+          "id": "combat.repair",
+          "terms": [
+            "home port repair",
+            "passive repair",
+            "fleet durability repair",
+            "repair modules",
+            "fleet repair",
+            "repair module"
+          ]
+        },
+        {
+          "id": "combat.rally",
+          "terms": [
+            "rally embark now",
+            "rally participant reward",
+            "rally reward after defeat",
+            "rally participant defeated"
+          ]
+        },
+        {
+          "id": "combat.tribute_speed",
+          "terms": [
+            "tribute rally speedups",
+            "tribute vessel speedups",
+            "tribute rally speed ups"
+          ]
+        },
+        {
+          "id": "combat.glory",
+          "terms": [
+            "glory decay",
+            "glory decay exemption",
+            "ruhmverfall"
+          ]
+        },
+        {
+          "id": "combat.halo",
+          "terms": [
+            "stellar halo",
+            "stellar halo buffs",
+            "stellar halo stacking"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "combat.counter",
+          "all": [
+            "counter|strong against|weak against|beats|advantage|kontert|schwach gegen|stark gegen|αντιμετωπιζ|εναντιον",
+            "beam|kinetic|ionic|\\bion\\b|energy type|ενεργ"
+          ]
+        },
+        {
+          "id": "combat.synergy",
+          "all": [
+            "same energy|matching champion|matching energy|gleiche energie|ιδια ενεργ",
+            "bonus|two|three|2|3|μπόνους|μπονους"
+          ]
+        },
+        {
+          "id": "combat.stats",
+          "all": [
+            "what does|what is|meaning|define|difference|bedeutet|τι ειναι|τι σημαινει",
+            "\\batk\\b|\\bdef\\b|\\bint\\b|\\bdr\\b"
+          ]
+        },
+        {
+          "id": "combat.core",
+          "all": [
+            "stack|combine|additive|total bonus",
+            "style|energy counter"
+          ]
+        },
+        {
+          "id": "combat.order",
+          "all": [
+            "champion|skill|ability|formation",
+            "activation order|activate first|slot order|reihenfolge|σειρα"
+          ]
+        },
+        {
+          "id": "combat.formations",
+          "all": [
+            "example|recommend|suggest|build|best",
+            "beam trio|kinetic trio|ionic trio|beam formation|kinetic formation|ionic formation"
+          ]
+        },
+        {
+          "id": "combat.timeline",
+          "all": [
+            "how often|interval|every|timing|frequency",
+            "normal attack|counterattack|champion ability|champion skills"
+          ]
+        },
+        {
+          "id": "combat.craft_early",
+          "all": [
+            "combat craft|kampfschiff|σκαφ.*μαχ",
+            "tier 1|tier 2|tier 3|tier 4|\\bt1\\b|\\bt2\\b|\\bt3\\b|\\bt4\\b"
+          ]
+        },
+        {
+          "id": "combat.craft_t5",
+          "all": [
+            "tier 5|\\bt5\\b",
+            "craft|ship|beam|kinetic|ionic|\\bion\\b|σκαφ"
+          ]
+        },
+        {
+          "id": "combat.craft_late",
+          "all": [
+            "tier 6|tier 7|\\bt6\\b|\\bt7\\b",
+            "craft|ship|beam|kinetic|ionic|\\bion\\b|unlock|σκαφ"
+          ]
+        },
+        {
+          "id": "combat.rally",
+          "all": [
+            "rally",
+            "defeated|destroyed|lost fleet|embark now",
+            "reward|participant|join|embark"
+          ]
+        },
+        {
+          "id": "combat.tribute_speed",
+          "all": [
+            "tribute",
+            "speed up|speedup|shipbuilding",
+            "rally|vessel"
           ]
         }
       ]
