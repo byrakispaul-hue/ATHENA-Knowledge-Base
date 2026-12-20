@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Guilds and Alliances",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -41,6 +41,24 @@
       "title": "FGF Deck — Universal Champion Shards",
       "url": "https://fgfdeck.com/guides/universal-champion-shards",
       "checked_at": "2026-12-20"
+    },
+    "port": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Port Occupation",
+      "url": "https://www.foundation.game/en/news/official-guide-port-occupation",
+      "checked_at": "2026-12-20"
+    },
+    "ranks": {
+      "kind": "community_forum",
+      "title": "Reddit — Guild ranks (January 2026)",
+      "url": "https://www.reddit.com/r/FoundationGFrontier/comments/1q1fkgk/guild_ranks/",
+      "checked_at": "2026-12-20"
+    },
+    "income": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Where to Get Resources",
+      "url": "https://fgfdeck.com/where-to-get",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -56,15 +74,24 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "official"
+        "official",
+        "change"
       ],
-      "detail": "Guild membership enables shared benefits, coordinated battles and member-only events. Players may apply to an existing guild, request an invitation or establish their own.",
+      "detail": "Guild membership enables shared benefits, coordinated battles and member-only events. Players may apply to an existing guild, request an invitation or establish their own. A community guide interpreting a screenshot in the official 10 Tips article reports an example level 15 guild with 105 of 132 membership slots occupied. This is a historical example (community_unverified), not proof of a universal level 15 capacity or a complete level-by-level table.",
       "server_verified": false,
       "missing_fields": [
         "entry restrictions",
         "creation cost",
         "membership cap by level"
-      ]
+      ],
+      "reported_screenshot_example": {
+        "guild_level": 15,
+        "members": 105,
+        "displayed_capacity": 132,
+        "verification": "community_unverified",
+        "source": "change",
+        "server_verified": false
+      }
     },
     {
       "id": "guild.leaving",
@@ -118,9 +145,11 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "release"
+        "release",
+        "port",
+        "ranks"
       ],
-      "detail": "Rank R4 and R5 guild officers received the ability to cancel rally deployments begun by members.",
+      "detail": "Rank R4 and R5 guild officers received the ability to cancel rally deployments begun by members. The developer's Port Occupation guide also identifies the Chairman and Executive Manager as able to declare war. A January 2026 community discussion identifies R5 as Chairman and R4 as Executive Manager, reporting R4 authority to remove members, change ranks, send guild mail or announcements and adjust recruitment messages. Posts disagree about editing guild identity/flag settings; a later reply reports R5-only flag/name/colors. Treat those community claims as unverified. R1–R3 may be used by individual guilds to distinguish activity, but a universal permission matrix is not established; guild-specific rank policy is not a game rule.",
       "server_verified": false,
       "missing_fields": [
         "complete rank permission matrix"
@@ -210,7 +239,7 @@
       "sources": [
         "release"
       ],
-      "detail": "Commerce Guild Technology enables polls and urgent notices. Announcements allow reactions and comments. Later improvements add secret voting that hides each player's choice, and administrators can post polls or announcements into the guild channel.",
+      "detail": "Commerce Guild Technology enables polls and urgent notices. Announcements allow reactions and comments. Later improvements add secret voting that hides each player's choice, and administrators can post polls or announcements into the guild channel. Developer release notes also describe a Guild To-Do List interface and entry points that show the event schedule.",
       "server_verified": false,
       "missing_fields": [
         "exact technology unlock level",
@@ -336,14 +365,23 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "vouchers"
+        "vouchers",
+        "income"
       ],
-      "detail": "A community guide recommends contributing to guild research and participating in eligible Ascendancy Shrine and Tribute Vessel battles to accumulate vouchers. Reward amounts and eligibility should be checked in the game.",
+      "detail": "A community guide recommends contributing to guild research and participating in eligible Ascendancy Shrine and Tribute Vessel battles to accumulate vouchers. Reward amounts and eligibility should be checked in the game. FGF Deck also reports 2,500 Guild Vouchers per eligible Ascendancy Shrine assist, for ten eligible assists (25,000 per day, or 175,000 across seven days if all opportunities are completed). This historical community estimate is not the research-donation rate and is not verified for Server #1130.",
       "server_verified": false,
       "missing_fields": [
         "daily donation cap",
         "voucher amount per donation"
-      ]
+      ],
+      "reported_shrine_assist_vouchers": {
+        "per_eligible_assist": 2500,
+        "eligible_assists_per_day": 10,
+        "daily_total": 25000,
+        "seven_day_total": 175000,
+        "source": "income",
+        "verification": "community_unverified"
+      }
     }
   ],
   "missing": [
