@@ -1,5 +1,5 @@
 ATHENA Knowledge Base v0.2 | Fleets
-Updated: 2026-12-16
+Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
 FLEET OVERVIEW
@@ -278,3 +278,11 @@ DonatMania — Combat Craft Modification research: https://donatmania.com/wiki/f
 DonatMania — economic research: https://donatmania.com/wiki/foundation-galactic-frontier/research
 
 RALLY AND MOVEMENT MECHANICS: Historical developer notes prohibit star-system jumps, recalls, teleport and repairs during active War Frenzy. Version 1.1.0 also allows R4/R5 guild officers to cancel member-started rallies; later timer update replaced 15 minutes with 3 and reduced automatic-join recovery wait. Defeated participants remain reward eligible when a rally succeeds, subject to event-specific limits. A player Arms Race guide reports host-stat benefits and suggests matching the host's type, but the complete stat inheritance calculation and universal rally capacity are unverified. Home Port recall charges regenerate every 15 minutes under the developer guide; this is not a repair timer. Sources: https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad ; https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-arms-race ; https://www.foundation.game/en/news/official-guide-home-port . Not live-verified on Server #1130.
+
+FLEET FORMATIONS AND CHAMPION SYNERGIES — 2026-12-20
+FGF Deck community examples, left to right: Beam Aliya → Doug Rockwell → Evan Rogers; Kinetic Eva von Trier → Cocoon → Zora Dominii; Ionic Ajita → Jodie Béart → Lily. With active Radiant Aurora, put Jodie before Lily to exploit the reported damage window. Match compatible cores, Combat Craft and Champion styles; choose by upgrade investment, current skills, protection/healing needs and opponents.
+FOURTH BATTLE QUEUE: FGF Deck community guide places this at Energy Core 33. Two Kinetic fleets are suggested if six developed compatible Champions are available: (1) Eva von Trier, Zora Dominii, Killer Bee; (2) Riian Dessos, Lani Verita, Cocoon. These lists specify membership, not compulsory slot order. Swap Killer Bee/Cocoon if protection needs differ. A fourth fleet need not be Kinetic; use the style with a developed second trio. Three matching Champions in each fleet activate the documented 20% ATK/DEF/INT matching-style bonus, not a guaranteed 20% damage increase.
+A historical Kinetic community build orders Killer Bee → Eva → Zora for damage, or Killer Bee → Zora → Cocoon for protection. Official Steam launch announcement documents an unordered Eva/Zora/Cocoon lineup, not a universal optimal cast sequence.
+Hull assignment depends on rank, abilities, gear and actual roster, not a permanent required style. Historical high-investment wiki example: Kinetic Gungnir with Killer Bee, Beam Gram. Opportunity missile/ATK synergy and Demerzel enemy ATK/INT suppression may influence hull choice.
+No universal PvP/PvE optimum, mandatory roster, or Server #1130 verified outcome is established. Use battle reports and current in-game abilities.
+Sources: https://fgfdeck.com/guides/fleet-formations ; https://fgfdeck.com/guides/champion-progression ; https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-kinetic-vs-beam-vs-ion ; https://www.foundation.game/en/news/official-guide-mastering-fleet-power ; https://steamcommunity.com/app/4223760/allnews/ ; https://fgfwiki.com/en/guides/gungnir-guide
