@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Ground Combat and Prime Radiant",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Ground squad tactics, Prime Radiant, Strikeback, story milestones and Combat Lab; excludes existing fleet formulas and other event records.",
+  "scope": "Ground squad tactics, Prime Radiant, Strikeback, story milestones and Combat Lab; excludes existing fleet formulas and other event records. Includes observed Amusement Park Defense Heartstring run buffs as event-specific examples.",
   "verification_labels": {
     "officially_documented": "Developer material; not checked live on Server #1130.",
     "developer_attributed": "Developer announcement republished by a third party; historical and not live verified.",
@@ -83,6 +83,12 @@
       "kind": "developer_guide",
       "title": "FunPlus — 10 Tips",
       "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "park_capture": {
+      "kind": "community_gameplay_guide",
+      "title": "Top Game Strategies — Amusement Park Defense Event Guide, November 8, 2026 gameplay capture",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-amusement-park-defense-event-guide-2026",
       "checked_at": "2026-12-20"
     }
   },
@@ -379,12 +385,43 @@
         "delivery timing",
         "current season rules"
       ]
+    },
+    {
+      "id": "ground.park_buffs",
+      "kind": "ground_mechanic",
+      "name": "Amusement Park Defense Heartstring and random temporary buff cards",
+      "aliases": [
+        "heartstring",
+        "overclock crit dmg",
+        "heartstring inspire",
+        "heartstring resonance",
+        "damage buff card",
+        "amusement park defense buff",
+        "champion defense tower",
+        "crew defense tower"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "park_capture"
+      ],
+      "detail": "November 8, 2026 community footage, Heartstring theme: the Main Champion links to the nearest Champion Defense Tower, not a Crew tower; exact retarget timing is unknown. Main Champion levels through cumulative kills and chooses one of three random cards per level-up. Champion Tower gold upgrades also offer one of three random buffs, whereas Crew Towers gain base stats and a weapon effect choice at level 4. Observed cards: Damage gives +15% ATK/INT; Overclock Crit DMG gives +35% ATK/INT but loses 50 energy every 5 seconds. Heartstring Inspire gives the bonded target +15% ATK/INT. Resonance: critical strikes grant the bonded target +0.1% Crit Rate; exact stacking/trigger limits unverified. Active Ability auto-casts at full energy (distinct from the general December update auto-cast setting); Active Ability DMG card was described as increasing ATK and INT by 60 for 10 seconds after active-ability use; source did not establish its unit, so do not claim a percentage. Support reroll cost of 10 stage gold was observed once, not universal. These are run-specific historical card effects, not permanent account or fleet stats. A second rotating theme was introduced in November; its rules may differ. No fixed sequence, guaranteed offers, universal best card, or live Server #1130 verification.",
+      "server_verified": false,
+      "damage_atk_int_percent": 15,
+      "overclock_atk_int_percent": 35,
+      "overclock_energy_loss": 50,
+      "overclock_energy_loss_interval_seconds": 5,
+      "inspire_bonded_atk_int_percent": 15,
+      "resonance_bonded_crit_rate_percent": 0.1,
+      "main_champion_random_choices": 3,
+      "crew_weapon_selection_level": 4,
+      "observed_support_reroll_stage_gold": 10
     }
   ],
   "missing": [
     "Prime Radiant exact unlock and stage rewards, AFK cap",
     "Strikeback exact unlock, AP costs and stage rewards",
     "Combat Lab current server availability",
-    "Full ground skill and damage formulas"
+    "Full ground skill and damage formulas",
+    "Current Amusement Park Defense cards, second theme rules, exact link retargeting/stacking and live values."
   ]
 }
