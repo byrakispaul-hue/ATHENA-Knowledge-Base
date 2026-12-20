@@ -316,3 +316,7 @@ https://apps.apple.com/in/app/foundation-galactic-frontier/id6737595599
 Technology and Crew is a reported event scoring category, often day 3, in Top 100 Galactic Traders and Commerce Guild Duel. Check current Points before using Technology materials, Beacons or Echoes; score values and timing depend on the live stage.
 https://fgfdeck.com/guides/event-calendar
 Crew Nexus/Echo Hubs are distinct from Research Computing Nexus. No reliable current Research Computing Nexus adviser-slot table, unlock requirements, bonuses or costs have been established. Do not apply Echo Hub slot or material rules to Computing Nexus. No full crew star-upgrade cost table or roster verified on Server #1130.
+
+BATTLE TRIAL — HISTORICAL UNIVERSAL FRAGMENT REWARD EXAMPLES
+FGF Deck's captures show 4 Legendary universal fragments on the full Difficulty I track and 5 on II. Level 16 gives 8 Epic universal fragments in I and 10 in II. Difficulty III shows 2 Legendary universal fragments at level 16 and 5 at level 24 (7 total); level 28 gives 27 Deep Space Beacons. Difficulties IX and X each show 6 Legendary universal fragments at level 16, but full-track totals are not established. These are historical community examples, not current Server #1130 rewards. Inspect the Solo rewards before confirming a difficulty.
+Source: https://fgfdeck.com/guides/universal-champion-shards
