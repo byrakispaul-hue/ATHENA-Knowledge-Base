@@ -1,5 +1,5 @@
 {
-  "version": "0.9",
+  "version": "0.10",
   "language": "en",
   "files": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "file": "champions.txt",
-      "topics": "Champions, heroes, abilities, skills, synergy, crew, energy compatibility, promotion, Champion development, combinations",
+      "topics": "Champions, heroes, abilities, skills, synergy, crew, energy compatibility, promotion, Champion development, combinations, Heroic Crew, Construction Crew, crew recruitment, Warrior and Sage crew, crew Nexus and Echo Hub",
       "status": "community_unverified"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "file": "resources.txt",
-      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources",
+      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space",
       "status": "community_unverified"
     },
     {
