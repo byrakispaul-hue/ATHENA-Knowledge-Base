@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.22.0",
+  "catalog_version": "0.23.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4439,6 +4439,130 @@
           "all": [
             "daily|per day",
             "free credits|credits.*earn|earn.*credits|speedup|speed up|total income"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "account-client",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/account-client.json",
+      "topic": "Account and client support",
+      "entities": [
+        {
+          "id": "account.binding",
+          "terms": [
+            "bind account",
+            "bind my account",
+            "bind my game account",
+            "account binding",
+            "account linking",
+            "link my account",
+            "link my game account",
+            "konto verknupfen",
+            "konto binden",
+            "συνδεση λογαριασμου"
+          ]
+        },
+        {
+          "id": "account.cross_platform",
+          "terms": [
+            "cross platform progress",
+            "cross save",
+            "shared progress",
+            "same account on pc",
+            "same account on mobile",
+            "account on another device",
+            "play on pc and mobile",
+            "standalone pc client",
+            "official pc client"
+          ]
+        },
+        {
+          "id": "account.steam",
+          "terms": [
+            "steam account",
+            "steam client",
+            "steam version",
+            "steam login",
+            "steam cross save",
+            "steam mobile account",
+            "steam pc",
+            "steam deck",
+            "steam"
+          ]
+        },
+        {
+          "id": "account.safe_transfer",
+          "terms": [
+            "change device",
+            "switch device",
+            "transfer account to pc",
+            "transfer account to new phone",
+            "new phone account",
+            "lost account",
+            "wrong account",
+            "account recovery"
+          ]
+        },
+        {
+          "id": "account.repair_client",
+          "terms": [
+            "repair button",
+            "corrupted game resources",
+            "corrupt game files",
+            "repair game files",
+            "repair client",
+            "client repair",
+            "game resource repair",
+            "repair installation",
+            "spiel reparieren"
+          ]
+        },
+        {
+          "id": "account.chat_shortcut",
+          "terms": [
+            "chat shortcut",
+            "chat keyboard shortcut",
+            "enter key chat",
+            "desktop chat input",
+            "pc chat shortcut",
+            "mac chat shortcut"
+          ]
+        },
+        {
+          "id": "account.support",
+          "terms": [
+            "game support",
+            "funplus support",
+            "customer support",
+            "support email",
+            "report a bug",
+            "report inappropriate behavior",
+            "contact support",
+            "kundendienst"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "account.binding",
+          "all": [
+            "bind|link",
+            "account|konto"
+          ]
+        },
+        {
+          "id": "account.cross_platform",
+          "all": [
+            "same account|same progress",
+            "windows|macos|android|ios|computer|phone"
+          ]
+        },
+        {
+          "id": "account.repair_client",
+          "all": [
+            "repair",
+            "game files|game resources|client"
           ]
         }
       ]
