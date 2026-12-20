@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Flagship Components",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Component mechanics, examples and resource budgeting. Separate from hull promotion and champion progression.",
+  "verification_labels": {
+    "officially_documented": "Developer material; not live server verification.",
+    "community_unverified": "Unofficial examples, not guaranteed current values."
+  },
+  "sources": {
+    "official": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Mastering Fleet Power",
+      "url": "https://www.foundation.game/en/news/official-guide-mastering-fleet-power",
+      "checked_at": "2026-12-20"
+    },
+    "styles": {
+      "kind": "developer_guide",
+      "title": "FunPlus — 10 Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "empower": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Component Empowerment",
+      "url": "https://fgfdeck.com/guides/component-empowerment",
+      "checked_at": "2026-12-20",
+      "note": "Unofficial observed standard attempts; not verified on Server #1130."
+    },
+    "farm": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Prismatic Core Farming",
+      "url": "https://fgfdeck.com/guides/flagship-components",
+      "checked_at": "2026-12-20",
+      "note": "Observed rewards and examples; check live reward preview."
+    },
+    "upgrade": {
+      "kind": "community_tool",
+      "title": "FGF Deck — Component Upgrades",
+      "url": "https://fgfdeck.com/flagship-components",
+      "checked_at": "2026-12-20",
+      "note": "Calculator requires input of current breakthrough costs."
+    },
+    "older": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Prismatic Cores & Breakthroughs",
+      "url": "https://fgfwiki.com/en/guides/prismatic-cores",
+      "checked_at": "2026-12-20",
+      "note": "Terminology and upgrade stage unclear; conflicts with stage-specific Empowerment data."
+    }
+  },
+  "records": [
+    {
+      "id": "component.core",
+      "kind": "component_mechanic",
+      "name": "Core Component and damage styles",
+      "aliases": [
+        "core component",
+        "damage style",
+        "kernkomponente",
+        "εξαρτημα πυρηνα",
+        "τυπος ζημιας"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official",
+        "styles"
+      ],
+      "detail": "The equipped core sets fleet damage style. Favorable matchup: +5% damage. Beam beats Kinetic, Kinetic beats Ion, Ion beats Beam. Other components raise base combat attributes.",
+      "server_verified": false,
+      "counter_bonus_percent": 5
+    },
+    {
+      "id": "component.breakthrough",
+      "kind": "component_mechanic",
+      "name": "Breakthrough versus Empowerment",
+      "aliases": [
+        "component breakthrough",
+        "module breakthrough",
+        "breakthrough",
+        "durchbruch",
+        "αναβαθμιση οριου",
+        "component level cap"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "upgrade",
+        "empower",
+        "older"
+      ],
+      "detail": "Use Breakthrough to extend the normal level ceiling; Empowerment increases the distinct plus-level. Matching spare items or blueprint pieces may be needed. Level-70 availability varies by server. The wiki uses breakthrough terminology for a chance-based cycle; do not assume the same system or a universal guarantee.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact per-stage copy requirements",
+        "current server unlock"
+      ]
+    },
+    {
+      "id": "component.empower_cost",
+      "kind": "component_mechanic",
+      "name": "Empowerment costs and Luck",
+      "aliases": [
+        "empowerment",
+        "empower",
+        "prismatic core cost",
+        "prismatic cores",
+        "prismatic core",
+        "prismatische kerne",
+        "πρισματικοι πυρηνες",
+        "πρισματικο πυρηνα",
+        "luck counter",
+        "pity system",
+        "pity",
+        "success rate",
+        "guarantee attempts"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "empower",
+        "older"
+      ],
+      "detail": "Observed standard cost from zero Luck. Early success can lower totals. Above +5 use the client's displayed price and attempts remaining. An alternative wiki reports 4% and a 40th-try guarantee for an unspecified cycle; not interchangeable with these stage-specific budgets.",
+      "server_verified": false,
+      "columns": [
+        "from_plus",
+        "to_plus",
+        "guarantee_attempts",
+        "core_cost_per_try",
+        "core_max",
+        "other_cost_per_try",
+        "other_max"
+      ],
+      "rows": [
+        [
+          0,
+          1,
+          7,
+          3,
+          21,
+          2,
+          14
+        ],
+        [
+          1,
+          2,
+          9,
+          6,
+          54,
+          4,
+          36
+        ],
+        [
+          2,
+          3,
+          13,
+          9,
+          117,
+          6,
+          78
+        ],
+        [
+          3,
+          4,
+          15,
+          12,
+          180,
+          9,
+          135
+        ],
+        [
+          4,
+          5,
+          18,
+          15,
+          270,
+          12,
+          216
+        ]
+      ],
+      "currency": "Prismatic Core"
+    },
+    {
+      "id": "component.fleet_budget",
+      "kind": "component_mechanic",
+      "name": "Fleet empowerment budget",
+      "aliases": [
+        "fleet empowerment",
+        "all five components",
+        "all five slots",
+        "full fleet empowerment",
+        "whole fleet",
+        "fleet prismatic cores"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "empower"
+      ],
+      "detail": "Worst-case standard-attempt budget, all five pieces on one fleet, starting at zero Luck for every step. Calculated from the documented per-step costs; actual spend may be lower.",
+      "server_verified": false,
+      "budget_prismatic_cores": [
+        {
+          "from": 0,
+          "to": 3,
+          "core": 192,
+          "each_other": 128,
+          "total": 704
+        },
+        {
+          "from": 0,
+          "to": 5,
+          "core": 642,
+          "each_other": 479,
+          "total": 2558
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "core": 450,
+          "each_other": 351,
+          "total": 1854
+        }
+      ]
+    },
+    {
+      "id": "component.resonance",
+      "kind": "component_mechanic",
+      "name": "Energy Resonance",
+      "aliases": [
+        "energy resonance",
+        "energieresonanz",
+        "resonance bonus",
+        "ενεργειακος συντονισμος",
+        "energy resonance bonus"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "empower"
+      ],
+      "detail": "Reported matching-unit bonuses when all five pieces on a single fleet meet a threshold. Check which units qualify in the client.",
+      "server_verified": false,
+      "thresholds": [
+        {
+          "all_slots_plus": 3,
+          "damage_reduction_percent": 5
+        },
+        {
+          "all_slots_plus": 6,
+          "damage_increase_percent": 5
+        }
+      ],
+      "missing_fields": [
+        "higher thresholds",
+        "current server verification"
+      ]
+    },
+    {
+      "id": "component.set",
+      "kind": "component_mechanic",
+      "name": "Component set and slot matching",
+      "aliases": [
+        "component set",
+        "set bonus",
+        "kinetic elite",
+        "control cube",
+        "atlas mk2",
+        "component slot",
+        "setbonus",
+        "μπονους σετ"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "farm"
+      ],
+      "detail": "A matching equipment set may confer additional benefits. The guide shows a three-piece Kinetic Elite set active on Gram. Check set membership before replacing a component. Example recipe: nine Atlas MK2 Control Cube blueprints for one item.",
+      "server_verified": false,
+      "example_blueprints": 9,
+      "missing_fields": [
+        "full set roster",
+        "exact set bonuses",
+        "all five slot names"
+      ]
+    },
+    {
+      "id": "component.drops",
+      "kind": "component_mechanic",
+      "name": "Legendary component drops and cores",
+      "aliases": [
+        "legendary component blueprint",
+        "legendary flagship component blueprint",
+        "component blueprint choice chest",
+        "sacred tribute",
+        "prismatic core farming",
+        "component drops"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "farm"
+      ],
+      "detail": "Sacred Tribute guild rallies can award Prismatic Cores. Legendary component blueprint routes include choice chests, Tribute Vessels and Shrine rewards. Community example: Lv150 Shrine, three daily reward rolls each with 40% chance; zero AP. Component blueprints craft gear, while flagship blueprints promote hulls.",
+      "server_verified": false,
+      "example_shrine": {
+        "level": 150,
+        "daily_rolls": 3,
+        "blueprint_chance_percent": 40,
+        "ap": 0
+      }
+    },
+    {
+      "id": "component.modules",
+      "kind": "component_mechanic",
+      "name": "Component upgrade material farming",
+      "aliases": [
+        "small component module",
+        "medium component module",
+        "component module",
+        "epic component",
+        "small modules",
+        "medium modules",
+        "komponentenmodul",
+        "component upgrade materials"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "farm",
+        "official"
+      ],
+      "detail": "Community examples: Lv7 Tribute Vessel leader reward gives 29 green modules for 30 AP; Lv150 Shrine gives 12 blue modules per win for first three daily wins, zero AP. Purple spare equipment may be used for EXP, but keep set and breakthrough copies. Check current reward rules.",
+      "server_verified": false,
+      "examples": {
+        "green": {
+          "tribute_level": 7,
+          "modules": 29,
+          "ap": 30
+        },
+        "blue": {
+          "shrine_level": 150,
+          "modules_per_win": 12,
+          "daily_wins": 3,
+          "ap": 0
+        },
+        "glory_shop_blue_module": {
+          "observed_glory": 3125,
+          "discount_percent": 75
+        }
+      }
+    },
+    {
+      "id": "component.acquisition",
+      "kind": "component_mechanic",
+      "name": "Flagship component acquisition",
+      "aliases": [
+        "flagship components",
+        "flagship component",
+        "flaggschiffkomponenten",
+        "εξαρτηματα ναυαρχιδας",
+        "εξαρτηματα ναυαρχιδων"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official"
+      ],
+      "detail": "Developer identifies shop and combat routes: Glory Shop, Ascendancy Shrines, Tribute Vessels. Quality and upgrades improve combat attributes. No official exact individual component stats or cost table established.",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Full equipment roster, set stats, exact all-level costs and current Server #1130 verification."
+  ]
+}
