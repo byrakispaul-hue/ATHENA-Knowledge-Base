@@ -281,3 +281,10 @@ Sources:
 https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841
 
 
+
+CREW — RAYCH STELLAR FRAGMENTS AND CHRONO MAP (2026-12-20)
+Community Valor Shop example: Raych choice chest costs 1,000 Valor and selects one of fragments I–V. Random chest costs 800 Valor and supplies one random fragment (20% chance per type in the observed preview). If one specific type is missing, the expected repeated random-chest cost is 4,000 Valor assuming independent unchanged odds; not a guaranteed cost. Check stock and odds. Historical players describe a second Crew Recruitment tab for Chrono Map Search, using five distinct Raych Stellar Fragments for random rewards. Menu and rewards are not officially confirmed. Official release history documents 180,000 base Commerce Guild Duel points per Chrono Map Search; scoring multipliers and current server behavior may differ. v1.1.154 improved Stellar Fragment Quick Use and source information. Not verified on Server #1130.
+https://fgfdeck.com/guides/valor-shop
+https://www.reddit.com/r/FoundationGFrontier/comments/1r0aoa6/whats_chrono_map/
+https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599
+https://apps.apple.com/bz/app/foundation-galactic-frontier/id6737595599
