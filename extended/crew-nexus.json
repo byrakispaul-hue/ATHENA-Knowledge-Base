@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Crew and Nexus",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -85,6 +85,36 @@
       "url": "https://apps.apple.com/bz/app/foundation-galactic-frontier/id6737595599",
       "checked_at": "2026-12-20",
       "note": "v1.1.154 improved item-source information and Quick Use for Stellar Fragment."
+    },
+    "roles": {
+      "kind": "community_guide",
+      "title": "Clashiverse — Crew & Hero Upgrade Guide (November 2025)",
+      "url": "https://clashiverse.com/foundation-galactic-frontier-crew-hero-upgrade-guide/",
+      "checked_at": "2026-12-20"
+    },
+    "workers": {
+      "kind": "community_gameplay_summary",
+      "title": "Fan guide — Foundation: Galactic Frontier Gameplay",
+      "url": "https://foundationgalacticfrontierguides.wiki/release/foundation-galactic-frontier-gameplay",
+      "checked_at": "2026-12-20"
+    },
+    "item_finder": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Echo Module Item Finder",
+      "url": "https://fgfdeck.com/where-to-get?item=echo-module",
+      "checked_at": "2026-12-20"
+    },
+    "event_prep": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Event Calendar guide",
+      "url": "https://fgfdeck.com/guides/event-calendar",
+      "checked_at": "2026-12-20"
+    },
+    "profession_release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — v1.1.0, March 23, 2026",
+      "url": "https://apps.apple.com/in/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -120,18 +150,40 @@
         "heroic crew",
         "building crew",
         "ship crew",
-        "crew assignment"
+        "crew assignment",
+        "production crew",
+        "pilot crew",
+        "water circulation crew"
       ],
       "verification": "community_unverified",
       "sources": [
-        "crew"
+        "crew",
+        "roles",
+        "workers"
       ],
-      "detail": "Fleet crew is assigned to energy-specific Echo Hubs (Kinetic, Beam or Ion) and can improve offensive or defensive attributes. Construction crew serves rooms and can improve resource output and production. Exact effects depend on the assigned character.",
+      "detail": "Fleet crew is assigned to energy-specific Echo Hubs (Kinetic, Beam or Ion) and can improve offensive or defensive attributes. Construction crew serves rooms and can improve resource output and production. Exact effects depend on the assigned character. Historical guide examples of economic effects include cargo capacity, research speed, production speed, Food and smelting output; fleet crew effects include HP, direct damage, damage reduction and healing-related effects. A gameplay summary reports assigning a worker to Water Circulation to improve Water gathering, and workers speeding training and research. These are reported example effects, not a verified list of professions or proof of a universal bonus. Match the actual room and character tooltip; do not infer that a crew member provides every effect or that passive effects persist offline.",
       "server_verified": false,
       "missing_fields": [
         "complete profession list",
         "current room-specific bonus table"
-      ]
+      ],
+      "reported_examples": {
+        "economic": [
+          "cargo capacity",
+          "research speed",
+          "production speed",
+          "Food output",
+          "smelting output",
+          "Water gathering (worker assigned to Water Circulation)",
+          "training speed"
+        ],
+        "combat": [
+          "damage",
+          "HP",
+          "damage reduction",
+          "healing-related effects"
+        ]
+      }
     },
     {
       "id": "crew.recruit",
@@ -172,9 +224,10 @@
       "sources": [
         "crew",
         "slots",
-        "stage"
+        "stage",
+        "build"
       ],
-      "detail": "Guides report an initial single slot, followed by extra slots from Nexus progression. One source mentions a second slot at Nexus level 3, another a third at tier 4 and fourth at tier 7. A December gameplay report calls a third-slot unlock Echo Hub Stage 3. Stage and level numbering may differ; do not treat these as a unified verified table. Check the in-game unlock panel.",
+      "detail": "Guides report an initial single slot, followed by extra slots from Nexus progression. One source mentions a second slot at Nexus level 3, another a third at tier 4 and fourth at tier 7. A December gameplay report calls a third-slot unlock Echo Hub Stage 3. Stage and level numbering may differ; do not treat these as a unified verified table. Check the in-game unlock panel. The community build guide warns that Nexus upgrades become more costly beyond level 3. This is not a numerical price table or a rule about the Research Computing Nexus.",
       "server_verified": false,
       "missing_fields": [
         "official stage-to-level mapping",
@@ -193,14 +246,17 @@
         "echo of deep space",
         "echoes of deep space",
         "echo hub breakthrough",
-        "echo hub enhancement"
+        "echo hub enhancement",
+        "echo hub node"
       ],
       "verification": "community_unverified",
       "sources": [
         "guild",
-        "valor"
+        "valor",
+        "item_finder",
+        "event_prep"
       ],
-      "detail": "Echo Modules are used for individual Echo Hub node enhancements. Echoes of Deep Space are used for Breakthrough progression. Recruitment and shop offers can supply these materials. Do not equate the two materials or assume either is a Research Computing Nexus resource.",
+      "detail": "Echo Modules are used for individual Echo Hub node enhancements. Echoes of Deep Space are used for Breakthrough progression. Recruitment and shop offers can supply these materials. Do not equate the two materials or assume either is a Research Computing Nexus resource. Echo Modules may be obtained alongside crew rewards during Beacon recruitment; the FGF Deck item finder also lists weekly Guild Shop offers and recommends checking quest and event rewards. The FGF Deck event calendar guide lists Technology and Crew as a scoring category (often day 3) in Top 100 Galactic Traders and Commerce Guild Duel; save Beacons, Echoes and relevant Technology resources for the actual scoring stage if it fits your plans. Check Points for eligible actions and current values, not a fixed schedule.",
       "server_verified": false,
       "missing_fields": [
         "full upgrade material table",
@@ -248,16 +304,28 @@
       "verification": "community_unverified",
       "sources": [
         "guild",
-        "valor"
+        "valor",
+        "item_finder"
       ],
-      "detail": "Historical Guild Shop examples: Echo Module 600 vouchers, Echo of Deep Space 66,600 vouchers. A Valor Shop half-price example lists one Echo of Deep Space at 100 Valor. These are observed offers, not permanent price rules.",
+      "detail": "Historical Guild Shop examples: Echo Module 600 vouchers, Echo of Deep Space 66,600 vouchers. A Valor Shop half-price example lists one Echo of Deep Space at 100 Valor. These are observed offers, not permanent price rules. In the same historical weekly Guild Shop example, one discounted Beacon costs 6,600 Guild Vouchers, so 11 Echo Modules at 600 each cost exactly as much as one Beacon. One Echo of Deep Space at 66,600 Vouchers costs slightly more than ten such Beacons (66,000 Vouchers). In the Valor Shop half-price examples, one Echo of Deep Space costs as much as five Beacons (100 vs 5 × 20 Valor). These comparisons apply within the same currency and observed rotation only. Guild → Shop → Weekly: inspect the purple Module or amber Echo tile for unit price, discount and Remaining.",
       "server_verified": false,
       "missing_fields": [
         "live offer stock and discounts"
       ],
       "reported_echo_module_guild_vouchers": 600,
       "reported_echo_guild_vouchers": 66600,
-      "reported_echo_valor": 100
+      "reported_echo_valor": 100,
+      "reported_guild_shop_comparison": {
+        "discounted_beacon_vouchers": 6600,
+        "echo_module_vouchers": 600,
+        "modules_at_same_cost_as_one_beacon": 11,
+        "echo_of_deep_space_vouchers": 66600
+      },
+      "reported_valor_shop_comparison": {
+        "echo_valor": 100,
+        "beacon_valor": 20,
+        "beacons_at_same_cost_as_one_echo": 5
+      }
     },
     {
       "id": "crew.types",
@@ -338,9 +406,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "release"
+        "release",
+        "profession_release"
       ],
-      "detail": "Developer release notes added the Network Telemetry Officer profession for assignment to the Traders Network room.",
+      "detail": "FunPlus developer release notes v1.1.0 (March 23, 2026) introduced Network Telemetry Officer as a crew profession for assignment to the Traders Network room. The notes do not identify specific member names or numerical bonuses.",
       "server_verified": false,
       "missing_fields": [
         "exact bonuses",
@@ -426,6 +495,7 @@
     "Complete crew roster and skill table",
     "Exact Nexus slot, node, stage and breakthrough costs",
     "Current recruitment rates and guarantee rarity",
-    "Live shop inventory"
+    "Live shop inventory",
+    "Research Computing Nexus adviser unlock and progression: separate system; no verified evidence for its adviser-slot thresholds, costs, or bonuses found."
   ]
 }
