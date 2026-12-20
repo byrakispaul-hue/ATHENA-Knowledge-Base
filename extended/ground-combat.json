@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Ground Combat and Prime Radiant",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -72,6 +72,18 @@
       "title": "Foundation Season 2 transition FAQ — Frontier News",
       "url": "https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e",
       "checked_at": "2026-12-20"
+    },
+    "cn_ground": {
+      "kind": "regional_publisher_guide",
+      "title": "Foundation Chinese regional edition — Day 3 guide (official TapTap moderator)",
+      "url": "https://www.taptap.cn/moment/814533851979188272",
+      "checked_at": "2026-12-20"
+    },
+    "ten_tips": {
+      "kind": "developer_guide",
+      "title": "FunPlus — 10 Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -92,9 +104,11 @@
       "verification": "officially_documented",
       "sources": [
         "faq",
-        "tips"
+        "tips",
+        "cn_ground",
+        "ten_tips"
       ],
-      "detail": "Ground encounters use a squad of three champions in tactical third-person combat on planets and in space ruins. Champions have distinct ground and space abilities. Read the correct ability descriptions for the encounter; do not automatically apply fleet formation order, fleet damage style or fleet-only bonuses to ground fights.",
+      "detail": "Ground encounters use a squad of three champions in tactical third-person combat on planets and in space ruins. Champions have distinct ground and space abilities. Read the correct ability descriptions for the encounter; do not automatically apply fleet formation order, fleet damage style or fleet-only bonuses to ground fights. A Chinese regional official moderator guide explicitly says ground fights are not affected by its style-counter mechanic, unlike fleet combat. The international 10 Tips article broadly mentions style and ability choices for both modes, but does not publish an identical 5% ground-counter calculation. Therefore the regional statement cannot be treated as confirmation of the international client; do not automatically apply the space counter percentage or champion matching bonuses to ground damage.",
       "server_verified": false,
       "missing_fields": [
         "ground combat formulas",
