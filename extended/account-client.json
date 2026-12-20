@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.4.0",
+  "dataset_version": "0.5.0",
   "dataset": "ATHENA Account and Client Support",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access. Steam achievement conditions, story and Reputation objective progression; no verified mobile achievement catalogue. Gift code redemption and dated, provenance-labelled code history; not a live code service.",
+  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access. Steam achievement conditions, story and Reputation objective progression; no verified mobile achievement catalogue. Gift code redemption and dated, provenance-labelled code history; not a live code service. Distinguishes VIP progression claims from temporary privilege cards, passes and promotional tracks.",
   "verification_labels": {
     "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
     "developer_attributed": "Developer material reported by a third party, not live verified.",
@@ -277,6 +277,20 @@
       "title": "Mobile Codes — December 19, 2026 list",
       "url": "https://mobile.gamesror.com/codes/foundation-galactic-frontier",
       "checked_at": "2026-12-20"
+    },
+    "membership_vip_wiki": {
+      "kind": "community_review",
+      "title": "Foundation Galactic Frontier Wiki — Pay to Win: What Season 1 Players Should Know",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/reviews/foundation-galactic-frontier-pay-to-win",
+      "checked_at": "2026-12-20",
+      "note": "Explicitly identifies VIP tiers as unconfirmed in its source set; not proof that no VIP system exists."
+    },
+    "membership_daily_purchase": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — November 9, 2026 update: Champions and Season 2 Changes",
+      "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
+      "checked_at": "2026-12-20",
+      "note": "Daily Purchase Promotion and Champion Pass acquisition of Barbarian's Son, server age at least 27 weeks; does not provide permanent VIP requirements."
     }
   },
   "records": [
@@ -461,7 +475,15 @@
         "second research slot",
         "second build queue",
         "monatskarte",
-        "μηνιαια καρτα"
+        "μηνιαια καρτα",
+        "vip progression",
+        "vip tier",
+        "vip threshold",
+        "vip rewards",
+        "vip unlocks",
+        "vip point requirements",
+        "privilege progression",
+        "vip benefits"
       ],
       "verification": "community_unverified",
       "sources": [
@@ -473,12 +495,14 @@
         "membership_season_detail",
         "membership_review",
         "membership_vip",
-        "faq"
+        "faq",
+        "membership_vip_wiki",
+        "membership_daily_purchase"
       ],
-      "detail": "The developer FAQ describes core gameplay as free-to-play; membership purchases are optional. A review mentions VIP levels, but no verified current VIP points, tier/unlock chart, or complete benefits table is available; distinguish actual membership cards and other passes from an assumed cumulative VIP system. The [FR] Infinity guild community guide (Server #1142) describes two different monthly products. Black Card Monthly Membership: historical listed price USD 20/month; extra research queue (two simultaneous research jobs when eligible), additional excavation, plunder and Shrine attempts and a weekly free selection in the Discount Store. The guide says this card does not provide daily AP income; it reports a first-purchase half-price offer. The exact further attempt counts, duration, stacking, availability, currency/price, expiry behavior and renewal conditions are not verified; two queues do not guarantee twice the actual progress if prerequisites/resources/idle time limit work. Distinct from a separate one-time second construction/build queue: the same historical guild guide quotes USD 5 for that one-time purchase, not the Black Card research queue. Monthly Value Card (also Value Monthly Pass): historical guild guide lists USD 10/month, initial random Gram blueprint chest plus 10,000 Credits; daily 100 AP plus random Credits, gold (source terminology) and speed-up chests. Random chest maximum rolls, drop probabilities and total guaranteed payouts are not established. Do not equate random rewards with guaranteed daily income. If exactly 100 AP is claimable on each of 30 days, 3,000 AP is a conditional calculation, not a current duration guarantee. Other community reports mention extra shop refreshes; exact card and counts remain unverified. Separate monthly card benefits may coexist according to community reports; confirm current store screen. No universal automatic renewal, refund, stacking or guaranteed recovery of missed claims established. Verify actual local price, duration, purchase/renewal terms, expiry, claim rules, quotas and reward previews before purchase. The official November 23 update notice, also reflected in the App Store release history, introduced a tutorial on the Privilege Monthly Card page: first completion grants a Half-Price Monthly Card Voucher. This documents the tutorial reward, not an unconditional 50% discount on all cards, a recurring voucher, or a permanent first-purchase promotion. For Shrine benefits: Krypton's May 13, 2026 sponsored historical Immortal Ascendancy Shrine video reports 3 full reward claims plus 1 with the black membership card (4), then 2,500 Guild Vouchers for each of the next 10 qualifying defeats; reset period unspecified. A November Season 2 community gameplay summary also reports one extra ordinary Ascendancy Shrine attempt per day for black card holders. Do not transfer Immortal event limits/reset conditions to normal Shrines or claim a current benefit on Server #1130.",
+      "detail": "The developer FAQ describes core gameplay as free-to-play; membership purchases are optional. The November 27, 2025 Macworld review mentions VIP levels without specifying their mechanics; a community wiki review also explicitly lacks verified VIP-tier data. As of December 20, 2026 no reliable current VIP progression table was found: the existence and availability of a cumulative in-game VIP ladder on Server #1130, its starting/maximum tier, points needed for any specific level, point acquisition or recharge conversion, permanent unlocks and per-tier benefits remain unverified. Do not invent a VIP level or numerical threshold, conclude that a VIP system cannot exist, assume a monthly membership adds permanent VIP points, or transfer VIP tables from other games. Distinguish temporary monthly privileges and weekly passes from permanent ownership bonuses and independent promotional reward tracks. The November 9, 2026 developer-attributed announcement lists Barbarian's Son (Ramos Moai) through Champion Pass and Daily Purchase Promotion for servers open at least 27 weeks; it does not establish a permanent VIP tier, purchase amount, cumulative VIP threshold or universal current offer. Check the player's actual VIP/Privilege or promotion screen before asserting any such mechanic. The [FR] Infinity guild community guide (Server #1142) describes two different monthly products. Black Card Monthly Membership: historical listed price USD 20/month; extra research queue (two simultaneous research jobs when eligible), additional excavation, plunder and Shrine attempts and a weekly free selection in the Discount Store. The guide says this card does not provide daily AP income; it reports a first-purchase half-price offer. The exact further attempt counts, duration, stacking, availability, currency/price, expiry behavior and renewal conditions are not verified; two queues do not guarantee twice the actual progress if prerequisites/resources/idle time limit work. Distinct from a separate one-time second construction/build queue: the same historical guild guide quotes USD 5 for that one-time purchase, not the Black Card research queue. Monthly Value Card (also Value Monthly Pass): historical guild guide lists USD 10/month, initial random Gram blueprint chest plus 10,000 Credits; daily 100 AP plus random Credits, gold (source terminology) and speed-up chests. Random chest maximum rolls, drop probabilities and total guaranteed payouts are not established. Do not equate random rewards with guaranteed daily income. If exactly 100 AP is claimable on each of 30 days, 3,000 AP is a conditional calculation, not a current duration guarantee. Other community reports mention extra shop refreshes; exact card and counts remain unverified. Separate monthly card benefits may coexist according to community reports; confirm current store screen. No universal automatic renewal, refund, stacking or guaranteed recovery of missed claims established. Verify actual local price, duration, purchase/renewal terms, expiry, claim rules, quotas and reward previews before purchase. The official November 23 update notice, also reflected in the App Store release history, introduced a tutorial on the Privilege Monthly Card page: first completion grants a Half-Price Monthly Card Voucher. This documents the tutorial reward, not an unconditional 50% discount on all cards, a recurring voucher, or a permanent first-purchase promotion. For Shrine benefits: Krypton's May 13, 2026 sponsored historical Immortal Ascendancy Shrine video reports 3 full reward claims plus 1 with the black membership card (4), then 2,500 Guild Vouchers for each of the next 10 qualifying defeats; reset period unspecified. A November Season 2 community gameplay summary also reports one extra ordinary Ascendancy Shrine attempt per day for black card holders. Do not transfer Immortal event limits/reset conditions to normal Shrines or claim a current benefit on Server #1130.",
       "server_verified": false,
       "missing_fields": [
-        "current VIP tiers/points",
+        "current VIP ladder existence/availability, tier limits, points, point sources, recharge conversion, per-tier permanent unlocks and benefits",
         "exact card prices and duration on Server #1130",
         "renewal/expiry/missed claims",
         "all card-specific quotas, stacking and chest probabilities"
@@ -970,6 +994,7 @@
   "missing": [
     "No live verification of Steam cross-save, account recovery eligibility, login-provider availability, or Server #1130 account status.",
     "Full in-game (non-Steam) achievement rewards, Reputation progression ladder and mission rewards by level, live Server #1130 unlocks and timers.",
-    "Live Server #1130 redemption, current exact code limits by account/character/region/platform, and complete current code list; no universal gift reward delivery timer."
+    "Live Server #1130 redemption, current exact code limits by account/character/region/platform, and complete current code list; no universal gift reward delivery timer.",
+    "No verified cumulative VIP progression ladder, points conversion, level thresholds, permanent tier rewards or current Server #1130 Privilege Monthly Card voucher eligibility/expiry."
   ]
 }
