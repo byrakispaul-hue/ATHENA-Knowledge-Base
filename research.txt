@@ -17,6 +17,7 @@ The guide estimates 572,000 Magnetic Ore for one refinery's level 25 to 28 upgra
 
 The chart reports 642 Resistance Crystals per hour for a level 30 refinery. The estimated cost from level 28 to 30 is about 516,000 Magnetic Ore per refinery, adding 101 Crystals/hour. Four level 30 refineries at that example rate produce 2,568 per hour before any other modifiers. Level 30 is the chart's maximum level, not proof of the current live cap.
 Community source: https://fgfdeck.com/guides/ore-refinery
+The November 9, 2026 update summary reports higher Shield Tower resistance and optimized refinery requirements and ore output; exact numerical changes are unspecified. These data are community examples whose relationship to the new balance version is unverified. Source: https://murpo.com/news/klara-game-news-c017d5caf658734ff131
 
 RESEARCH OVERVIEW
 
@@ -252,3 +253,5 @@ https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599?platform
 https://donatmania.com/wiki/foundation-galactic-frontier/ship/nauchnyy-centr
 https://fgfdeck.com/guides/resources
 https://sonneark.eu/guide.php?lang=eu
+
+SEASON 2 MAGNETIC RESISTANCE: Historical gameplay showed a level 5 Electromagnetic Shield Tower providing 550 resistance. The November 9 update summary reports higher tower resistance; the current level-5 value is unknown. This is a seasonal building mechanic, not necessarily a normal research technology. Sources: https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2 ; https://murpo.com/news/klara-game-news-c017d5caf658734ff131
