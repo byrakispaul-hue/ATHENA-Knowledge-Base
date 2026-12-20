@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Exploration and Ruins",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Star-system exploration, Shrine and ordinary Tribute rewards, excavation, achievements and selected map-related mechanics.",
+  "verification_labels": {
+    "officially_documented": "Developer documented; historical values may differ on the current server.",
+    "community_unverified": "Community source, not official or server-verified."
+  },
+  "sources": {
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "patch_earlier": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history (earlier updates)",
+      "url": "https://apps.apple.com/gr/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "fusion": {
+      "kind": "developer_guide",
+      "title": "Epoch of Fusion Seed — LV35 Buildings & 4th Battle Queue",
+      "url": "https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue",
+      "checked_at": "2026-12-20"
+    },
+    "shrine": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Ascendancy Shrine loot guide",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-ascendancy-shrine",
+      "checked_at": "2026-12-20"
+    },
+    "modules": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Flagship Components",
+      "url": "https://fgfdeck.com/guides/flagship-components",
+      "checked_at": "2026-12-20"
+    },
+    "assist": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Item Finder and Guild Voucher budget",
+      "url": "https://fgfdeck.com/where-to-get?item=ap-potion",
+      "checked_at": "2026-12-20"
+    },
+    "tribute": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Small Component Module",
+      "url": "https://fgfdeck.com/where-to-get?item=small-component-module",
+      "checked_at": "2026-12-20"
+    },
+    "achievements": {
+      "kind": "community_guide",
+      "title": "FGF Guide — Steam achievement list",
+      "url": "https://foundationgalacticfrontierguide.wiki/data/achievement-list/",
+      "checked_at": "2026-12-20"
+    },
+    "exploration": {
+      "kind": "community_guide",
+      "title": "FGF Guide — Exploration and Ruins",
+      "url": "https://foundationgalacticfrontierguide.wiki/guides/exploration-and-ruins/",
+      "checked_at": "2026-12-20"
+    },
+    "speed": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Earning Speed-ups",
+      "url": "https://fgfdeck.com/guides/earning-speed-ups",
+      "checked_at": "2026-12-20"
+    },
+    "map": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Map and Exploration",
+      "url": "https://topgamestrategies.com/games/foundation-galactic-frontier/beginner-to-pro/foundation-galactic-frontier-map-exploration-guide",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "explore.shrine_modules",
+      "kind": "exploration_mechanic",
+      "name": "Level 150 Shrine defeat rewards",
+      "aliases": [
+        "shrine defeat rewards",
+        "shrine blue modules",
+        "shrine modules"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "modules"
+      ],
+      "detail": "A community reward example for Lv. 150 Ascendancy Shrines lists 12 blue Medium Component Modules per qualifying victory, for the first three daily victories, with no AP cost. That is 36 blue modules for three wins. Other reward counters and membership benefits may differ.",
+      "server_verified": false,
+      "missing_fields": [
+        "current reward table",
+        "membership modifications"
+      ],
+      "level": 150,
+      "modules_per_win": 12,
+      "daily_wins_in_example": 3,
+      "ap_per_win": 0,
+      "daily_modules": 36
+    },
+    {
+      "id": "explore.shrine_assist",
+      "kind": "exploration_mechanic",
+      "name": "Shrine assist vouchers",
+      "aliases": [
+        "shrine assist",
+        "shrine assists",
+        "shrine assistance"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "assist"
+      ],
+      "detail": "After eligible defeat rewards are exhausted, the guide reports 2,500 Guild Vouchers per qualifying Shrine assist, capped at ten such assists daily; 25,000 vouchers if all ten qualify.",
+      "server_verified": false,
+      "missing_fields": [
+        "current eligibility",
+        "membership effects"
+      ],
+      "vouchers_per_assist": 2500,
+      "daily_assists": 10,
+      "total_vouchers": 25000
+    },
+    {
+      "id": "explore.shrine_spawn",
+      "kind": "exploration_mechanic",
+      "name": "Ascendancy Shrine progression and spawn",
+      "aliases": [
+        "trader era path 14",
+        "trader era phase 3",
+        "shrine spawn"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shrine"
+      ],
+      "detail": "Community video-based progression reports Shrines appearing in level 3 star systems after Trader Era phase 3, and Lv. 150 Shrines in level 7 systems at Trader Era path 14. These are historical progression observations, not a calendar schedule.",
+      "server_verified": false,
+      "missing_fields": [
+        "current unlock progression",
+        "exact spawn locations"
+      ],
+      "reported_initial_system_level": 3,
+      "reported_phase": 3,
+      "reported_level_150_system_level": 7,
+      "reported_path": 14
+    },
+    {
+      "id": "explore.shrine_loot",
+      "kind": "exploration_mechanic",
+      "name": "Ascendancy Shrine loot",
+      "aliases": [
+        "shrine loot",
+        "shrine drops"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shrine",
+        "modules"
+      ],
+      "detail": "Community guides report random legendary component blueprint fragments, epic and blue components and blue upgrade materials from Lv. 150 Shrines. Lv. 120 and Lv. 150 reward previews can contain purple blueprints. Do not assume one legendary piece per kill or a guaranteed drop.",
+      "server_verified": false,
+      "missing_fields": [
+        "drop probabilities",
+        "full tier loot tables"
+      ]
+    },
+    {
+      "id": "explore.shrine_teleport",
+      "kind": "exploration_mechanic",
+      "name": "Shrine teleport-count recharge",
+      "aliases": [
+        "shrine teleport",
+        "shrine teleport count"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "An earlier developer update reduced the Ascendancy Shrine teleport-count refresh interval from 30 minutes to 3 minutes. This refers to the Shrine-specific count, not the general hyperspace teleport cooldown.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server behavior",
+        "maximum charges"
+      ],
+      "previous_minutes": 30,
+      "revised_minutes": 3
+    },
+    {
+      "id": "explore.tribute_modules",
+      "kind": "exploration_mechanic",
+      "name": "Ordinary Tribute Vessel green module rewards",
+      "aliases": [
+        "ordinary tribute vessel modules",
+        "ordinary tribute vessel reward",
+        "tribute vessel green modules"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "tribute"
+      ],
+      "detail": "The Lv. 7 ordinary Tribute Vessel example gives the rally initiator 29 green Small Component Modules for each of the first ten qualifying daily wins, at 30 AP per initiation. Ten qualifying wins yield 290 modules for 300 AP. Participant rewards differ; do not apply this to Sacred Tribute or United Tithe Fleet.",
+      "server_verified": false,
+      "missing_fields": [
+        "current rewards",
+        "participant module quantity"
+      ],
+      "level": 7,
+      "ap_per_initiation": 30,
+      "modules_per_win": 29,
+      "daily_wins": 10,
+      "total_modules": 290,
+      "total_ap": 300
+    },
+    {
+      "id": "explore.ruins_raiders",
+      "kind": "exploration_mechanic",
+      "name": "Ruins Raiders cross-server access",
+      "aliases": [
+        "ruins raiders",
+        "ruin raiders"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Developer release notes specify that the cross-server feature for Ruins Raiders is available on servers whose age is at least four weeks. This is not a statement of the ordinary Ruins Excavation unlock level.",
+      "server_verified": false,
+      "missing_fields": [
+        "personal prerequisites",
+        "current schedule"
+      ],
+      "minimum_server_weeks": 4
+    },
+    {
+      "id": "explore.ruins_fusion",
+      "kind": "exploration_mechanic",
+      "name": "Fusion Seed acquisition through excavation",
+      "aliases": [
+        "ruins fusion seed",
+        "fusion seed excavation"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "fusion"
+      ],
+      "detail": "The developer's Epoch guide identifies Ruins Excavation among Fusion Seed sources, alongside the refinery, Trader Commissions and related packs. Exact per-ruin quantities are not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "Fusion Seed per excavation",
+        "excavation AP and duration",
+        "tier-specific reward table"
+      ]
+    },
+    {
+      "id": "explore.exploration_progress",
+      "kind": "exploration_mechanic",
+      "name": "Star-system exploration achievements",
+      "aliases": [
+        "hello korell",
+        "arrival in the core region",
+        "korellian stars end",
+        "exploration progress",
+        "exploration achievement"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievements",
+        "exploration"
+      ],
+      "detail": "The reported Steam achievements use 150 exploration progress within a single relevant star system: level 1 for Hello, Korell; level 5 for Arrival in the Core Region; level 9 for Korellian Stars' End. The 150 threshold is an achievement condition, not a universal exploration unlock requirement.",
+      "server_verified": false,
+      "missing_fields": [
+        "all exploration rewards",
+        "current achievement implementation"
+      ],
+      "progress_threshold": 150,
+      "system_levels": [
+        1,
+        5,
+        9
+      ]
+    },
+    {
+      "id": "explore.planet_survey",
+      "kind": "exploration_mechanic",
+      "name": "Interstellar Trade Survey achievement",
+      "aliases": [
+        "interstellar trade survey",
+        "planet analysis achievement",
+        "planets analysed",
+        "planets analyzed"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievements"
+      ],
+      "detail": "The reported Steam achievement Interstellar Trade Survey (v1.0) is awarded for analyzing 45 planets in total, separately from per-system exploration progress.",
+      "server_verified": false,
+      "missing_fields": [
+        "current achievement implementation"
+      ],
+      "planets_required": 45
+    },
+    {
+      "id": "explore.ruins_achievement",
+      "kind": "exploration_mechanic",
+      "name": "Epic Ruins excavation achievement",
+      "aliases": [
+        "resource reclamation reuse",
+        "epic ruins excavation",
+        "epic ruin excavation"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievements"
+      ],
+      "detail": "The achievement Resource Reclamation & Reuse is reported to require completion of an Epic Ruins excavation. Exact excavation mechanics and reward quantities are not documented by this achievement.",
+      "server_verified": false,
+      "missing_fields": [
+        "current tier rewards",
+        "unlock requirements"
+      ]
+    },
+    {
+      "id": "explore.prime_achievement",
+      "kind": "exploration_mechanic",
+      "name": "Prime Radiant and Shrine achievement conditions",
+      "aliases": [
+        "thank you trader",
+        "traders help traders",
+        "prime radiant zone 8",
+        "level 160 ascendancy shrine",
+        "lv 160 ascendancy shrine",
+        "lvl 160 ascendancy shrine"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievements"
+      ],
+      "detail": "Reported Steam achievement conditions: Thank You, Trader! requires completing every stage in Prime Radiant Zone 8; Traders Help Traders requires defeating a level 160 Ascendancy Shrine. These are not unlock conditions for the activities.",
+      "server_verified": false,
+      "missing_fields": [
+        "current zone rewards",
+        "shrine unlock level"
+      ]
+    },
+    {
+      "id": "explore.chrono_points",
+      "kind": "exploration_mechanic",
+      "name": "Chrono Map Search base Duel points",
+      "aliases": [
+        "chrono map search",
+        "chrono map",
+        "chronomap"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch_earlier"
+      ],
+      "detail": "Developer release notes adjusted the base Commerce Guild Duel task score for Chrono Map Search to 180,000. Base score is not a guaranteed final award after event multipliers; the note does not document how to obtain maps or the search reward table.",
+      "server_verified": false,
+      "missing_fields": [
+        "map acquisition and search procedure",
+        "current scoring multipliers"
+      ],
+      "base_points": 180000
+    },
+    {
+      "id": "explore.map_rally_claim",
+      "kind": "exploration_mechanic",
+      "name": "Map Rally reward collection",
+      "aliases": [
+        "map rally rewards",
+        "map rally reward",
+        "sacred tribute vessel chest",
+        "prince s treasure"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "map"
+      ],
+      "detail": "A community guide citing November update reports says eligible Map Rally defeat rewards are claimed through Rewards Center instead of Mailbox. It also describes collectible map chests there, such as Prince's Treasure and Sacred Tribute Vessel Chests. Exact interface steps are not independently verified.",
+      "server_verified": false,
+      "missing_fields": [
+        "current UI layout",
+        "claim timers"
+      ]
+    }
+  ],
+  "missing": [
+    "Full ruins excavation and plunder mechanics, costs, and loot by tier",
+    "Complete shrine and tribute reward and spawn tables",
+    "Chrono Map acquisition and search mechanics",
+    "Live server #1130 verification"
+  ]
+}
