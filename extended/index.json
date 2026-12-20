@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.2.0",
+  "catalog_version": "0.2.1",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -471,7 +471,7 @@
           "id": "building.epoch_unlock",
           "all": [
             "combat craft modification",
-            "60|80|epoch|fusion seed"
+            "40|60|80|epoch|fusion seed"
           ]
         },
         {
