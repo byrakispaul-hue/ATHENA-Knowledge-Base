@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": "0.1.0",
+  "updated_at": "2026-12-20",
+  "max_datasets": 3,
+  "max_context_chars": 10000,
+  "datasets": [
+    {
+      "id": "champions",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/champions.json",
+      "topic": "Champion records",
+      "entities": [
+        {
+          "id": "champion.evan_rogers",
+          "terms": [
+            "evan rogers",
+            "evan"
+          ]
+        },
+        {
+          "id": "champion.doug_rockwell",
+          "terms": [
+            "doug rockwell",
+            "doug"
+          ]
+        },
+        {
+          "id": "champion.eva_von_trier",
+          "terms": [
+            "eva von trier",
+            "eva",
+            "warden"
+          ]
+        },
+        {
+          "id": "champion.zora_dominii",
+          "terms": [
+            "zora dominii",
+            "zora",
+            "zora domini"
+          ]
+        },
+        {
+          "id": "champion.jodie_beart",
+          "terms": [
+            "jodie beart",
+            "jodie beart",
+            "jodie"
+          ]
+        },
+        {
+          "id": "champion.lily",
+          "terms": [
+            "lily"
+          ]
+        },
+        {
+          "id": "champion.cocoon",
+          "terms": [
+            "cocoon",
+            "unyielding loyalty"
+          ]
+        },
+        {
+          "id": "champion.aliya",
+          "terms": [
+            "aliya",
+            "fist of luminism"
+          ]
+        },
+        {
+          "id": "champion.killer_bee",
+          "terms": [
+            "killer bee"
+          ]
+        },
+        {
+          "id": "champion.ajita",
+          "terms": [
+            "ajita"
+          ]
+        },
+        {
+          "id": "champion.klara",
+          "terms": [
+            "klara"
+          ]
+        },
+        {
+          "id": "champion.lucius_pullo",
+          "terms": [
+            "lucius pullo",
+            "lucius"
+          ]
+        },
+        {
+          "id": "champion.riian_dessos",
+          "terms": [
+            "riian dessos",
+            "riian"
+          ]
+        },
+        {
+          "id": "champion.lani_verita",
+          "terms": [
+            "lani verita",
+            "lani"
+          ]
+        },
+        {
+          "id": "champion.kama_moai",
+          "terms": [
+            "kama moai",
+            "kama"
+          ]
+        },
+        {
+          "id": "champion.phade",
+          "terms": [
+            "phade"
+          ]
+        },
+        {
+          "id": "champion.ramos_moai",
+          "terms": [
+            "ramos moai",
+            "ramos",
+            "barbarian s son"
+          ]
+        },
+        {
+          "id": "champion.teresa_lopez",
+          "terms": [
+            "teresa lopez",
+            "teresa",
+            "shadow doctor"
+          ]
+        }
+      ],
+      "rules": []
+    },
+    {
+      "id": "champion-progression",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/champion-progression.json",
+      "topic": "Champion development, fragments and weapons",
+      "entities": [],
+      "rules": [
+        {
+          "id": "progression.weapon_unlock",
+          "all": [
+            "weapon|waffe|arma|arme|οπλ",
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|eternal forge|week 12|woche 12|12.*εβδομαδ"
+          ]
+        },
+        {
+          "id": "progression.weapon_compatibility",
+          "all": [
+            "weapon|waffe|arma|arme|οπλ",
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|eternal forge|week 12|woche 12|12.*εβδομαδ"
+          ]
+        },
+        {
+          "id": "progression.named_fragments",
+          "all": [
+            "fragment|shard|splitter|bruchst|fragmento|θραυσ|κομματι",
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ"
+          ]
+        },
+        {
+          "id": "progression.guild_fragment_offer",
+          "all": [
+            "fragment|shard|splitter|bruchst|fragmento|θραυσ|κομματι",
+            "guild|gilde|gilda|συμμαχι|συντεχν",
+            "@no_champion|universal|generic|allgemein|universell|generisch|generico|γενικ|καθολικ"
+          ]
+        },
+        {
+          "id": "progression.valor_fragment_offer",
+          "all": [
+            "fragment|shard|splitter|bruchst|fragmento|θραυσ|κομματι",
+            "\\bvalor\\b|tapferkeit|ανδρει",
+            "@no_champion|universal|generic|allgemein|universell|generisch|generico|γενικ|καθολικ"
+          ]
+        },
+        {
+          "id": "progression.intel_manual_offer",
+          "all": [
+            "training manual|trainingshandbuch|handbuch|manual|εγχειριδ",
+            "\\bintel\\b|geheimdienst"
+          ]
+        },
+        {
+          "id": "progression.battle_trial_rewards",
+          "all": [
+            "battle trial|kampfprufung|kampf prufung|δοκιμ.*μαχ",
+            "fragment|shard|splitter|bruchst|fragmento|θραυσ|κομματι|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ|reward|belohn|ανταμοιβ"
+          ]
+        },
+        {
+          "id": "progression.level_cap",
+          "all": [
+            "@champion|champion|held|campeon|campion|heroe|ηρω|πρωταθλητ",
+            "level cap|maximum level|max level|energy core|energiekern|stufenlimit|hochste stufe|οριο επιπεδ|πυρην.*ενεργ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flagships",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/flagships.json",
+      "topic": "Flagships, components and promotion",
+      "entities": [
+        {
+          "id": "flagship.gram",
+          "terms": [
+            "gram",
+            "gram flagship",
+            "relentless strike",
+            "blitz assault",
+            "get the jump",
+            "ship killer"
+          ]
+        },
+        {
+          "id": "flagship.opportunity",
+          "terms": [
+            "opportunity",
+            "opportunity flagship",
+            "opportunity ship"
+          ]
+        },
+        {
+          "id": "flagship.demerzel",
+          "terms": [
+            "demerzel",
+            "demerzel flagship",
+            "demerzel star flagship",
+            "tactical oppression"
+          ]
+        },
+        {
+          "id": "flagship.gungnir",
+          "terms": [
+            "gungnir",
+            "gungnir flagship",
+            "gungnir ship"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "flagship.core_styles",
+          "all": [
+            "core component|kernkomponente|damage style|style counter|τυπ.*ζημι|πυρην.*εξαρτ"
+          ]
+        },
+        {
+          "id": "flagship.core_styles",
+          "all": [
+            "@flagship|flagship|flaggschiff|navire amiral|nave ammiraglia|nave insignia|ναυαρχ|ναυαρχιδ",
+            "beam|kinetic|ionic|energy type|ενεργ|style|core"
+          ]
+        },
+        {
+          "id": "flagship.promotion_cost_example",
+          "all": [
+            "@flagship|flagship|flaggschiff|navire amiral|nave ammiraglia|nave insignia|ναυαρχ|ναυαρχιδ|blueprint|bauplan|bauplane|planos|σχεδιαγρ|σχεδι",
+            "promotion|rank|upgrade cost|blueprint|bauplan|beforder|προαγωγ|αναβαθμ|σχεδι"
+          ]
+        },
+        {
+          "id": "flagship.daybreak",
+          "all": [
+            "project daybreak|daybreak"
+          ]
+        },
+        {
+          "id": "flagship.component_sources",
+          "all": [
+            "flagship component|flaggschiff.*komponent|εξαρτημ.*ναυαρχ|ascendancy shrine|tribute vessel"
+          ]
+        },
+        {
+          "id": "flagship.component_sources",
+          "all": [
+            "@flagship|flagship|flaggschiff|navire amiral|nave ammiraglia|nave insignia|ναυαρχ|ναυαρχιδ",
+            "component|komponent|εξαρτημ|glory shop"
+          ]
+        },
+        {
+          "id": "flagship.valor_component_blueprint",
+          "all": [
+            "\\bvalor\\b|tapferkeit|ανδρει",
+            "blueprint|bauplan|bauplane|planos|σχεδιαγρ|σχεδι|component|komponent"
+          ]
+        },
+        {
+          "id": "flagship.breakthrough",
+          "all": [
+            "prismatic core|prismatisch|πρισματικ.*πυρην|module breakthrough|durchbruch"
+          ]
+        },
+        {
+          "id": "flagship.champion_resonance",
+          "all": [
+            "champion synergy|champion resonance|matching champion|same energy type|gleichen energietyp|ιδι.*ενεργ"
+          ]
+        }
+      ]
+    }
+  ]
+}
