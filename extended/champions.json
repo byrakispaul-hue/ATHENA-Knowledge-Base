@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.2.1",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -64,6 +64,21 @@
       "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=mac",
       "checked_at": "2026-12-20",
       "note": "Weapon availability is described at the time of this patch, not confirmed in current client."
+    },
+    "allclash_roster": {
+      "kind": "community_guide",
+      "title": "AllClash — Champion overview, Season 2",
+      "url": "https://www.allclash.com/BEST-COMMANDERS-TIER-LIST-IN-FOUNDATION-GALACTIC-FRONTIER/",
+      "checked_at": "2026-12-20",
+      "note": "Community classification, not a developer stat sheet. Rankings are subjective and are not imported."
+    },
+    "official_story_trailer": {
+      "kind": "developer_publication",
+      "title": "FunPlus — Global Launch: The Trader Era",
+      "url": "https://www.youtube.com/watch?v=WqEFvdCei_Q",
+      "published_at": "2025-10-21",
+      "checked_at": "2026-12-20",
+      "note": "Cinematic video; description confirms story roles only, not combat statistics."
     }
   },
   "records": [
@@ -669,6 +684,519 @@
         {
           "field": "recruitment_hint",
           "value": "Check current Champion Packs for named fragments.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.klara",
+      "name": "Klara",
+      "aliases": [],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Epic",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Healing",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "story_role",
+          "value": "Navigator accompanying Riian Dessos.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_story_trailer"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Can restore fleet health.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.lucius_pullo",
+      "name": "Lucius Pullo",
+      "aliases": [
+        "Lucius"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Epic",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Damage dealer",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check whether he is currently in Venturous Recruitment.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "formation_members_unordered",
+          "value": "Evan's spotlight presents Aliya and Lucius Pullo as teammates for Evan; this does not establish a required slot sequence.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_evan"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.riian_dessos",
+      "name": "Riian Dessos",
+      "aliases": [
+        "Riian"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Epic",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Damage dealer",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "story_role",
+          "value": "Space trader traveling with navigator Klara.",
+          "verification": "officially_documented",
+          "sources": [
+            "official_story_trailer"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Uses rockets and can gain an attack-enhancing ability as he develops.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check Venturous Recruitment availability.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.lani_verita",
+      "name": "Lani Verita",
+      "aliases": [
+        "Lani"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Kinetic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Epic",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Reported as an attack champion by AllClash; the progression guide describes missile damage. Official role not confirmed.",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Hot Pursuit delivers multiple missile hits.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check the current Venturous Recruitment pool.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.kama_moai",
+      "name": "Kama Moai",
+      "aliases": [
+        "Kama"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Ionic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Epic",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Damage dealer",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "ground_combat",
+          "value": "Can attack groups of opponents.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "Check the current Venturous Recruitment pool.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.phade",
+      "name": "Phade",
+      "aliases": [],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Ionic",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "wiki_champions",
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Epic",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Support",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Provides fleet healing.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "weapon_compatibility",
+          "value": "Particle Counterflow is reported compatible with his Ion support role; confirm in the current client.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_progression"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.ramos_moai",
+      "name": "Ramos Moai",
+      "aliases": [
+        "Ramos",
+        "Barbarian's Son"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Damage dealer",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "release_context",
+          "value": "Season 2 champion; actual availability varies.",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Final Radiance becomes more damaging against opponents with less remaining HP.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "The guide reports Champion Pass or Daily Purchase Promotion on servers aged at least 27 weeks; check current eligibility.",
+          "verification": "community_unverified",
+          "sources": [
+            "deck_recruitment"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "base_atk",
+        "base_def",
+        "base_int",
+        "stat_level_reference",
+        "promotion_costs",
+        "exact_skill_multipliers"
+      ],
+      "game_version": null,
+      "server_verified": false
+    },
+    {
+      "id": "champion.teresa_lopez",
+      "name": "Teresa Lopez",
+      "aliases": [
+        "Teresa",
+        "Shadow Doctor"
+      ],
+      "claims": [
+        {
+          "field": "energy_type",
+          "value": "Beam",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "rarity",
+          "value": "Legendary",
+          "verification": "community_unverified",
+          "sources": [
+            "allclash_roster"
+          ]
+        },
+        {
+          "field": "combat_role",
+          "value": "Defensive champion",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "release_context",
+          "value": "Season 2 champion; actual availability varies.",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_progression"
+          ]
+        },
+        {
+          "field": "space_combat",
+          "value": "Her defensive effect delays part of incoming damage; can be paired with healing to survive bursts.",
+          "verification": "community_cross_referenced",
+          "sources": [
+            "allclash_roster",
+            "deck_recruitment"
+          ]
+        },
+        {
+          "field": "recruitment_hint",
+          "value": "The guide reports a featured Starry Recruitment route on servers aged at least 27 weeks; check the current banner.",
           "verification": "community_unverified",
           "sources": [
             "deck_recruitment"
