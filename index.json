@@ -1,5 +1,5 @@
 {
-  "version": "0.32.0",
+  "version": "0.33.0",
   "language": "en",
   "files": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "file": "buildings.txt",
-      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed, Electromagnetic Shield Tower, Ore Refinery, seasonal building removal",
+      "topics": "Seasonal Ore Refinery upgrade levels, Magnetic Ore upgrade budgets, Resistance Crystal hourly production, Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed, Electromagnetic Shield Tower, Ore Refinery, seasonal building removal, Complete community level 1–30 charts for 19 base room types, Metal and Water cost, Crew Cabin time reduction, Cargo Hold capacity, Repair Modules per hour, resource production, shipyard speed, guild help, protected resources, advanced Style centers",
       "status": "community_unverified"
     },
     {
