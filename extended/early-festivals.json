@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Early Seasonal Festivals",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Historical seasonal events and mechanics. Current dates, eligibility, rewards and conversions require current in-game confirmation.",
+  "scope": "Historical seasonal events and mechanics, plus separately identified future developer-announced schedules. Current eligibility, rewards and conversions require current in-game confirmation.",
   "verification_labels": {
     "developer_attributed": "Developer material republished by another website; not live verified.",
     "community_unverified": "Community example; not verified on Server #1130."
@@ -46,6 +46,41 @@
       "url": "https://apps.apple.com/al/app/foundation-galactic-frontier/id6737595599?platform=ipad",
       "checked_at": "2026-12-20",
       "note": "Developer describes Emerald Adventure availability and item collection, not exact event duration or reward table."
+    },
+    "spring_versions": {
+      "kind": "developer_announcement_republished",
+      "title": "Apptopia — historical Foundation: Galactic Frontier Android release notes",
+      "url": "https://apptopia.com/google-play/app/com.games.foundation/about",
+      "checked_at": "2026-12-20",
+      "note": "Developer version-history copy: Dec 17, 2025 v1.0.50; Mar 23, 2026 v1.1.0; Apr 1, 2026 v1.1.10 (Android). These are update dates, not confirmed event start dates."
+    },
+    "spring_store": {
+      "kind": "developer_announcement",
+      "title": "Apple App Store — Foundation: Galactic Frontier version history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20",
+      "note": "Publisher's historic release descriptions; iOS Apr 1 version 1.1.11 differs from Android numbering."
+    },
+    "spring_video": {
+      "kind": "community_video",
+      "title": "MIRANDUS PLAYS — First Look at the Spring Wonderland Event (April 3, 2026)",
+      "url": "https://www.youtube.com/watch?v=4_ASsnJYZe8",
+      "checked_at": "2026-12-20",
+      "note": "FunPlus-sponsored creator, #1026; visible transcript checked 1:23–6:14, 6:47–8:52, 9:47–17:42. Historical account demonstration, not official rules. Captions may mistranscribe names; crew spelling not confirmed."
+    },
+    "snow_video": {
+      "kind": "community_video",
+      "title": "Cukuplah Bang — SvS Day 2 Guide + FULL Christmas Event Walkthrough (December 25, 2025)",
+      "url": "https://www.youtube.com/watch?v=v_3_afx4jQk",
+      "checked_at": "2026-12-20",
+      "note": "Public description identifies Server #1062 and chapters 32:49 Christmas event, 39:27 Gift Defense, 47:31 Christmas Adventure Dice Rolls. Chapters/description only; numerical rules not established."
+    },
+    "aurora_announcement": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — Aurora Christmas Eve: Christmas Celebration (December 20, 2026, official-account post mirrored by Sotwe)",
+      "url": "https://www.sotwe.com/FoundationGF_EN?lang=en",
+      "checked_at": "2026-12-20",
+      "note": "Official account announcement reproduced by third-party social mirror; checked Dec 20, before the event. Schedule expressly includes server range 1017–1328; no exact reset times or direct live verification."
     }
   },
   "records": [
@@ -161,9 +196,150 @@
         "chest contents and trigger limits",
         "current skill, crew cost and deterministic unlock path"
       ]
+    },
+    {
+      "id": "festival.blossom",
+      "kind": "limited_event_mechanic",
+      "name": "Blossom Promise — March 2026 update",
+      "aliases": [
+        "blossom promise",
+        "wish slip",
+        "wish slips"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "spring_versions",
+        "spring_store"
+      ],
+      "detail": "Version 1.1.0 release notes dated March 23, 2026 announced the upcoming Blossom Promise event. Players offer Wish Slips to unlock special rewards. The announcement does not give the launch/end dates, earning method, exact exchange requirements, specific reward list or unused slip settlement. No live confirmation for Server #1130.",
+      "missing_fields": [
+        "exact event dates and server eligibility",
+        "Wish Slip acquisition, quantities, reward table and settlement"
+      ]
+    },
+    {
+      "id": "festival.spring",
+      "kind": "limited_event_mechanic",
+      "name": "Spring Wonderland — Easter board, wish machine, excavations and parade",
+      "aliases": [
+        "spring wonderland",
+        "spring adventure board",
+        "wish dice",
+        "spring wish machine",
+        "spring parade",
+        "spring market",
+        "spring eggs",
+        "springtime bounty",
+        "spring treasures of the manor"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "spring_versions",
+        "spring_store",
+        "spring_video"
+      ],
+      "detail": "April 1, 2026 developer release notes announced Spring Wonderland (Android v1.1.10; iOS v1.1.11). A sponsored creator on #1026 described the event in a video posted April 3. Daily login granted dice; ordinary rolls moved the player on the adventure board while Wish Dice let the player choose the number of spaces. Board tile positions changed after crossing the start tile, so avoid using Wish Dice to target a tile beyond that reset. A free/paid adventure pass progressed via board rewards. Spring Wish Machine had random draws, with Demerzel blueprints, Spring Eggs and cosmetics among reported rewards. Spring Eggs were exchange currency; do not assume they convert when unused. Spring Treasures of the Manor special excavation sites reportedly granted event currency/dice and resources. The event gave two extra daily plunder attempts, and the creator reported seven total with Black Card (not seven extra). Excavation milestones and Spring Parade daily quest points rewarded dice and chests; the creator described five daily stages and ten eggs at the final day-one milestone. Spring Market offered resource and crew/cosmetic rewards; creator recommended saving exchange currency until near the end. Springtime Bounty credited qualifying purchases only; not every purchase counted. These are historical #1026 observations. No #1130 confirmation, exact reset, spend price, odds or conversion rates.",
+      "reported_example": {
+        "extra_daily_plunder_attempts": 2,
+        "black_card_total_daily_plunder_attempts": 7,
+        "parade_days": 5,
+        "day_one_final_milestone_eggs": 10
+      },
+      "missing_fields": [
+        "exact eligibility, schedule, draw costs, probabilities and settlement",
+        "full market table and qualifying purchase list",
+        "verified item display names and exact quest reset"
+      ]
+    },
+    {
+      "id": "festival.spring_crew",
+      "kind": "limited_event_mechanic",
+      "name": "Spring Wonderland — research crew reward (name not verified)",
+      "aliases": [
+        "spring research crew",
+        "spring legendary crew",
+        "spring wonderland crew"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "spring_video"
+      ],
+      "detail": "Historical #1026 creator demonstration at 6:47–8:52 and 14:39–15:38 describes a legendary Spring Wonderland research crew member. The creator reported an initial 10% chance when starting research to reduce the duration by four hours; at six stars, +17.5% technology research speed and 10% chance to cut eight hours from newly started research. Ongoing speed bonus is distinct from the chance-based reduction at initiation. Exact English name is unclear in automated captions; do not assert spelling or assign these stats to another crew member. The creator recommended this crew member over cosmetics as a personal strategy, not an always-optimal ranking. Exact star costs, activation requirements, cap, lower-star progression and current #1130 skill tooltip are unknown.",
+      "reported_example": {
+        "initial_trigger_percent": 10,
+        "initial_time_reduction_hours": 4,
+        "six_star_research_speed_percent": 17.5,
+        "six_star_trigger_percent": 10,
+        "six_star_time_reduction_hours": 8
+      },
+      "missing_fields": [
+        "verified English name, unlock price, activation conditions and current stats"
+      ]
+    },
+    {
+      "id": "festival.snowlit",
+      "kind": "limited_event_mechanic",
+      "name": "Snowlit Starry Sky — Christmas Adventure Season 2025",
+      "aliases": [
+        "snowlit starry sky",
+        "christmas adventure season",
+        "gift defense minigame",
+        "christmas adventure dice"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "spring_versions",
+        "spring_store",
+        "snow_video"
+      ],
+      "detail": "The December 17, 2025 developer update (v1.0.50) announced Snowlit Starry Sky within Christmas Adventure Season, involving collection of Christmas items and limited festive challenges for rewards. A December 25 community walkthrough on #1062 lists the Gift Defense Minigame and Christmas Adventure Dice Rolls as chapters. The public description confirms those activities, but does not establish exact rules, reward quantities, event duration, currency conversions or #1130 eligibility. Do not equate this historical 2025 event with the separately announced 2026 Aurora Christmas Eve.",
+      "missing_fields": [
+        "exact dates, rewards, dice/Gift Defense rules and currency settlement"
+      ]
+    },
+    {
+      "id": "festival.aurora",
+      "kind": "limited_event_mechanic",
+      "name": "Aurora Christmas Eve — announced December 2026 Christmas celebration",
+      "aliases": [
+        "aurora christmas eve",
+        "christmas rendezvous",
+        "bright shiny christmas",
+        "christmas artistry",
+        "heartwarming gifts",
+        "starshine shop",
+        "christmas tokens",
+        "christmas ornaments",
+        "celestial noel",
+        "winter nocturne"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "aurora_announcement"
+      ],
+      "detail": "The official FoundationGF_EN account announcement, mirrored and checked December 20, 2026, lists servers 1001–1016 for Dec 23–Dec 30, 2026 and servers 1017–1328 for Dec 25, 2026–Jan 1, 2027. Server #1130 falls in the latter range. This is the announced future schedule, not live verification; exact UTC start/end times are unspecified. Christmas Rendezvous: daily login gifts. Bright, Shiny Christmas: collect Christmas Ornaments to decorate a tree, individual/server progress milestones and cross-server ranking. Christmas Artistry: 2048-style merging minigame, points and high score. Heartwarming Gifts: milestone rewards for Gift Points from daily and target quests. Bingo Bash: complete tasks on a bingo board for chests. Starshine Shop: earn Christmas Tokens through activities and exchange for Christmas items; announcement advises spending tokens before closure, without specifying conversion. Named rewards include Celestial Noel and Winter Nocturne flagship skins, Celestial Bloom Kill Effect, Polar Halo Avatar Frame, Snowman's Letter Nametag, Noel Whispers Chat Bubble, Winter Beacon Profile Card. No confirmed costs, bonus stats, probabilities, exact stage dates or current in-game eligibility beyond announced server range. Distinct from Snowlit Starry Sky 2025.",
+      "announced_schedule": [
+        {
+          "server_min": 1001,
+          "server_max": 1016,
+          "start": "2026-12-23",
+          "end": "2026-12-30"
+        },
+        {
+          "server_min": 1017,
+          "server_max": 1328,
+          "start": "2026-12-25",
+          "end": "2027-01-01"
+        }
+      ],
+      "missing_fields": [
+        "exact UTC start/end, rotation, task quantities and shop prices",
+        "cosmetic stats, token settlement and reward odds",
+        "live event interface before start"
+      ]
     }
   ],
   "missing": [
-    "Exact server #1130 schedules, prices and conversions not documented for these historical festivals."
+    "Historical and future-announced event details are not live verified for Server #1130; check event screens for current timing, reward tables and conversions."
   ]
 }
