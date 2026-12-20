@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Trading and Economy",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Trading, shipping, commission counters and historical order examples. Home Port and Star Port values remain in planets-territory; resource shop offers remain in resources-shops.",
+  "scope": "Trading, shipping, commission counters and historical order examples. Home Port and Star Port values remain in planets-territory; resource shop offers remain in resources-shops. Fleet scheduling, cargo holds, shipping technology and cargo-optimization strategy. Existing room and technology numeric tables remain authoritative within their historical-source scope.",
   "verification_labels": {
     "officially_documented": "Developer publication, not a live check of Server #1130.",
     "community_unverified": "Community observation or inference, not official or server-verified."
@@ -59,6 +59,38 @@
       "title": "FGF Guide — Achievement List",
       "url": "https://foundationgalacticfrontierguide.wiki/data/achievement-list/",
       "checked_at": "2026-12-20"
+    },
+    "flagships": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Flagship Guide",
+      "url": "https://fgfwiki.com/en/flagships",
+      "checked_at": "2026-12-20"
+    },
+    "priority": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Building Upgrade Priorities",
+      "url": "https://fgfwiki.com/en/guides/building-priority",
+      "checked_at": "2026-12-20"
+    },
+    "trade_priority": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Upgrade Priority Guide",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-upgrade-priority-guide",
+      "checked_at": "2026-12-20"
+    },
+    "cargo_chart": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Cargo Hold level 1–30 table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/gruzovoy-otsek",
+      "checked_at": "2026-12-20",
+      "note": "Reused from ATHENA building dataset, community chart v1.1.233; current retrieval was unavailable. Not verified on Server #1130."
+    },
+    "tech_chart": {
+      "kind": "community_guide",
+      "title": "DonatMania — Economic technologies",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/research",
+      "checked_at": "2026-12-20",
+      "note": "Reused from ATHENA research dataset; source chart v1.1.233, translated English terms. Current retrieval was unavailable; not verified on Server #1130."
     }
   },
   "records": [
@@ -228,11 +260,34 @@
         "shipping",
         "calc"
       ],
-      "detail": "Compare each resource independently using displayed payout × 3600 / travel seconds. FGF Deck treats the shown +20% reward badge as already reflected in its captured amounts; do not multiply them again without evidence. If comparing different materials, state the chosen resource priorities instead of assuming equivalent value.",
+      "detail": "Compare each resource independently using displayed payout × 3600 / travel seconds. FGF Deck treats the shown +20% reward badge as already reflected in its captured amounts; do not multiply them again without evidence. If comparing different materials, state the chosen resource priorities instead of assuming equivalent value. Level 4 board example from FGF Deck: 378,588 Metal in 2h23m ≈ 158,848.11 Metal/h; 571,676 Metal in 4h17m ≈ 133,465.21 Metal/h; 871,136 Metal in 5h25m ≈ 160,825.11 Metal/h (highest hourly and total Metal of these three examples). These rates use the guide's minute-rounded durations and are approximate. The shortest order is not always the highest hourly earner. This is a captured community board, not a live reward table or a guaranteed route.",
       "server_verified": false,
       "missing_fields": [
         "exact universal badge calculation",
-        "all possible reward modifiers"
+        "all possible reward modifiers",
+        "current board/order availability"
+      ],
+      "level_4_board_examples": [
+        [
+          378588,
+          143,
+          158848.11
+        ],
+        [
+          571676,
+          257,
+          133465.21
+        ],
+        [
+          871136,
+          325,
+          160825.11
+        ]
+      ],
+      "level_4_board_columns": [
+        "metal",
+        "duration_minutes",
+        "calculated_approx_metal_per_hour"
       ]
     },
     {
@@ -318,6 +373,71 @@
       "server_verified": false,
       "missing_fields": [
         "current achievement availability outside Steam"
+      ]
+    },
+    {
+      "id": "trading.route_plan",
+      "kind": "trade_mechanic",
+      "name": "Trade route selection and fleet scheduling",
+      "aliases": [
+        "trade route optimization",
+        "trade routes",
+        "shipping route",
+        "offline trading",
+        "trade route strategy",
+        "trade route planning",
+        "handelsroute",
+        "εμπορικες διαδρομες"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "home",
+        "occupation",
+        "shipping",
+        "calc",
+        "routine",
+        "flagships"
+      ],
+      "detail": "Choose the desired material and compare each live Regular/Urgent order, total reward, actual travel timer, remaining Trade Attempts, available ships, remaining login time and exposure during the whole trip. Use payout per hour for repeatable runs while online; compare payout per attempt when trips are scarce, and choose a longer suitable high-total reward before a break rather than leaving a fleet idle. The shortest or highest-rarity card need not be best. Include every distinct reward tile and open crate details when comparing. Urgent offers may be refreshed at their displayed cost; avoid assuming a free refresh. Ending a regular shipment early reportedly pays a partial amount and forfeits the unpaid portion; attempt refunds are not established. The developer's historical Home Port table lists levels 1–9 Trade Attempts as 10,16,20,26,30,36,40,40,40. A higher Home Port also improves commissions and daily reward tier; Star Ports cannot be settled as Home Ports. The official Port Occupation guide documents a conditional +20% trade bonus when trading from the Home Port to a system with a guild-held Star Port. FGF Deck treats the printed +20% badge as already included in the observed card reward; do not add it again without actual verification. Compare routes and their displayed time/payout rather than assume that all adjacent systems, routes, or orders get the bonus. Trade Attempts, Trader Commissions, Home Port Daily Rewards and Guild Port Earnings are different counters/rewards. Claim available guild territory income under Guild → Ports → Claim; no neutral-Port guild earnings under the historical guide. Follow current AOTA/Server #1130 restrictions and keep valuable orders in lower-activity times where practical; this does not ensure immunity. Use available trade-oriented hull; reserve combat fleets for scheduled events. No universal route ranking or guaranteed income.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact route distance/travel formula",
+        "current Trade Attempt reset and maximum simultaneous shipments",
+        "fixed route payout and current risk/bonus stacking rules"
+      ]
+    },
+    {
+      "id": "trading.cargo",
+      "kind": "trade_mechanic",
+      "name": "Cargo capacity and trading flagship optimization",
+      "aliases": [
+        "cargo optimization",
+        "cargo capacity",
+        "cargo load",
+        "trading flagship",
+        "trade flagship",
+        "trade speed",
+        "cargo efficiency",
+        "frachtkapazitat",
+        "handelsflotte",
+        "χωρητικοτητα φορτιου"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "flagships",
+        "priority",
+        "trade_priority",
+        "cargo_chart",
+        "tech_chart",
+        "shipping"
+      ],
+      "detail": "FGF Wiki identifies Opportunity as a trade-oriented flagship with trade-speed and cargo-capacity strengths; no verified numeric hull bonus, universal best hull or ship-specific total cargo formula. Compare currently developed hulls using actual travel time, cargo/reward preview, availability and defense needs; do not assign all hulls to trade if needed for guild events. Cargo Holds are described by community guides as improving trade rewards. The previously captured DonatMania v1.1.233 community chart lists +10 flat fleet cargo capacity at room L1, +100 at L10, +200 at L20, +300 at L30 (not percent and not total ship capacity; no additional payout formula). Previously captured community technology chart lists separate Trade Shipping Engine tier I/II/III/IV max bonuses +1.5%/+3%/+6%/+9.5% to shipping speed, and Cargo Stabilization I/II/III/IV max bonuses +3.75%/+7.5%/+15%/+23.75% to shipping cargo capacity. Each technology tier is separate, not a cumulative total; max tech levels 3,3,4,5 and Research Center levels 4,11,18,25 respectively. Do not equate transport speed with time reduction, cargo bonus with reward percentage, cargo capacity with warehouse storage, Combat Craft Load with net trade payout, or assume modifiers combine additively or multiplicatively. Exact crew/craft contributions and complete stacking rules remain unknown. Compare the same eligible order before/after an upgrade, recording actual displayed reward and time, and decide whether repeated use justifies resources spent. Prioritize improvements that address frequent trade constraints without delaying critical Energy Core prerequisites. These are historical community values and advice, not live verification.",
+      "server_verified": false,
+      "missing_fields": [
+        "Opportunity numerical bonus/skill values",
+        "actual cargo-to-reward formula and modifier stacking",
+        "verified contribution from craft Load and specific crew",
+        "current technology/room numbers on Server #1130"
       ]
     }
   ],
