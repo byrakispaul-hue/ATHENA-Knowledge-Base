@@ -251,3 +251,52 @@ https://murpo.com/news/free-ways-to-obtain-the-new-wepaons-for-eva-and-aliya
 October 20, 2026 update notes announced weekly Weapon Pass rotation with other passes and limited-time weapon packs; current pricing and schedule are not established.
 https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841
 Not live-verified on Server #1130.
+
+DAILY ECONOMY — ACTIVITY CHESTS AND INCOME
+Historical community examples and developer documentation; not live-verified on Server #1130. Updated 2026-12-20.
+
+Daily Activity chest thresholds
+[community_unverified] A pre-Season 2 player reported five daily Activity chests unlocked at 140 total activity points. Check the actual activity track and claim earned rewards.
+Sources:
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
+https://fgfdeck.com/guides/beginner-guide
+
+Unity Points and Unity Chests
+[community_unverified] The player describes donating Unity Points to the current Prince for Unity Chests at a 1:1 ratio. Contents vary; reported drops include Champion Fragments, Prismatic Cores and Coin.
+Sources:
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
+
+Daily maximum-reward Tribute Vessel rallies example
+[community_unverified] The reported routine used ten maximum-reward rallies, with reduced rewards afterward. The ten-rally sample yielded around 1,000 Credits; this is not a verified daily cap or guaranteed payout.
+Sources:
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
+https://www.youtube.com/watch?v=_1QiafeiODI
+
+Legendary excavation daily income example
+[community_unverified] The player averaged about 500 Credits and at least 5.2 million combined Water and Metal (called iron in the guide) from five legendary excavations.
+Sources:
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
+https://www.youtube.com/watch?v=_1QiafeiODI
+
+Daily Trader Network quests and dividend
+[community_unverified] The example included roughly thirty commissions, ten of each of green, blue and legendary. It describes a dividend after unlocking all 25 network entries; commission and dividend availability vary.
+Sources:
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
+
+Claim Guild Port earnings and personal Home Port reward
+[officially_documented] Open Guild, then Ports, then Claim for eligible territorial resource income. Neutral Ports yield no guild resource earnings. The personal Home Port Daily Reward instead depends on completing Trade Network Events; its tier follows Home Port level.
+Sources:
+https://www.foundation.game/en/news/official-guide-home-port
+
+Illustrative daily reward totals
+[community_unverified] One sponsored June 2026 player video estimated approximately 1,500 Credits and 1,100 minutes of speedups per day, with over 11.6 million combined Water and Metal, over 1.6 million Food and 3.8 million Galactic Coin. Variable drops and account progression affect totals; sponsorship is not developer verification.
+Sources:
+https://www.youtube.com/watch?v=_1QiafeiODI
+https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
+
+Short daily progression checklist
+[community_unverified] Collect earned rewards, choose commissions for scarce materials, maintain construction and research, and use AP only where the reward preview and difficulty suit your account. Coordinate speedup use with event scoring. Guild-controlled Planet Ports can provide additional income.
+Sources:
+https://fgfdeck.com/guides/beginner-guide
+https://fgfdeck.com/guides/resources
+https://www.foundation.game/en/news/official-guide-home-port
