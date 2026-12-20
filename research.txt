@@ -1,6 +1,22 @@
 ATHENA Knowledge Base v0.2 | Research
-Updated: 2026-12-16
+Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
+
+SEASON 2 ORE REFINERY — QUICK REFERENCE (not Fusion Seed Refinery)
+
+Community chart examples, not Server #1130 verified. Later budgets include estimated prices. Check the live upgrade screen.
+The community chart starts each level 1 refinery at 40 Resistance Crystals per hour. Level 9 is listed at 103 per hour. Upgrading a single refinery from level 1 to 9 costs 80,280 Magnetic Ore in that example. The guide recommends opening new refinery slots as eligible; exact slot gates should be checked in game.
+
+The cited example lists 54,010 Magnetic Ore for level 15 to 16 per refinery, increasing crystal production from 155 to 169 per hour (14 extra per hour).
+
+For a single refinery, the community chart reports that level 20 to 21 costs 87,360 Magnetic Ore. Hourly Resistance Crystal output increases from 210 to 242, a gain of 32. The ratio is 2,730 Magnetic Ore per additional Crystal/hour; not the price of an individual crystal.
+
+The guide's approximate budget of 849,000 Magnetic Ore takes one refinery from level 16 to 25, raising production from 169 to 400 Crystals/hour (+231). Starting with four level 16 refineries and that same budget, spreading upgrades evenly only reaches level 19 on all four in the example (+100/hour total). This is a strategy comparison, not a mandatory rule. Some individual costs are estimates.
+
+The guide estimates 572,000 Magnetic Ore for one refinery's level 25 to 28 upgrades, increasing hourly output from 400 to 541 (+141). With four level 25 refineries, that budget could alternatively buy three level 26 upgrades (+120/hour total). The guide favors taking one refinery to level 28 at a time; when all four reach 28, it suggests finishing the remaining levels across them.
+
+The chart reports 642 Resistance Crystals per hour for a level 30 refinery. The estimated cost from level 28 to 30 is about 516,000 Magnetic Ore per refinery, adding 101 Crystals/hour. Four level 30 refineries at that example rate produce 2,568 per hour before any other modifiers. Level 30 is the chart's maximum level, not proof of the current live cap.
+Community source: https://fgfdeck.com/guides/ore-refinery
 
 RESEARCH OVERVIEW
 
