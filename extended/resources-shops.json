@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Resources and Shops",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -115,6 +115,30 @@
       "kind": "developer_release_notes",
       "title": "FunPlus — v1.0.95 New Power System",
       "url": "https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "gram_skin": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation official account — Gram Luminous Expedition skin announcement, August 22, 2026 (archived Instagram)",
+      "url": "https://imginn.com/p/DcV-EweAWSI/",
+      "checked_at": "2026-12-20"
+    },
+    "carnival": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Galaxy Cup Carnival (July 2026)",
+      "url": "https://fgfwiki.com/en/events/galaxy_cup_carnival",
+      "checked_at": "2026-12-20"
+    },
+    "cosmetic_community": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity — Complete Spending Guide, Server #1142",
+      "url": "https://friguides.com/spending-guide.html",
+      "checked_at": "2026-12-20"
+    },
+    "thanks_skin": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation official account — Bountiful Ark Thanksgiving announcement (archived)",
+      "url": "https://www.instalker.org/FoundationGF_EN/status/2124865556310376645",
       "checked_at": "2026-12-20"
     }
   },
@@ -457,24 +481,48 @@
     {
       "id": "economy.appearance",
       "kind": "resource_shop",
-      "name": "Appearance Shop and passive bonuses",
+      "name": "Appearance Shop, flagship skins, kill effects and permanent cosmetic bonuses",
       "aliases": [
         "appearance shop",
         "appearance tokens",
         "luminous expedition",
         "kill effects",
         "aussehensshop",
-        "aussehens tokens"
+        "aussehens tokens",
+        "last minute goal",
+        "emerald tempest",
+        "blossom burst",
+        "flagship skins",
+        "kill effect",
+        "avatar frames",
+        "portrait frames",
+        "cosmetic bonuses",
+        "verdant cosmos",
+        "roar of the crowd",
+        "crowned with glory",
+        "dawnbringer",
+        "chasing the light",
+        "destiny s promise",
+        "warm snowy realm",
+        "lucky sprout"
       ],
       "verification": "community_unverified",
       "sources": [
         "renewal",
-        "wiki"
+        "wiki",
+        "gram_skin",
+        "carnival",
+        "cosmetic_community",
+        "thanks_skin"
       ],
-      "detail": "Trade Center shop sells rotating cosmetics. Appearance Tokens reportedly persist. Gram Luminous Expedition example: +5% ATK for its equipped formation and +2% ATK passive to all fleets; these are distinct bonuses. Check permanent versus time-limited status and preview.",
+      "detail": "The Trade Center Appearance Shop reportedly rotates cosmetic items, with monthly updates and quota resets, and Appearance Tokens reportedly persist. Tokens are obtainable via seasonal events, packs or Renewal Shop exchange of Loopback Tokens, subject to eligibility and quota. Distinguish an equipped bonus (only the specified formation while the skin is equipped) from an ownership/passive bonus (the stated fleets even without equipping that cosmetic). The August 22, 2026 developer-attributed Gram Luminous Expedition announcement and FGF Deck describe +5% ATK to the equipped formation and +2% passive ATK to all fleets; historical Beacon Fest acquisition options were Light Array Market exchange, Navigation Deck or gifting. The Thanksgiving developer-attributed advertisement describes Demerzel Bountiful Ark with +5% formation ATK when equipped, not an established passive bonus. In the July 2026 Galaxy Cup Carnival community event guide, owning Last-Minute Goal Kill Effect grants permanent +2% INT to all fleets, without requiring that visual effect to be equipped. The FGF Wiki recycling guide likewise lists Emerald Tempest, Blossom Burst and Last-Minute Goal as examples of +2% passive INT kill effects, and select avatar frames as providing +1% DEF to all fleets; it does not identify which listed frame has the stat bonus. Examples of catalog cosmetics include Opportunity Dawnbringer, Demerzel Chasing the Light, Destiny's Promise, Warm Snowy Realm and Lucky Sprout; do not infer an individual unlisted bonus. Historical Galaxy Cup cosmetics included the giftable Verdant Cosmos skin, Crowned with Glory profile frame and permanent Roar of the Crowd chat bubble. Stadium Shop used event-specific Golden Ball Coins, reportedly converted to 10 Credits each at event end, unlike persistent Appearance Tokens. A Server #1142 community report says skins can provide +5% equipped ATK, some +2% permanent ATK, and kill effects +2% permanent INT, and that multiple bonuses stack; it does not establish a universal stacking formula, additive/multiplicative calculation, duplicate handling, equip limit, all-item bonus, or damage increase. Do not equate time-limited acquisition with temporary duration. Check each cosmetic's live ownership, equipped condition, duration, current price, rotation and eligibility. No live Server #1130 verification.",
       "server_verified": false,
       "example_gram_luminous_equipped_atk_percent": 5,
-      "example_gram_luminous_all_fleet_passive_atk_percent": 2
+      "example_gram_luminous_all_fleet_passive_atk_percent": 2,
+      "example_last_minute_goal_ownership_int_percent": 2,
+      "example_last_minute_goal_scope": "all fleets; permanent ownership (community guide)",
+      "reported_select_avatar_frame_all_fleet_def_percent": 1,
+      "example_demerzel_bountiful_equipped_atk_percent": 5
     },
     {
       "id": "economy.supply",
@@ -499,6 +547,7 @@
     "Live prices and shop stock for Server #1130",
     "Exhaustive item exchange and resource drop tables",
     "Current server-specific access, refresh and expiration rules",
-    "Live production modifiers, actual net Water consumption, overall inventory and protection rules; exact offline accumulation behavior."
+    "Live production modifiers, actual net Water consumption, overall inventory and protection rules; exact offline accumulation behavior.",
+    "Complete cosmetic catalog, exact individual frame/skin stats, current prices, acquisition availability, and verified stacking formula."
   ]
 }
