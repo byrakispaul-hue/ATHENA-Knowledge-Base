@@ -1,0 +1,788 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Events and Game Modes",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Event mechanics, historical examples, eligibility, rewards and changes. Live event panel and Server #1130 rules take precedence; do not assume event timings or eligibility.",
+  "verification_labels": {
+    "officially_documented": "Developer publication or release notes, not a live check of Server #1130.",
+    "community_unverified": "Community guide, observation, calculation or historical strategy; current server rules not verified."
+  },
+  "sources": {
+    "official": {
+      "kind": "developer_guide",
+      "title": "FunPlus — 10 Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (Mac)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "patch2": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (earlier updates)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=watch",
+      "checked_at": "2026-12-20"
+    },
+    "patch3": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (guild and trade route)",
+      "url": "https://apps.apple.com/cy/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "patch4": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (Duel and Friday scoring)",
+      "url": "https://apps.apple.com/ye/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "dominion": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Dominion Warzone",
+      "url": "https://fgfwiki.com/en/events/dominion_war_zone",
+      "checked_at": "2026-12-20"
+    },
+    "shadow": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity — Shadowfront",
+      "url": "https://friguides.com/shadowfront.html",
+      "checked_at": "2026-12-20"
+    },
+    "shadowwiki": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Shadowfront",
+      "url": "https://fgfwiki.com/de/events/shadowfront",
+      "checked_at": "2026-12-20"
+    },
+    "arms": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Arms Race",
+      "url": "https://fgfwiki.com/en/events/arms_race",
+      "checked_at": "2026-12-20"
+    },
+    "trade": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Trade Route Defense",
+      "url": "https://fgfwiki.com/en/events/trade_route_defense",
+      "checked_at": "2026-12-20"
+    },
+    "frontline": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — United Frontline",
+      "url": "https://fgfwiki.com/en/events/united_frontline",
+      "checked_at": "2026-12-20"
+    },
+    "blackout": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Operation Blackout",
+      "url": "https://fgfdeck.com/guides/operation-blackout",
+      "checked_at": "2026-12-20"
+    },
+    "calendar": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Event Calendar",
+      "url": "https://fgfdeck.com/guides/event-calendar",
+      "checked_at": "2026-12-20"
+    },
+    "top": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Top 100 Galactic Traders",
+      "url": "https://fgfdeck.com/guides/event-speed-ups",
+      "checked_at": "2026-12-20"
+    },
+    "topold": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Top 100 Galactic Traders (older rotation)",
+      "url": "https://fgfwiki.com/en/events/top100_traders",
+      "checked_at": "2026-12-20"
+    },
+    "trial": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Universal Champion Shards",
+      "url": "https://fgfdeck.com/guides/universal-champion-shards",
+      "checked_at": "2026-12-20"
+    },
+    "ground": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Ground Combat",
+      "url": "https://fgfdeck.com/guides/ground-combat",
+      "checked_at": "2026-12-20"
+    },
+    "kaboom": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity — Kaboom, Robots!",
+      "url": "https://friguides.com/kaboom-robots.html",
+      "checked_at": "2026-12-20"
+    },
+    "dominance": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Paths to Dominance",
+      "url": "https://fgfwiki.com/de/events/dominance",
+      "checked_at": "2026-12-20"
+    },
+    "index": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Event encyclopedia",
+      "url": "https://fgfwiki.com/en/events",
+      "checked_at": "2026-12-20"
+    },
+    "calamity": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Calamity Befalls",
+      "url": "https://fgfwiki.com/en/events/calamity",
+      "checked_at": "2026-12-20"
+    },
+    "patch_mirror": {
+      "kind": "developer_release_notes_republished",
+      "title": "AppInsider — reproduced FunPlus release history",
+      "url": "https://appinsider.io/apps/foundation-galactic-frontier-6737595599",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "event.dominion",
+      "kind": "event_mechanic",
+      "name": "Dominion Warzone format",
+      "aliases": [
+        "dominion warzone",
+        "dominion war zone",
+        "dominion kriegszone",
+        "svs warzone",
+        "ascendancy fortress",
+        "warzone preparation"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "dominion"
+      ],
+      "detail": "Reported older standard format: seven days including results; Monday–Friday scoring, Saturday cross-server contest, Sunday results. The server winning preparation becomes the invader; its rival defends. The guide reports Energy Core 15 minimum for attacking-server jumps, 30-minute jump cooldown, contest Saturday 14:00–18:00 UTC, and 100% fortress occupation as the attacker win condition; otherwise defender wins at deadline. Check the actual stage schedule because Season 2 has additional tournament rules.",
+      "server_verified": false,
+      "missing_fields": [
+        "live schedule",
+        "current match rules"
+      ],
+      "reported_prep_days": 5,
+      "reported_attacker_minimum_energy_core": 15,
+      "reported_jump_cooldown_minutes": 30
+    },
+    {
+      "id": "event.dominion_compensation",
+      "kind": "event_mechanic",
+      "name": "Dominion Warzone loss compensation",
+      "aliases": [
+        "warzone loss refund",
+        "warzone loss compensation",
+        "dominion compensation",
+        "dominion refund"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "dominion"
+      ],
+      "detail": "The guide describes a refund of 30% of combat craft lost in combat against opposing-server traders, with related resources and shipbuilding speedups. This is not a general refund for all losses. Defensive garrisons have reported fleet HP and damage-reduction buffs; occupation can disable defensive bonuses.",
+      "server_verified": false,
+      "missing_fields": [
+        "live refund rules",
+        "exact qualifying losses"
+      ],
+      "reported_combat_craft_refund_percent": 30
+    },
+    {
+      "id": "event.dominion_s2",
+      "kind": "event_mechanic",
+      "name": "Season 2 Dominion Warzone changes",
+      "aliases": [
+        "season 2 dominion",
+        "dominion elimination",
+        "warzone elimination",
+        "dominion warzone season 2"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch",
+        "patch2"
+      ],
+      "detail": "Season 2 introduced matchup draws, knockout rounds and seasonal server standings. Earlier scoring revisions added map search, repair-material use and craft destruction, and raised Prismatic Core scoring. Exact current scoring rates and bracket sizes must come from the live event.",
+      "server_verified": false,
+      "missing_fields": [
+        "server bracket",
+        "current points table"
+      ]
+    },
+    {
+      "id": "event.duel",
+      "kind": "event_mechanic",
+      "name": "Commerce Guild Duel and League",
+      "aliases": [
+        "commerce guild duel",
+        "guild duel",
+        "gildenduell",
+        "guild vs guild",
+        "guild versus guild",
+        "commerce guild duel league",
+        "μονομαχια συμμαχιων"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "calendar",
+        "index"
+      ],
+      "detail": "Competing guilds earn stage points; observed themes include development, champions, technology and crew, flagship upgrades, mixed preparation and battle. Inspect each day's Points screen. The event index lists a month-long cross-server league test, not a confirmed universal schedule. Save items for relevant scoring stages, coordinate with guild members and avoid unnecessary losses.",
+      "server_verified": false,
+      "missing_fields": [
+        "league eligibility",
+        "live daily scoring",
+        "minimum guild size"
+      ]
+    },
+    {
+      "id": "event.duel_stand",
+      "kind": "event_mechanic",
+      "name": "Stand Down and Duel Day",
+      "aliases": [
+        "stand down",
+        "duel day",
+        "war prism",
+        "war prisms",
+        "guild duel sunday"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch",
+        "patch4"
+      ],
+      "detail": "The developer added Sunday recovery quests whose rewards depend on guild combat-craft losses from Duel Day. Later rules assign War Prism ownership and restrict event point gains from those targets to the competing guilds. Newer notes add Friday scoring for eligible Minions, Deliverer Arks and Sacred Tribute Vessels, also for Dominion Warzone.",
+      "server_verified": false,
+      "missing_fields": [
+        "current reward formula",
+        "live stage availability"
+      ]
+    },
+    {
+      "id": "event.shadow_eligibility",
+      "kind": "event_mechanic",
+      "name": "Shadowfront eligibility and squad capacity",
+      "aliases": [
+        "shadowfront",
+        "shadow front",
+        "schattenfront",
+        "shadowfront requirements",
+        "shadowfront eligibility",
+        "shadowfront squad",
+        "outer rim outpost"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shadow",
+        "shadowwiki"
+      ],
+      "detail": "Community guides report guild age at least 7 days, minimum 20 guild members, and individual Energy Core level 15. Qualification also depends on guild Power ranking. Each of two squads can have 20 primary and 10 reserve players; at most 20 per guild are on the battlefield simultaneously. These are historical event-specific rules, not a universal minimum for all guild activities.",
+      "server_verified": false,
+      "missing_fields": [
+        "live qualifying rank",
+        "server-specific rules"
+      ],
+      "reported_minimum_guild_age_days": 7,
+      "reported_minimum_guild_members": 20,
+      "reported_minimum_energy_core": 15,
+      "reported_max_simultaneous_members": 20,
+      "reported_main_per_squad": 20,
+      "reported_reserve_per_squad": 10
+    },
+    {
+      "id": "event.shadow_battle",
+      "kind": "event_mechanic",
+      "name": "Shadowfront scoring and combat",
+      "aliases": [
+        "shadowfront vault",
+        "brief awakening",
+        "lesser vault",
+        "central vault",
+        "shadowfront points",
+        "shadowfront rewards"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shadow",
+        "shadowwiki"
+      ],
+      "detail": "Occupy vaults with fleets. Guides report eight smaller and two central vaults, with Awakening granting large ownership bonuses. A defeated fleet reportedly respawns at the outpost; manual repairs are unavailable. Rewards may include modules, vouchers, speedups and Valor. Coordinate vault assignments rather than treating damage alone as the objective.",
+      "server_verified": false,
+      "missing_fields": [
+        "live capture formula",
+        "reward quantities"
+      ]
+    },
+    {
+      "id": "event.shadow_patch",
+      "kind": "event_mechanic",
+      "name": "Shadowfront developer changes",
+      "aliases": [
+        "shadowfront guild exit",
+        "shadowfront leave guild",
+        "shadowfront resource nodes",
+        "shadowfront repair"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch2",
+        "patch3"
+      ],
+      "detail": "Developer notes restrict guild departure on Battle Day. During Brief Awakening, 6–9 resource nodes can appear; gathering them restores only minor flagship damage.",
+      "server_verified": false,
+      "missing_fields": [
+        "live implementation"
+      ],
+      "reported_nodes_min": 6,
+      "reported_nodes_max": 9
+    },
+    {
+      "id": "event.arms",
+      "kind": "event_mechanic",
+      "name": "Arms Race",
+      "aliases": [
+        "arms race",
+        "wettrusten",
+        "drill cruiser",
+        "drill cruisers",
+        "morale chest",
+        "morale chests",
+        "stage b second chance"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "arms"
+      ],
+      "detail": "A reported 48-hour event has five Drill Cruiser waves. Defeating Tribute Vessels during preparation may reduce wave defense; guide states 50/150/400 tributes for three tiers with estimated -10%/-20%/-30% defense. Officer rallies reportedly provide +30% damage. Stage B can be activated within 24 hours of Stage A starting; rewards are paid once based on the better result. Claim Morale Chests before Stage A closes; coordinate attendance and share damage milestones.",
+      "server_verified": false,
+      "missing_fields": [
+        "live thresholds",
+        "current reward amounts"
+      ],
+      "reported_waves": 5,
+      "reported_stage_b_activation_hours": 24,
+      "reported_tribute_thresholds": [
+        50,
+        150,
+        400
+      ],
+      "reported_defense_reductions_percent": [
+        10,
+        20,
+        30
+      ],
+      "reported_officer_rally_damage_percent": 30
+    },
+    {
+      "id": "event.trade_route",
+      "kind": "event_mechanic",
+      "name": "Trade Route Defense",
+      "aliases": [
+        "trade route defense",
+        "defend the trade route",
+        "trade convoy",
+        "verteidigung der handelsroute",
+        "escort convoy"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "trade"
+      ],
+      "detail": "Community guide describes a convoy escort every five days with three phases. Clear small threats early, assign limited escorting in the middle, then protect the convoy together against the final flagship. Opportunity and other flagship blueprints are listed rewards. Guides differ on whether losses are absent or temporary; check the current event rules before risking fleets.",
+      "server_verified": false,
+      "missing_fields": [
+        "current frequency",
+        "loss handling",
+        "reward quantities"
+      ],
+      "reported_cycle_days": 5,
+      "reported_phases": 3
+    },
+    {
+      "id": "event.trade_chests",
+      "kind": "event_mechanic",
+      "name": "Trade Route Defense settlement chests",
+      "aliases": [
+        "trade route settlement chest",
+        "trade route settlement chests",
+        "trade route reward chest",
+        "convoy settlement chests"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch3"
+      ],
+      "detail": "The release notes describe zero to three settlement chests, depending on progress, near planets recently visited by the convoy. Players collect them manually.",
+      "server_verified": false,
+      "missing_fields": [
+        "current chest conditions"
+      ],
+      "documented_min_chests": 0,
+      "documented_max_chests": 3
+    },
+    {
+      "id": "event.frontline",
+      "kind": "event_mechanic",
+      "name": "United Frontline",
+      "aliases": [
+        "united frontline",
+        "immortal ascendancy shrine",
+        "super ascendancy shrine",
+        "vereinte front"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "frontline",
+        "patch_mirror"
+      ],
+      "detail": "Cooperative cross-server boss encounter. Participants access a shared battlefield via the event menu and coordinate against the Immortal Ascendancy Shrine. Ordinary shrines are reported unavailable during the event. Older event timing was a two-day slot; newer developer notes describe Friday testing on selected servers, so do not guarantee its availability.",
+      "server_verified": false,
+      "missing_fields": [
+        "current dates",
+        "reward tiers"
+      ]
+    },
+    {
+      "id": "event.frontline_tests",
+      "kind": "event_mechanic",
+      "name": "United Frontline testing and changes",
+      "aliases": [
+        "united frontline test",
+        "united frontline friday",
+        "united frontline availability"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch2",
+        "patch_mirror"
+      ],
+      "detail": "Earlier developer tests included servers 1001–1024, 1041–1064 and 1081–1104. A subsequent developer release note reproduced in AppInsider describes Friday tests on selected servers. Check the event menu rather than assuming rollout to #1130.",
+      "server_verified": false,
+      "missing_fields": [
+        "current rollout list"
+      ]
+    },
+    {
+      "id": "event.blackout",
+      "kind": "event_mechanic",
+      "name": "Operation Blackout AP and reward counters",
+      "aliases": [
+        "operation blackout",
+        "tithe collector",
+        "tithe collectors",
+        "united tithe fleet",
+        "united tithe fleets",
+        "tithe fleet",
+        "tithe fleets",
+        "blackout ap",
+        "collector deluxe rewards",
+        "fleet event bonus rewards"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "blackout"
+      ],
+      "detail": "Observed costs: 10 AP per Tithe Collector, 30 AP per United Tithe Fleet rally. The example has daily caps of 90 Collector Deluxe claims and 30 Fleet Event Bonus claims. With bonus claims left, reserve AP for fleet rallies; after the fleet bonus runs out, use remaining Collector Deluxe claims. Check target levels, reward counters and current AP before farming.",
+      "server_verified": false,
+      "missing_fields": [
+        "current caps and targets",
+        "live costs"
+      ],
+      "observed_collector_ap": 10,
+      "observed_fleet_ap": 30,
+      "observed_collector_deluxe_daily": 90,
+      "observed_fleet_bonus_daily": 30
+    },
+    {
+      "id": "event.blackout_loot",
+      "kind": "event_mechanic",
+      "name": "Operation Blackout example loot comparison",
+      "aliases": [
+        "blackout loot",
+        "blackout rewards per ap",
+        "blackout farming",
+        "tithe collector loot",
+        "tithe fleet loot"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "blackout"
+      ],
+      "detail": "One community capture compares 30 AP: three bonus-eligible Collectors yield 254,700 Galactic Coin and 36 Small Component Modules; one bonus-eligible Fleet yields 382,000 Coin and 52 modules. The example excludes discoverer and random bonus rewards. Target tiers and remaining daily bonuses change the comparison.",
+      "server_verified": false,
+      "missing_fields": [
+        "target-specific current yields"
+      ],
+      "example_ap": 30,
+      "example_three_collectors_coin": 254700,
+      "example_one_fleet_coin": 382000,
+      "example_three_collectors_small_modules": 36,
+      "example_one_fleet_small_modules": 52
+    },
+    {
+      "id": "event.top100",
+      "kind": "event_mechanic",
+      "name": "Top 100 Galactic Traders stages and points",
+      "aliases": [
+        "top 100 galactic traders",
+        "top 100 traders",
+        "top100",
+        "top 100",
+        "development first",
+        "talent recruitment",
+        "ultimate flagship",
+        "war preparation",
+        "galactic showdown",
+        "technology and crew"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "top",
+        "topold"
+      ],
+      "detail": "Sample stages: development, recruitment, hunting or technology/crew, flagship upgrades, mixed preparation, late competition. A community capture awards 16 points per eligible speedup minute, 1,200 per eligible Venturous Memory, 8,000 for a qualifying Lv.1–10 Tribute Vessel rally reward and 2,000 for Lv.51–60 minions. These are sample rates, not universal; day 3 and final objectives vary. Use the live Points screen.",
+      "server_verified": false,
+      "missing_fields": [
+        "current stage list",
+        "live scoring rates"
+      ],
+      "observed_speedup_points_per_minute": 16,
+      "observed_venturous_memory_points": 1200,
+      "observed_eligible_tribute_points": 8000,
+      "observed_lv51_60_minion_points": 2000
+    },
+    {
+      "id": "event.top100_s2",
+      "kind": "event_mechanic",
+      "name": "Season 2 Top 100 changes",
+      "aliases": [
+        "top 100 season 2",
+        "season 2 top 100",
+        "top 100 matchmaking",
+        "top 100 gram reward",
+        "top 100 blueprint choice chest"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "Once a server joins Season 2, the following cycle matches traders against three other servers. Additional scoring includes weapon-related quests, Deliverer Arks and recycled flagship blueprints; Prismatic Core scoring increases. Gram-only blueprint rewards change to flagship blueprint choice chests, and computational component rewards are added.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact current scoring",
+        "reward quantities"
+      ]
+    },
+    {
+      "id": "event.trial",
+      "kind": "event_mechanic",
+      "name": "Battle Trial difficulty and AP budget",
+      "aliases": [
+        "battle trial",
+        "elite judicator",
+        "elite judicators",
+        "battle trial difficulty",
+        "battle trial ap",
+        "kampfprufung",
+        "δοκιμη μαχης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "trial"
+      ],
+      "detail": "The observed event permits one difficulty choice per run; finishing all 28 levels unlocks the following difficulty next time. Assuming 21 regular fights at 10 AP and seven elite fights at 30 AP, the full run costs 420 AP; through level 24 it costs 360 AP under the same assumptions. Check your fight costs and allow extra attempts. Community reward captures show four gold universal fragments for Difficulty I and five for II; III shows seven through level 24.",
+      "server_verified": false,
+      "missing_fields": [
+        "current difficulty reward tables",
+        "live AP costs"
+      ],
+      "observed_levels": 28,
+      "assumed_normal_ap": 10,
+      "assumed_elite_ap": 30,
+      "calculated_full_run_ap": 420,
+      "calculated_through_level24_ap": 360,
+      "observed_gold_fragments_by_difficulty": {
+        "I": 4,
+        "II": 5,
+        "III": 7
+      }
+    },
+    {
+      "id": "event.mobilization",
+      "kind": "event_mechanic",
+      "name": "Guild Mobilization reward milestones",
+      "aliases": [
+        "guild mobilization",
+        "commerce guild mobilization",
+        "guild mobilization lily",
+        "solo lily fragments",
+        "gildenmobilisierung"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "calendar"
+      ],
+      "detail": "Observed Solo checkpoints at 1.2M, 2.4M and 4.8M points show 5, 10 and 20 Lily Fragments respectively. Guild and Solo have separate progress. Eligible commissions and upgrade actions may score on both tracks; verify via the Points information on each tab.",
+      "server_verified": false,
+      "missing_fields": [
+        "current rewards",
+        "whether rewards are cumulative"
+      ],
+      "observed_solo_milestones": [
+        {
+          "points": 1200000,
+          "lily_fragments": 5
+        },
+        {
+          "points": 2400000,
+          "lily_fragments": 10
+        },
+        {
+          "points": 4800000,
+          "lily_fragments": 20
+        }
+      ]
+    },
+    {
+      "id": "event.crime",
+      "kind": "event_mechanic",
+      "name": "Crime Hunt",
+      "aliases": [
+        "crime hunt",
+        "deliverer ark",
+        "deliverer arks",
+        "clues about gathering",
+        "ascendancy intelligence"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "calendar"
+      ],
+      "detail": "Trader Commissions and Ascendancy Minions are reported sources of Intelligence. Exchange Intelligence for gathering clues, then coordinate a Deliverer Ark rally. Ark rewards may include Jodie Béart Fragments. Check the current reward preview and respect guild/server ownership rules.",
+      "server_verified": false,
+      "missing_fields": [
+        "drop chance",
+        "AP cost",
+        "exchange rates"
+      ]
+    },
+    {
+      "id": "event.calamity",
+      "kind": "event_mechanic",
+      "name": "Calamity Befalls",
+      "aliases": [
+        "calamity befalls",
+        "calamity event",
+        "calamity"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "calamity"
+      ],
+      "detail": "Reported server-wide damage challenge with 16 rounds, eight daily starting at reset at three-hour intervals, lasting 20 minutes per round. Rewards include Cocoon fragments and modules.",
+      "server_verified": false,
+      "missing_fields": [
+        "current schedule and reward tiers"
+      ],
+      "reported_rounds": 16,
+      "reported_rounds_per_day": 8,
+      "reported_interval_hours": 3,
+      "reported_round_minutes": 20
+    },
+    {
+      "id": "event.kaboom",
+      "kind": "event_mechanic",
+      "name": "Kaboom, Robots!",
+      "aliases": [
+        "kaboom robots",
+        "kaboom",
+        "robot waves",
+        "kaboom robot"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "kaboom",
+        "ground"
+      ],
+      "detail": "Community guide describes a 48-hour ground-combat event, with a 100-kill objective in its example. Prioritize area damage and grouping against waves. Time skills after enemies cluster and keep the squad alive; exact ideal champions depend on gear and development.",
+      "server_verified": false,
+      "missing_fields": [
+        "current goals and rewards"
+      ],
+      "reported_example_kill_goal": 100
+    },
+    {
+      "id": "event.ground_patch",
+      "kind": "event_mechanic",
+      "name": "Kaboom ranking and Amusement Park Defense",
+      "aliases": [
+        "amusement park defense",
+        "kaboom ranking",
+        "kaboom tie",
+        "kaboom completion time"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch",
+        "patch2"
+      ],
+      "detail": "Developer notes specify that equal robot kill counts are ordered by completion time. Amusement Park Defense was announced as a ground-combat event alternating with Kaboom on Sunday–Monday, first tested on servers 1001–1016. Do not assume identical ranking or rewards.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server availability",
+        "Amusement Park scoring rules"
+      ]
+    },
+    {
+      "id": "event.dominance",
+      "kind": "event_mechanic",
+      "name": "Paths to Dominance and server titles",
+      "aliases": [
+        "paths to dominance",
+        "path to dominance",
+        "xarnas",
+        "trader prince",
+        "research counselor",
+        "research counsellor",
+        "construction counselor",
+        "military counselor",
+        "strategic counselor",
+        "internal affairs"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "dominance"
+      ],
+      "detail": "The community guide describes a conquest event centered on Xarnas (level 9). The winning guild's leader becomes Trader Prince and can allocate titles. Reported Research Counselor: +20% research speed, +10% building speed; Construction Counselor: +20% building, +10% research; Military Counselor: +20% shipbuilding, +5% resistance. Activate a title before starting the relevant task. Title availability and queue arrangements depend on the server.",
+      "server_verified": false,
+      "missing_fields": [
+        "live title buffs",
+        "current contest times"
+      ],
+      "reported_research_counselor": {
+        "research_speed_percent": 20,
+        "building_speed_percent": 10
+      },
+      "reported_construction_counselor": {
+        "building_speed_percent": 20,
+        "research_speed_percent": 10
+      },
+      "reported_military_counselor": {
+        "shipbuilding_speed_percent": 20,
+        "resistance_percent": 5
+      }
+    }
+  ],
+  "missing": [
+    "Live server #1130 calendar and unlock requirements",
+    "Complete event scoring and reward tables",
+    "Current guild minimums beyond specific documented event examples"
+  ]
+}
