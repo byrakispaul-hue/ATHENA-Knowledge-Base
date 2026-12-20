@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Crew and Nexus",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Fleet and construction crew, recruitment and Echo Hub progression. Not the Research Computing Nexus, Champion recruitment, or a full crew roster.",
+  "verification_labels": {
+    "officially_documented": "Developer publication, not live server verification.",
+    "community_unverified": "Community observations or historical examples, not official or server-verified."
+  },
+  "sources": {
+    "crew": {
+      "kind": "community_guide",
+      "title": "Clashiverse — Crew System Guide",
+      "url": "https://clashiverse.com/foundation-galactic-frontier-crew-system-guide/",
+      "checked_at": "2026-12-20"
+    },
+    "build": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Building and Crew Guide",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/guide/foundation-galactic-frontier-building-guide",
+      "checked_at": "2026-12-20"
+    },
+    "gram": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Gram Build Guide",
+      "url": "https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-gram",
+      "checked_at": "2026-12-20"
+    },
+    "slots": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Ship and Crew Build",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/ships/foundation-galactic-frontier-best-ship-build",
+      "checked_at": "2026-12-20"
+    },
+    "stage": {
+      "kind": "community_gameplay_report",
+      "title": "Gameplay report — Crew Recruitment and Echo Hub Stage 3",
+      "url": "https://zolotube.com/watch?v=oqvlY56YQww",
+      "checked_at": "2026-12-20"
+    },
+    "guild": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Guild Shop",
+      "url": "https://fgfdeck.com/guides/guild-shop",
+      "checked_at": "2026-12-20"
+    },
+    "valor": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Valor Shop",
+      "url": "https://fgfdeck.com/guides/valor-shop",
+      "checked_at": "2026-12-20"
+    },
+    "prices": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Shop comparisons",
+      "url": "https://fgfdeck.com/guides/action-points",
+      "checked_at": "2026-12-20"
+    },
+    "release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "rue": {
+      "kind": "community_news",
+      "title": "FGF Wiki — July 2026 Celestial Transmission",
+      "url": "https://fgfwiki.com/en/news/celestial-transmission-july-14-2026",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "crew.unlock",
+      "kind": "crew_mechanic",
+      "name": "Crew and Nexus unlock",
+      "aliases": [
+        "crew system",
+        "crew unlock",
+        "crew summoning module",
+        "crew nexus"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "crew",
+        "gram"
+      ],
+      "detail": "Community guides report that the crew recruitment module and Nexus become accessible at Energy Core level 20. This is separate from early Champion Recruitment Hall access.",
+      "server_verified": false,
+      "missing_fields": [
+        "official unlock table",
+        "live server requirement"
+      ],
+      "reported_energy_core_level": 20
+    },
+    {
+      "id": "crew.assignment",
+      "kind": "crew_mechanic",
+      "name": "Crew categories and assignment",
+      "aliases": [
+        "construction crew",
+        "heroic crew",
+        "building crew",
+        "ship crew",
+        "crew assignment"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "crew"
+      ],
+      "detail": "Fleet crew is assigned to energy-specific Echo Hubs (Kinetic, Beam or Ion) and can improve offensive or defensive attributes. Construction crew serves rooms and can improve resource output and production. Exact effects depend on the assigned character.",
+      "server_verified": false,
+      "missing_fields": [
+        "complete profession list",
+        "current room-specific bonus table"
+      ]
+    },
+    {
+      "id": "crew.recruit",
+      "kind": "crew_mechanic",
+      "name": "Crew recruitment and guarantee",
+      "aliases": [
+        "crew recruitment",
+        "crew summons",
+        "crew summon",
+        "deep space beacon",
+        "deep space beacons"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "crew"
+      ],
+      "detail": "Deep Space Beacons are used for crew pulls. A community guide reports a 30-pull batch with a Hero Crew or Construction Crew guarantee; this does not establish a guaranteed Legendary or specific character. Shops and other offers provide Beacons.",
+      "server_verified": false,
+      "missing_fields": [
+        "current pool odds",
+        "guarantee rarity",
+        "exact counter/reset mechanics"
+      ],
+      "reported_batch_size": 30
+    },
+    {
+      "id": "crew.slots",
+      "kind": "crew_mechanic",
+      "name": "Nexus crew slot expansion",
+      "aliases": [
+        "nexus slots",
+        "crew slots",
+        "crew slot",
+        "echo hub stage",
+        "nexus level"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "crew",
+        "slots",
+        "stage"
+      ],
+      "detail": "Guides report an initial single slot, followed by extra slots from Nexus progression. One source mentions a second slot at Nexus level 3, another a third at tier 4 and fourth at tier 7. A December gameplay report calls a third-slot unlock Echo Hub Stage 3. Stage and level numbering may differ; do not treat these as a unified verified table. Check the in-game unlock panel.",
+      "server_verified": false,
+      "missing_fields": [
+        "official stage-to-level mapping",
+        "exact slot thresholds",
+        "cost per stage"
+      ],
+      "reported_initial_slots": 1
+    },
+    {
+      "id": "crew.modules",
+      "kind": "crew_mechanic",
+      "name": "Echo Modules and Echoes of Deep Space",
+      "aliases": [
+        "echo module",
+        "echo modules",
+        "echo of deep space",
+        "echoes of deep space",
+        "echo hub breakthrough",
+        "echo hub enhancement"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guild",
+        "valor"
+      ],
+      "detail": "Echo Modules are used for individual Echo Hub node enhancements. Echoes of Deep Space are used for Breakthrough progression. Recruitment and shop offers can supply these materials. Do not equate the two materials or assume either is a Research Computing Nexus resource.",
+      "server_verified": false,
+      "missing_fields": [
+        "full upgrade material table",
+        "node level costs"
+      ]
+    },
+    {
+      "id": "crew.beacon_prices",
+      "kind": "crew_mechanic",
+      "name": "Observed Deep Space Beacon shop prices",
+      "aliases": [
+        "beacon cost",
+        "beacon price",
+        "beacon prices",
+        "crew beacon cost"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "prices",
+        "guild",
+        "valor"
+      ],
+      "detail": "Community-captured examples for one Beacon: 20 Valor, 320 Intel, 6,600 Guild Vouchers or 8,000 Glory. At those same unit prices 30 cost 600 Valor, 9,600 Intel, 198,000 Guild Vouchers or 240,000 Glory. These are separate currency examples, not comparable exchange rates or current guaranteed offers.",
+      "server_verified": false,
+      "missing_fields": [
+        "live stock",
+        "current prices",
+        "all discount tiers"
+      ],
+      "reported_unit_prices": {
+        "valor": 20,
+        "intel": 320,
+        "guild_vouchers": 6600,
+        "glory": 8000
+      }
+    },
+    {
+      "id": "crew.echo_prices",
+      "kind": "crew_mechanic",
+      "name": "Observed Echo material shop examples",
+      "aliases": [
+        "echo material price",
+        "echo hub material cost"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "guild",
+        "valor"
+      ],
+      "detail": "Historical Guild Shop examples: Echo Module 600 vouchers, Echo of Deep Space 66,600 vouchers. A Valor Shop half-price example lists one Echo of Deep Space at 100 Valor. These are observed offers, not permanent price rules.",
+      "server_verified": false,
+      "missing_fields": [
+        "live offer stock and discounts"
+      ],
+      "reported_echo_module_guild_vouchers": 600,
+      "reported_echo_guild_vouchers": 66600,
+      "reported_echo_valor": 100
+    },
+    {
+      "id": "crew.types",
+      "kind": "crew_mechanic",
+      "name": "Warrior and Sage roles",
+      "aliases": [
+        "warrior crew",
+        "sage crew",
+        "two warriors",
+        "two sages",
+        "same crew type"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "gram",
+        "build"
+      ],
+      "detail": "Community build advice recommends one Warrior for attack and basic strike damage and one Sage for Intelligence and retaliation damage. The same source reports only one crew hero of each type can be equipped concurrently; two Warriors or two Sages do not stack in that setup.",
+      "server_verified": false,
+      "missing_fields": [
+        "complete crew archetype mapping",
+        "current stacking rule"
+      ]
+    },
+    {
+      "id": "crew.lor",
+      "kind": "crew_mechanic",
+      "name": "Lor — Sage example",
+      "aliases": [
+        "lor",
+        "lor sage"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "build"
+      ],
+      "detail": "A community build example lists Lor's two-star bonuses as 9% Intelligence and 8% counterattack; at three stars the reported values are 12% Intelligence and 12% counterattack. These are historical examples, not an official stat table.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact current tooltips",
+        "higher star values"
+      ],
+      "reported_star_2": {
+        "int_percent": 9,
+        "counterattack_percent": 8
+      },
+      "reported_star_3": {
+        "int_percent": 12,
+        "counterattack_percent": 12
+      }
+    },
+    {
+      "id": "crew.counter",
+      "kind": "crew_mechanic",
+      "name": "Ling Chen and Py — counterstrike",
+      "aliases": [
+        "ling chen",
+        "crew py"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "crew"
+      ],
+      "detail": "A player guide reports Ling Chen increases counterstrike damage while Py lowers counterstrike damage. Treat this as a possible opponent-dependent crew choice, not a confirmed numerical counter formula.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact bonus magnitudes",
+        "current skill names and scaling"
+      ]
+    },
+    {
+      "id": "crew.telemetry",
+      "kind": "crew_mechanic",
+      "name": "Network Telemetry Officer",
+      "aliases": [
+        "network telemetry officer",
+        "telemetry officer"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Developer release notes added the Network Telemetry Officer profession for assignment to the Traders Network room.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact bonuses",
+        "unlock level",
+        "crew members of that profession"
+      ]
+    },
+    {
+      "id": "crew.rue",
+      "kind": "crew_mechanic",
+      "name": "Rue Corintha — Heroic Crew",
+      "aliases": [
+        "rue corintha",
+        "corintha"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "rue"
+      ],
+      "detail": "A community news summary of the July 2026 update reports Heroic Crew member Rue Corintha becomes available when a server reaches at least 27 weeks of age. Neither current recruitment availability nor exact abilities are established.",
+      "server_verified": false,
+      "missing_fields": [
+        "official confirmation",
+        "skill values",
+        "current recruitment pool"
+      ],
+      "reported_min_server_age_weeks": 27
+    }
+  ],
+  "missing": [
+    "Complete crew roster and skill table",
+    "Exact Nexus slot, node, stage and breakthrough costs",
+    "Current recruitment rates and guarantee rarity",
+    "Live shop inventory"
+  ]
+}
