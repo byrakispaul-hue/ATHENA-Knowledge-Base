@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Buildings and Mothership Development",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Supplementary building and progression knowledge, not exhaustive; original TXT retained.",
+  "verification_labels": {
+    "officially_documented": "Developer documentation, not a live check of Server #1130.",
+    "community_unverified": "Community-reported information or recommendations; not official confirmation."
+  },
+  "sources": {
+    "epoch": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Epoch of Fusion Seed",
+      "url": "https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue",
+      "checked_at": "2026-12-20",
+      "note": "Published 2026-09-09. Use this over conflicting earlier community gates."
+    },
+    "app": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "home": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Home Port",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20",
+      "note": "Published 2025-10-21; historical bonus table."
+    },
+    "priority": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Building Upgrade Priorities",
+      "url": "https://fgfwiki.com/en/guides/building-priority",
+      "checked_at": "2026-12-20"
+    },
+    "core": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Core Upgrade Requirements",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-core-upgrade-requirements",
+      "checked_at": "2026-12-20",
+      "note": "No validated complete per-level cost/prerequisite table."
+    }
+  },
+  "records": [
+    {
+      "id": "building.energy_core",
+      "kind": "building_or_mechanic",
+      "name": "Energy Core",
+      "aliases": [
+        "energy core",
+        "energiekern",
+        "πυρήνας ενέργειας",
+        "ενεργειακός πυρήνας",
+        "nucleo de energia",
+        "nucleo energetico",
+        "coeur energetique"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "app",
+        "epoch",
+        "home"
+      ],
+      "detail": "Supplies operational Power to rooms, consuming Water. Core upgrades raise maximum Power output; room upgrades raise consumption. Core level affects eligible Home Port tiers. With Fusion Power Systems complete, the cap reaches 35.",
+      "server_verified": false,
+      "power_system_version": "1.0.88",
+      "advanced_core_levels": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "champion_cap_increase_per_core_level": 5,
+      "flagship_cap_increase_per_core_level": 1,
+      "scope": "Cap increments explicitly documented for levels 31–35; operating Power is not fleet combat Power.",
+      "missing_fields": [
+        "exact per-level costs, prerequisites, water consumption and Power output"
+      ]
+    },
+    {
+      "id": "building.crew_cabins",
+      "kind": "building_or_mechanic",
+      "name": "Crew Cabins",
+      "aliases": [
+        "crew cabin",
+        "crew cabins",
+        "mannschaftskabinen",
+        "mannschaftskabine",
+        "καμπίνες πληρώματος",
+        "cabinas de tripulacion"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "priority"
+      ],
+      "detail": "Construction-oriented room; community advice favors early upgrades to shorten building times.",
+      "server_verified": false,
+      "missing_fields": [
+        "bonus by level",
+        "upgrade cost and time"
+      ]
+    },
+    {
+      "id": "building.cargo_holds",
+      "kind": "building_or_mechanic",
+      "name": "Cargo Holds",
+      "aliases": [
+        "cargo hold",
+        "cargo holds",
+        "frachtraum",
+        "frachtraume",
+        "χώρος φορτίου",
+        "bodegas de carga"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "priority"
+      ],
+      "detail": "Community guide associates this room with larger trade rewards; consider early growth upgrades.",
+      "server_verified": false,
+      "missing_fields": [
+        "reward percentages by level",
+        "costs"
+      ]
+    },
+    {
+      "id": "building.repair_cabins",
+      "kind": "building_or_mechanic",
+      "name": "Repair Cabins",
+      "aliases": [
+        "repair cabin",
+        "repair cabins",
+        "reparaturkabine",
+        "reparaturkabinen",
+        "καμπίνες επισκευής",
+        "cabina de reparacion"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "priority",
+        "core"
+      ],
+      "detail": "Fleet repair room; community rankings place it after construction and trade development unless a prerequisite or repair need takes precedence.",
+      "server_verified": false,
+      "missing_fields": [
+        "repair capacity or speed by level",
+        "upgrade costs"
+      ]
+    },
+    {
+      "id": "building.research_office",
+      "kind": "building_or_mechanic",
+      "name": "Research Office",
+      "aliases": [
+        "research office",
+        "research center",
+        "research centre",
+        "forschungsburo",
+        "forschungszentrum",
+        "κέντρο έρευνας",
+        "ερευνητικό κέντρο",
+        "centro de investigacion"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "priority",
+        "epoch"
+      ],
+      "detail": "Supports research progression. Official Epoch guide uses the name Research Center; do not assume every translated room name is precisely equivalent. Upgrade prerequisites may take precedence.",
+      "server_verified": false,
+      "missing_fields": [
+        "research speed bonus by level",
+        "room name equivalence",
+        "costs"
+      ]
+    },
+    {
+      "id": "building.hangar",
+      "kind": "building_or_mechanic",
+      "name": "Hangar",
+      "aliases": [
+        "hangar",
+        "hangars",
+        "υπόστεγο"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "priority"
+      ],
+      "detail": "A community planning guide suggests scheduling upgrades around Energy Core milestones 15, 20, 25 and 30, rather than upgrading every opportunity early.",
+      "server_verified": false,
+      "scope": "Advice, not an official unlock requirement.",
+      "missing_fields": [
+        "exact level benefits",
+        "costs"
+      ]
+    },
+    {
+      "id": "building.epoch_unlock",
+      "kind": "building_or_mechanic",
+      "name": "Epoch of Fusion Seed",
+      "aliases": [
+        "epoch of fusion seed",
+        "fusion seed research",
+        "fusion seed tech tree",
+        "fusion power systems",
+        "epoch fusion seed"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch"
+      ],
+      "detail": "Availability requires both server week 27 or later and 60% progress in Combat Craft Modification. Completing Fusion Power Systems raises the Energy Core cap to level 35.",
+      "server_verified": false,
+      "server_week": 27,
+      "combat_craft_modification_percent": 60,
+      "final_technology": "Fusion Power Systems",
+      "unlocked_core_cap": 35,
+      "scope": "Developer guide supersedes community claims of an 80% Epoch gate. Current server eligibility unverified."
+    },
+    {
+      "id": "building.fusion_refinery",
+      "kind": "building_or_mechanic",
+      "name": "Fusion Seed Refinery",
+      "aliases": [
+        "fusion seed refinery",
+        "fusion refinery",
+        "fusion reactor",
+        "fusion reactors",
+        "fusion seed raffinerie",
+        "διυλιστήριο fusion seed",
+        "αντιδραστήρες σύντηξης"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch"
+      ],
+      "detail": "Research the corresponding Epoch technology to build the facility. Reactor quantity and level govern its output. Fusion Seeds may also come from commissions, excavation and packs.",
+      "server_verified": false,
+      "initial_reactors": 1,
+      "additional_reactors_from_research": 2,
+      "additional_reactors_from_refinery_upgrades": 3,
+      "maximum_reactors": 6,
+      "missing_fields": [
+        "production per hour by reactor level",
+        "refinery upgrade costs",
+        "exact reactor unlock stages"
+      ]
+    },
+    {
+      "id": "building.energy_slots",
+      "kind": "building_or_mechanic",
+      "name": "Building level 31–35 upgrades",
+      "aliases": [
+        "energy slot",
+        "energy slots",
+        "building level 31",
+        "building levels 31 to 35",
+        "upgrade stages",
+        "ενεργειακές θέσεις"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch"
+      ],
+      "detail": "Advanced building upgrades need Fusion Seeds. Five completed stages raise the building one full level.",
+      "server_verified": false,
+      "from_level": 31,
+      "to_level": 35,
+      "slots_per_level": 5,
+      "stages_from_level_30_to_35": 25,
+      "missing_fields": [
+        "Fusion Seeds required per stage",
+        "exact times",
+        "room prerequisites"
+      ]
+    },
+    {
+      "id": "building.fourth_queue",
+      "kind": "building_or_mechanic",
+      "name": "Fourth Battle Queue",
+      "aliases": [
+        "fourth battle queue",
+        "4th battle queue",
+        "fourth fleet",
+        "4th fleet",
+        "four fleets",
+        "vierte flotte",
+        "vierte kampfwarteschlange",
+        "τέταρτος στόλος",
+        "τεταρτη ουρα μαχης"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch"
+      ],
+      "detail": "Energy Core level 33 opens the fourth fleet queue. The developer recommends this milestone before distributing advanced upgrade resources more widely.",
+      "server_verified": false,
+      "required_core_level": 33,
+      "simultaneous_fleets": 4
+    },
+    {
+      "id": "building.specialization",
+      "kind": "building_or_mechanic",
+      "name": "Specialization technologies",
+      "aliases": [
+        "kinetic specialization",
+        "beam specialization",
+        "ion specialization",
+        "ionic specialization",
+        "specialization technologies",
+        "specialization tech"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "epoch"
+      ],
+      "detail": "The three style-focused technology trees become available at 80% Combat Craft Modification progress. This is separate from the 60% Epoch threshold.",
+      "server_verified": false,
+      "combat_craft_modification_percent": 80,
+      "styles": [
+        "Kinetic",
+        "Beam",
+        "Ion"
+      ]
+    },
+    {
+      "id": "building.bulletin_board",
+      "kind": "building_or_mechanic",
+      "name": "Bulletin Board",
+      "aliases": [
+        "bulletin board",
+        "schwarzes brett",
+        "πίνακας ανακοινώσεων"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "app"
+      ],
+      "detail": "Release notes for version 1.0.88 announced the new building; it must be unlocked.",
+      "server_verified": false,
+      "version": "1.0.88",
+      "missing_fields": [
+        "unlock level",
+        "functions and bonuses",
+        "costs"
+      ]
+    },
+    {
+      "id": "building.priority",
+      "kind": "building_or_mechanic",
+      "name": "Building upgrade priority",
+      "aliases": [
+        "building upgrade priority",
+        "building priorities",
+        "upgrade order",
+        "construction priority",
+        "bauprioritat",
+        "σειρά αναβαθμίσεων",
+        "προτεραιότητα κτιρίων"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "priority",
+        "core",
+        "epoch"
+      ],
+      "detail": "Plan upgrades around actual Core prerequisites. If no required room is blocking progression, community advice favors Crew Cabins and Cargo Holds, then repair and research rooms. Advanced developer advice favors the level-33 Core milestone after establishing Fusion Seed production.",
+      "server_verified": false,
+      "scope": "Priority guidance, not an exact prerequisite list."
+    }
+  ],
+  "missing": [
+    "Complete verified room roster",
+    "Computing Nexus adviser slots: reliable source unavailable",
+    "Complete per-level costs and timers for levels 1–35",
+    "Server #1130 current game screens and active modifiers"
+  ]
+}
