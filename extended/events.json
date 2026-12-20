@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Events and Game Modes",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -142,6 +142,18 @@
       "kind": "developer_release_notes_republished",
       "title": "AppInsider — reproduced FunPlus release history",
       "url": "https://appinsider.io/apps/foundation-galactic-frontier-6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "arms_min": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity — Arms Race",
+      "url": "https://friguides.com/arms-race.html",
+      "checked_at": "2026-12-20"
+    },
+    "arms_hub": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Arms Race",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-arms-race",
       "checked_at": "2026-12-20"
     }
   },
@@ -358,9 +370,11 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "arms"
+        "arms",
+        "arms_min",
+        "arms_hub"
       ],
-      "detail": "A reported 48-hour event has five Drill Cruiser waves. Defeating Tribute Vessels during preparation may reduce wave defense; guide states 50/150/400 tributes for three tiers with estimated -10%/-20%/-30% defense. Officer rallies reportedly provide +30% damage. Stage B can be activated within 24 hours of Stage A starting; rewards are paid once based on the better result. Claim Morale Chests before Stage A closes; coordinate attendance and share damage milestones.",
+      "detail": "A reported 48-hour event has five Drill Cruiser waves. Defeating Tribute Vessels during preparation may reduce wave defense; guide states 50/150/400 tributes for three tiers with estimated -10%/-20%/-30% defense. Officer rallies reportedly provide +30% damage. Stage B can be activated within 24 hours of Stage A starting; rewards are paid once based on the better result. Claim Morale Chests before Stage A closes; coordinate attendance and share damage milestones. The [FR] Infinity guide reports a minimum of 20 guild members for this event. A separate player guide describes setting the Guild Commerce Hub on an eligible neutral or captured planet. A Guild Commerce Hub is distinct from a player's individual Home Port. These are historical event-specific reports, not a universal membership rule or live Server #1130 verification.",
       "server_verified": false,
       "missing_fields": [
         "live thresholds",
@@ -378,7 +392,8 @@
         20,
         30
       ],
-      "reported_officer_rally_damage_percent": 30
+      "reported_officer_rally_damage_percent": 30,
+      "reported_minimum_guild_members": 20
     },
     {
       "id": "event.trade_route",
