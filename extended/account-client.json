@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Account and Client Support",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "faq": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Frequently Asked Questions",
+      "url": "https://www.foundation.game/en/news/frequently-asked-questions",
+      "checked_at": "2026-12-20"
+    },
+    "tips": {
+      "kind": "developer_guide",
+      "title": "FunPlus — 10 Tips You Must Know",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "pc": {
+      "kind": "developer_website",
+      "title": "FunPlus — official PC client",
+      "url": "https://www.foundation.game/en/landing-pc",
+      "checked_at": "2026-12-20"
+    },
+    "steam": {
+      "kind": "store_listing",
+      "title": "Steam — Foundation: Galactic Frontier",
+      "url": "https://store.steampowered.com/app/4223760/Foundation_Galactic_Frontier/",
+      "checked_at": "2026-12-20"
+    },
+    "steam_discussion": {
+      "kind": "community_discussion",
+      "title": "Steam Community — existing mobile account discussion",
+      "url": "https://steamcommunity.com/app/4223760/discussions/0/565924824838351093/",
+      "checked_at": "2026-12-20"
+    },
+    "steam_discussion2": {
+      "kind": "community_discussion",
+      "title": "Steam Community — account linkage discussion",
+      "url": "https://steamcommunity.com/app/4223760/discussions/0/567051233471477592/",
+      "checked_at": "2026-12-20"
+    },
+    "transfer": {
+      "kind": "community_guide",
+      "title": "Community — account transfer walkthrough",
+      "url": "https://note.com/sumahogame_pc/n/n06a9d51c31a2?hl=en",
+      "checked_at": "2026-12-20"
+    },
+    "release": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "play": {
+      "kind": "developer_store_listing",
+      "title": "FunPlus — Google Play support listing",
+      "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.games.foundation",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "account.binding",
+      "name": "Account binding and linking",
+      "aliases": [
+        "bind account",
+        "bind my account",
+        "bind my game account",
+        "account binding",
+        "account linking",
+        "link my account",
+        "link my game account",
+        "konto verknupfen",
+        "konto binden",
+        "συνδεση λογαριασμου"
+      ],
+      "kind": "account_client",
+      "verification": "officially_documented",
+      "sources": [
+        "tips",
+        "faq"
+      ],
+      "detail": "The official tips guide directs players to Settings → Account to bind their game account. Use the same previously bound account when switching supported devices. Do not bind a new character to the original login by mistake.",
+      "server_verified": false
+    },
+    {
+      "id": "account.cross_platform",
+      "name": "Shared progress across supported clients",
+      "aliases": [
+        "cross platform progress",
+        "cross save",
+        "shared progress",
+        "same account on pc",
+        "same account on mobile",
+        "account on another device",
+        "play on pc and mobile",
+        "standalone pc client",
+        "official pc client"
+      ],
+      "kind": "account_client",
+      "verification": "officially_documented",
+      "sources": [
+        "faq",
+        "pc"
+      ],
+      "detail": "The developer FAQ describes shared progress when using the same account on Windows, macOS, Android and iOS. The official standalone Windows client is available from the developer download page. The FAQ does not explicitly establish Steam login compatibility.",
+      "server_verified": false
+    },
+    {
+      "id": "account.steam",
+      "name": "Steam versus standalone client account compatibility",
+      "aliases": [
+        "steam account",
+        "steam client",
+        "steam version",
+        "steam login",
+        "steam cross save",
+        "steam mobile account",
+        "steam pc",
+        "steam deck",
+        "steam"
+      ],
+      "kind": "account_client",
+      "verification": "community_unverified",
+      "sources": [
+        "steam",
+        "steam_discussion",
+        "steam_discussion2",
+        "faq",
+        "pc"
+      ],
+      "detail": "The Steam store lists cross-platform multiplayer, which does not establish cross-save or existing mobile-account login. November 2026 Steam players reported inability to switch to their existing mobile account on Steam; a player quoted a purported support response recommending the standalone client. These are community reports, not a confirmed current developer policy. Use the official standalone client for existing-account access where supported, and confirm with FunPlus before linking or spending on Steam.",
+      "server_verified": false
+    },
+    {
+      "id": "account.safe_transfer",
+      "name": "Safe login when changing device",
+      "aliases": [
+        "change device",
+        "switch device",
+        "transfer account to pc",
+        "transfer account to new phone",
+        "new phone account",
+        "lost account",
+        "wrong account",
+        "account recovery"
+      ],
+      "kind": "account_client",
+      "verification": "community_unverified",
+      "sources": [
+        "tips",
+        "faq",
+        "transfer",
+        "play"
+      ],
+      "detail": "Before switching devices ensure the original character is bound and note its player ID and server. Install the official supported client, sign in with the identical bound account, and verify player ID and server before removing the old installation or binding a different login. If progress is missing, contact official support; do not delete the original character or share passwords or verification codes. Account recovery is not guaranteed.",
+      "server_verified": false
+    },
+    {
+      "id": "account.repair_client",
+      "name": "Repair corrupted local game resources",
+      "aliases": [
+        "repair button",
+        "corrupted game resources",
+        "corrupt game files",
+        "repair game files",
+        "repair client",
+        "client repair",
+        "game resource repair",
+        "repair installation",
+        "spiel reparieren"
+      ],
+      "kind": "account_client",
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Developer release history documents a Repair button on both the login screen and in Settings to address corrupted game resources. This is local client maintenance, not fleet repair or account recovery.",
+      "server_verified": false
+    },
+    {
+      "id": "account.chat_shortcut",
+      "name": "Desktop chat input shortcut",
+      "aliases": [
+        "chat shortcut",
+        "chat keyboard shortcut",
+        "enter key chat",
+        "desktop chat input",
+        "pc chat shortcut",
+        "mac chat shortcut"
+      ],
+      "kind": "account_client",
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "The developer release history documents the Enter shortcut to focus chat input on Windows and macOS.",
+      "server_verified": false
+    },
+    {
+      "id": "account.support",
+      "name": "Official game support",
+      "aliases": [
+        "game support",
+        "funplus support",
+        "customer support",
+        "support email",
+        "report a bug",
+        "report inappropriate behavior",
+        "contact support",
+        "kundendienst"
+      ],
+      "kind": "account_client",
+      "verification": "officially_documented",
+      "sources": [
+        "play",
+        "tips"
+      ],
+      "detail": "Use official in-game support for account or client problems. The Google Play publisher listing provides fnd.support@funplus.com. The official tips guide describes reporting inappropriate behavior in-game. Share relevant player ID, server and issue details privately; never share passwords or verification codes. No recovery guarantee.",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "No live verification of Steam cross-save, account recovery eligibility, login-provider availability, or Server #1130 account status."
+  ]
+}
