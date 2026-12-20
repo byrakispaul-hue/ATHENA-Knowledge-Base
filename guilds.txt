@@ -317,3 +317,21 @@ Two community guides describe the Port Raid Commerce Guild Assault buff window a
 Sources:
 https://clashiverse.com/foundation-galactic-frontie-ground-attack/
 https://www.foundationgalactic-frontier.wiki/en/heroes/foundation-galactic-frontier-best-ground-team
+
+COMMERCE GUILD PROGRESSION — EVENT ELIGIBILITY AND MANAGEMENT
+Historical information only; none of these thresholds are live-verified on Server #1130.
+
+Membership capacity: a community interpretation of the official 10 Tips screenshot gives an example level 15 guild at 105/132 members. This is not a verified universal cap by level. Complete guild progression, membership caps, transfer restrictions, assistance quotas and research donation costs remain unverified.
+Source: https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-change-guild
+
+R4 and R5 may cancel member rally deployments according to developer release notes. The official Port Occupation guide assigns war declarations to the Chairman and Executive Manager. Community discussion identifies R5 as Chairman and R4 as Executive Manager, reporting R4 member-removal/rank-change and recruitment/messaging functions. Guild identity permissions are disputed; a later reply reports R5-only flag/name/colors. No complete game-wide rank permission matrix is verified. Individual guild activity rules are separate from game permissions.
+Sources: https://www.foundation.game/en/news/official-guide-port-occupation ; https://www.reddit.com/r/FoundationGFrontier/comments/1q1fkgk/guild_ranks/
+
+Guild assistance and vouchers: FGF Deck reports 2,500 vouchers per eligible Shrine assist, ten per day (25,000 daily or 175,000 across seven days). Not a research donation rate and not a guaranteed live yield.
+Source: https://fgfdeck.com/where-to-get
+
+Event-specific guild membership thresholds (community reported):
+- Arms Race: minimum 20 guild members; eligible neutral or captured planet can be set as Guild Commerce Hub. Sources: https://friguides.com/arms-race.html ; https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-arms-race
+- Aromabloom Trade War: minimum 20 guild members, at least one non-neutral planet designated as Commerce Guild Hub, Chest Analysis of at least 100% from Trader Commissions, and Hub not under a war declaration. An administrator starts/schedules the event. Source: https://murpo.com/news/aromabloom-trade-war-your-commerce-guild-s-new-weekly-defence-event-explained
+- Shadowfront: minimum 20 guild members, guild age at least 7 days, individual Energy Core level 15 and Power-ranking qualification. See events dataset.
+These are distinct event requirements; do not conclude that all guild events require 20 members.
