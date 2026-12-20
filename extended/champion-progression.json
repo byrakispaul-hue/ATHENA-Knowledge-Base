@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.1",
+  "dataset_version": "0.1.2",
   "dataset": "ATHENA Champion Progression and Weapons",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -56,23 +56,12 @@
       "sources": [
         "official_app_history"
       ],
-      "history": [
-        {
-          "patch": "1.1.11",
-          "patch_notes_date": "2026-04-01",
-          "server_relative_unlock_rule": "After 90 days since server opening.",
-          "access": "Eternal Forge",
-          "status": "superseded"
-        },
-        {
-          "patch": "1.1.36",
-          "patch_notes_date": "2026-04-29",
-          "server_relative_unlock_rule": "On Monday of each individual server's twelfth week since opening, according to the game's server-week schedule.",
-          "status": "newer documented rule"
-        }
-      ],
+      "current_documented_rule": "Champion Weapons become available on the Monday of server week 12, according to the game-defined week count for each individual server.",
+      "documented_in_version": "1.1.36",
+      "supersedes": "The earlier 90-server-day rule from version 1.1.11.",
+      "access": "Eternal Forge",
       "server_verified": false,
-      "answering_note": "The date April 29, 2026 is the patch-note date (a Wednesday), not the unlock date. Monday refers only to the server-relative week 12 schedule. Do not combine them or calculate a calendar unlock date without the server's own schedule."
+      "scope": "Relative server progression rule, not a calendar date. Exact current eligibility on Server #1130 is not verified. Do not invent a calendar date."
     },
     {
       "id": "progression.named_fragments",
@@ -178,5 +167,20 @@
     "Exact promotion fragment costs per star",
     "Exact training manual cost per skill level",
     "Exact weapon and skill coefficients by level"
-  ]
+  ],
+  "audit_history": {
+    "weapon_unlock_patch_notes": [
+      {
+        "patch": "1.1.11",
+        "patch_notes_date": "2026-04-01",
+        "status": "superseded"
+      },
+      {
+        "patch": "1.1.36",
+        "patch_notes_date": "2026-04-29",
+        "status": "newer documented rule"
+      }
+    ],
+    "note": "Audit metadata only; not included by the live record filter."
+  }
 }
