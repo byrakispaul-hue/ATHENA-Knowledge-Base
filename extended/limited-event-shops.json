@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Limited-Time Event Shops and Festival Mechanics",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -125,6 +125,13 @@
       "url": "https://www.foundation.game/index.html/reunite",
       "checked_at": "2026-12-20",
       "note": "Official event landing page; does not expose all historical rules in retrieved text."
+    },
+    "cup_wiki": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Galaxy Cup Carnival, July 7, 2026",
+      "url": "https://fgfwiki.com/en/events/galaxy_cup_carnival",
+      "checked_at": "2026-12-20",
+      "note": "Historical community event walkthrough; localized editions are not independent corroboration. No primary event rule text or live #1130 verification found."
     }
   },
   "records": [
@@ -661,6 +668,109 @@
       "missing_fields": [
         "exact commission task counts",
         "current or repeat-campaign eligibility"
+      ],
+      "server_verified": false
+    },
+    {
+      "kind": "limited_event_mechanic",
+      "id": "limited.galaxy_cup",
+      "name": "Galaxy Cup Carnival — historical schedule, Summit Pass and Join the Frenzy",
+      "aliases": [
+        "galaxy cup carnival",
+        "galaxy cup",
+        "carnival sign in",
+        "carnival sign-in",
+        "summit pass",
+        "summit points",
+        "join the frenzy",
+        "frenzy bounty",
+        "frenzy bounties"
+      ],
+      "detail": "FGF Wiki dated July 7, 2026 gives the Carnival dates as July 8–14 for servers 1001–1016 and July 13–19 for servers 1017–1205, which includes #1130 historically. Activities included login rewards, Summit Pass, Join the Frenzy, Galaxy Cup Sprint, Dream Wheel and Stadium Shop. Summit daily and target objectives awarded Summit Points for milestones; free rewards unlocked automatically and the Deluxe/Advanced packs added premium tracks. Earned unclaimed pass rewards were mailed after closing. The Trade Consortium randomly posted limited-claim Frenzy Bounties in Universe chat; any remaining claims expired after one hour. No verified current schedule, exact bounty claim count, pack pricing or reward quantities.",
+      "reported_schedule": [
+        {
+          "server_min": 1001,
+          "server_max": 1016,
+          "start": "2026-07-08",
+          "end": "2026-07-14"
+        },
+        {
+          "server_min": 1017,
+          "server_max": 1205,
+          "start": "2026-07-13",
+          "end": "2026-07-19"
+        }
+      ],
+      "reported_bounty_expiry_hours": 1,
+      "missing_fields": [
+        "exact UTC boundaries and current recurrence",
+        "bounty claim count and distribution frequency",
+        "Summit Points leftover settlement and pack prices"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "cup_wiki"
+      ],
+      "server_verified": false
+    },
+    {
+      "kind": "limited_event_mechanic",
+      "id": "limited.galaxy_cup_sprint",
+      "name": "Galaxy Cup Sprint — station activation and ranking",
+      "aliases": [
+        "galaxy cup sprint",
+        "sprint station",
+        "sprint stations",
+        "soccer energy",
+        "sprint ranking",
+        "sprint station rewards"
+      ],
+      "detail": "The historical Carnival guide reports 18 sequential Sprint Stations, three newly available daily. Manually activate each station before attempting objectives; earlier or inactive progress does not count. Collect Soccer Energy from its listed quests to reach the station target. Participants are grouped by the event, and the first three finishers receive ranking bonuses in addition to the ordinary completion prize. A finished station cannot be retried; incomplete stations receive no post-event settlement. Exact Soccer Energy thresholds, tasks, group size, tie-breaks and prize quantities remain unverified.",
+      "reported_station_count": 18,
+      "reported_new_stations_per_day": 3,
+      "reported_bonus_finisher_count": 3,
+      "requires_manual_activation": true,
+      "completed_station_retries": false,
+      "incomplete_station_settlement": false,
+      "missing_fields": [
+        "quest lists and energy thresholds",
+        "group size, ranking tie-breaks and rewards",
+        "current event rules"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "cup_wiki"
+      ],
+      "server_verified": false
+    },
+    {
+      "kind": "limited_event_mechanic",
+      "id": "limited.galaxy_cup_shop",
+      "name": "Dream Wheel and Stadium Shop — Carnival Whistles and Golden Ball Coins",
+      "aliases": [
+        "dream wheel",
+        "carnival whistle",
+        "carnival whistles",
+        "stadium shop",
+        "golden ball coin",
+        "golden ball coins"
+      ],
+      "detail": "The July 2026 community guide describes single or tenfold Dream Wheel draws using Carnival Whistles, milestone points and a chance of a Surprise Pack with extra Whistles and Golden Ball Coins. The Stadium Shop exchanged activity-earned Golden Ball Coins for event cosmetics. Listed examples: giftable Verdant Cosmos skin variant, Crowned with Glory profile frame, Roar of the Crowd permanent chat bubble and Last-Minute Goal Kill Effect (+2% INT to all fleets from ownership). At closing, remaining Golden Ball Coins reportedly settled for 10 Credits each. No documented conversion for Carnival Whistles, exact wheel odds, coin earning caps or current shop prices; do not infer them from other events.",
+      "reported_coin_settlement": {
+        "item": "Golden Ball Coin",
+        "credits_per_item": 10
+      },
+      "reported_kill_effect": {
+        "name": "Last-Minute Goal",
+        "passive_all_fleets_int_percent": 2
+      },
+      "missing_fields": [
+        "Whistle conversion and draw probabilities",
+        "shop prices, stock, purchase limits and future settlement"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "cup_wiki"
       ],
       "server_verified": false
     }
