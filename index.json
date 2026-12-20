@@ -1,5 +1,5 @@
 {
-  "version": "0.52.0",
+  "version": "0.53.0",
   "language": "en",
   "files": [
     {
@@ -74,7 +74,7 @@
     },
     {
       "file": "gift-codes.txt",
-      "topics": "Gift codes, redeem codes, promo codes, active codes, expired codes, free rewards, redemption instructions",
+      "topics": "Gift codes, redeem codes, promo codes, active codes, expired codes, free rewards, redemption instructions, exact in-game Profile Settings Account Redeem Gift Code steps, single-use and eligibility caveats, UTC expiry, no guaranteed active codes as of 2026-12-20, FOUNDATION FURTHERFUTURE CHAMPIONSPIRIT PLAYONPC2026 conflicting reports, GALACTICFEAST FGF1stAnniv S2SupplyDrop CHEERS100K GALAXYTHANKU GALAXYTHANKS FNDBOO26 historical expiry",
       "status": "community_unverified"
     }
   ]
