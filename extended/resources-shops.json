@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.6.0",
+  "dataset_version": "0.7.0",
   "dataset": "ATHENA Resources and Shops",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -418,10 +418,10 @@
       "name": "Valor Shop offers",
       "aliases": [
         "valor shop",
-        "lily fragments",
-        "lily champion fragments",
         "tapferkeit shop",
-        "valor laden"
+        "valor laden",
+        "lily fragments valor shop",
+        "lily champion fragments valor"
       ],
       "verification": "community_unverified",
       "sources": [
