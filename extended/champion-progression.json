@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Champion Progression and Weapons",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary_staged_not_connected",
+  "scope": "General mechanics and dated price examples. Not yet retrieved by the live named-Champion filter. Does not replace existing TXT knowledge.",
+  "verification_labels": {
+    "officially_documented": "Reported by the game developer; not necessarily verified in the current client or server.",
+    "community_cross_referenced": "Consistent across distinct community sites; not an official confirmation.",
+    "community_unverified": "Reported in community material; verify in-game before relying on precise values."
+  },
+  "sources": {
+    "official_app_history": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20",
+      "note": "Historical version notes; check current server eligibility before treating any schedule as current."
+    },
+    "deck_valor": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Valor Shop",
+      "url": "https://fgfdeck.com/guides/valor-shop",
+      "checked_at": "2026-12-20",
+      "note": "Shop prices are examples from displayed offers, not permanent or server-verified."
+    },
+    "deck_shards": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Universal Champion Shards",
+      "url": "https://fgfdeck.com/guides/universal-champion-shards",
+      "checked_at": "2026-12-20",
+      "note": "Community guide with example shop and event reward screens."
+    },
+    "deck_progression": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Champion progression",
+      "url": "https://fgfdeck.com/guides/champion-progression",
+      "checked_at": "2026-12-20"
+    },
+    "deck_intel": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Intel Exchange",
+      "url": "https://fgfdeck.com/guides/intel-exchange",
+      "checked_at": "2026-12-20",
+      "note": "Offer snapshot, not permanent."
+    }
+  },
+  "records": [
+    {
+      "id": "progression.weapon_unlock",
+      "topic": "Champion Weapon system unlock",
+      "verification": "officially_documented",
+      "sources": [
+        "official_app_history"
+      ],
+      "history": [
+        {
+          "patch": "1.1.11",
+          "published_at": "2026-04-01",
+          "server_age_days": 90,
+          "access": "Eternal Forge",
+          "status": "superseded"
+        },
+        {
+          "patch": "1.1.36",
+          "published_at": "2026-04-29",
+          "server_week": 12,
+          "weekday": "Monday",
+          "status": "newer documented rule"
+        }
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "progression.named_fragments",
+      "topic": "Named and universal fragments",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_shards",
+        "deck_valor"
+      ],
+      "detail": "Recruit with character-specific fragments. Generic gold fragments can promote an already obtained Legendary champion; purple generic fragments are for Epic promotion. Weapon fragments are separate."
+    },
+    {
+      "id": "progression.guild_fragment_offer",
+      "topic": "Guild Shop Legendary universal fragment",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_shards"
+      ],
+      "example": {
+        "currency": "Guild Vouchers",
+        "unit_cost": 20000,
+        "stock_shown": 3,
+        "total_for_stock": 60000
+      },
+      "scope": "Example weekly offer, not guaranteed current stock or price."
+    },
+    {
+      "id": "progression.valor_fragment_offer",
+      "topic": "Valor Shop Legendary universal fragment",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_valor"
+      ],
+      "example": {
+        "currency": "Valor",
+        "discount_percent": 50,
+        "unit_cost": 100,
+        "stock_shown": 10,
+        "total_for_stock": 1000
+      },
+      "scope": "Example discounted stock, not fixed or server verified."
+    },
+    {
+      "id": "progression.intel_manual_offer",
+      "topic": "Legendary Training Manual in Intel Exchange",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_intel"
+      ],
+      "example": {
+        "currency": "Intel",
+        "discount_percent": 90,
+        "pack_size": 5,
+        "pack_cost": 250,
+        "unit_cost": 50
+      },
+      "scope": "Example discounted stock, not fixed; this is a purchase price, not ability leveling cost."
+    },
+    {
+      "id": "progression.battle_trial_rewards",
+      "topic": "Battle Trial universal gold fragment rewards",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_shards"
+      ],
+      "examples": [
+        {
+          "difficulty": "I",
+          "full_track_gold": 4
+        },
+        {
+          "difficulty": "II",
+          "full_track_gold": 5
+        },
+        {
+          "difficulty": "III",
+          "full_track_gold": 7
+        }
+      ],
+      "scope": "Guide's observed reward previews; check event version on the current server."
+    },
+    {
+      "id": "progression.level_cap",
+      "topic": "Champion development",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_progression"
+      ],
+      "detail": "Energy Core can gate Champion levels. Level, promotion and unlocked abilities must be tracked separately. Check the current requirement in game."
+    },
+    {
+      "id": "progression.weapon_compatibility",
+      "topic": "Champion Weapons",
+      "verification": "community_unverified",
+      "sources": [
+        "deck_progression"
+      ],
+      "detail": "Read the weapon's energy style, role restrictions, exclusive wearer and space/ground skill category; effects may remain inactive if incompatible."
+    }
+  ],
+  "missing": [
+    "Champion base stat table with level and promotion reference",
+    "Exact promotion fragment costs per star",
+    "Exact training manual cost per skill level",
+    "Exact weapon and skill coefficients by level"
+  ]
+}
