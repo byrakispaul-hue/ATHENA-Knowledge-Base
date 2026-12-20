@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.1.1",
   "dataset": "ATHENA Flagship Knowledge",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -428,13 +428,13 @@
       "sources": [
         "wiki_cores"
       ],
-      "detail": "Community guide reports a 4% starting chance and a guarantee at attempt 40 for its described cycle; higher stages may differ.",
+      "detail": "A wiki describes 4% starting success and a 40th-try guarantee for an unspecified chance-based module upgrade cycle. FGF Deck separates ordinary Breakthrough from Empowerment and reports different guarantees by plus-level. The wiki's figure must not be used as a general guarantee or applied to a specified +0 to +5 stage.",
       "server_verified": false,
       "example": {
         "initial_success_percent": 4,
         "guarantee_attempt": 40
       },
-      "scope": "Not verified in current game; do not assume all levels share these odds or costs."
+      "scope": "Unresolved community source discrepancy; use current in-game Luck counter for actual costs. See supplementary flagship-components dataset for stage-specific examples."
     },
     {
       "id": "flagship.champion_resonance",
