@@ -1,5 +1,5 @@
 {
-  "version": "0.21.0",
+  "version": "0.22.0",
   "language": "en",
   "files": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "file": "events.txt",
-      "topics": "Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards, Aromabloom Trade War, seasonal objectives, Season 2 rewards, season settlement, Event Calendar, Guild Mobilization, Stand Down, Drill Cruisers, Tithe Collectors, United Tithe Fleet, Elite Judicators, Deliverer Arks, Amusement Park Defense, Xarnas, server titles, Research Counselor, Construction Counselor, Military Counselor, Combat Lab Boss Rush, Arena settlement, seasonal Arena Like Rewards, PvP leaderboards, Port Raid (ground combat, Commerce Guild Assault buff duration, Port Commander armor break and defense debuff), Port Parade Race; Port Raid is distinct from territorial Port Occupation, Commerce Guild Duel League rank thresholds, Valiant Gold, personal reward tracks, Weapon Prism and Weapon Energy Core event scoring, War Prism and Interstellar Shelter, Warzone Mobilization",
+      "topics": "Trader Prince governance, Prince's Commendations authority, Prince's Decree buff and cooldown reset, bounty reset, Acting Prince, Strategic Counselor, Internal Affairs title bonuses, title queue and transfer, Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards, Aromabloom Trade War, seasonal objectives, Season 2 rewards, season settlement, Event Calendar, Guild Mobilization, Stand Down, Drill Cruisers, Tithe Collectors, United Tithe Fleet, Elite Judicators, Deliverer Arks, Amusement Park Defense, Xarnas, server titles, Research Counselor, Construction Counselor, Military Counselor, Combat Lab Boss Rush, Arena settlement, seasonal Arena Like Rewards, PvP leaderboards, Port Raid (ground combat, Commerce Guild Assault buff duration, Port Commander armor break and defense debuff), Port Parade Race; Port Raid is distinct from territorial Port Occupation, Commerce Guild Duel League rank thresholds, Valiant Gold, personal reward tracks, Weapon Prism and Weapon Energy Core event scoring, War Prism and Interstellar Shelter, Warzone Mobilization",
       "status": "community_unverified"
     },
     {
