@@ -1,6 +1,5 @@
-
 {
-  "version": "0.3",
+  "version": "0.4",
   "language": "en",
   "files": [
     {
@@ -45,7 +44,7 @@
     },
     {
       "file": "resources.txt",
-      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management",
+      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers",
       "status": "community_unverified"
     },
     {
@@ -80,4 +79,3 @@
     }
   ]
 }
-
