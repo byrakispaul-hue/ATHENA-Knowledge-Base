@@ -1,63 +1,61 @@
-
 ATHENA KNOWLEDGE BASE
 GIFT CODE CENTER
-Version: 0.3
-
+Version: 0.4
 GAME: Foundation: Galactic Frontier
 PROJECT: AOTA | Alliance of the Achaean
+LAST SOURCE CHECK: 2026-12-20 (not live redemption)
 
-========================================
 ACTIVE GIFT CODES
-========================================
+No confirmed active code recorded by an unexpired official announcement or a live Server #1130 test. This is not proof none work.
 
-No verified active gift codes currently recorded.
+UNVERIFIED CANDIDATES / CONFLICTING REPORTS
+FOUNDATION | unverified_conflicting | unknown | UNKNOWN | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost; code_super
+FURTHERFUTURE | unverified_conflicting | unknown | UNKNOWN | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost
+CHAMPIONSPIRIT | unverified_conflicting | unknown | UNKNOWN (2029-02-03 claimed; also reported expired) | not reliably verified | code_genz; code_super; code_boost; code_pocket
+PLAYONPC2026 | unverified_conflicting | unknown | UNKNOWN | not published | code_super; code_mr
 
-========================================
-EXPIRED GIFT CODES
-========================================
+HISTORICAL / EXPIRED GIFT CODES
+Code | status | release | expiry | rewards | source key
+GALACTICFEAST | expired_announced | 2026-11-25 | 2026-12-08 23:59 UTC | not published | code_banquet
+FGF1stAnniv | expired_announced | 2026-10-21 | 2026-11-07 23:59 UTC | not published | code_anniv
+S2SupplyDrop | expired_announced | 2026-08-20 | 2026-09-30 23:59 UTC | not published | code_s2
+CHEERS100K | expired_announced | unknown | 2026-09-30 23:59 UTC | not published | code_cheers
+GALAXYTHANKU | expired_announced_caption_spelling | 2026-09-26 | 2026-10-25 23:59 UTC | not published | code_roadmap
+GALAXYTHANKS | expired_reported_alternate_spelling | unknown | 2026-10-25 23:59 UTC (community) | not published | code_roadmap; code_mr
+FNDBOO26 | expired_announced_republished | 2026-10-31 | 2026-11-11 23:59 UTC | not published | code_halloween
+CelebrateWithFGF | expired_reported | unknown | 2026-11-30 (time unknown) | not published | code_mr; code_super
+FGFAnnivCheers | expired_reported | unknown | 2026-11-30 (time unknown) | not published | code_mr; code_super
+MOONFESTIVAL26 | expired_reported | unknown | 2026-10-07 23:59 UTC (community) | not published | code_mr; code_ucn
+GALAXYWITHYOU | expired_reported | unknown | 2026-07-31 (time unknown) | not published | code_ucn
+CHILDRENSDAY26 | expired_reported | unknown | 2026-06-26 (time unknown) | not published | code_ucn
+MOTHERDAY26 | expired_reported | unknown | 2026-06-07 (time unknown) | not published | code_ucn
+HERPOWER | expired_reported | unknown | 2026-04-08 (time unknown) | not published | code_ucn
+LUNARFOUNDATION | expired_reported | unknown | 2026-03-17 (time unknown) | not published | code_ucn
+TRADERS100K | expired_reported | unknown | 2026-02-25 (time unknown) | not published | code_ucn
+COSMIC2026 | expired_reported | unknown | 2026-02-01 (time unknown) | not published | code_ucn
 
-No expired gift codes currently recorded.
+REDEMPTION & ACCURACY
+Snapshot checked December 20, 2026; no code has been live-redeemed on Server #1130 in this research. No currently active code verified by an unexpired developer-announced validity window or a live #1130 test. This is not a claim that no code works. Official announcements specify the in-game path: Profile icon → Settings → Account tab → scroll to Redeem Gift Code → enter and confirm. Use the exact capitalization, no extra spaces; follow on-screen status. Community guides report codes generally single-use per account and possible region, server or eligibility restrictions, but exact scope (account vs character, Steam or platform), quotas and minimum levels are not established universally. Check your intended character/server, actual promo terms, expiry timestamp and whether you used it before. Check Mail for attachments if rewards are not credited directly; no universal reward delivery/expiry timer. If a valid code fails, save the error and contact official game support without sharing passwords, login codes or credentials. Do not send players to unverified redemption websites or code generators. Distinguish announced expiry from site's check date and account-specific redemption failure; UTC is authoritative when published. No published expiry means UNKNOWN, not permanent or guaranteed. Sources disagree: Pocket Gamer Dec 12 and Mobile Codes Dec 19 list FOUNDATION/FURTHERFUTURE as working, BoostBot Dec 19 marks both older with uncertain availability, SuperCheats has internally conflicting FOUNDATION entries. The reported bundle per successful redemption of either is 90 minutes Universal Speedup, 30,000 Water and 30,000 Metal (3 packs of each). CHAMPIONSPIRIT has contradictory 2029-expiry and expired reports; PLAYONPC2026 is reported inconsistently. Keep all four unverified, never label active or guarantee use. For Galaxy Checkpoint 3 the archived developer caption spells GALAXYTHANKU, while community sources use GALAXYTHANKS; both should stay historical, not offered as active. Do not equate contest prizes delivered via mail with the separate public gift code's contents. Use newest official announcements and live in-game redemption for current checks. No generic active list count or current server-wide status verified.
+Never invent a code, reward, release date, or expiry. Retain the exact source spelling and UTC where stated. Never present historic or conflicting reports as active. Verify new codes in the game or official announcement before publishing.
 
-========================================
-GIFT CODE RECORD FORMAT
-========================================
-
-Code:
-Status: ACTIVE / EXPIRED / UNVERIFIED
-Rewards:
-Release Date:
-Expiration Date:
-Last Verified:
-Source:
-
-========================================
-INFORMATION SOURCES
-========================================
-
-Official Game Website:
-https://www.foundation.game/
-
-Official game announcements and social media.
-
-Community Wiki:
-https://fgfwiki.com/
-
-========================================
-ACCURACY AND SAFETY
-========================================
-
-Never invent gift codes.
-Never invent rewards or expiration dates.
-Distinguish verified codes from unverified codes.
-Do not present expired codes as active.
-Unknown expiration dates must be marked UNKNOWN.
-Verify redemption instructions before publishing.
-Never request player passwords or login credentials.
-
-========================================
+SOURCE REGISTER
+code_banquet: Frontier News — Galactic Fest Banquet gift code (November 26, 2026) — https://murpo.com/news/klara-community-news-862de712c831753d58b0
+code_anniv: Foundation official Instagram — first anniversary, October 21, 2026 (archived) — https://imginn.com/p/DewW63kD7VW/
+code_s2: Foundation official Instagram — Season 2 timeline, August 20, 2026 (archived) — https://imginn.com/p/DcQtuZiDWtP/
+code_cheers: Foundation official social announcement — CHEERS100K (archived profile) — https://ngntipkolamrenang.twstalker.com/FoundationGF_EN
+code_roadmap: Foundation official Instagram — Galaxy Progress Checkpoint 3, September 26, 2026 (archived) — https://imginn.com/p/DdwGB-qlyKZ/
+code_halloween: GDR Online — October 31, 2026 Halloween announcement (Italian) — https://www.gdr-online.com/news-gioco.asp?idgioco=18271&pag=2
+code_pocket: Pocket Gamer — December 12, 2026 code list — https://www.pocketgamer.com/foundation-galactic-frontier/codes/
+code_boost: BoostBot — December 19, 2026 code check — https://boostbot.org/blog/foundation-galactic-frontier-gift-codes/
+code_super: SuperCheats — December 15, 2026 list — https://www.supercheats.com/foundation-galactic-frontier-codes
+code_mr: MrGuider — December 2026 code archive — https://www.mrguider.org/codes/foundation-galactic-frontier-codes/
+code_ucn: UCNGame — November 26, 2026 code archive — https://ucngame.com/codes/foundation-galactic-frontier-codes/
+code_genz: GenZGameCode — December 20, 2026 list — https://genzgamecode.com/games/foundation-galactic-frontier/
+code_redeem: FGF Guides — gift code redemption and troubleshooting — https://foundationgalacticfrontiergame.wiki/codes/how-to-redeem/
+code_mobile: Mobile Codes — December 19, 2026 list — https://mobile.gamesror.com/codes/foundation-galactic-frontier
+Official game: https://www.foundation.game/
 
 ATHENA | Wisdom & Strategy
 AOTA | Alliance of the Achaean
-
 UNITED WE STAND!
 Play Fair, Enjoy the Game!
