@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.3.1",
+  "catalog_version": "0.4.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -297,7 +297,8 @@
         {
           "id": "flagship.breakthrough",
           "all": [
-            "prismatic core|prismatisch|πρισματικ.*πυρην|module breakthrough|durchbruch"
+            "prismatic core|prismatisch|πρισματικ.*πυρην|module breakthrough|durchbruch",
+            "40th|40.*attempt|40.*versuch|4 percent|4 prozent|historical|older|old guide"
           ]
         },
         {
@@ -719,6 +720,178 @@
           "all": [
             "electromagnetic shield tower|shield tower|abschirmturm|πυργ.*ασπιδ",
             "level 5|lvl 5|stufe 5|επιπεδ.*5|550"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flagship-components",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/flagship-components.json",
+      "topic": "Flagship equipment, component materials, empowerment, breakthrough and resonance",
+      "entities": [
+        {
+          "id": "component.core",
+          "terms": [
+            "core component",
+            "damage style",
+            "kernkomponente",
+            "εξαρτημα πυρηνα",
+            "τυπος ζημιας"
+          ]
+        },
+        {
+          "id": "component.breakthrough",
+          "terms": [
+            "component breakthrough",
+            "module breakthrough",
+            "breakthrough",
+            "durchbruch",
+            "αναβαθμιση οριου",
+            "component level cap"
+          ]
+        },
+        {
+          "id": "component.empower_cost",
+          "terms": [
+            "empowerment",
+            "empower",
+            "prismatic core cost",
+            "prismatic cores",
+            "prismatic core",
+            "prismatische kerne",
+            "πρισματικοι πυρηνες",
+            "πρισματικο πυρηνα",
+            "luck counter",
+            "pity system",
+            "pity",
+            "success rate",
+            "guarantee attempts"
+          ]
+        },
+        {
+          "id": "component.fleet_budget",
+          "terms": [
+            "fleet empowerment",
+            "all five components",
+            "all five slots",
+            "full fleet empowerment",
+            "whole fleet",
+            "fleet prismatic cores"
+          ]
+        },
+        {
+          "id": "component.resonance",
+          "terms": [
+            "energy resonance",
+            "energieresonanz",
+            "resonance bonus",
+            "ενεργειακος συντονισμος",
+            "energy resonance bonus"
+          ]
+        },
+        {
+          "id": "component.set",
+          "terms": [
+            "component set",
+            "set bonus",
+            "kinetic elite",
+            "control cube",
+            "atlas mk2",
+            "component slot",
+            "setbonus",
+            "μπονους σετ"
+          ]
+        },
+        {
+          "id": "component.drops",
+          "terms": [
+            "legendary component blueprint",
+            "legendary flagship component blueprint",
+            "component blueprint choice chest",
+            "sacred tribute",
+            "prismatic core farming",
+            "component drops"
+          ]
+        },
+        {
+          "id": "component.modules",
+          "terms": [
+            "small component module",
+            "medium component module",
+            "component module",
+            "epic component",
+            "small modules",
+            "medium modules",
+            "komponentenmodul",
+            "component upgrade materials"
+          ]
+        },
+        {
+          "id": "component.acquisition",
+          "terms": [
+            "flagship components",
+            "flagship component",
+            "flaggschiffkomponenten",
+            "εξαρτηματα ναυαρχιδας",
+            "εξαρτηματα ναυαρχιδων"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "component.empower_cost",
+          "all": [
+            "empower|aufwert|ενισχυ",
+            "component|komponent|εξαρτημ|prismatic|prismatisch|πρισματικ"
+          ]
+        },
+        {
+          "id": "component.fleet_budget",
+          "all": [
+            "all five|five slots|all 5|whole fleet|entire fleet|full fleet|funf|πεντε|5.*εξαρτ",
+            "empower|prismatic|core|\\bplus\\b|πρισματικ|ενισχυ"
+          ]
+        },
+        {
+          "id": "component.fleet_budget",
+          "all": [
+            "prismatic core|prismatisch|πρισματικ",
+            "fleet|flotte|στολ"
+          ]
+        },
+        {
+          "id": "component.drops",
+          "all": [
+            "prismatic core|prismatisch|πρισματικ|component blueprint|komponentenbauplan",
+            "farm|where|obtain|get|drop|earn|wo|erhalt|bekomm|που|βρω|αποκτ"
+          ]
+        },
+        {
+          "id": "component.modules",
+          "all": [
+            "component|komponent|εξαρτημ",
+            "module|material|μοντουλ|υλικ"
+          ]
+        },
+        {
+          "id": "component.breakthrough",
+          "all": [
+            "breakthrough|durchbruch|level cap|stufenlimit|οριο επιπεδ",
+            "component|komponent|εξαρτημ"
+          ]
+        },
+        {
+          "id": "component.resonance",
+          "all": [
+            "resonance|resonanz|συντονισμ",
+            "component|komponent|εξαρτημ|energy|energie|ενεργ"
+          ]
+        },
+        {
+          "id": "component.set",
+          "all": [
+            "component|komponent|εξαρτημ",
+            "set bonus|setbonus|set effect|σετ"
           ]
         }
       ]
