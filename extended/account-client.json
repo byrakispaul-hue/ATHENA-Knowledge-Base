@@ -1,73 +1,1050 @@
 {
-  "schema_version": "1.0.0",
-  "dataset_version": "0.5.0",
-  "dataset": "ATHENA Account and Client Support",
-  "game": "Foundation: Galactic Frontier",
-  "language": "en",
-  "updated_at": "2026-12-20",
-  "status": "supplementary",
-  "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access. Steam achievement conditions, story and Reputation objective progression; no verified mobile achievement catalogue. Gift code redemption and dated, provenance-labelled code history; not a live code service. Distinguishes VIP progression claims from temporary privilege cards, passes and promotional tracks.",
-  "verification_labels": {"officially_documented":"Historical developer release notes, not live verified on Server #1130.","developer_attributed":"Developer material reported by a third party, not live verified.","community_unverified":"Community guide or preview, not live verified."},
-  "sources": {
-    "faq": {"kind":"developer_guide","title":"FunPlus — Frequently Asked Questions","url":"https://www.foundation.game/en/news/frequently-asked-questions","checked_at":"2026-12-20"},
-    "tips": {"kind":"developer_guide","title":"FunPlus — 10 Tips You Must Know","url":"https://www.foundation.game/en/news/official-guide-10-tips-you-must-know","checked_at":"2026-12-20"},
-    "pc": {"kind":"developer_website","title":"FunPlus — official PC client","url":"https://www.foundation.game/en/landing-pc","checked_at":"2026-12-20"},
-    "steam": {"kind":"store_listing","title":"Steam — Foundation: Galactic Frontier","url":"https://store.steampowered.com/app/4223760/Foundation_Galactic_Frontier/","checked_at":"2026-12-20"},
-    "steam_discussion": {"kind":"community_discussion","title":"Steam Community — existing mobile account discussion","url":"https://steamcommunity.com/app/4223760/discussions/0/565924824838351093/","checked_at":"2026-12-20"},
-    "steam_discussion2": {"kind":"community_discussion","title":"Steam Community — account linkage discussion","url":"https://steamcommunity.com/app/4223760/discussions/0/567051233471477592/","checked_at":"2026-12-20"},
-    "transfer": {"kind":"community_guide","title":"Community — account transfer walkthrough","url":"https://note.com/sumahogame_pc/n/n06a9d51c31a2?hl=en","checked_at":"2026-12-20"},
-    "release": {"kind":"developer_release_history","title":"FunPlus — App Store release history","url":"https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv","checked_at":"2026-12-20"},
-    "play": {"kind":"developer_store_listing","title":"FunPlus — Google Play support listing","url":"https://play.google.com/store/apps/details?gl=us&hl=en&id=com.games.foundation","checked_at":"2026-12-20"},
-    "membership_guild": {"kind":"community_guide","title":"[FR] Infinity (Server #1142) — Community Spending Guide","url":"https://friguides.com/spending-guide.html","checked_at":"2026-12-20","note":"Historical player/guild examples; USD quotes only, not current prices or guarantees. Source ranks purchases subjectively; no rankings imported."},
-    "membership_clash": {"kind":"community_guide","title":"Clashiverse — Beginner guide","url":"https://clashiverse.com/foundation-galactic-frontier-wiki-beginners-guide/","checked_at":"2026-12-20","note":"Historical collective membership perks, exact card-specific quantities not established."},
-    "membership_tutorial": {"kind":"developer_release_notes_republished","title":"Frontier News — November 23, 2026 patch notes","url":"https://murpo.com/news/klara-patch-notes-87cad761f50073ed1c1b","checked_at":"2026-12-20"},
-    "membership_app": {"kind":"developer_release_history","title":"FunPlus — App Store release history","url":"https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599","checked_at":"2026-12-20","note":"The December 2 store listing reproduces the tutorial/voucher change from the November 23 update notice."},
-    "membership_shrine": {"kind":"community_video","title":"Krypton — The Immortal Ascendancy Shrine Is Here! (May 13, 2026)","url":"https://www.youtube.com/watch?v=jCTp44ib3y0","checked_at":"2026-12-20","note":"FunPlus-sponsored creator report, not an official reward table; reset period unspecified."},
-    "membership_review": {"kind":"community_guide","title":"Packsify — Black Card and Monthly Pass","url":"https://www.packsify.com/blogs/foundation-galactic-frontier-black-card-monthly-pass","checked_at":"2026-12-20","note":"Commercial top-up site's overview; use only attributed reports, not purchase recommendations."},
-    "membership_weapon": {"kind":"developer_release_notes_republished","title":"Frontier News — October 20, 2026 patch notes","url":"https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841","checked_at":"2026-12-20"},
-    "membership_season": {"kind":"community_guide","title":"Foundation Galactic Frontier Guides — Season 2 gameplay summary","url":"https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2","checked_at":"2026-12-20","note":"Recorded historical account; not a current pass entitlement."},
-    "membership_season_detail": {"kind":"community_guide","title":"Foundation Galactic Frontier Wiki — Season 2 gameplay","url":"https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-season-2","checked_at":"2026-12-20","note":"November 17, 2026 historical creator-session summary; same gameplay context, not independent evidence."},
-    "membership_vip": {"kind":"community_review","title":"Macworld — Foundation: Galactic Frontier review","url":"https://www.macworld.com/article/2967969/foundation-galactic-frontier-review.html","checked_at":"2026-12-20","note":"Review mentions VIP levels but does not publish an actual level/points table; no current system verified."},
-    "achievement_list": {"kind":"community_steam_reference","title":"FGF Guide — 34 Steam achievements, conditions compiled November 17, 2026","url":"https://foundationgalacticfrontierguide.wiki/data/achievement-list/","checked_at":"2026-12-20","note":"Historical conditions; unlock percentages omitted because they change. Hidden entry disclosed only by this community reference."},
-    "achievement_second": {"kind":"community_steam_reference","title":"TrueSteamAchievements — Foundation: Galactic Frontier achievements","url":"https://truesteamachievements.com/game/Foundation-Galactic-Frontier/achievements","checked_at":"2026-12-20","note":"Search-indexed listing corroborates research, equip, Power and completion milestones; direct re-open unavailable."},
-    "achievement_charts": {"kind":"community_steam_reference","title":"GameCharts — Foundation: Galactic Frontier Steam achievements","url":"https://charts.game/games/4223760-foundation-galactic-frontier/achievements","checked_at":"2026-12-20","note":"November 13 snapshot; one condition hidden; not live international game achievement verification."},
-    "mission_video": {"kind":"community_video","title":"Oracle Station — Getting Started, May 29, 2025","url":"https://www.youtube.com/watch?v=OLk5w0kMllo","checked_at":"2026-12-20","note":"Video chapter index labels Reputation at 11:16 (left side menu), Dailies & Chapters at 22:27. Exact screens/rewards unverified."},
-    "mission_guide": {"kind":"community_guide","title":"BlueStacks — Foundation: Galactic Frontier Progression Guide","url":"https://www.bluestacks.com/blog/game-guides/foundation/fgtf-progression-guide-en.html","checked_at":"2026-12-20"},
-    "mission_resources": {"kind":"community_guide","title":"FGF Deck — Resources and Reputation objective example","url":"https://fgfdeck.com/guides/resources","checked_at":"2026-12-20"},
-    "mission_daily": {"kind":"community_guide","title":"FGF Guides — Daily Tasks and What They Pay","url":"https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks","checked_at":"2026-12-20"},
-    "mission_transition": {"kind":"developer_faq_republished","title":"Frontier News — Season 2 Follow-Up FAQ, September 7, 2026 announcement","url":"https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e","checked_at":"2026-12-20"},
-    "mission_settlement": {"kind":"developer_faq_republished","title":"Frontier News — Season 2 Settlement FAQ, November 30, 2026","url":"https://murpo.com/news/klara-dev-feedback-5fb93babd23e4afbbdf3","checked_at":"2026-12-20"},
-    "code_banquet": {"kind":"developer_announcement_republished","title":"Frontier News — Galactic Fest Banquet gift code (November 26, 2026)","url":"https://murpo.com/news/klara-community-news-862de712c831753d58b0","checked_at":"2026-12-20"},
-    "code_anniv": {"kind":"developer_announcement_archived","title":"Foundation official Instagram — first anniversary, October 21, 2026 (archived)","url":"https://imginn.com/p/DewW63kD7VW/","checked_at":"2026-12-20"},
-    "code_s2": {"kind":"developer_announcement_archived","title":"Foundation official Instagram — Season 2 timeline, August 20, 2026 (archived)","url":"https://imginn.com/p/DcQtuZiDWtP/","checked_at":"2026-12-20"},
-    "code_cheers": {"kind":"developer_announcement_archived","title":"Foundation official social announcement — CHEERS100K (archived profile)","url":"https://ngntipkolamrenang.twstalker.com/FoundationGF_EN","checked_at":"2026-12-20"},
-    "code_roadmap": {"kind":"developer_announcement_archived","title":"Foundation official Instagram — Galaxy Progress Checkpoint 3, September 26, 2026 (archived)","url":"https://imginn.com/p/DdwGB-qlyKZ/","checked_at":"2026-12-20"},
-    "code_halloween": {"kind":"developer_announcement_republished","title":"GDR Online — October 31, 2026 Halloween announcement (Italian)","url":"https://www.gdr-online.com/news-gioco.asp?idgioco=18271&pag=2","checked_at":"2026-12-20"},
-    "code_pocket": {"kind":"community_guide","title":"Pocket Gamer — December 12, 2026 code list","url":"https://www.pocketgamer.com/foundation-galactic-frontier/codes/","checked_at":"2026-12-20"},
-    "code_boost": {"kind":"community_guide","title":"BoostBot — December 19, 2026 code check","url":"https://boostbot.org/blog/foundation-galactic-frontier-gift-codes/","checked_at":"2026-12-20"},
-    "code_super": {"kind":"community_guide","title":"SuperCheats — December 15, 2026 list","url":"https://www.supercheats.com/foundation-galactic-frontier-codes","checked_at":"2026-12-20"},
-    "code_mr": {"kind":"community_guide","title":"MrGuider — December 2026 code archive","url":"https://www.mrguider.org/codes/foundation-galactic-frontier-codes/","checked_at":"2026-12-20"},
-    "code_ucn": {"kind":"community_guide","title":"UCNGame — November 26, 2026 code archive","url":"https://ucngame.com/codes/foundation-galactic-frontier-codes/","checked_at":"2026-12-20"},
-    "code_genz": {"kind":"community_guide","title":"GenZGameCode — December 20, 2026 list","url":"https://genzgamecode.com/games/foundation-galactic-frontier/","checked_at":"2026-12-20","note":"Claims CHAMPIONSPIRIT working until 2029, contradicted by other sources."},
-    "code_redeem": {"kind":"community_guide","title":"FGF Guides — gift code redemption and troubleshooting","url":"https://foundationgalacticfrontiergame.wiki/codes/how-to-redeem/","checked_at":"2026-12-20"},
-    "code_mobile": {"kind":"community_guide","title":"Mobile Codes — December 19, 2026 list","url":"https://mobile.gamesror.com/codes/foundation-galactic-frontier","checked_at":"2026-12-20"},
-    "membership_vip_wiki": {"kind":"community_review","title":"Foundation Galactic Frontier Wiki — Pay to Win: What Season 1 Players Should Know","url":"https://www.foundationgalactic-frontier.wiki/en/reviews/foundation-galactic-frontier-pay-to-win","checked_at":"2026-12-20","note":"Explicitly identifies VIP tiers as unconfirmed in its source set; not proof that no VIP system exists."},
-    "membership_daily_purchase": {"kind":"developer_announcement_republished","title":"Frontier News — November 9, 2026 update: Champions and Season 2 Changes","url":"https://murpo.com/news/klara-game-news-c017d5caf658734ff131","checked_at":"2026-12-20","note":"Daily Purchase Promotion and Champion Pass acquisition of Barbarian's Son, server age at least 27 weeks; does not provide permanent VIP requirements."}
+ "schema_version": "1.0.0",
+ "dataset_version": "0.6.0",
+ "dataset": "ATHENA Account and Client Support",
+ "game": "Foundation: Galactic Frontier",
+ "language": "en",
+ "updated_at": "2026-12-20",
+ "status": "supplementary",
+ "scope": "Account binding, shared progress, standalone PC versus Steam, safe device login, local client repair, support and desktop chat settings. Not live account access. Optional monthly memberships and rotating/seasonal pass reports, not billing or live store access. Steam achievement conditions, story and Reputation objective progression; no verified mobile achievement catalogue. Gift code redemption and dated, provenance-labelled code history; not a live code service. Distinguishes VIP progression claims from temporary privilege cards, passes and promotional tracks.",
+ "verification_labels": {
+  "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+  "developer_attributed": "Developer material reported by a third party, not live verified.",
+  "community_unverified": "Community guide or preview, not live verified."
+ },
+ "sources": {
+  "faq": {
+   "kind": "developer_guide",
+   "title": "FunPlus — Frequently Asked Questions",
+   "url": "https://www.foundation.game/en/news/frequently-asked-questions",
+   "checked_at": "2026-12-20"
   },
-  "records": [
-    {"id":"account.binding","name":"Account binding and linking","aliases":["bind account","bind my account","bind my game account","account binding","account linking","link my account","link my game account","konto verknupfen","konto binden","συνδεση λογαριασμου"],"kind":"account_client","verification":"officially_documented","sources":["tips","faq"],"detail":"The official tips guide directs players to Settings → Account to bind their game account. Use the same previously bound account when switching supported devices. Do not bind a new character to the original login by mistake.","server_verified":false},
-    {"id":"account.cross_platform","name":"Shared progress across supported clients","aliases":["cross platform progress","cross save","shared progress","same account on pc","same account on mobile","account on another device","play on pc and mobile","standalone pc client","official pc client"],"kind":"account_client","verification":"officially_documented","sources":["faq","pc"],"detail":"The developer FAQ describes shared progress when using the same account on Windows, macOS, Android and iOS. The official standalone Windows client is available from the developer download page. The FAQ does not explicitly establish Steam login compatibility.","server_verified":false},
-    {"id":"account.steam","name":"Steam versus standalone client account compatibility","aliases":["steam account","steam client","steam version","steam login","steam cross save","steam mobile account","steam pc","steam deck","steam"],"kind":"account_client","verification":"community_unverified","sources":["steam","steam_discussion","steam_discussion2","faq","pc"],"detail":"The Steam store lists cross-platform multiplayer, which does not establish cross-save or existing mobile-account login. November 2026 Steam players reported inability to switch to their existing mobile account on Steam; a player quoted a purported support response recommending the standalone client. These are community reports, not a confirmed current developer policy. Use the official standalone client for existing-account access where supported, and confirm with FunPlus before linking or spending on Steam.","server_verified":false},
-    {"id":"account.safe_transfer","name":"Safe login when changing device","aliases":["change device","switch device","transfer account to pc","transfer account to new phone","new phone account","lost account","wrong account","account recovery"],"kind":"account_client","verification":"community_unverified","sources":["tips","faq","transfer","play"],"detail":"Before switching devices ensure the original character is bound and note its player ID and server. Install the official supported client, sign in with the identical bound account, and verify player ID and server before removing the old installation or binding a different login. If progress is missing, contact official support; do not delete the original character or share passwords or verification codes. Account recovery is not guaranteed.","server_verified":false},
-    {"id":"account.repair_client","name":"Repair corrupted local game resources","aliases":["repair button","corrupted game resources","corrupt game files","repair game files","repair client","client repair","game resource repair","repair installation","spiel reparieren"],"kind":"account_client","verification":"officially_documented","sources":["release"],"detail":"Developer release history documents a Repair button on both the login screen and in Settings to address corrupted game resources. This is local client maintenance, not fleet repair or account recovery.","server_verified":false},
-    {"id":"account.chat_shortcut","name":"Desktop chat input shortcut","aliases":["chat shortcut","chat keyboard shortcut","enter key chat","desktop chat input","pc chat shortcut","mac chat shortcut"],"kind":"account_client","verification":"officially_documented","sources":["release"],"detail":"The developer release history documents the Enter shortcut to focus chat input on Windows and macOS.","server_verified":false},
-    {"id":"account.support","name":"Official game support","aliases":["game support","funplus support","customer support","support email","report a bug","report inappropriate behavior","contact support","kundendienst"],"kind":"account_client","verification":"officially_documented","sources":["play","tips"],"detail":"Use official in-game support for account or client problems. The Google Play publisher listing provides fnd.support@funplus.com. The official tips guide describes reporting inappropriate behavior in-game. Share relevant player ID, server and issue details privately; never share passwords or verification codes. No recovery guarantee.","server_verified":false},
-    {"id":"account.membership","kind":"account_client","name":"VIP and monthly membership cards","aliases":["vip membership","vip levels","vip points","membership card","black card","black membership card","monthly value card","value monthly","monthly pass","monthly card","privilege monthly card","half price monthly card","second research queue","second research slot","second build queue","monatskarte","μηνιαια καρτα","vip progression","vip tier","vip threshold","vip rewards","vip unlocks","vip point requirements","privilege progression","vip benefits"],"verification":"community_unverified","sources":["membership_guild","membership_clash","membership_tutorial","membership_app","membership_shrine","membership_season_detail","membership_review","membership_vip","faq","membership_vip_wiki","membership_daily_purchase"],"detail":"The developer FAQ describes core gameplay as free-to-play; membership purchases are optional. The November 27, 2025 Macworld review mentions VIP levels without specifying their mechanics; a community wiki review also explicitly lacks verified VIP-tier data. As of December 20, 2026 no reliable current VIP progression table was found: the existence and availability of a cumulative in-game VIP ladder on Server #1130, its starting/maximum tier, points needed for any specific level, point acquisition or recharge conversion, permanent unlocks and per-tier benefits remain unverified. Do not invent a VIP level or numerical threshold, conclude that a VIP system cannot exist, assume a monthly membership adds permanent VIP points, or transfer VIP tables from other games. Distinguish temporary monthly privileges and weekly passes from permanent ownership bonuses and independent promotional reward tracks. The November 9, 2026 developer-attributed announcement lists Barbarian's Son (Ramos Moai) through Champion Pass and Daily Purchase Promotion for servers open at least 27 weeks; it does not establish a permanent VIP tier, purchase amount, cumulative VIP threshold or universal current offer. Check the player's actual VIP/Privilege or promotion screen before asserting any such mechanic. The [FR] Infinity guild community guide (Server #1142) describes two different monthly products. Black Card Monthly Membership: historical listed price USD 20/month; extra research queue (two simultaneous research jobs when eligible), additional excavation, plunder and Shrine attempts and a weekly free selection in the Discount Store. The guide says this card does not provide daily AP income; it reports a first-purchase half-price offer. The exact further attempt counts, duration, stacking, availability, currency/price, expiry behavior and renewal conditions are not verified; two queues do not guarantee twice the actual progress if prerequisites/resources/idle time limit work. Distinct from a separate one-time second construction/build queue: the same historical guild guide quotes USD 5 for that one-time purchase, not the Black Card research queue. Monthly Value Card (also Value Monthly Pass): historical guild guide lists USD 10/month, initial random Gram blueprint chest plus 10,000 Credits; daily 100 AP plus random Credits, gold (source terminology) and speed-up chests. Random chest maximum rolls, drop probabilities and total guaranteed payouts are not established. Do not equate random rewards with guaranteed daily income. If exactly 100 AP is claimable on each of 30 days, 3,000 AP is a conditional calculation, not a current duration guarantee. Other community reports mention extra shop refreshes; exact card and counts remain unverified. Separate monthly card benefits may coexist according to community reports; confirm current store screen. No universal automatic renewal, refund, stacking or guaranteed recovery of missed claims established. Verify actual local price, duration, purchase/renewal terms, expiry, claim rules, quotas and reward previews before purchase. The official November 23 update notice, also reflected in the App Store release history, introduced a tutorial on the Privilege Monthly Card page: first completion grants a Half-Price Monthly Card Voucher. This documents the tutorial reward, not an unconditional 50% discount on all cards, a recurring voucher, or a permanent first-purchase promotion. For Shrine benefits: Krypton's May 13, 2026 sponsored historical Immortal Ascendancy Shrine video reports 3 full reward claims plus 1 with the black membership card (4), then 2,500 Guild Vouchers for each of the next 10 qualifying defeats; reset period unspecified. A November Season 2 community gameplay summary also reports one extra ordinary Ascendancy Shrine attempt per day for black card holders. Do not transfer Immortal event limits/reset conditions to normal Shrines or claim a current benefit on Server #1130.","server_verified":false,"missing_fields":["current VIP ladder existence/availability, tier limits, points, point sources, recharge conversion, per-tier permanent unlocks and benefits","exact card prices and duration on Server #1130","renewal/expiry/missed claims","all card-specific quotas, stacking and chest probabilities"]},
-    {"id":"account.weekly_passes","kind":"account_client","name":"Weekly passes, Champion and Weapon Pass, and Season 2 pass","aliases":["weekly pass","season pass","weekly season pass","champion pass","beacon pass","prismatic core pass","weapon pass","weekly value card","weekly card"],"verification":"community_unverified","sources":["membership_guild","membership_weapon","membership_review","membership_season","membership_season_detail","faq"],"detail":"Monthly memberships, independent weekly passes and seasonal offers differ. The October 20, 2026 developer-attributed release notes announced weekly Weapon Pass rotation alongside other passes, improvements to other pass rewards taking effect in their next cycle, and Champion Weapon packs in Limited Time Value Packs. They do not establish an exact current weekly rotation order, price or item list. A Server #1142 community guide reports Champion/Beacon/Prismatic Core weekly variants; one historical Champion pass example lists 42 Legendary plus 75 Epic Champion fragments, extra resources and speed-ups. Other pass variants substitute their featured materials, but exact quantities and tiers unverified. Community Season 2 recorded weekly paid Season Pass example: one extra Ore Refinery, +300 Magnetic Resistance and +3% Building Speed, initial crystal reward described as 3,000 plus three stacks of 10,000 and further daily crystal drops over seven days. These are historical account-specific reported rewards, not a permanent entitlement, guaranteed current offer or mandatory unlock. A separate historical commercial-site summary reports players estimating 5,700 resistance without the pass and 6,000 with it; this was not developer-confirmed and later balance updates changed the season. Do not assert a hard present resistance cap, required purchase or fixed damage penalty; check current season rules, Shield Tower, resistance display and pass preview. The official FAQ says core gameplay is free-to-play. Use the actual reward track, duration and eligibility; no universal current pricing, schedule or benefit table.","server_verified":false,"missing_fields":["current pass prices, contents and rotation","current season pass bonuses and resistance cap","whether pass perks persist after expiration","exact pass reset and claim rules"]},
-    {"id":"account.achievements","name":"Steam achievement milestone catalogue","aliases":["steam achievement","achievements","achievement list","achievement conditions","flagships of dawn","flagships of noon","flagships of dusk","starfaring flagships","welcome aboard","earth born","imperial citizen","foundationer","standard deployment phalanx","local superiority matrix","firepower deterrence front","spaceship economy","art of space war","zen and the art of battleship maintenance","interstellar navigator","galactic conqueror","roam the stars","per aspera ad astra","since we re here","make our splash","be remembered by the universe"],"kind":"account_client","verification":"community_unverified","sources":["steam","achievement_list","achievement_second","achievement_charts"],"detail":"The developer's Steam store listing confirms 34 Steam achievements. The conditions below are a historical community transcription of the Steam catalogue, grouped by identifiers; not verified against the live achievement implementation on Server #1130 or standalone/mobile clients. Steam unlock percentage is a global statistic that changes, not a reward or server ranking; no percentages imported. Conditions are achievement milestones, NOT necessarily prerequisites for unlocking the feature, current stage caps, current costs or in-game rewards. For the three Combat Craft milestones equip the listed tier count on ONE flagship, not the combined count across several flagships. Energy Core level is not flagship level. Power milestones refer to Power, not Command Points or fleet damage. The hidden Discount Shop condition is reported by the FGF Guide and not independently established by listings that hide it. Do not spend just to test it; check the current client. No universal rewards for unlocking Steam achievements documented.","columns":["achievement","community_reported_condition"],"rows":[["Flagships of Dawn","Energy Core: level 16"],["Flagships of Noon","Energy Core: level 19"],["Flagships of Dusk","Energy Core: level 25"],["Starfaring Flagships","Energy Core: level 29"],["Make Our Splash!","Become a Commerce Guild member"],["Welcome Aboard","Own five Champions"],["Earth-born","Raise one Champion to level 85"],["Imperial Citizen","Raise one Champion to level 115"],["Foundationer","Raise one Champion to level 130"],["Die Another Day","Finish chapter 4 of the story"],["The Merchant Princes","Finish chapter 10 of the story"],["Mortal, After All","Finish chapter 18 of the story"],["Start of a Long Journey","Finish chapter 26 of the story"],["Hello, Korell","Reach 150 exploration progress in a level 1 star system"],["Arrival in the Core Region","Reach 150 exploration progress in a level 5 star system"],["Korellian Stars’ End","Reach 150 exploration progress in a level 9 star system"],["Interstellar Trade Survey (v1.0)","Analyze 45 planets in total"],["I, Trader","Finish one Trade Shipping order"],["Resource Reclamation & Reuse","Finish an Epic-tier Ruins excavation"],["Thank You, Trader!","Finish every Prime Radiant stage in Zone 8"],["Traders Help Traders","Defeat a level 160 Ascendancy Shrine"],["Since We're Here…","Community-disclosed hidden condition: buy all Discount Shop items together in one go; other listings mark hidden, not independently confirmed"],["Per Aspera Ad Astra","Earn all achievements"],["Be Remembered by the Universe, Perhaps","Change the player name"],["Let Me Solo The Ascendancy","Finish every Strikeback stage in Chapter 8"],["Standard Deployment Phalanx","Equip one flagship with five or more T4 Combat Craft"],["Local Superiority Matrix","Equip one flagship with five or more T5 Combat Craft"],["Firepower Deterrence Front","Equip one flagship with five or more T6 Combat Craft"],["Spaceship Economy","Research Cutting-Edge Instruments IV to level 5"],["Art of Space War","Research Hull Modification VI to level 3"],["Zen and the Art of Battleship Maintenance","Research Kinetic Weapon Modification to level 1"],["Interstellar Navigator","Power: 13,000,000"],["Galactic Conqueror","Power: 17,000,000"],["Roam the Stars","Power: 30,000,000"]],"steam_listed_count":34,"server_verified":false},
-    {"id":"account.missions","name":"Story, daily missions and Reputation objectives","aliases":["reputation","reputation levels","reputation progression","mission progression","quest chain","chapter mission","story mission","main mission"],"kind":"account_client","verification":"community_unverified","sources":["tips","mission_video","mission_guide","mission_resources","mission_daily","mission_transition","mission_settlement"],"detail":"Distinguish main story/chapter missions, the visible Reputation objective chain, repeatable daily activity, seasonal/event objectives, and platform achievements. A historical May 2025 community tutorial's chapter index shows Reputation in the left-side menu at 11:16 and Dailies & Chapters at 22:27; current UI may differ. The BlueStacks guide describes story advancement as a gate for fleet combat, recruitment, mothership modules and economic features, not a guaranteed fixed day or Power level. For blocked progression, read the current chapter/objective exact wording, required system, level, target, quantities and claim button, then prioritize that dependency. FGF Deck's concrete Reputation example requests Galactic Coin earned via Trade/Trader Commissions: select and complete a Coin-rewarding commission through the Trade/Trader Network. Do not assume unrelated Coin from ordinary Trade Shipping, production or purchasing counts toward this specific objective. A complete current Reputation ladder, reputation level thresholds, faction standing mechanics, rewards, reset rules, max level and exact links to other unlocks were not found in reliable sources; do not invent them. Daily activity points differ from combat AP and Reputation; one historical pre-S2 community example reports 5 Activity Chests unlocked by 140 total activity points, not a guaranteed current threshold. September 7 developer-attributed Season 2 transition FAQ says unfinished Season 1 main story, Strikeback and exploration content cannot be continued after entering S2; corresponding rewards are issued, not blanket completion of all Steam achievements. November 30 Season 2 settlement FAQ separately says unlocked personal and guild objective rewards must be manually claimed by their deadlines, otherwise they are not sent by mail. Do not confuse this season-end objective rule with the S1-to-S2 compensation. The official in-game reference is Profile → Encyclopedia Galactica. Check mission/reputation screens and current server-specific rules. No live Server #1130 verification.","server_verified":false,"missing_fields":["complete Reputation level and point table","individual mission rewards and unlock requirements","all mission resets and claim deadlines","live Server #1130 screens"]},
-    {"id":"account.gift_codes","kind":"account_client","name":"Gift codes, redemption procedure and dated code register","aliases":["gift codes","gift code","promo codes","redeem codes","active codes","expired codes"],"verification":"developer_attributed","sources":["code_banquet","code_anniv","code_s2","code_cheers","code_roadmap","code_halloween","code_pocket","code_boost","code_super","code_mr","code_ucn"],"detail":"Source snapshot December 20, 2026; no code was live-redeemed on Server #1130 in this research. No currently active code verified by an unexpired developer-announced validity window or live #1130 test; this is not proof none work. No published expiry means UNKNOWN, not permanent or guaranteed. Sources disagree: Pocket Gamer Dec 12 lists FOUNDATION/FURTHERFUTURE as working, BoostBot Dec 19 marks both older with uncertain availability, SuperCheats Dec 15 has conflicting FOUNDATION entries and lists CHAMPIONSPIRIT as active, while Pocket Gamer marks it expired. The reported bundle per successful redemption of either is 90 minutes Universal Speedup, 30,000 Water and 30,000 Metal (3 packs of each). CHAMPIONSPIRIT has contradictory 2029-expiry and expired reports; PLAYONPC2026 is reported inconsistently. Keep all four unverified, never label active or guarantee use. For Galaxy Checkpoint 3 the archived developer caption spells GALAXYTHANKU, while community sources use GALAXYTHANKS; both should stay historical, not offered as active. Do not equate contest winner prizes with public code contents. Distinguish announced expiry from site's check date; UTC is authoritative when published. Latest official announcements and live in-game redemption are required for current checks. Redemption path: Profile → Settings → Account → Redeem Gift Code. No generic active list count or current server-wide status verified.","columns":["code","status_as_of_2026_12_20","release_date","expiry","reward","source_keys"],"rows":[["GALACTICFEAST","expired_announced","2026-11-25","2026-12-08 23:59 UTC","not published","code_banquet"],["FGF1stAnniv","expired_announced","2026-10-21","2026-11-07 23:59 UTC","not published","code_anniv"],["S2SupplyDrop","expired_announced","2026-08-20","2026-09-30 23:59 UTC","not published","code_s2"],["CHEERS100K","expired_announced","unknown","2026-09-30 23:59 UTC","not published","code_cheers"],["GALAXYTHANKU","expired_announced_caption_spelling","2026-09-26","2026-10-25 23:59 UTC","not published","code_roadmap"],["GALAXYTHANKS","expired_reported_alternate_spelling","unknown","2026-10-25 23:59 UTC (community)","not published","code_roadmap; code_mr"],["FNDBOO26","expired_announced_republished","2026-10-31","2026-11-11 23:59 UTC","not published","code_halloween"],["CelebrateWithFGF","expired_reported","unknown","2026-11-30 (time unknown)","not published","code_mr; code_super"],["FGFAnnivCheers","expired_reported","unknown","2026-11-30 (time unknown)","not published","code_mr; code_super"],["MOONFESTIVAL26","expired_reported","unknown","2026-10-07 23:59 UTC (community)","not published","code_mr; code_ucn"],["GALAXYWITHYOU","expired_reported","unknown","2026-07-31 (time unknown)","not published","code_ucn"],["CHILDRENSDAY26","expired_reported","unknown","2026-06-26 (time unknown)","not published","code_ucn"],["MOTHERDAY26","expired_reported","unknown","2026-06-07 (time unknown)","not published","code_ucn"],["HERPOWER","expired_reported","unknown","2026-04-08 (time unknown)","not published","code_ucn"],["LUNARFOUNDATION","expired_reported","unknown","2026-03-17 (time unknown)","not published","code_ucn"],["TRADERS100K","expired_reported","unknown","2026-02-25 (time unknown)","not published","code_ucn"],["COSMIC2026","expired_reported","unknown","2026-02-01 (time unknown)","not published","code_ucn"],["FOUNDATION","unverified_conflicting","unknown","UNKNOWN","Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal","code_pocket; code_boost; code_super"],["FURTHERFUTURE","unverified_conflicting","unknown","UNKNOWN","Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal","code_pocket; code_boost"],["CHAMPIONSPIRIT","unverified_conflicting","unknown","UNKNOWN (2029-02-03 claimed; also reported expired)","not reliably verified","code_super; code_boost; code_pocket"],["PLAYONPC2026","unverified_conflicting","unknown","UNKNOWN","not published","code_super; code_mr"]],"server_verified":false,"verified_currently_active_count":0,"checked_at":"2026-12-20"},
-    {"id":"account.gift_redeem","kind":"account_client","name":"Gift code redemption and troubleshooting","aliases":["redeem gift code","gift code redemption","redemption instructions","gift code error","code already redeemed","gift code not working","gift code missing reward"],"verification":"developer_attributed","sources":["code_banquet","code_anniv","code_redeem","code_boost"],"detail":"Developer-announced in-game path: Profile icon → Settings → Account tab → scroll to Redeem Gift Code → enter and confirm. Use exact capitalization, no extra spaces; follow on-screen status. Community guides report codes generally single-use per account and possible region, server or eligibility restrictions, but exact scope (account vs character, Steam or platform), quotas and minimum levels are not established universally. Check your intended character/server, actual promo terms, expiry timestamp and whether you used it before. Check Mail if reward is not credited directly; no universal reward delivery/expiry timer. If a valid code fails, save the error and contact official game support without sharing passwords, login codes or credentials. Do not send players to unverified redemption websites or code generators. Code validity differs from mail expiry. No live Server #1130 test or current platform-specific restrictions verified.","server_verified":false}
-  ],
-  "missing": ["No live verification of Steam cross-save, account recovery eligibility, login-provider availability, or Server #1130 account status.","Full in-game (non-Steam) achievement rewards, Reputation progression ladder and mission rewards by level, live Server #1130 unlocks and timers.","Live Server #1130 redemption, current exact code limits by account/character/region/platform, and complete current code list; no universal gift reward delivery timer.","No verified cumulative VIP progression ladder, points conversion, level thresholds, permanent tier rewards or current Server #1130 Privilege Monthly Card voucher eligibility/expiry."]
+  "tips": {
+   "kind": "developer_guide",
+   "title": "FunPlus — 10 Tips You Must Know",
+   "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+   "checked_at": "2026-12-20"
+  },
+  "pc": {
+   "kind": "developer_website",
+   "title": "FunPlus — official PC client",
+   "url": "https://www.foundation.game/en/landing-pc",
+   "checked_at": "2026-12-20"
+  },
+  "steam": {
+   "kind": "store_listing",
+   "title": "Steam — Foundation: Galactic Frontier",
+   "url": "https://store.steampowered.com/app/4223760/Foundation_Galactic_Frontier/",
+   "checked_at": "2026-12-20"
+  },
+  "steam_discussion": {
+   "kind": "community_discussion",
+   "title": "Steam Community — existing mobile account discussion",
+   "url": "https://steamcommunity.com/app/4223760/discussions/0/565924824838351093/",
+   "checked_at": "2026-12-20"
+  },
+  "steam_discussion2": {
+   "kind": "community_discussion",
+   "title": "Steam Community — account linkage discussion",
+   "url": "https://steamcommunity.com/app/4223760/discussions/0/567051233471477592/",
+   "checked_at": "2026-12-20"
+  },
+  "transfer": {
+   "kind": "community_guide",
+   "title": "Community — account transfer walkthrough",
+   "url": "https://note.com/sumahogame_pc/n/n06a9d51c31a2?hl=en",
+   "checked_at": "2026-12-20"
+  },
+  "release": {
+   "kind": "developer_release_history",
+   "title": "FunPlus — App Store release history",
+   "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+   "checked_at": "2026-12-20"
+  },
+  "play": {
+   "kind": "developer_store_listing",
+   "title": "FunPlus — Google Play support listing",
+   "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.games.foundation",
+   "checked_at": "2026-12-20"
+  },
+  "membership_guild": {
+   "kind": "community_guide",
+   "title": "[FR] Infinity (Server #1142) — Community Spending Guide",
+   "url": "https://friguides.com/spending-guide.html",
+   "checked_at": "2026-12-20",
+   "note": "Historical player/guild examples; USD quotes only, not current prices or guarantees. Source ranks purchases subjectively; no rankings imported."
+  },
+  "membership_clash": {
+   "kind": "community_guide",
+   "title": "Clashiverse — Beginner guide",
+   "url": "https://clashiverse.com/foundation-galactic-frontier-wiki-beginners-guide/",
+   "checked_at": "2026-12-20",
+   "note": "Historical collective membership perks, exact card-specific quantities not established."
+  },
+  "membership_tutorial": {
+   "kind": "developer_release_notes_republished",
+   "title": "Frontier News — November 23, 2026 patch notes",
+   "url": "https://murpo.com/news/klara-patch-notes-87cad761f50073ed1c1b",
+   "checked_at": "2026-12-20"
+  },
+  "membership_app": {
+   "kind": "developer_release_history",
+   "title": "FunPlus — App Store release history",
+   "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599",
+   "checked_at": "2026-12-20",
+   "note": "The December 2 store listing reproduces the tutorial/voucher change from the November 23 update notice."
+  },
+  "membership_shrine": {
+   "kind": "community_video",
+   "title": "Krypton — The Immortal Ascendancy Shrine Is Here! (May 13, 2026)",
+   "url": "https://www.youtube.com/watch?v=jCTp44ib3y0",
+   "checked_at": "2026-12-20",
+   "note": "FunPlus-sponsored creator report, not an official reward table; reset period unspecified."
+  },
+  "membership_review": {
+   "kind": "community_guide",
+   "title": "Packsify — Black Card and Monthly Pass",
+   "url": "https://www.packsify.com/blogs/foundation-galactic-frontier-black-card-monthly-pass",
+   "checked_at": "2026-12-20",
+   "note": "Commercial top-up site's overview; use only attributed reports, not purchase recommendations."
+  },
+  "membership_weapon": {
+   "kind": "developer_release_notes_republished",
+   "title": "Frontier News — October 20, 2026 patch notes",
+   "url": "https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841",
+   "checked_at": "2026-12-20"
+  },
+  "membership_season": {
+   "kind": "community_guide",
+   "title": "Foundation Galactic Frontier Guides — Season 2 gameplay summary",
+   "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-season-2",
+   "checked_at": "2026-12-20",
+   "note": "Recorded historical account; not a current pass entitlement."
+  },
+  "membership_season_detail": {
+   "kind": "community_guide",
+   "title": "Foundation Galactic Frontier Wiki — Season 2 gameplay",
+   "url": "https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-season-2",
+   "checked_at": "2026-12-20",
+   "note": "November 17, 2026 historical creator-session summary; same gameplay context, not independent evidence."
+  },
+  "membership_vip": {
+   "kind": "community_review",
+   "title": "Macworld — Foundation: Galactic Frontier review",
+   "url": "https://www.macworld.com/article/2967969/foundation-galactic-frontier-review.html",
+   "checked_at": "2026-12-20",
+   "note": "Review mentions VIP levels but does not publish an actual level/points table; no current system verified."
+  },
+  "achievement_list": {
+   "kind": "community_steam_reference",
+   "title": "FGF Guide — 34 Steam achievements, conditions compiled November 17, 2026",
+   "url": "https://foundationgalacticfrontierguide.wiki/data/achievement-list/",
+   "checked_at": "2026-12-20",
+   "note": "Historical conditions; unlock percentages omitted because they change. Hidden entry disclosed only by this community reference."
+  },
+  "achievement_second": {
+   "kind": "community_steam_reference",
+   "title": "TrueSteamAchievements — Foundation: Galactic Frontier achievements",
+   "url": "https://truesteamachievements.com/game/Foundation-Galactic-Frontier/achievements",
+   "checked_at": "2026-12-20",
+   "note": "Search-indexed listing corroborates research, equip, Power and completion milestones; direct re-open unavailable."
+  },
+  "achievement_charts": {
+   "kind": "community_steam_reference",
+   "title": "GameCharts — Foundation: Galactic Frontier Steam achievements",
+   "url": "https://charts.game/games/4223760-foundation-galactic-frontier/achievements",
+   "checked_at": "2026-12-20",
+   "note": "November 13 snapshot; one condition hidden; not live international game achievement verification."
+  },
+  "mission_video": {
+   "kind": "community_video",
+   "title": "Oracle Station — Getting Started, May 29, 2025",
+   "url": "https://www.youtube.com/watch?v=OLk5w0kMllo",
+   "checked_at": "2026-12-20",
+   "note": "Video chapter index labels Reputation at 11:16 (left side menu), Dailies & Chapters at 22:27. Exact screens/rewards unverified."
+  },
+  "mission_guide": {
+   "kind": "community_guide",
+   "title": "BlueStacks — Foundation: Galactic Frontier Progression Guide",
+   "url": "https://www.bluestacks.com/blog/game-guides/foundation/fgtf-progression-guide-en.html",
+   "checked_at": "2026-12-20"
+  },
+  "mission_resources": {
+   "kind": "community_guide",
+   "title": "FGF Deck — Resources and Reputation objective example",
+   "url": "https://fgfdeck.com/guides/resources",
+   "checked_at": "2026-12-20"
+  },
+  "mission_daily": {
+   "kind": "community_guide",
+   "title": "FGF Guides — Daily Tasks and What They Pay",
+   "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks",
+   "checked_at": "2026-12-20"
+  },
+  "mission_transition": {
+   "kind": "developer_faq_republished",
+   "title": "Frontier News — Season 2 Follow-Up FAQ, September 7, 2026 announcement",
+   "url": "https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e",
+   "checked_at": "2026-12-20"
+  },
+  "mission_settlement": {
+   "kind": "developer_faq_republished",
+   "title": "Frontier News — Season 2 Settlement FAQ, November 30, 2026",
+   "url": "https://murpo.com/news/klara-dev-feedback-5fb93babd23e4afbbdf3",
+   "checked_at": "2026-12-20"
+  },
+  "code_banquet": {
+   "kind": "developer_announcement_republished",
+   "title": "Frontier News — Galactic Fest Banquet gift code (November 26, 2026)",
+   "url": "https://murpo.com/news/klara-community-news-862de712c831753d58b0",
+   "checked_at": "2026-12-20"
+  },
+  "code_anniv": {
+   "kind": "developer_announcement_archived",
+   "title": "Foundation official Instagram — first anniversary, October 21, 2026 (archived)",
+   "url": "https://imginn.com/p/DewW63kD7VW/",
+   "checked_at": "2026-12-20"
+  },
+  "code_s2": {
+   "kind": "developer_announcement_archived",
+   "title": "Foundation official Instagram — Season 2 timeline, August 20, 2026 (archived)",
+   "url": "https://imginn.com/p/DcQtuZiDWtP/",
+   "checked_at": "2026-12-20"
+  },
+  "code_cheers": {
+   "kind": "developer_announcement_archived",
+   "title": "Foundation official social announcement — CHEERS100K (archived profile)",
+   "url": "https://ngntipkolamrenang.twstalker.com/FoundationGF_EN",
+   "checked_at": "2026-12-20"
+  },
+  "code_roadmap": {
+   "kind": "developer_announcement_archived",
+   "title": "Foundation official Instagram — Galaxy Progress Checkpoint 3, September 26, 2026 (archived)",
+   "url": "https://imginn.com/p/DdwGB-qlyKZ/",
+   "checked_at": "2026-12-20"
+  },
+  "code_halloween": {
+   "kind": "developer_announcement_republished",
+   "title": "GDR Online — October 31, 2026 Halloween announcement (Italian)",
+   "url": "https://www.gdr-online.com/news-gioco.asp?idgioco=18271&pag=2",
+   "checked_at": "2026-12-20"
+  },
+  "code_pocket": {
+   "kind": "community_guide",
+   "title": "Pocket Gamer — December 12, 2026 code list",
+   "url": "https://www.pocketgamer.com/foundation-galactic-frontier/codes/",
+   "checked_at": "2026-12-20"
+  },
+  "code_boost": {
+   "kind": "community_guide",
+   "title": "BoostBot — December 19, 2026 code check",
+   "url": "https://boostbot.org/blog/foundation-galactic-frontier-gift-codes/",
+   "checked_at": "2026-12-20"
+  },
+  "code_super": {
+   "kind": "community_guide",
+   "title": "SuperCheats — December 15, 2026 list",
+   "url": "https://www.supercheats.com/foundation-galactic-frontier-codes",
+   "checked_at": "2026-12-20"
+  },
+  "code_mr": {
+   "kind": "community_guide",
+   "title": "MrGuider — December 2026 code archive",
+   "url": "https://www.mrguider.org/codes/foundation-galactic-frontier-codes/",
+   "checked_at": "2026-12-20"
+  },
+  "code_ucn": {
+   "kind": "community_guide",
+   "title": "UCNGame — November 26, 2026 code archive",
+   "url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/",
+   "checked_at": "2026-12-20"
+  },
+  "code_genz": {
+   "kind": "community_guide",
+   "title": "GenZGameCode — December 20, 2026 list",
+   "url": "https://genzgamecode.com/games/foundation-galactic-frontier/",
+   "checked_at": "2026-12-20",
+   "note": "Claims CHAMPIONSPIRIT working until 2029, contradicted by other sources."
+  },
+  "code_redeem": {
+   "kind": "community_guide",
+   "title": "FGF Guides — gift code redemption and troubleshooting",
+   "url": "https://foundationgalacticfrontiergame.wiki/codes/how-to-redeem/",
+   "checked_at": "2026-12-20"
+  },
+  "code_mobile": {
+   "kind": "community_guide",
+   "title": "Mobile Codes — December 19, 2026 list",
+   "url": "https://mobile.gamesror.com/codes/foundation-galactic-frontier",
+   "checked_at": "2026-12-20"
+  },
+  "membership_vip_wiki": {
+   "kind": "community_review",
+   "title": "Foundation Galactic Frontier Wiki — Pay to Win: What Season 1 Players Should Know",
+   "url": "https://www.foundationgalactic-frontier.wiki/en/reviews/foundation-galactic-frontier-pay-to-win",
+   "checked_at": "2026-12-20",
+   "note": "Explicitly identifies VIP tiers as unconfirmed in its source set; not proof that no VIP system exists."
+  },
+  "membership_daily_purchase": {
+   "kind": "developer_announcement_republished",
+   "title": "Frontier News — November 9, 2026 update: Champions and Season 2 Changes",
+   "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
+   "checked_at": "2026-12-20",
+   "note": "Daily Purchase Promotion and Champion Pass acquisition of Barbarian's Son, server age at least 27 weeks; does not provide permanent VIP requirements."
+  },
+  "gtc_vip": {
+   "kind": "community_report",
+   "title": "FGF Wiki — GTC Exclusive VIP Program, June 6, 2026",
+   "url": "https://fgfwiki.com/en/guides/vip-program",
+   "checked_at": "2026-12-20",
+   "note": "Wiki reports an interview with GTC Service representatives. Invite-only selection criteria and perks; not evidence of a numeric VIP ladder."
+  },
+  "vip_survey": {
+   "kind": "developer_announcement_republished",
+   "title": "Frontier News — VIP Survey, December 10, 2026",
+   "url": "https://murpo.com/news/klara-game-news-ea2e00cb0147e95e98ac",
+   "checked_at": "2026-12-20",
+   "note": "VIP support message attributed to Stella, survey closed Dec 12; exact eligibility no points threshold."
+  },
+  "vip_chrono": {
+   "kind": "developer_announcement_republished",
+   "title": "Frontier News — VIP event: Unlocking the Lost Chrono Map (July 29, 2026)",
+   "url": "https://murpo.com/news/vip-event-unlocking-the-lost-chrono-map",
+   "checked_at": "2026-12-20",
+   "note": "Historical VIP-only Discord event, not ordinary Chrono Map Search progression."
+  }
+ },
+ "records": [
+  {
+   "id": "account.binding",
+   "name": "Account binding and linking",
+   "aliases": [
+    "bind account",
+    "bind my account",
+    "bind my game account",
+    "account binding",
+    "account linking",
+    "link my account",
+    "link my game account",
+    "konto verknupfen",
+    "konto binden",
+    "συνδεση λογαριασμου"
+   ],
+   "kind": "account_client",
+   "verification": "officially_documented",
+   "sources": [
+    "tips",
+    "faq"
+   ],
+   "detail": "The official tips guide directs players to Settings → Account to bind their game account. Use the same previously bound account when switching supported devices. Do not bind a new character to the original login by mistake.",
+   "server_verified": false
+  },
+  {
+   "id": "account.cross_platform",
+   "name": "Shared progress across supported clients",
+   "aliases": [
+    "cross platform progress",
+    "cross save",
+    "shared progress",
+    "same account on pc",
+    "same account on mobile",
+    "account on another device",
+    "play on pc and mobile",
+    "standalone pc client",
+    "official pc client"
+   ],
+   "kind": "account_client",
+   "verification": "officially_documented",
+   "sources": [
+    "faq",
+    "pc"
+   ],
+   "detail": "The developer FAQ describes shared progress when using the same account on Windows, macOS, Android and iOS. The official standalone Windows client is available from the developer download page. The FAQ does not explicitly establish Steam login compatibility.",
+   "server_verified": false
+  },
+  {
+   "id": "account.steam",
+   "name": "Steam versus standalone client account compatibility",
+   "aliases": [
+    "steam account",
+    "steam client",
+    "steam version",
+    "steam login",
+    "steam cross save",
+    "steam mobile account",
+    "steam pc",
+    "steam deck",
+    "steam"
+   ],
+   "kind": "account_client",
+   "verification": "community_unverified",
+   "sources": [
+    "steam",
+    "steam_discussion",
+    "steam_discussion2",
+    "faq",
+    "pc"
+   ],
+   "detail": "The Steam store lists cross-platform multiplayer, which does not establish cross-save or existing mobile-account login. November 2026 Steam players reported inability to switch to their existing mobile account on Steam; a player quoted a purported support response recommending the standalone client. These are community reports, not a confirmed current developer policy. Use the official standalone client for existing-account access where supported, and confirm with FunPlus before linking or spending on Steam.",
+   "server_verified": false
+  },
+  {
+   "id": "account.safe_transfer",
+   "name": "Safe login when changing device",
+   "aliases": [
+    "change device",
+    "switch device",
+    "transfer account to pc",
+    "transfer account to new phone",
+    "new phone account",
+    "lost account",
+    "wrong account",
+    "account recovery"
+   ],
+   "kind": "account_client",
+   "verification": "community_unverified",
+   "sources": [
+    "tips",
+    "faq",
+    "transfer",
+    "play"
+   ],
+   "detail": "Before switching devices ensure the original character is bound and note its player ID and server. Install the official supported client, sign in with the identical bound account, and verify player ID and server before removing the old installation or binding a different login. If progress is missing, contact official support; do not delete the original character or share passwords or verification codes. Account recovery is not guaranteed.",
+   "server_verified": false
+  },
+  {
+   "id": "account.repair_client",
+   "name": "Repair corrupted local game resources",
+   "aliases": [
+    "repair button",
+    "corrupted game resources",
+    "corrupt game files",
+    "repair game files",
+    "repair client",
+    "client repair",
+    "game resource repair",
+    "repair installation",
+    "spiel reparieren"
+   ],
+   "kind": "account_client",
+   "verification": "officially_documented",
+   "sources": [
+    "release"
+   ],
+   "detail": "Developer release history documents a Repair button on both the login screen and in Settings to address corrupted game resources. This is local client maintenance, not fleet repair or account recovery.",
+   "server_verified": false
+  },
+  {
+   "id": "account.chat_shortcut",
+   "name": "Desktop chat input shortcut",
+   "aliases": [
+    "chat shortcut",
+    "chat keyboard shortcut",
+    "enter key chat",
+    "desktop chat input",
+    "pc chat shortcut",
+    "mac chat shortcut"
+   ],
+   "kind": "account_client",
+   "verification": "officially_documented",
+   "sources": [
+    "release"
+   ],
+   "detail": "The developer release history documents the Enter shortcut to focus chat input on Windows and macOS.",
+   "server_verified": false
+  },
+  {
+   "id": "account.support",
+   "name": "Official game support",
+   "aliases": [
+    "game support",
+    "funplus support",
+    "customer support",
+    "support email",
+    "report a bug",
+    "report inappropriate behavior",
+    "contact support",
+    "kundendienst"
+   ],
+   "kind": "account_client",
+   "verification": "officially_documented",
+   "sources": [
+    "play",
+    "tips"
+   ],
+   "detail": "Use official in-game support for account or client problems. The Google Play publisher listing provides fnd.support@funplus.com. The official tips guide describes reporting inappropriate behavior in-game. Share relevant player ID, server and issue details privately; never share passwords or verification codes. No recovery guarantee.",
+   "server_verified": false
+  },
+  {
+   "id": "account.membership",
+   "kind": "account_client",
+   "name": "VIP and monthly membership cards",
+   "aliases": [
+    "vip membership",
+    "vip levels",
+    "vip points",
+    "membership card",
+    "black card",
+    "black membership card",
+    "monthly value card",
+    "value monthly",
+    "monthly pass",
+    "monthly card",
+    "privilege monthly card",
+    "half price monthly card",
+    "second research queue",
+    "second research slot",
+    "second build queue",
+    "monatskarte",
+    "μηνιαια καρτα",
+    "vip progression",
+    "vip tier",
+    "vip threshold",
+    "vip rewards",
+    "vip unlocks",
+    "vip point requirements",
+    "privilege progression",
+    "vip benefits"
+   ],
+   "verification": "community_unverified",
+   "sources": [
+    "membership_guild",
+    "membership_clash",
+    "membership_tutorial",
+    "membership_app",
+    "membership_shrine",
+    "membership_season_detail",
+    "membership_review",
+    "membership_vip",
+    "faq",
+    "membership_vip_wiki",
+    "membership_daily_purchase"
+   ],
+   "detail": "The developer FAQ describes core gameplay as free-to-play; membership purchases are optional. The November 27, 2025 Macworld review mentions VIP levels without specifying their mechanics; a community wiki review also explicitly lacks verified VIP-tier data. As of December 20, 2026 no reliable current VIP progression table was found: the existence and availability of a cumulative in-game VIP ladder on Server #1130, its starting/maximum tier, points needed for any specific level, point acquisition or recharge conversion, permanent unlocks and per-tier benefits remain unverified. Do not invent a VIP level or numerical threshold, conclude that a VIP system cannot exist, assume a monthly membership adds permanent VIP points, or transfer VIP tables from other games. Distinguish temporary monthly privileges and weekly passes from permanent ownership bonuses and independent promotional reward tracks. The November 9, 2026 developer-attributed announcement lists Barbarian's Son (Ramos Moai) through Champion Pass and Daily Purchase Promotion for servers open at least 27 weeks; it does not establish a permanent VIP tier, purchase amount, cumulative VIP threshold or universal current offer. Check the player's actual VIP/Privilege or promotion screen before asserting any such mechanic. The [FR] Infinity guild community guide (Server #1142) describes two different monthly products. Black Card Monthly Membership: historical listed price USD 20/month; extra research queue (two simultaneous research jobs when eligible), additional excavation, plunder and Shrine attempts and a weekly free selection in the Discount Store. The guide says this card does not provide daily AP income; it reports a first-purchase half-price offer. The exact further attempt counts, duration, stacking, availability, currency/price, expiry behavior and renewal conditions are not verified; two queues do not guarantee twice the actual progress if prerequisites/resources/idle time limit work. Distinct from a separate one-time second construction/build queue: the same historical guild guide quotes USD 5 for that one-time purchase, not the Black Card research queue. Monthly Value Card (also Value Monthly Pass): historical guild guide lists USD 10/month, initial random Gram blueprint chest plus 10,000 Credits; daily 100 AP plus random Credits, gold (source terminology) and speed-up chests. Random chest maximum rolls, drop probabilities and total guaranteed payouts are not established. Do not equate random rewards with guaranteed daily income. If exactly 100 AP is claimable on each of 30 days, 3,000 AP is a conditional calculation, not a current duration guarantee. Other community reports mention extra shop refreshes; exact card and counts remain unverified. Separate monthly card benefits may coexist according to community reports; confirm current store screen. No universal automatic renewal, refund, stacking or guaranteed recovery of missed claims established. Verify actual local price, duration, purchase/renewal terms, expiry, claim rules, quotas and reward previews before purchase. The official November 23 update notice, also reflected in the App Store release history, introduced a tutorial on the Privilege Monthly Card page: first completion grants a Half-Price Monthly Card Voucher. This documents the tutorial reward, not an unconditional 50% discount on all cards, a recurring voucher, or a permanent first-purchase promotion. For Shrine benefits: Krypton's May 13, 2026 sponsored historical Immortal Ascendancy Shrine video reports 3 full reward claims plus 1 with the black membership card (4), then 2,500 Guild Vouchers for each of the next 10 qualifying defeats; reset period unspecified. A November Season 2 community gameplay summary also reports one extra ordinary Ascendancy Shrine attempt per day for black card holders. Do not transfer Immortal event limits/reset conditions to normal Shrines or claim a current benefit on Server #1130. Distinguish the separate invitation/support program described in account.gtc_vip from a numbered VIP ladder.",
+   "server_verified": false,
+   "missing_fields": [
+    "current VIP ladder existence/availability, tier limits, points, point sources, recharge conversion, per-tier permanent unlocks and benefits",
+    "exact card prices and duration on Server #1130",
+    "renewal/expiry/missed claims",
+    "all card-specific quotas, stacking and chest probabilities"
+   ]
+  },
+  {
+   "id": "account.weekly_passes",
+   "kind": "account_client",
+   "name": "Weekly passes, Champion and Weapon Pass, and Season 2 pass",
+   "aliases": [
+    "weekly pass",
+    "season pass",
+    "weekly season pass",
+    "champion pass",
+    "beacon pass",
+    "prismatic core pass",
+    "weapon pass",
+    "weekly value card",
+    "weekly card"
+   ],
+   "verification": "community_unverified",
+   "sources": [
+    "membership_guild",
+    "membership_weapon",
+    "membership_review",
+    "membership_season",
+    "membership_season_detail",
+    "faq"
+   ],
+   "detail": "Monthly memberships, independent weekly passes and seasonal offers differ. The October 20, 2026 developer-attributed release notes announced weekly Weapon Pass rotation alongside other passes, improvements to other pass rewards taking effect in their next cycle, and Champion Weapon packs in Limited Time Value Packs. They do not establish an exact current weekly rotation order, price or item list. A Server #1142 community guide reports Champion/Beacon/Prismatic Core weekly variants; one historical Champion pass example lists 42 Legendary plus 75 Epic Champion fragments, extra resources and speed-ups. Other pass variants substitute their featured materials, but exact quantities and tiers unverified. Community Season 2 recorded weekly paid Season Pass example: one extra Ore Refinery, +300 Magnetic Resistance and +3% Building Speed, initial crystal reward described as 3,000 plus three stacks of 10,000 and further daily crystal drops over seven days. These are historical account-specific reported rewards, not a permanent entitlement, guaranteed current offer or mandatory unlock. A separate historical commercial-site summary reports players estimating 5,700 resistance without the pass and 6,000 with it; this was not developer-confirmed and later balance updates changed the season. Do not assert a hard present resistance cap, required purchase or fixed damage penalty; check current season rules, Shield Tower, resistance display and pass preview. The official FAQ says core gameplay is free-to-play. Use the actual reward track, duration and eligibility; no universal current pricing, schedule or benefit table.",
+   "server_verified": false,
+   "missing_fields": [
+    "current pass prices, contents and rotation",
+    "current season pass bonuses and resistance cap",
+    "whether pass perks persist after expiration",
+    "exact pass reset and claim rules"
+   ]
+  },
+  {
+   "id": "account.achievements",
+   "name": "Steam achievement milestone catalogue",
+   "aliases": [
+    "steam achievement",
+    "achievements",
+    "achievement list",
+    "achievement conditions",
+    "flagships of dawn",
+    "flagships of noon",
+    "flagships of dusk",
+    "starfaring flagships",
+    "welcome aboard",
+    "earth born",
+    "imperial citizen",
+    "foundationer",
+    "standard deployment phalanx",
+    "local superiority matrix",
+    "firepower deterrence front",
+    "spaceship economy",
+    "art of space war",
+    "zen and the art of battleship maintenance",
+    "interstellar navigator",
+    "galactic conqueror",
+    "roam the stars",
+    "per aspera ad astra",
+    "since we re here",
+    "make our splash",
+    "be remembered by the universe"
+   ],
+   "kind": "account_client",
+   "verification": "community_unverified",
+   "sources": [
+    "steam",
+    "achievement_list",
+    "achievement_second",
+    "achievement_charts"
+   ],
+   "detail": "The developer's Steam store listing confirms 34 Steam achievements. The conditions below are a historical community transcription of the Steam catalogue, grouped by identifiers; not verified against the live achievement implementation on Server #1130 or standalone/mobile clients. Steam unlock percentage is a global statistic that changes, not a reward or server ranking; no percentages imported. Conditions are achievement milestones, NOT necessarily prerequisites for unlocking the feature, current stage caps, current costs or in-game rewards. For the three Combat Craft milestones equip the listed tier count on ONE flagship, not the combined count across several flagships. Energy Core level is not flagship level. Power milestones refer to Power, not Command Points or fleet damage. The hidden Discount Shop condition is reported by the FGF Guide and not independently established by listings that hide it. Do not spend just to test it; check the current client. No universal rewards for unlocking Steam achievements documented.",
+   "columns": [
+    "achievement",
+    "community_reported_condition"
+   ],
+   "rows": [
+    [
+     "Flagships of Dawn",
+     "Energy Core: level 16"
+    ],
+    [
+     "Flagships of Noon",
+     "Energy Core: level 19"
+    ],
+    [
+     "Flagships of Dusk",
+     "Energy Core: level 25"
+    ],
+    [
+     "Starfaring Flagships",
+     "Energy Core: level 29"
+    ],
+    [
+     "Make Our Splash!",
+     "Become a Commerce Guild member"
+    ],
+    [
+     "Welcome Aboard",
+     "Own five Champions"
+    ],
+    [
+     "Earth-born",
+     "Raise one Champion to level 85"
+    ],
+    [
+     "Imperial Citizen",
+     "Raise one Champion to level 115"
+    ],
+    [
+     "Foundationer",
+     "Raise one Champion to level 130"
+    ],
+    [
+     "Die Another Day",
+     "Finish chapter 4 of the story"
+    ],
+    [
+     "The Merchant Princes",
+     "Finish chapter 10 of the story"
+    ],
+    [
+     "Mortal, After All",
+     "Finish chapter 18 of the story"
+    ],
+    [
+     "Start of a Long Journey",
+     "Finish chapter 26 of the story"
+    ],
+    [
+     "Hello, Korell",
+     "Reach 150 exploration progress in a level 1 star system"
+    ],
+    [
+     "Arrival in the Core Region",
+     "Reach 150 exploration progress in a level 5 star system"
+    ],
+    [
+     "Korellian Stars’ End",
+     "Reach 150 exploration progress in a level 9 star system"
+    ],
+    [
+     "Interstellar Trade Survey (v1.0)",
+     "Analyze 45 planets in total"
+    ],
+    [
+     "I, Trader",
+     "Finish one Trade Shipping order"
+    ],
+    [
+     "Resource Reclamation & Reuse",
+     "Finish an Epic-tier Ruins excavation"
+    ],
+    [
+     "Thank You, Trader!",
+     "Finish every Prime Radiant stage in Zone 8"
+    ],
+    [
+     "Traders Help Traders",
+     "Defeat a level 160 Ascendancy Shrine"
+    ],
+    [
+     "Since We're Here…",
+     "Community-disclosed hidden condition: buy all Discount Shop items together in one go; other listings mark hidden, not independently confirmed"
+    ],
+    [
+     "Per Aspera Ad Astra",
+     "Earn all achievements"
+    ],
+    [
+     "Be Remembered by the Universe, Perhaps",
+     "Change the player name"
+    ],
+    [
+     "Let Me Solo The Ascendancy",
+     "Finish every Strikeback stage in Chapter 8"
+    ],
+    [
+     "Standard Deployment Phalanx",
+     "Equip one flagship with five or more T4 Combat Craft"
+    ],
+    [
+     "Local Superiority Matrix",
+     "Equip one flagship with five or more T5 Combat Craft"
+    ],
+    [
+     "Firepower Deterrence Front",
+     "Equip one flagship with five or more T6 Combat Craft"
+    ],
+    [
+     "Spaceship Economy",
+     "Research Cutting-Edge Instruments IV to level 5"
+    ],
+    [
+     "Art of Space War",
+     "Research Hull Modification VI to level 3"
+    ],
+    [
+     "Zen and the Art of Battleship Maintenance",
+     "Research Kinetic Weapon Modification to level 1"
+    ],
+    [
+     "Interstellar Navigator",
+     "Power: 13,000,000"
+    ],
+    [
+     "Galactic Conqueror",
+     "Power: 17,000,000"
+    ],
+    [
+     "Roam the Stars",
+     "Power: 30,000,000"
+    ]
+   ],
+   "steam_listed_count": 34,
+   "server_verified": false
+  },
+  {
+   "id": "account.missions",
+   "name": "Story, daily missions and Reputation objectives",
+   "aliases": [
+    "reputation",
+    "reputation levels",
+    "reputation progression",
+    "mission progression",
+    "quest chain",
+    "chapter mission",
+    "story mission",
+    "main mission"
+   ],
+   "kind": "account_client",
+   "verification": "community_unverified",
+   "sources": [
+    "tips",
+    "mission_video",
+    "mission_guide",
+    "mission_resources",
+    "mission_daily",
+    "mission_transition",
+    "mission_settlement"
+   ],
+   "detail": "Distinguish main story/chapter missions, the visible Reputation objective chain, repeatable daily activity, seasonal/event objectives, and platform achievements. A historical May 2025 community tutorial's chapter index shows Reputation in the left-side menu at 11:16 and Dailies & Chapters at 22:27; current UI may differ. The BlueStacks guide describes story advancement as a gate for fleet combat, recruitment, mothership modules and economic features, not a guaranteed fixed day or Power level. For blocked progression, read the current chapter/objective exact wording, required system, level, target, quantities and claim button, then prioritize that dependency. FGF Deck's concrete Reputation example requests Galactic Coin earned via Trade/Trader Commissions: select and complete a Coin-rewarding commission through the Trade/Trader Network. Do not assume unrelated Coin from ordinary Trade Shipping, production or purchasing counts toward this specific objective. A complete current Reputation ladder, reputation level thresholds, faction standing mechanics, rewards, reset rules, max level and exact links to other unlocks were not found in reliable sources; do not invent them. Daily activity points differ from combat AP and Reputation; one historical pre-S2 community example reports 5 Activity Chests unlocked by 140 total activity points, not a guaranteed current threshold. September 7 developer-attributed Season 2 transition FAQ says unfinished Season 1 main story, Strikeback and exploration content cannot be continued after entering S2; corresponding rewards are issued, not blanket completion of all Steam achievements. November 30 Season 2 settlement FAQ separately says unlocked personal and guild objective rewards must be manually claimed by their deadlines, otherwise they are not sent by mail. Do not confuse this season-end objective rule with the S1-to-S2 compensation. The official in-game reference is Profile → Encyclopedia Galactica. Check mission/reputation screens and current server-specific rules. No live Server #1130 verification.",
+   "server_verified": false,
+   "missing_fields": [
+    "complete Reputation level and point table",
+    "individual mission rewards and unlock requirements",
+    "all mission resets and claim deadlines",
+    "live Server #1130 screens"
+   ]
+  },
+  {
+   "id": "account.gift_codes",
+   "kind": "account_client",
+   "name": "Gift codes, redemption procedure and dated code register",
+   "aliases": [
+    "gift codes",
+    "gift code",
+    "promo codes",
+    "redeem codes",
+    "active codes",
+    "expired codes"
+   ],
+   "verification": "developer_attributed",
+   "sources": [
+    "code_banquet",
+    "code_anniv",
+    "code_s2",
+    "code_cheers",
+    "code_roadmap",
+    "code_halloween",
+    "code_pocket",
+    "code_boost",
+    "code_super",
+    "code_mr",
+    "code_ucn"
+   ],
+   "detail": "Source snapshot December 20, 2026; no code was live-redeemed on Server #1130 in this research. No currently active code verified by an unexpired developer-announced validity window or live #1130 test; this is not proof none work. No published expiry means UNKNOWN, not permanent or guaranteed. Sources disagree: Pocket Gamer Dec 12 lists FOUNDATION/FURTHERFUTURE as working, BoostBot Dec 19 marks both older with uncertain availability, SuperCheats Dec 15 has conflicting FOUNDATION entries and lists CHAMPIONSPIRIT as active, while Pocket Gamer marks it expired. The reported bundle per successful redemption of either is 90 minutes Universal Speedup, 30,000 Water and 30,000 Metal (3 packs of each). CHAMPIONSPIRIT has contradictory 2029-expiry and expired reports; PLAYONPC2026 is reported inconsistently. Keep all four unverified, never label active or guarantee use. For Galaxy Checkpoint 3 the archived developer caption spells GALAXYTHANKU, while community sources use GALAXYTHANKS; both should stay historical, not offered as active. Do not equate contest winner prizes with public code contents. Distinguish announced expiry from site's check date; UTC is authoritative when published. Latest official announcements and live in-game redemption are required for current checks. Redemption path: Profile → Settings → Account → Redeem Gift Code. No generic active list count or current server-wide status verified.",
+   "columns": [
+    "code",
+    "status_as_of_2026_12_20",
+    "release_date",
+    "expiry",
+    "reward",
+    "source_keys"
+   ],
+   "rows": [
+    [
+     "GALACTICFEAST",
+     "expired_announced",
+     "2026-11-25",
+     "2026-12-08 23:59 UTC",
+     "not published",
+     "code_banquet"
+    ],
+    [
+     "FGF1stAnniv",
+     "expired_announced",
+     "2026-10-21",
+     "2026-11-07 23:59 UTC",
+     "not published",
+     "code_anniv"
+    ],
+    [
+     "S2SupplyDrop",
+     "expired_announced",
+     "2026-08-20",
+     "2026-09-30 23:59 UTC",
+     "not published",
+     "code_s2"
+    ],
+    [
+     "CHEERS100K",
+     "expired_announced",
+     "unknown",
+     "2026-09-30 23:59 UTC",
+     "not published",
+     "code_cheers"
+    ],
+    [
+     "GALAXYTHANKU",
+     "expired_announced_caption_spelling",
+     "2026-09-26",
+     "2026-10-25 23:59 UTC",
+     "not published",
+     "code_roadmap"
+    ],
+    [
+     "GALAXYTHANKS",
+     "expired_reported_alternate_spelling",
+     "unknown",
+     "2026-10-25 23:59 UTC (community)",
+     "not published",
+     "code_roadmap; code_mr"
+    ],
+    [
+     "FNDBOO26",
+     "expired_announced_republished",
+     "2026-10-31",
+     "2026-11-11 23:59 UTC",
+     "not published",
+     "code_halloween"
+    ],
+    [
+     "CelebrateWithFGF",
+     "expired_reported",
+     "unknown",
+     "2026-11-30 (time unknown)",
+     "not published",
+     "code_mr; code_super"
+    ],
+    [
+     "FGFAnnivCheers",
+     "expired_reported",
+     "unknown",
+     "2026-11-30 (time unknown)",
+     "not published",
+     "code_mr; code_super"
+    ],
+    [
+     "MOONFESTIVAL26",
+     "expired_reported",
+     "unknown",
+     "2026-10-07 23:59 UTC (community)",
+     "not published",
+     "code_mr; code_ucn"
+    ],
+    [
+     "GALAXYWITHYOU",
+     "expired_reported",
+     "unknown",
+     "2026-07-31 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "CHILDRENSDAY26",
+     "expired_reported",
+     "unknown",
+     "2026-06-26 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "MOTHERDAY26",
+     "expired_reported",
+     "unknown",
+     "2026-06-07 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "HERPOWER",
+     "expired_reported",
+     "unknown",
+     "2026-04-08 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "LUNARFOUNDATION",
+     "expired_reported",
+     "unknown",
+     "2026-03-17 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "TRADERS100K",
+     "expired_reported",
+     "unknown",
+     "2026-02-25 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "COSMIC2026",
+     "expired_reported",
+     "unknown",
+     "2026-02-01 (time unknown)",
+     "not published",
+     "code_ucn"
+    ],
+    [
+     "FOUNDATION",
+     "unverified_conflicting",
+     "unknown",
+     "UNKNOWN",
+     "Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal",
+     "code_pocket; code_boost; code_super"
+    ],
+    [
+     "FURTHERFUTURE",
+     "unverified_conflicting",
+     "unknown",
+     "UNKNOWN",
+     "Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal",
+     "code_pocket; code_boost"
+    ],
+    [
+     "CHAMPIONSPIRIT",
+     "unverified_conflicting",
+     "unknown",
+     "UNKNOWN (2029-02-03 claimed; also reported expired)",
+     "not reliably verified",
+     "code_super; code_boost; code_pocket"
+    ],
+    [
+     "PLAYONPC2026",
+     "unverified_conflicting",
+     "unknown",
+     "UNKNOWN",
+     "not published",
+     "code_super; code_mr"
+    ]
+   ],
+   "server_verified": false,
+   "verified_currently_active_count": 0,
+   "checked_at": "2026-12-20"
+  },
+  {
+   "id": "account.gift_redeem",
+   "kind": "account_client",
+   "name": "Gift code redemption and troubleshooting",
+   "aliases": [
+    "redeem gift code",
+    "gift code redemption",
+    "redemption instructions",
+    "gift code error",
+    "code already redeemed",
+    "gift code not working",
+    "gift code missing reward"
+   ],
+   "verification": "developer_attributed",
+   "sources": [
+    "code_banquet",
+    "code_anniv",
+    "code_redeem",
+    "code_boost"
+   ],
+   "detail": "Developer-announced in-game path: Profile icon → Settings → Account tab → scroll to Redeem Gift Code → enter and confirm. Use exact capitalization, no extra spaces; follow on-screen status. Community guides report codes generally single-use per account and possible region, server or eligibility restrictions, but exact scope (account vs character, Steam or platform), quotas and minimum levels are not established universally. Check your intended character/server, actual promo terms, expiry timestamp and whether you used it before. Check Mail if reward is not credited directly; no universal reward delivery/expiry timer. If a valid code fails, save the error and contact official game support without sharing passwords, login codes or credentials. Do not send players to unverified redemption websites or code generators. Code validity differs from mail expiry. No live Server #1130 test or current platform-specific restrictions verified.",
+   "server_verified": false
+  },
+  {
+   "id": "account.gtc_vip",
+   "kind": "account_client",
+   "name": "GTC Exclusive VIP invitation, Stella support and historical VIP campaigns",
+   "aliases": [
+    "gtc exclusive vip",
+    "gtc vip",
+    "vip survey",
+    "vip invitation",
+    "vip support",
+    "vip program",
+    "stella vip",
+    "vip monthly check in",
+    "lost chrono map vip"
+   ],
+   "verification": "developer_attributed",
+   "sources": [
+    "gtc_vip",
+    "vip_survey",
+    "vip_chrono"
+   ],
+   "detail": "FGF Wiki's June 6, 2026 article reports that GTC Service chooses members by invitation across regular activity, Main Quest progression, in-game conduct and spending history; no guaranteed payment amount or threshold and no numerical VIP tier ladder established. Reported perks include birthday/holiday gifts, direct support from Stella during working hours, and monthly check-in: contact Stella by the 15th with 'Let's FOUNDATION', benefits delivered by the 20th. Confirm the current invitation and official support instructions; do not advise spending to qualify or expose account credentials. Historical Dec 10, 2026 VIP survey request: deadline Dec 12, 2026 (closed; no exact UTC hour given), survey reward advertised as 100 Prismatic Cores plus 2,000,000 each Water, Metal and Galactic Coins mailed within one week; invited interview participation (normally 45–60 minutes) had an additional 1,000 Platinum Credits. Historical VIP event 'Unlocking the Lost Chrono Map' July 29–August 12, 2026 requested Discord proof to Stella: Minion defeat screenshot (50 Prismatic Cores and 2,000 Credits); Tribute Vessel defeat report (100 Prismatic Cores and five 60-minute Universal Speedups); Valor Arena Diamond or higher screenshot (1 Catalyst Device, 3 AP Potions, five 200,000 Galactic Coin packs). These examples are expired, not automatic repeatable benefits, ordinary Chrono Map Search tasks, or guaranteed #1130 offers. No live verification of account-specific invitation or claim eligibility.",
+   "server_verified": false,
+   "missing_fields": [
+    "exact invitation threshold or eligibility formula",
+    "current benefits, operational working hours, verified Stella contact and current claim limits",
+    "numeric VIP points ladder remains unverified"
+   ]
+  }
+ ],
+ "missing": [
+  "No live verification of Steam cross-save, account recovery eligibility, login-provider availability, or Server #1130 account status.",
+  "Full in-game (non-Steam) achievement rewards, Reputation progression ladder and mission rewards by level, live Server #1130 unlocks and timers.",
+  "Live Server #1130 redemption, current exact code limits by account/character/region/platform, and complete current code list; no universal gift reward delivery timer.",
+  "No verified cumulative VIP progression ladder, points conversion, level thresholds, permanent tier rewards or current Server #1130 Privilege Monthly Card voucher eligibility/expiry."
+ ]
 }
