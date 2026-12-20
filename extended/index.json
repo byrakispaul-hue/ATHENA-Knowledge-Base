@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.13.1",
+  "catalog_version": "0.14.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1731,6 +1731,202 @@
       ]
     },
     {
+      "id": "exploration-ruins",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/exploration-ruins.json",
+      "topic": "Exploration, ruins, shrines and map targets",
+      "entities": [
+        {
+          "id": "explore.shrine_modules",
+          "terms": [
+            "shrine defeat rewards",
+            "shrine blue modules",
+            "shrine modules"
+          ]
+        },
+        {
+          "id": "explore.shrine_assist",
+          "terms": [
+            "shrine assist",
+            "shrine assists",
+            "shrine assistance"
+          ]
+        },
+        {
+          "id": "explore.shrine_spawn",
+          "terms": [
+            "trader era path 14",
+            "trader era phase 3",
+            "shrine spawn"
+          ]
+        },
+        {
+          "id": "explore.shrine_loot",
+          "terms": [
+            "shrine loot",
+            "shrine drops"
+          ]
+        },
+        {
+          "id": "explore.shrine_teleport",
+          "terms": [
+            "shrine teleport",
+            "shrine teleport count"
+          ]
+        },
+        {
+          "id": "explore.tribute_modules",
+          "terms": [
+            "ordinary tribute vessel modules",
+            "ordinary tribute vessel reward",
+            "tribute vessel green modules"
+          ]
+        },
+        {
+          "id": "explore.ruins_raiders",
+          "terms": [
+            "ruins raiders",
+            "ruin raiders"
+          ]
+        },
+        {
+          "id": "explore.ruins_fusion",
+          "terms": [
+            "ruins fusion seed",
+            "fusion seed excavation"
+          ]
+        },
+        {
+          "id": "explore.exploration_progress",
+          "terms": [
+            "hello korell",
+            "arrival in the core region",
+            "korellian stars end",
+            "exploration progress",
+            "exploration achievement"
+          ]
+        },
+        {
+          "id": "explore.planet_survey",
+          "terms": [
+            "interstellar trade survey",
+            "planet analysis achievement",
+            "planets analysed",
+            "planets analyzed"
+          ]
+        },
+        {
+          "id": "explore.ruins_achievement",
+          "terms": [
+            "resource reclamation reuse",
+            "epic ruins excavation",
+            "epic ruin excavation"
+          ]
+        },
+        {
+          "id": "explore.prime_achievement",
+          "terms": [
+            "thank you trader",
+            "traders help traders",
+            "prime radiant zone 8",
+            "level 160 ascendancy shrine",
+            "lv 160 ascendancy shrine",
+            "lvl 160 ascendancy shrine"
+          ]
+        },
+        {
+          "id": "explore.chrono_points",
+          "terms": [
+            "chrono map search",
+            "chrono map",
+            "chronomap"
+          ]
+        },
+        {
+          "id": "explore.map_rally_claim",
+          "terms": [
+            "map rally rewards",
+            "map rally reward",
+            "sacred tribute vessel chest",
+            "prince s treasure"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "explore.shrine_modules",
+          "all": [
+            "ascendancy shrine|shrine",
+            "medium component|blue module|\\bap\\b|action point|first three|first 3|defeat reward"
+          ]
+        },
+        {
+          "id": "explore.shrine_assist",
+          "all": [
+            "shrine",
+            "guild voucher|assist reward"
+          ]
+        },
+        {
+          "id": "explore.shrine_spawn",
+          "all": [
+            "ascendancy shrine|shrine",
+            "spawn|appear|unlock|where.*find|which.*system|trader era"
+          ]
+        },
+        {
+          "id": "explore.shrine_loot",
+          "all": [
+            "ascendancy shrine|shrine",
+            "loot|drop|legendary|purple blueprint|epic blueprint"
+          ]
+        },
+        {
+          "id": "explore.shrine_teleport",
+          "all": [
+            "ascendancy shrine|shrine",
+            "teleport|recharge interval"
+          ]
+        },
+        {
+          "id": "explore.tribute_modules",
+          "all": [
+            "tribute vessel|tribute rally",
+            "green module|small component|\\bap\\b|action point",
+            "^(?!.*sacred tribute)(?!.*united tithe).*"
+          ]
+        },
+        {
+          "id": "explore.ruins_fusion",
+          "all": [
+            "ruins excavation|ruin excavation",
+            "fusion seed|reward|speed up|speedup"
+          ]
+        },
+        {
+          "id": "explore.exploration_progress",
+          "all": [
+            "exploration",
+            "150|achievement|star system"
+          ]
+        },
+        {
+          "id": "explore.planet_survey",
+          "all": [
+            "planet",
+            "analyz|analys",
+            "achievement|how many|survey"
+          ]
+        },
+        {
+          "id": "explore.ruins_achievement",
+          "all": [
+            "epic ruin",
+            "achievement"
+          ]
+        }
+      ]
+    },
+    {
       "id": "events",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/events.json",
       "topic": "Event rules, eligibility, schedules, rewards, AP budgeting and scoring",
@@ -2891,197 +3087,255 @@
       ]
     },
     {
-      "id": "exploration-ruins",
-      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/exploration-ruins.json",
-      "topic": "Exploration, ruins, shrines and map targets",
+      "id": "server-migration",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/server-migration.json",
+      "topic": "Server transfers, new characters, migration permits, regions and server progression",
       "entities": [
         {
-          "id": "explore.shrine_modules",
+          "id": "migration.permits",
           "terms": [
-            "shrine defeat rewards",
-            "shrine blue modules",
-            "shrine modules"
+            "migration permit",
+            "migration permits",
+            "migrationsgenehmigung",
+            "αδεια μεταναστευσης",
+            "αδειες μεταναστευσης"
           ]
         },
         {
-          "id": "explore.shrine_assist",
+          "id": "migration.eligibility",
           "terms": [
-            "shrine assist",
-            "shrine assists",
-            "shrine assistance"
+            "migration eligibility",
+            "migration prerequisites",
+            "migration requirements",
+            "server transfer requirements",
+            "target server character"
           ]
         },
         {
-          "id": "explore.shrine_spawn",
+          "id": "migration.effects",
           "terms": [
-            "trader era path 14",
-            "trader era phase 3",
-            "shrine spawn"
+            "migration data",
+            "migration reset",
+            "migration effects",
+            "migration mail",
+            "migration progress"
           ]
         },
         {
-          "id": "explore.shrine_loot",
+          "id": "migration.windows",
           "terms": [
-            "shrine loot",
-            "shrine drops"
+            "migration day",
+            "migration announcement period",
+            "migration application period",
+            "migration display period",
+            "migration stages"
           ]
         },
         {
-          "id": "explore.shrine_teleport",
+          "id": "migration.slots",
           "terms": [
-            "shrine teleport",
-            "shrine teleport count"
+            "migration power tier",
+            "migration power tiers",
+            "inbound slots",
+            "migration quotas",
+            "migration power rating"
           ]
         },
         {
-          "id": "explore.tribute_modules",
+          "id": "migration.cadence",
           "terms": [
-            "ordinary tribute vessel modules",
-            "ordinary tribute vessel reward",
-            "tribute vessel green modules"
+            "interstellar migration",
+            "server migration",
+            "change server",
+            "switch server",
+            "transfer server",
+            "server transfer",
+            "server wechseln",
+            "αλλαγη σερβερ",
+            "μεταφορα σερβερ"
           ]
         },
         {
-          "id": "explore.ruins_raiders",
+          "id": "migration.nov_wave",
           "terms": [
-            "ruins raiders",
-            "ruin raiders"
+            "1193 1240",
+            "1193 1208",
+            "1209 1224",
+            "1225 1240",
+            "november migration",
+            "december migration"
           ]
         },
         {
-          "id": "explore.ruins_fusion",
+          "id": "migration.season_restriction",
           "terms": [
-            "ruins fusion seed",
-            "fusion seed excavation"
+            "season 2 migration",
+            "s2 migration",
+            "season 1 to season 2",
+            "s1 to s2",
+            "migration between seasons"
           ]
         },
         {
-          "id": "explore.exploration_progress",
+          "id": "migration.s2_guild",
           "terms": [
-            "hello korell",
-            "arrival in the core region",
-            "korellian stars end",
-            "exploration progress",
-            "exploration achievement"
+            "season 2 guild reset",
+            "s2 guild reset",
+            "season 2 guild research",
+            "season 2 starting regions"
           ]
         },
         {
-          "id": "explore.planet_survey",
+          "id": "migration.new_character",
           "terms": [
-            "interstellar trade survey",
-            "planet analysis achievement",
-            "planets analysed",
-            "planets analyzed"
+            "create new character",
+            "create a new character",
+            "new character",
+            "server selection",
+            "select server",
+            "server list",
+            "new player server",
+            "serverauswahl",
+            "επιλογη σερβερ"
           ]
         },
         {
-          "id": "explore.ruins_achievement",
+          "id": "migration.region_transfer",
           "terms": [
-            "resource reclamation reuse",
-            "epic ruins excavation",
-            "epic ruin excavation"
+            "hyperspace teleport",
+            "hyperspace warp",
+            "region transfer",
+            "change region",
+            "switch region",
+            "regional teleport"
           ]
         },
         {
-          "id": "explore.prime_achievement",
+          "id": "migration.trader_era",
           "terms": [
-            "thank you trader",
-            "traders help traders",
-            "prime radiant zone 8",
-            "level 160 ascendancy shrine",
-            "lv 160 ascendancy shrine",
-            "lvl 160 ascendancy shrine"
+            "trader era",
+            "trade era",
+            "chronicles gallery",
+            "province server",
+            "abyss region"
           ]
         },
         {
-          "id": "explore.chrono_points",
+          "id": "migration.reviewer",
           "terms": [
-            "chrono map search",
-            "chrono map",
-            "chronomap"
+            "migration reviewer",
+            "migration reviewers",
+            "migration request approval"
           ]
         },
         {
-          "id": "explore.map_rally_claim",
+          "id": "migration.fourth_progression",
           "terms": [
-            "map rally rewards",
-            "map rally reward",
-            "sacred tribute vessel chest",
-            "prince s treasure"
+            "fourth flagship",
+            "4th flagship",
+            "fourth fleet",
+            "fourth battle queue",
+            "4th battle queue"
           ]
         }
       ],
       "rules": [
         {
-          "id": "explore.shrine_modules",
+          "id": "migration.permits",
           "all": [
-            "ascendancy shrine|shrine",
-            "medium component|blue module|\\bap\\b|action point|first three|first 3|defeat reward"
+            "migration|server transfer",
+            "permit|cost|how much|how many.*ticket"
           ]
         },
         {
-          "id": "explore.shrine_assist",
+          "id": "migration.eligibility",
           "all": [
-            "shrine",
-            "guild voucher|assist reward"
+            "migration|server transfer|migrate",
+            "eligible|eligibility|requirement|prerequisite|existing character|already.*character|leave.*guild|guild.*leave|trader prince|flagship.*idle"
           ]
         },
         {
-          "id": "explore.shrine_spawn",
+          "id": "migration.effects",
           "all": [
-            "ascendancy shrine|shrine",
-            "spawn|appear|unlock|where.*find|which.*system|trader era"
+            "migration|server transfer|migrate",
+            "mail|ranking|keep|retain|reset|lose|preserv|carry over|trade order"
           ]
         },
         {
-          "id": "explore.shrine_loot",
+          "id": "migration.windows",
           "all": [
-            "ascendancy shrine|shrine",
-            "loot|drop|legendary|purple blueprint|epic blueprint"
+            "migration|server transfer",
+            "phase|stage|apply|application|approval|confirm|automatic"
           ]
         },
         {
-          "id": "explore.shrine_teleport",
+          "id": "migration.slots",
           "all": [
-            "ascendancy shrine|shrine",
-            "teleport|recharge interval"
+            "migration|server transfer",
+            "quota|slot|power tier|power rating|power limit"
           ]
         },
         {
-          "id": "explore.tribute_modules",
+          "id": "migration.cadence",
           "all": [
-            "tribute vessel|tribute rally",
-            "green module|small component|\\bap\\b|action point",
-            "^(?!.*sacred tribute)(?!.*united tithe).*"
+            "migration|migrate",
+            "how often|when|next|server group|any server|different server"
           ]
         },
         {
-          "id": "explore.ruins_fusion",
+          "id": "migration.nov_wave",
           "all": [
-            "ruins excavation|ruin excavation",
-            "fusion seed|reward|speed up|speedup"
+            "migration",
+            "1193|1208|1209|1224|1225|1240|december 6|november 29"
           ]
         },
         {
-          "id": "explore.exploration_progress",
+          "id": "migration.season_restriction",
           "all": [
-            "exploration",
-            "150|achievement|star system"
+            "migration|migrate|server transfer",
+            "season 2|season two|season 1|\\bs2\\b|\\bs1\\b|between seasons"
           ]
         },
         {
-          "id": "explore.planet_survey",
+          "id": "migration.s2_guild",
           "all": [
-            "planet",
-            "analyz|analys",
-            "achievement|how many|survey"
+            "season 2|\\bs2\\b",
+            "guild.*reset|research.*reset|guild.*carry|four.*starting regions|four.*servers|guild.*retain"
           ]
         },
         {
-          "id": "explore.ruins_achievement",
+          "id": "migration.new_character",
           "all": [
-            "epic ruin",
-            "achievement"
+            "server",
+            "new player|new account|first time|not listed|not.*list|doesn t appear|missing|can t find|cannot find"
+          ]
+        },
+        {
+          "id": "migration.region_transfer",
+          "all": [
+            "region",
+            "change|switch|transfer|teleport|join.*friend"
+          ]
+        },
+        {
+          "id": "migration.trader_era",
+          "all": [
+            "border region|core region|abyss region",
+            "province|trader era|how many|difference|unlock"
+          ]
+        },
+        {
+          "id": "migration.reviewer",
+          "all": [
+            "migration",
+            "reviewer|review.*applicant|applicant.*power|applicant.*guild"
+          ]
+        },
+        {
+          "id": "migration.fourth_progression",
+          "all": [
+            "server age|server week|27 week",
+            "flagship|fleet|energy core"
           ]
         }
       ]
