@@ -1,5 +1,5 @@
 {
-  "version": "0.8",
+  "version": "0.9",
   "language": "en",
   "files": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "file": "alliances.txt",
-      "topics": "Alliances, guild roles, Chairman, Viceroy, Warmonger, Diplomat, Recruiter, leadership, diplomacy, cooperation, mergers, member transfers, non-aggression agreements, war declarations, conflict resolution",
+      "topics": "Alliances, guild roles, Chairman, Viceroy, Warmonger, Diplomat, Recruiter, leadership, diplomacy, cooperation, mergers, member transfers, non-aggression agreements, war declarations, conflict resolution, guild rank permissions R4/R5, officer rally cancellation",
       "status": "community_unverified"
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "file": "guilds.txt",
-      "topics": "Guilds, Commerce Guilds, trade, Guild Vouchers, commerce, ports, Guild store, Guild assistance, collective development, Guild rewards",
+      "topics": "Guilds, Commerce Guilds, trade, Guild Vouchers, commerce, ports, Guild store, Guild assistance, collective development, Guild rewards, guild gifts, loot chest expiry, research donations, member removal, disbandment, invitations, joining and leaving, guild logs and polls",
       "status": "community_unverified"
     },
     {
