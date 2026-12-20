@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Champion Recruitment",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Regular Venturous Recruitment and featured Starry Recruitment mechanics; historical community reports, not a live banner guarantee.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "blue": {
+      "kind": "third_party_guide",
+      "title": "BlueStacks — Foundation Galactic Frontier summoning guide",
+      "url": "https://www.bluestacks.com/blog/game-guides/foundation/fgtf-summoning-guide-en.html",
+      "checked_at": "2026-12-20"
+    },
+    "wiki": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Starry Recruitment (German guide)",
+      "url": "https://fgfwiki.com/de/events/starry_recruitment",
+      "checked_at": "2026-12-20"
+    },
+    "deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Legendary Champion Recruitment",
+      "url": "https://fgfdeck.com/guides/legendary-recruitment",
+      "checked_at": "2026-12-20"
+    },
+    "shards": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Universal Champion Shards",
+      "url": "https://fgfdeck.com/guides/universal-champion-shards",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "recruit.unlock",
+      "name": "Recruitment Hall access",
+      "aliases": [
+        "recruitment hall",
+        "unlock venturous recruitment",
+        "unlock summoning",
+        "recruitment unlock",
+        "recruitment chapter"
+      ],
+      "kind": "champion_recruitment",
+      "verification": "community_unverified",
+      "sources": [
+        "blue"
+      ],
+      "detail": "A historical BlueStacks walkthrough places the Recruitment Hall unlock around story Chapter 4. Building the hall then enables the regular recruitment menu. The exact chapter gate may vary with later updates.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact current story gate"
+      ]
+    },
+    {
+      "id": "recruit.pity",
+      "name": "Regular Venturous Recruitment guarantees",
+      "aliases": [
+        "venturous recruitment guarantee",
+        "venturous guarantee",
+        "venturous pity",
+        "recruitment pity",
+        "summoning pity",
+        "legendary guarantee",
+        "guaranteed legendary",
+        "guaranteed epic",
+        "venturous recruitment pity",
+        "venturous recruitment guarantees",
+        "venturous guarantees",
+        "recruitment guarantees",
+        "summoning guarantees"
+      ],
+      "kind": "champion_recruitment",
+      "verification": "community_unverified",
+      "sources": [
+        "blue"
+      ],
+      "detail": "The BlueStacks guide describes the regular pool as guaranteeing at least one Epic-or-Legendary result per 10 summons and a Legendary by summon 50 if none was obtained sooner. These are historical third-party reported thresholds, not verified live, and not a guarantee of any specific named Champion. The guide does not establish carryover or rules for Starry Recruitment.",
+      "server_verified": false,
+      "missing_fields": [
+        "current odds",
+        "reset and carryover rules",
+        "specific featured Champion guarantee"
+      ]
+    },
+    {
+      "id": "recruit.memory",
+      "name": "Venturous and Starry Memory currencies and sources",
+      "aliases": [
+        "venturous memory",
+        "venturous memories",
+        "starry memory",
+        "starry memories",
+        "recruitment currency",
+        "recruitment currencies"
+      ],
+      "kind": "champion_recruitment",
+      "verification": "community_unverified",
+      "sources": [
+        "blue",
+        "deck"
+      ],
+      "detail": "Venturous Memory is the regular pool currency; Starry Memory is used for the featured recruitment banner. Historical sources for Venturous Memory include Regular Shop, Ruins Excavation, event rewards and Home Port dividends. Review the current item description and sources; ordinary Credits and Platinum Credits are separate currencies.",
+      "server_verified": false,
+      "missing_fields": [
+        "current drop rates",
+        "current shop stock"
+      ]
+    },
+    {
+      "id": "recruit.starry_pool",
+      "name": "Starry Recruitment banner and free claim",
+      "aliases": [
+        "starry recruitment",
+        "starry banner",
+        "featured recruit",
+        "featured recruitment",
+        "starry free claim",
+        "starry free draw",
+        "starry recruitment switch"
+      ],
+      "kind": "champion_recruitment",
+      "verification": "community_unverified",
+      "sources": [
+        "deck",
+        "wiki"
+      ],
+      "detail": "The featured banner has a Switch control for choosing among displayed Champions; examples include Evan Rogers, Killer Bee and Teresa Lopez subject to server eligibility. A historical community report describes a 48-hour event with a free daily Starry Memory claim. Confirm the current banner and timing before relying on them.",
+      "server_verified": false,
+      "missing_fields": [
+        "current banner rotation",
+        "current guarantee"
+      ]
+    },
+    {
+      "id": "recruit.starry_milestones",
+      "name": "Starry Recruitment cumulative reward milestones",
+      "aliases": [
+        "starry recruitment milestones",
+        "starry milestones",
+        "starry reward track",
+        "starry cumulative",
+        "starry recruitment reward track",
+        "starry recruitment rewards",
+        "starry recruitment cap",
+        "starry memory milestones",
+        "starry memory reward"
+      ],
+      "kind": "champion_recruitment",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki",
+        "shards"
+      ],
+      "detail": "A historical FGF Wiki event guide describes cumulative reward thresholds at 20, 50, 100, 200, 300 and 500 Starry Memories used, with each milestone claimable once in that event and no extra cumulative tier above 500. It reports generic fragments within the first 100 uses; FGF Deck describes an example of 10 gold universal fragments at 20 uses. These are examples from community evidence, not guaranteed active rewards. Check the actual reward chests; no claim is made about random draw rewards beyond the last milestone.",
+      "server_verified": false,
+      "missing_fields": [
+        "current milestone values",
+        "current fragment quantities"
+      ]
+    },
+    {
+      "id": "recruit.pool",
+      "name": "Venturous Recruitment pool and reward types",
+      "aliases": [
+        "venturous recruitment",
+        "venturous pool",
+        "pool details",
+        "regular recruitment",
+        "regular recruit pool"
+      ],
+      "kind": "champion_recruitment",
+      "verification": "community_unverified",
+      "sources": [
+        "blue",
+        "deck"
+      ],
+      "detail": "The regular pool can award Champions, named fragments or training items. FGF Deck lists examples of Cocoon, Doug Rockwell and Jodie Beart in that pool. Open Recruit, select Venturous Recruitment and inspect Pool Details for currently available Champions and odds.",
+      "server_verified": false,
+      "missing_fields": [
+        "current roster",
+        "live reward probabilities"
+      ]
+    }
+  ],
+  "missing": [
+    "Live pool odds, featured guarantee, server eligibility and reset mechanics are not independently verified. Do not equate historical random or cumulative rewards with a guaranteed named Champion."
+  ]
+}
