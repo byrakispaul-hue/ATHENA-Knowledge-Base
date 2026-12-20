@@ -124,3 +124,20 @@ https://fgfwiki.com/en/guides/building-priority
 https://fgfwiki.com/en/guides/build-queue-trick
 
 https://fgfwiki.com/en/guides/fusion-seed-guide
+
+OFFICIAL ADVANCED PROGRESSION ADDENDUM (2026-12-20)
+
+Epoch of Fusion Seed: server week 27 or later; Combat Craft
+Modification 40% (original 60% superseded by developer patch notes).
+Completing Fusion Power Systems raises the Energy Core cap to 35.
+Energy Core level 33 unlocks the fourth Battle Queue (fourth fleet).
+Fusion Seed Refinery: maximum six reactors (one initially, two from
+research and three from refinery upgrades).
+Specialization technologies unlock at 80% Combat Craft Modification,
+separately from the Epoch requirement. No live Server #1130 verification.
+
+Official original guide:
+https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue
+
+Developer release history (40% correction):
+https://apps.apple.com/mg/app/foundation-galactic-frontier/id6737595599?platform=ipad
