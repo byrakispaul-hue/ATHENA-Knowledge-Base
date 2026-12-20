@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.14.0",
+  "catalog_version": "0.15.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1922,6 +1922,208 @@
           "all": [
             "epic ruin",
             "achievement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ground-combat",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/ground-combat.json",
+      "topic": "Ground combat, Prime Radiant, Strikeback, story campaign and Combat Lab",
+      "entities": [
+        {
+          "id": "ground.squad",
+          "terms": [
+            "ground combat",
+            "ground squad",
+            "ground gameplay",
+            "ground battle",
+            "ground team",
+            "bodenkampf",
+            "μαχη εδαφους",
+            "μαχες εδαφους"
+          ]
+        },
+        {
+          "id": "ground.starter",
+          "terms": [
+            "starter ground squad",
+            "starter ground team",
+            "beginner ground squad"
+          ]
+        },
+        {
+          "id": "ground.waves",
+          "terms": [
+            "ground wave",
+            "ground waves",
+            "ground aoe",
+            "wave grouping"
+          ]
+        },
+        {
+          "id": "ground.boss",
+          "terms": [
+            "ground boss",
+            "ground bosses",
+            "boss vulnerability"
+          ]
+        },
+        {
+          "id": "ground.survival",
+          "terms": [
+            "ground survival",
+            "ground squad wipe",
+            "ground combat troubleshooting"
+          ]
+        },
+        {
+          "id": "ground.prime_income",
+          "terms": [
+            "prime radiant zone 10",
+            "prime radiant food",
+            "prime radiant income",
+            "radiant passive income"
+          ]
+        },
+        {
+          "id": "ground.strikeback",
+          "terms": [
+            "let me solo the ascendancy",
+            "strikeback chapter 8",
+            "strikeback ch 8"
+          ]
+        },
+        {
+          "id": "ground.story",
+          "terms": [
+            "die another day",
+            "the merchant princes",
+            "mortal after all",
+            "start of a long journey",
+            "story chapter 4",
+            "story chapter 10",
+            "story chapter 18",
+            "story chapter 26"
+          ]
+        },
+        {
+          "id": "ground.lab_overview",
+          "terms": [
+            "combat lab",
+            "boss rush",
+            "combat laboratory"
+          ]
+        },
+        {
+          "id": "ground.lab_buffs",
+          "terms": [
+            "combat lab buff",
+            "combat lab buffs",
+            "combat lab rewards"
+          ]
+        },
+        {
+          "id": "ground.lab_assists",
+          "terms": [
+            "combat lab help",
+            "combat lab assists",
+            "combat lab assistance"
+          ]
+        },
+        {
+          "id": "ground.lab_rank",
+          "terms": [
+            "combat lab stage 7",
+            "combat lab ranking",
+            "combat lab leaderboard"
+          ]
+        },
+        {
+          "id": "ground.s2_carry",
+          "terms": [
+            "season 1 strikeback",
+            "unfinished strikeback",
+            "season 2 strikeback"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "ground.starter",
+          "all": [
+            "ground combat|ground squad|ground team|prime radiant",
+            "starter|beginner|recommend|lineup|formation|best|which champion|tank|healer"
+          ]
+        },
+        {
+          "id": "ground.waves",
+          "all": [
+            "ground|prime radiant|kaboom",
+            "wave|group|aoe|area attack|area damage|zora.*evan"
+          ]
+        },
+        {
+          "id": "ground.boss",
+          "all": [
+            "ground|prime radiant",
+            "boss|single target|time out|timer|vulnerability"
+          ]
+        },
+        {
+          "id": "ground.survival",
+          "all": [
+            "ground|prime radiant",
+            "wipe|dying|dies|survive|survival|time out|timer|stuck|fail"
+          ]
+        },
+        {
+          "id": "ground.prime_income",
+          "all": [
+            "prime radiant",
+            "food|income|passive|afk|hour|resource"
+          ]
+        },
+        {
+          "id": "ground.strikeback",
+          "all": [
+            "strikeback",
+            "achievement|chapter 8|all stages"
+          ]
+        },
+        {
+          "id": "ground.story",
+          "all": [
+            "story|campaign",
+            "achievement|chapter 4|chapter 10|chapter 18|chapter 26"
+          ]
+        },
+        {
+          "id": "ground.lab_buffs",
+          "all": [
+            "combat lab|boss rush",
+            "buff|reroll|reward|claim"
+          ]
+        },
+        {
+          "id": "ground.lab_assists",
+          "all": [
+            "combat lab|boss rush",
+            "help|assist|backup|damage bonus|reset"
+          ]
+        },
+        {
+          "id": "ground.lab_rank",
+          "all": [
+            "combat lab|boss rush",
+            "stage 7|replay|repeat|ranking|rank|leaderboard|tie|clear time"
+          ]
+        },
+        {
+          "id": "ground.s2_carry",
+          "all": [
+            "season 2|season two|\\bs2\\b",
+            "strikeback|unfinished.*story|unfinished.*campaign|unfinished.*exploration"
           ]
         }
       ]
