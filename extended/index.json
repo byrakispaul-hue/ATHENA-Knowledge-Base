@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.11.0",
+  "catalog_version": "0.12.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1557,6 +1557,178 @@
       ]
     },
     {
+      "id": "trading-economy",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/trading-economy.json",
+      "topic": "Trade Shipping, Trader Commissions, order rewards and reputation",
+      "entities": [
+        {
+          "id": "trading.counters",
+          "terms": [
+            "trade attempts",
+            "trader commissions",
+            "trade network events"
+          ]
+        },
+        {
+          "id": "trading.shipping",
+          "terms": [
+            "trade shipping",
+            "regular orders",
+            "shipping orders",
+            "shipping order"
+          ]
+        },
+        {
+          "id": "trading.early_end",
+          "terms": [
+            "end shipping early",
+            "cancel shipment",
+            "end a shipment",
+            "stop shipping order"
+          ]
+        },
+        {
+          "id": "trading.urgent",
+          "terms": [
+            "urgent orders",
+            "urgent order",
+            "imperial med supplies",
+            "superconductive alloy"
+          ]
+        },
+        {
+          "id": "trading.refresh",
+          "terms": [
+            "urgent order refresh",
+            "refresh urgent orders",
+            "reroll urgent order"
+          ]
+        },
+        {
+          "id": "trading.sample",
+          "terms": [
+            "exploration supply box",
+            "basic medical kit"
+          ]
+        },
+        {
+          "id": "trading.rate",
+          "terms": [
+            "shipping reward per hour",
+            "trade payout per hour",
+            "shipping reward bonus",
+            "shipping bonus badge"
+          ]
+        },
+        {
+          "id": "trading.hacking",
+          "terms": [
+            "shipping hack",
+            "shipment hacking",
+            "trade shipping hacking",
+            "hack a shipment",
+            "trade caravan hacking"
+          ]
+        },
+        {
+          "id": "trading.reputation",
+          "terms": [
+            "reputation objective",
+            "reputation task",
+            "coin from trade commissions",
+            "coin from trader commissions",
+            "trader reputation"
+          ]
+        },
+        {
+          "id": "trading.aromabloom",
+          "terms": [
+            "aromabloom chest analysis",
+            "chest analysis progress"
+          ]
+        },
+        {
+          "id": "trading.achievement",
+          "terms": [
+            "i trader achievement",
+            "i trader"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "trading.counters",
+          "all": [
+            "trade attempt|trader commission",
+            "consume|same|difference|reset|refresh|limit"
+          ]
+        },
+        {
+          "id": "trading.shipping",
+          "all": [
+            "trade shipping|regular order|shipping order",
+            "best|choose|start|compare|worth"
+          ]
+        },
+        {
+          "id": "trading.early_end",
+          "all": [
+            "shipment|shipping|regular order",
+            "early|cancel|stop|abort|partial"
+          ]
+        },
+        {
+          "id": "trading.urgent",
+          "all": [
+            "urgent order",
+            "rarity|purple|blue|reward|best"
+          ]
+        },
+        {
+          "id": "trading.refresh",
+          "all": [
+            "urgent order",
+            "refresh|reroll|change|cost"
+          ]
+        },
+        {
+          "id": "trading.rate",
+          "all": [
+            "shipping|shipment|trade order",
+            "per hour|hourly|reward bonus|bonus badge|double count"
+          ]
+        },
+        {
+          "id": "trading.hacking",
+          "all": [
+            "shipment|shipping|trade caravan",
+            "hack|plunder|steal|safe|protect"
+          ]
+        },
+        {
+          "id": "trading.reputation",
+          "all": [
+            "reputation",
+            "coin|commission|trade network"
+          ]
+        },
+        {
+          "id": "trading.aromabloom",
+          "all": [
+            "aromabloom",
+            "commission|analysis|chest|double"
+          ]
+        },
+        {
+          "id": "trading.achievement",
+          "all": [
+            "achievement",
+            "trade shipping|i trader"
+          ]
+        }
+      ]
+    },
+    {
       "id": "events",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/events.json",
       "topic": "Event rules, eligibility, schedules, rewards, AP budgeting and scoring",
@@ -2468,6 +2640,20 @@
             "home port|planet port|guild port",
             "daily reward|claim|collect",
             "where|how|claim|collect"
+          ]
+        },
+        {
+          "id": "territory.home_buffs",
+          "all": [
+            "trade attempt",
+            "home port|port level|maximum|max|how many|level|cap|limit"
+          ]
+        },
+        {
+          "id": "territory.star_trade",
+          "all": [
+            "star port",
+            "trade|shipping|shipment"
           ]
         }
       ]
