@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.6.0",
+  "catalog_version": "0.7.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1376,6 +1376,352 @@
           "all": [
             "magnetic resistance|magnetic storm resistance|magnetsturm|μαγνητικη αντισταση",
             "how does|how do|work|mechanic|funktionier|πως"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/events.json",
+      "topic": "Event rules, eligibility, schedules, rewards, AP budgeting and scoring",
+      "entities": [
+        {
+          "id": "event.dominion",
+          "terms": [
+            "dominion warzone",
+            "dominion war zone",
+            "dominion kriegszone",
+            "svs warzone",
+            "ascendancy fortress",
+            "warzone preparation"
+          ]
+        },
+        {
+          "id": "event.dominion_compensation",
+          "terms": [
+            "warzone loss refund",
+            "warzone loss compensation",
+            "dominion compensation",
+            "dominion refund"
+          ]
+        },
+        {
+          "id": "event.dominion_s2",
+          "terms": [
+            "season 2 dominion",
+            "dominion elimination",
+            "warzone elimination",
+            "dominion warzone season 2"
+          ]
+        },
+        {
+          "id": "event.duel",
+          "terms": [
+            "commerce guild duel",
+            "guild duel",
+            "gildenduell",
+            "guild vs guild",
+            "guild versus guild",
+            "commerce guild duel league",
+            "μονομαχια συμμαχιων"
+          ]
+        },
+        {
+          "id": "event.duel_stand",
+          "terms": [
+            "stand down",
+            "duel day",
+            "war prism",
+            "war prisms",
+            "guild duel sunday"
+          ]
+        },
+        {
+          "id": "event.shadow_eligibility",
+          "terms": [
+            "shadowfront",
+            "shadow front",
+            "schattenfront",
+            "shadowfront requirements",
+            "shadowfront eligibility",
+            "shadowfront squad",
+            "outer rim outpost"
+          ]
+        },
+        {
+          "id": "event.shadow_battle",
+          "terms": [
+            "shadowfront vault",
+            "brief awakening",
+            "lesser vault",
+            "central vault",
+            "shadowfront points",
+            "shadowfront rewards",
+            "shadowfront",
+            "shadow front",
+            "schattenfront"
+          ]
+        },
+        {
+          "id": "event.shadow_patch",
+          "terms": [
+            "shadowfront guild exit",
+            "shadowfront leave guild",
+            "shadowfront resource nodes",
+            "shadowfront repair",
+            "shadowfront",
+            "shadow front"
+          ]
+        },
+        {
+          "id": "event.arms",
+          "terms": [
+            "arms race",
+            "wettrusten",
+            "drill cruiser",
+            "drill cruisers",
+            "morale chest",
+            "morale chests",
+            "stage b second chance"
+          ]
+        },
+        {
+          "id": "event.trade_route",
+          "terms": [
+            "trade route defense",
+            "defend the trade route",
+            "trade convoy",
+            "verteidigung der handelsroute",
+            "escort convoy"
+          ]
+        },
+        {
+          "id": "event.trade_chests",
+          "terms": [
+            "trade route settlement chest",
+            "trade route settlement chests",
+            "trade route reward chest",
+            "convoy settlement chests",
+            "trade route defense",
+            "defend the trade route"
+          ]
+        },
+        {
+          "id": "event.frontline",
+          "terms": [
+            "united frontline",
+            "immortal ascendancy shrine",
+            "super ascendancy shrine",
+            "vereinte front"
+          ]
+        },
+        {
+          "id": "event.frontline_tests",
+          "terms": [
+            "united frontline test",
+            "united frontline friday",
+            "united frontline availability",
+            "united frontline"
+          ]
+        },
+        {
+          "id": "event.blackout",
+          "terms": [
+            "operation blackout",
+            "tithe collector",
+            "tithe collectors",
+            "united tithe fleet",
+            "united tithe fleets",
+            "tithe fleet",
+            "tithe fleets",
+            "blackout ap",
+            "collector deluxe rewards",
+            "fleet event bonus rewards"
+          ]
+        },
+        {
+          "id": "event.blackout_loot",
+          "terms": [
+            "blackout loot",
+            "blackout rewards per ap",
+            "blackout farming",
+            "tithe collector loot",
+            "tithe fleet loot"
+          ]
+        },
+        {
+          "id": "event.top100",
+          "terms": [
+            "top 100 galactic traders",
+            "top 100 traders",
+            "top100",
+            "top 100",
+            "development first",
+            "talent recruitment",
+            "ultimate flagship",
+            "war preparation",
+            "galactic showdown",
+            "technology and crew"
+          ]
+        },
+        {
+          "id": "event.top100_s2",
+          "terms": [
+            "top 100 season 2",
+            "season 2 top 100",
+            "top 100 matchmaking",
+            "top 100 gram reward",
+            "top 100 blueprint choice chest",
+            "top 100 galactic traders",
+            "top 100 traders",
+            "top100"
+          ]
+        },
+        {
+          "id": "event.trial",
+          "terms": [
+            "battle trial",
+            "elite judicator",
+            "elite judicators",
+            "battle trial difficulty",
+            "battle trial ap",
+            "kampfprufung",
+            "δοκιμη μαχης"
+          ]
+        },
+        {
+          "id": "event.mobilization",
+          "terms": [
+            "guild mobilization",
+            "commerce guild mobilization",
+            "guild mobilization lily",
+            "solo lily fragments",
+            "gildenmobilisierung"
+          ]
+        },
+        {
+          "id": "event.crime",
+          "terms": [
+            "crime hunt",
+            "deliverer ark",
+            "deliverer arks",
+            "clues about gathering",
+            "ascendancy intelligence"
+          ]
+        },
+        {
+          "id": "event.calamity",
+          "terms": [
+            "calamity befalls",
+            "calamity event",
+            "calamity"
+          ]
+        },
+        {
+          "id": "event.kaboom",
+          "terms": [
+            "kaboom robots",
+            "kaboom",
+            "robot waves",
+            "kaboom robot"
+          ]
+        },
+        {
+          "id": "event.ground_patch",
+          "terms": [
+            "amusement park defense",
+            "kaboom ranking",
+            "kaboom tie",
+            "kaboom completion time",
+            "kaboom robots",
+            "kaboom"
+          ]
+        },
+        {
+          "id": "event.dominance",
+          "terms": [
+            "paths to dominance",
+            "path to dominance",
+            "xarnas",
+            "trader prince",
+            "research counselor",
+            "research counsellor",
+            "construction counselor",
+            "military counselor",
+            "strategic counselor",
+            "internal affairs"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "event.dominion_compensation",
+          "all": [
+            "dominion warzone|dominion war zone|warzone",
+            "refund|compensat|loss|lost|destroy|erstatt|απωλει"
+          ]
+        },
+        {
+          "id": "event.dominion_s2",
+          "all": [
+            "dominion warzone|dominion war zone|warzone",
+            "season 2|saison 2|σεζον 2|elimination|knockout"
+          ]
+        },
+        {
+          "id": "event.shadow_battle",
+          "all": [
+            "shadowfront|shadow front|schattenfront",
+            "vault|score|point|battle|reward|fight|punkte|μαχ"
+          ]
+        },
+        {
+          "id": "event.shadow_patch",
+          "all": [
+            "shadowfront|shadow front|schattenfront",
+            "leave|exit|repair|heal|node|verlass|repar|φυγω"
+          ]
+        },
+        {
+          "id": "event.trade_chests",
+          "all": [
+            "trade route defense|defend the trade route|trade convoy",
+            "chest|settlement|truhe|σεντουκ"
+          ]
+        },
+        {
+          "id": "event.frontline_tests",
+          "all": [
+            "united frontline",
+            "when|test|friday|schedule|available|unlock|wann|ποτε"
+          ]
+        },
+        {
+          "id": "event.blackout_loot",
+          "all": [
+            "operation blackout|tithe collector|tithe fleet",
+            "loot|reward|coin|module|efficien|compare|beute|ανταμοιβ"
+          ]
+        },
+        {
+          "id": "event.top100_s2",
+          "all": [
+            "top 100|top100",
+            "season 2|saison 2|σεζον 2|cross server|matchmaking|gram|choice"
+          ]
+        },
+        {
+          "id": "event.ground_patch",
+          "all": [
+            "kaboom|robots",
+            "rank|tie|completion|amusement|rotation"
+          ]
+        },
+        {
+          "id": "event.duel_stand",
+          "all": [
+            "commerce guild duel|guild duel",
+            "sunday|stand down|loss|friday|war prism|sonntag|κυριακ"
           ]
         }
       ]
