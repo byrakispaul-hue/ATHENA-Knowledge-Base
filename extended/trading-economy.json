@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Trading and Economy",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Trading, shipping, commission counters and historical order examples. Home Port and Star Port values remain in planets-territory; resource shop offers remain in resources-shops.",
+  "verification_labels": {
+    "officially_documented": "Developer publication, not a live check of Server #1130.",
+    "community_unverified": "Community observation or inference, not official or server-verified."
+  },
+  "sources": {
+    "home": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Home Port Guide",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "occupation": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Port Occupation Guide",
+      "url": "https://www.foundation.game/en/news/official-guide-port-occupation",
+      "checked_at": "2026-12-20"
+    },
+    "shipping": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Trade Shipping Guide",
+      "url": "https://fgfdeck.com/guides/trade-shipping",
+      "checked_at": "2026-12-20"
+    },
+    "calc": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Trade Shipping Calculator",
+      "url": "https://fgfdeck.com/trade-shipping",
+      "checked_at": "2026-12-20"
+    },
+    "resources": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Resource Guide",
+      "url": "https://fgfdeck.com/guides/resources",
+      "checked_at": "2026-12-20"
+    },
+    "routine": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Daily Routine and Resources",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-resources-daily-routine-guide",
+      "checked_at": "2026-12-20"
+    },
+    "release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "achievement": {
+      "kind": "community_guide",
+      "title": "FGF Guide — Achievement List",
+      "url": "https://foundationgalacticfrontierguide.wiki/data/achievement-list/",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "trading.counters",
+      "kind": "trade_mechanic",
+      "name": "Trade Attempts versus commissions and network events",
+      "aliases": [
+        "trade attempts",
+        "trader commissions",
+        "trade network events"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "home",
+        "routine"
+      ],
+      "detail": "The developer defines Trade Attempts as flagship trip allowance. Commission opportunities are separate tasks; Network Events contribute to Home Port daily rewards. The sources do not establish that each commission or network event consumes one Trade Attempt, nor the exact refresh timer. Inspect actual counters rather than equating them.",
+      "server_verified": false,
+      "missing_fields": [
+        "commission-to-attempt relationship",
+        "reset time",
+        "universal commission cap"
+      ]
+    },
+    {
+      "id": "trading.shipping",
+      "kind": "trade_mechanic",
+      "name": "Regular Trade Shipping order selection",
+      "aliases": [
+        "trade shipping",
+        "regular orders",
+        "shipping orders",
+        "shipping order"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping",
+        "calc"
+      ],
+      "detail": "Choose a Regular Order by resource payout, dispatch duration, remaining attempts and expected online time. When continuously available, compare payout divided by hours; when logging off or short on attempts, total payout can matter more. No order is universally best.",
+      "server_verified": false,
+      "missing_fields": [
+        "live order pool",
+        "exact unlock requirements",
+        "maximum concurrent shipments"
+      ]
+    },
+    {
+      "id": "trading.early_end",
+      "kind": "trade_mechanic",
+      "name": "Ending an unfinished shipment",
+      "aliases": [
+        "end shipping early",
+        "cancel shipment",
+        "end a shipment",
+        "stop shipping order"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping"
+      ],
+      "detail": "A community guide reports that ending a running regular shipment before completion grants a partial reward and forfeits its unpaid remainder, freeing the fleet. It does not specify the payout formula or whether a Trade Attempt is refunded.",
+      "server_verified": false,
+      "missing_fields": [
+        "partial payout formula",
+        "attempt refund",
+        "urgent order applicability"
+      ]
+    },
+    {
+      "id": "trading.urgent",
+      "kind": "trade_mechanic",
+      "name": "Urgent Orders rarity and rewards",
+      "aliases": [
+        "urgent orders",
+        "urgent order",
+        "imperial med supplies",
+        "superconductive alloy"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping",
+        "calc"
+      ],
+      "detail": "Higher rarity can include more extra items but need not yield more of a chosen resource. Example at board L9: blue Imperial Med Supplies listed 989,140 Metal in 2h28m; purple Superconductive Alloy listed 965,952 Metal in similar time and more crates. Both displayed a +20% badge. Review every tile including crates.",
+      "server_verified": false,
+      "missing_fields": [
+        "complete extra reward contents",
+        "current level-specific order pool"
+      ],
+      "observed_board_level": 9,
+      "observed_blue_metal": 989140,
+      "observed_purple_metal": 965952
+    },
+    {
+      "id": "trading.refresh",
+      "kind": "trade_mechanic",
+      "name": "Urgent Order reroll",
+      "aliases": [
+        "urgent order refresh",
+        "refresh urgent orders",
+        "reroll urgent order"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping"
+      ],
+      "detail": "The community guide describes the circular-arrow control on Urgent Orders to replace an offer. Check the shown cost before choosing; free availability and charge amounts can vary.",
+      "server_verified": false,
+      "missing_fields": [
+        "number of free refreshes",
+        "paid refresh cost",
+        "refresh reset time"
+      ]
+    },
+    {
+      "id": "trading.sample",
+      "kind": "trade_mechanic",
+      "name": "Two documented shipping orders",
+      "aliases": [
+        "exploration supply box",
+        "basic medical kit"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping"
+      ],
+      "detail": "Observed L2 board: Exploration Supply Box paid 245,310 Water plus six 40,000 Coin packs (240,000 Coin), duration 2h33m03s. Basic Medical Kit paid 236,880 Metal plus four 40,000 Coin packs (160,000 Coin), duration 2h02m46s. Values reflect the displayed example, not universal payouts. Calculated hourly rates: Supply Box about 94,086.90 Coin and 96,168.57 Water; Medical Kit about 78,197.12 Coin and 115,770.84 Metal.",
+      "server_verified": false,
+      "missing_fields": [
+        "live rewards",
+        "crate extras"
+      ],
+      "observed_board_level": 2,
+      "orders": [
+        {
+          "name": "Exploration Supply Box",
+          "duration_seconds": 9183,
+          "water": 245310,
+          "coin": 240000,
+          "coin_per_hour": 94086.9,
+          "water_per_hour": 96168.57
+        },
+        {
+          "name": "Basic Medical Kit",
+          "duration_seconds": 7366,
+          "metal": 236880,
+          "coin": 160000,
+          "coin_per_hour": 78197.12,
+          "metal_per_hour": 115770.84
+        }
+      ]
+    },
+    {
+      "id": "trading.rate",
+      "kind": "trade_mechanic",
+      "name": "Shipping reward rate and displayed bonus",
+      "aliases": [
+        "shipping reward per hour",
+        "trade payout per hour",
+        "shipping reward bonus",
+        "shipping bonus badge"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping",
+        "calc"
+      ],
+      "detail": "Compare each resource independently using displayed payout × 3600 / travel seconds. FGF Deck treats the shown +20% reward badge as already reflected in its captured amounts; do not multiply them again without evidence. If comparing different materials, state the chosen resource priorities instead of assuming equivalent value.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact universal badge calculation",
+        "all possible reward modifiers"
+      ]
+    },
+    {
+      "id": "trading.hacking",
+      "kind": "trade_mechanic",
+      "name": "Shipment hacking exposure",
+      "aliases": [
+        "shipping hack",
+        "shipment hacking",
+        "trade shipping hacking",
+        "hack a shipment",
+        "trade caravan hacking"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "shipping"
+      ],
+      "detail": "A community source warns that other players can hack shipments. Quieter periods may reduce exposure, not provide immunity. No verified hacking quota, protection mechanic or loss formula was found; follow current server and guild rules.",
+      "server_verified": false,
+      "missing_fields": [
+        "hacking eligibility",
+        "attempt limits",
+        "loss percentage",
+        "protection rules"
+      ]
+    },
+    {
+      "id": "trading.reputation",
+      "kind": "trade_mechanic",
+      "name": "Reputation objective: coin from Trader Commissions",
+      "aliases": [
+        "reputation objective",
+        "reputation task",
+        "coin from trade commissions",
+        "coin from trader commissions",
+        "trader reputation"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "resources"
+      ],
+      "detail": "For an objective that specifically requires Galactic Coin from commissions, use the Trader Network to choose and turn in a Coin-paying commission. Ordinary shipping income or unrelated Coin is not established as eligible. The complete reputation ladder and thresholds remain unknown.",
+      "server_verified": false,
+      "missing_fields": [
+        "all reputation levels",
+        "prestige mechanics",
+        "objective quantities"
+      ]
+    },
+    {
+      "id": "trading.aromabloom",
+      "kind": "trade_mechanic",
+      "name": "Aromabloom commission chest analysis update",
+      "aliases": [
+        "aromabloom chest analysis",
+        "chest analysis progress"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Developer release notes document a 2× multiplier to analysis progress for chests from certain Trader Commissions during Season 2 Aromabloom Trade War. The change concerns analysis progress, not the number of chests or all commission rewards.",
+      "server_verified": false,
+      "missing_fields": [
+        "qualifying commissions",
+        "live event cycle"
+      ],
+      "documented_progress_multiplier": 2
+    },
+    {
+      "id": "trading.achievement",
+      "kind": "trade_mechanic",
+      "name": "I, Trader shipping achievement",
+      "aliases": [
+        "i trader achievement",
+        "i trader"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievement"
+      ],
+      "detail": "A community compilation of the Steam achievements lists the requirement as finishing a trade shipping order.",
+      "server_verified": false,
+      "missing_fields": [
+        "current achievement availability outside Steam"
+      ]
+    }
+  ],
+  "missing": [
+    "Trader level or Prestige progression table",
+    "Independent playable Smuggling system (not established)",
+    "Full Trader Network room upgrade table",
+    "Current shipping order tiers, exact hacking restrictions and refresh rates"
+  ]
+}
