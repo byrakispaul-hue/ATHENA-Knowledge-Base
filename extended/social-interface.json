@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Social Features and Game Interface",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -256,8 +256,7 @@
         "mail expiry",
         "red dot",
         "notifications",
-        "anniversary wishes",
-        "calendar contest"
+        "anniversary wishes"
       ],
       "kind": "social_interface",
       "verification": "developer_attributed",
