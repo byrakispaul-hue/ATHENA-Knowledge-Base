@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.1",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Flagship Components",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -9,7 +9,8 @@
   "scope": "Component mechanics, examples and resource budgeting. Separate from hull promotion and champion progression.",
   "verification_labels": {
     "officially_documented": "Developer material; not live server verification.",
-    "community_unverified": "Unofficial examples, not guaranteed current values."
+    "community_unverified": "Unofficial examples, not guaranteed current values.",
+    "developer_attributed_unverified": "Developer-attributed notes republished by a third party; not independently verified in the official archive or current server."
   },
   "sources": {
     "official": {
@@ -51,6 +52,27 @@
       "url": "https://fgfwiki.com/en/guides/prismatic-cores",
       "checked_at": "2026-12-20",
       "note": "Terminology and upgrade stage unclear; conflicts with stage-specific Empowerment data."
+    },
+    "gear": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Equipment Guide",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-equipment-gear-guide",
+      "checked_at": "2026-12-20",
+      "note": "Summarizes recorded equipment tooltips. Exact Atlas values not independently established for Galaxy Zero or Thor."
+    },
+    "gram_set": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Ascendancy Shrine",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-ascendancy-shrine",
+      "checked_at": "2026-12-20",
+      "note": "Summarizes historical gameplay video; distinguishes Epic three-piece bonus and Legendary five-piece bonus."
+    },
+    "july_patch": {
+      "kind": "developer_attributed_patch_republication",
+      "title": "MURPO — 28 July 2026 patch notes",
+      "url": "https://murpo.com/news/patch-notes-28-07-2026",
+      "checked_at": "2026-12-20",
+      "note": "Third-party republication of maintenance notes; current client and server not verified."
     }
   },
   "records": [
@@ -84,20 +106,31 @@
         "breakthrough",
         "durchbruch",
         "αναβαθμιση οριου",
-        "component level cap"
+        "component level cap",
+        "component level 70",
+        "quick craft"
       ],
       "verification": "community_unverified",
       "sources": [
         "upgrade",
         "empower",
-        "older"
+        "older",
+        "july_patch",
+        "gear"
       ],
-      "detail": "Use Breakthrough to extend the normal level ceiling; Empowerment increases the distinct plus-level. Matching spare items or blueprint pieces may be needed. Level-70 availability varies by server. The wiki uses breakthrough terminology for a chance-based cycle; do not assume the same system or a universal guarantee.",
+      "detail": "Use Breakthrough to extend the normal level ceiling; Empowerment increases the distinct plus-level. Matching spare items or blueprint pieces may be needed. Level-70 availability varies by server. The wiki uses breakthrough terminology for a chance-based cycle; do not assume the same system or a universal guarantee. The July 28, 2026 developer-attributed patch notes report a normal component cap of 70 at server age 27 weeks and Quick Craft for component blueprints. One historical filmed example raised an Epic component's level cap from 30 to 40 using one matching spare; later stages may differ.",
       "server_verified": false,
       "missing_fields": [
         "exact per-stage copy requirements",
         "current server unlock"
-      ]
+      ],
+      "level_70_minimum_server_age_weeks": 27,
+      "level_70_documented_in_patch": "2026-07-28",
+      "observed_breakthrough_example": {
+        "from_cap": 30,
+        "to_cap": 40,
+        "matching_spares": 1
+      }
     },
     {
       "id": "component.empower_cost",
@@ -272,20 +305,59 @@
         "atlas mk2",
         "component slot",
         "setbonus",
-        "μπονους σετ"
+        "μπονους σετ",
+        "legendary set",
+        "atlas legendary",
+        "thor gen6",
+        "galaxy zero",
+        "omni radar",
+        "composite armor",
+        "thruster",
+        "railgun"
       ],
       "verification": "community_unverified",
       "sources": [
-        "farm"
+        "farm",
+        "gear",
+        "gram_set"
       ],
-      "detail": "A matching equipment set may confer additional benefits. The guide shows a three-piece Kinetic Elite set active on Gram. Check set membership before replacing a component. Example recipe: nine Atlas MK2 Control Cube blueprints for one item.",
+      "detail": "A matching equipment set may confer additional benefits. The guide shows a three-piece Kinetic Elite set active on Gram. Check set membership before replacing a component. Example recipe: nine Atlas MK2 Control Cube blueprints for one item. Historical equipment tooltips reported by community guides: three matching Epic Kinetic pieces grant +10% to the applicable ATK, DEF or INT stat of Kinetic units (not necessarily all three at once). Three qualifying Legendary Atlas MK2 pieces grant +20% ATK, DEF and INT to Kinetic units in the formation; five qualifying Legendary Atlas MK2 pieces grant +10 Fleet Command Points. The five slots are Control Cube, Railgun, Omni Radar, Composite Armor and Thruster. Recorded Legendary families: Kinetic Atlas MK2, Beam Galaxy Zero, Ion Thor Gen6. Do not extrapolate Atlas numerical set bonuses to other families without their tooltips. These are equipment set effects, distinct from Champion matching synergy and Energy Resonance.",
       "server_verified": false,
       "example_blueprints": 9,
       "missing_fields": [
-        "full set roster",
-        "exact set bonuses",
-        "all five slot names"
-      ]
+        "complete set roster",
+        "exact Galaxy Zero and Thor Gen6 set bonuses",
+        "current tooltip verification"
+      ],
+      "set_examples": {
+        "epic_kinetic": {
+          "pieces": 3,
+          "applicable_stat_bonus_percent": 10
+        },
+        "legendary_atlas_mk2": {
+          "three_pieces": {
+            "atk_percent": 20,
+            "def_percent": 20,
+            "int_percent": 20,
+            "scope": "Kinetic units in formation"
+          },
+          "five_pieces": {
+            "fleet_command_points": 10
+          }
+        }
+      },
+      "slots": [
+        "Control Cube",
+        "Railgun",
+        "Omni Radar",
+        "Composite Armor",
+        "Thruster"
+      ],
+      "legendary_families": {
+        "Kinetic": "Atlas MK2",
+        "Beam": "Galaxy Zero",
+        "Ionic": "Thor Gen6"
+      }
     },
     {
       "id": "component.drops",
@@ -368,9 +440,27 @@
       ],
       "detail": "Developer identifies shop and combat routes: Glory Shop, Ascendancy Shrines, Tribute Vessels. Quality and upgrades improve combat attributes. No official exact individual component stats or cost table established.",
       "server_verified": false
+    },
+    {
+      "id": "component.potent_empowerment",
+      "kind": "component_mechanic",
+      "name": "Potent Empowerment",
+      "aliases": [
+        "potent empowerment",
+        "catalyst device",
+        "potent empower",
+        "catalyst devices"
+      ],
+      "sources": [
+        "july_patch"
+      ],
+      "verification": "developer_attributed_unverified",
+      "detail": "The July 28, 2026 patch notes republished by MURPO describe Potent Empowerment unlocking after the individual component reaches +6. A Catalyst Device enables spending several Prismatic Cores in one attempt for additional Luck. Exact number of cores, luck gained, success odds and material availability are not established. It is not necessarily cheaper and does not guarantee success.",
+      "required_component_empowerment": 6,
+      "server_verified": false
     }
   ],
   "missing": [
-    "Full equipment roster, set stats, exact all-level costs and current Server #1130 verification."
+    "Full equipment roster, exact remaining set stats, all-level costs, Potent Empowerment resource and Luck table, and current Server #1130 verification."
   ]
 }
