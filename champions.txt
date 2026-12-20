@@ -1,6 +1,27 @@
 ATHENA Knowledge Base v0.2 | Champions
-Updated: 2026-12-16
+Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
+
+CHAMPION RECRUITMENT — QUICK REFERENCE
+
+Historical third-party reports only; no live Server #1130 verification. Inspect the active recruitment pool and reward previews.
+A historical BlueStacks walkthrough places the Recruitment Hall unlock around story Chapter 4. Building the hall then enables the regular recruitment menu. The exact chapter gate may vary with later updates.
+Source: https://www.bluestacks.com/blog/game-guides/foundation/fgtf-summoning-guide-en.html
+
+The BlueStacks guide describes the regular pool as guaranteeing at least one Epic-or-Legendary result per 10 summons and a Legendary by summon 50 if none was obtained sooner. These are historical third-party reported thresholds, not verified live, and not a guarantee of any specific named Champion. The guide does not establish carryover or rules for Starry Recruitment.
+Source: https://www.bluestacks.com/blog/game-guides/foundation/fgtf-summoning-guide-en.html
+
+Venturous Memory is the regular pool currency; Starry Memory is used for the featured recruitment banner. Historical sources for Venturous Memory include Regular Shop, Ruins Excavation, event rewards and Home Port dividends. Review the current item description and sources; ordinary Credits and Platinum Credits are separate currencies.
+Source: https://www.bluestacks.com/blog/game-guides/foundation/fgtf-summoning-guide-en.html | https://fgfdeck.com/guides/legendary-recruitment
+
+The featured banner has a Switch control for choosing among displayed Champions; examples include Evan Rogers, Killer Bee and Teresa Lopez subject to server eligibility. A historical community report describes a 48-hour event with a free daily Starry Memory claim. Confirm the current banner and timing before relying on them.
+Source: https://fgfdeck.com/guides/legendary-recruitment | https://fgfwiki.com/de/events/starry_recruitment
+
+A historical FGF Wiki event guide describes cumulative reward thresholds at 20, 50, 100, 200, 300 and 500 Starry Memories used, with each milestone claimable once in that event and no extra cumulative tier above 500. It reports generic fragments within the first 100 uses; FGF Deck describes an example of 10 gold universal fragments at 20 uses. These are examples from community evidence, not guaranteed active rewards. Check the actual reward chests; no claim is made about random draw rewards beyond the last milestone.
+Source: https://fgfwiki.com/de/events/starry_recruitment | https://fgfdeck.com/guides/universal-champion-shards
+
+The regular pool can award Champions, named fragments or training items. FGF Deck lists examples of Cocoon, Doug Rockwell and Jodie Beart in that pool. Open Recruit, select Venturous Recruitment and inspect Pool Details for currently available Champions and odds.
+Source: https://www.bluestacks.com/blog/game-guides/foundation/fgtf-summoning-guide-en.html | https://fgfdeck.com/guides/legendary-recruitment
 
 CHAMPION ENERGY TYPES
 
