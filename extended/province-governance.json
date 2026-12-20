@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Trader Prince and Province Governance",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Prince's Commendations, decrees, title bonuses and title assignment practices. Distinct from guild R4/R5 permissions.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "release": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — App Store developer release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "wiki": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Paths to Dominance (community guide, German localization)",
+      "url": "https://fgfwiki.com/de/events/dominance",
+      "checked_at": "2026-12-20"
+    },
+    "infinity": {
+      "kind": "community_guide",
+      "title": "FR Infinity — Paths to Dominance",
+      "url": "https://friguides.com/paths-to-dominance.html",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "governance.commendation",
+      "name": "Authority for Prince's Commendations",
+      "aliases": [
+        "prince s commendation",
+        "prince s commendations",
+        "prince commendation",
+        "prince commendations",
+        "grant commendations",
+        "grant a commendation",
+        "prince awards",
+        "furstenbelobigung"
+      ],
+      "kind": "province_governance",
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Version 1.1.21 restricted granting Prince's Commendations to the officially appointed Trader Prince. The Acting Prince or a guild rank alone does not establish authorization to issue this award. The release does not specify the number or contents of commendations.",
+      "server_verified": false,
+      "missing_fields": [
+        "commendation quantities and contents"
+      ]
+    },
+    {
+      "id": "governance.decrees",
+      "name": "Prince's Decree effects across event reset",
+      "aliases": [
+        "prince s decree",
+        "prince s decrees",
+        "prince decree",
+        "prince decrees",
+        "decree cooldown",
+        "decree cooldowns",
+        "decree reset",
+        "bounty effects",
+        "bounty effect",
+        "prince buff reset"
+      ],
+      "kind": "province_governance",
+      "verification": "officially_documented",
+      "sources": [
+        "release"
+      ],
+      "detail": "Version 1.1.36 increased the permitted uses of Prince's Decrees without specifying the new count. When Paths to Dominance begins on the server, decree buff effects and cooldowns no longer reset; bounty effects are still cleared at reset. Do not infer the total duration, number of uses or exact buffs.",
+      "server_verified": false,
+      "missing_fields": [
+        "decree use count",
+        "individual buff values and timers"
+      ]
+    },
+    {
+      "id": "governance.acting",
+      "name": "Acting Prince title bonuses",
+      "aliases": [
+        "acting prince",
+        "acting trader prince",
+        "handelnder prinz",
+        "amtierender prinz"
+      ],
+      "kind": "province_governance",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki",
+        "infinity"
+      ],
+      "detail": "The community guide attributes 12.5% increases to construction, research and shipbuilding speed to the Acting Prince title. This is a title distinct from the officially appointed Trader Prince's authority to grant commendations.",
+      "server_verified": false,
+      "missing_fields": [
+        "current title eligibility and duration"
+      ]
+    },
+    {
+      "id": "governance.strategic",
+      "name": "Strategic Counselor title bonuses",
+      "aliases": [
+        "strategic counselor",
+        "strategic counsellor",
+        "strategischer berater"
+      ],
+      "kind": "province_governance",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki",
+        "infinity"
+      ],
+      "detail": "Community guidance lists +5% damage and +20% repair speed for the Strategic Counselor title. The specific calculation and applicability to current modes are not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "damage formula",
+        "current values"
+      ]
+    },
+    {
+      "id": "governance.internal",
+      "name": "Internal Affairs title bonuses",
+      "aliases": [
+        "internal affairs title",
+        "internal affairs",
+        "innere angelegenheiten"
+      ],
+      "kind": "province_governance",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki",
+        "infinity"
+      ],
+      "detail": "Community references describe the Internal Affairs title as providing +50% resource output and +10% trade speed. The exact scope of the resource or trade modifier is not documented here.",
+      "server_verified": false,
+      "missing_fields": [
+        "which resource sources and trade routes qualify"
+      ]
+    },
+    {
+      "id": "governance.title_queue",
+      "name": "Title assignment timing and queue",
+      "aliases": [
+        "title queue",
+        "counselor queue",
+        "counsellor queue",
+        "auto accept titles",
+        "title auto accept",
+        "title transfer",
+        "transfer the prince title",
+        "title launch rule",
+        "title buff after leaving",
+        "titelschlange"
+      ],
+      "kind": "province_governance",
+      "verification": "community_unverified",
+      "sources": [
+        "wiki",
+        "infinity"
+      ],
+      "detail": "Community guidance reports a 24-hour decision window for the conquering guild leader to retain or transfer the Trader Prince designation; this is not a statement of total reign duration. On some servers, title auto-accept creates a reported five-minute rotation. For construction, the guide reports that starting with the title preserves its speed benefit on the initiated task even if the title is subsequently lost. Confirm server queue settings, task applicability and current timings in-game.",
+      "server_verified": false,
+      "missing_fields": [
+        "total reign duration",
+        "actual server queue duration"
+      ]
+    }
+  ],
+  "missing": [
+    "No live Server #1130 title-holder, assignment queue or decree counts are established. Community guides may share underlying observations and are not independent official verification."
+  ]
+}
