@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.1",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Flagship Knowledge",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
-  "status": "supplementary_staged_not_connected",
+  "status": "supplementary",
   "scope": "Supplementary ship and mechanic records; preserves original flagships.txt. Not an exhaustive ship roster or current Server #1130 verification.",
   "verification_labels": {
     "officially_documented": "Developer-documented; current server availability or values may differ.",
@@ -65,6 +65,12 @@
       "url": "https://fgfdeck.com/guides/valor-shop",
       "checked_at": "2026-12-20",
       "note": "Historical shop example; not guaranteed current price or stock."
+    },
+    "deck_formations": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Fleet Formations",
+      "url": "https://fgfdeck.com/guides/fleet-formations",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -141,7 +147,9 @@
       "name": "Opportunity",
       "aliases": [
         "Opportunity flagship",
-        "Opportunity ship"
+        "Opportunity ship",
+        "Tracking Missile",
+        "Tracking Missiles"
       ],
       "claims": [
         {
@@ -151,12 +159,27 @@
           "sources": [
             "wiki_flagships"
           ]
+        },
+        {
+          "field": "tracking_missile",
+          "value": {
+            "trigger": "Champion ability casts",
+            "promotion_rank": 3,
+            "additional_follow_up_missiles": 1,
+            "scaling_note": "ATK buffs can support the missiles."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "deck_formations"
+          ],
+          "scope": "One additional missile at promotion rank 3, not three missiles or a confirmed total. Base missile count, damage coefficient, exact trigger cooldown and current server behavior are unknown."
         }
       ],
       "missing_fields": [
-        "named abilities and rank unlocks",
+        "complete ability list and other rank unlocks",
         "exact cargo capacity",
         "trade speed and ATK bonuses",
+        "base missile count and damage coefficient",
         "ship-specific promotion costs"
       ],
       "server_verified": false
@@ -467,6 +490,32 @@
         "DEF",
         "INT"
       ]
+    },
+    {
+      "id": "flagship.valor_hull_chests",
+      "kind": "mechanic",
+      "topic": "Gram and Opportunity Valor Shop hull blueprint chests",
+      "aliases": [
+        "flagship blueprint chest",
+        "gram blueprint chest",
+        "opportunity blueprint chest",
+        "flagship blueprint odds",
+        "flagship blueprint drop rate"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck_valor"
+      ],
+      "detail": "Observed named hull blueprint chests for either Gram or Opportunity: each costs 800 Valor, contains at least 5 matching hull blueprints, and averages 8.02 per chest over many openings; 95% of outcomes contain 5–10. Approximate long-run cost is 99.75 Valor per blueprint. Not a fixed or guaranteed average per opening; for a guaranteed minimum budget use 5 per chest. Distinct from the 400-Valor selectable component blueprint chest.",
+      "example": {
+        "cost_valor": 800,
+        "average_blueprints": 8.02,
+        "minimum_blueprints": 5,
+        "probability_5_to_10_percent": 95,
+        "approximate_valor_per_blueprint": 99.75
+      },
+      "server_verified": false,
+      "scope": "Historical community offer; live price, odds, stock and ship eligibility may differ."
     }
   ],
   "missing": [
