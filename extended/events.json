@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Events and Game Modes",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -155,6 +155,48 @@
       "title": "Foundation Galactic Frontier Guides — Arms Race",
       "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-arms-race",
       "checked_at": "2026-12-20"
+    },
+    "frontline_video": {
+      "kind": "sponsored_community_video",
+      "title": "Krypton — The Immortal Ascendancy Shrine Is Here! (May 13, 2026)",
+      "url": "https://www.youtube.com/watch?v=jCTp44ib3y0",
+      "checked_at": "2026-12-20"
+    },
+    "calamity_detail": {
+      "kind": "community_guide",
+      "title": "[FR] Infinity — Calamity Befalls",
+      "url": "https://friguides.com/calamity-befalls.html",
+      "checked_at": "2026-12-20"
+    },
+    "calamity_scoring": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Calamity Befalls scores and fleet builds",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-calamity-best-scores-guide/",
+      "checked_at": "2026-12-20"
+    },
+    "patch_dec15": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history, December 2026",
+      "url": "https://apps.apple.com/lv/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "dec15_mirror": {
+      "kind": "developer_release_notes_republished",
+      "title": "FoundationGF_EN — December 15, 2026 hot-update notice (social post mirror)",
+      "url": "https://www.sotwe.com/foundationgf_en",
+      "checked_at": "2026-12-20"
+    },
+    "release_mirror2": {
+      "kind": "developer_release_notes_republished",
+      "title": "Popcurve — reproduced FunPlus release history for September 24 and December 2, 2026",
+      "url": "https://popcurve.app/apps/foundation/versions",
+      "checked_at": "2026-12-20"
+    },
+    "frontline_rollout": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (United Frontline tests)",
+      "url": "https://apps.apple.com/cy/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -268,9 +310,11 @@
       "verification": "officially_documented",
       "sources": [
         "patch",
-        "patch4"
+        "patch4",
+        "patch_dec15",
+        "dec15_mirror"
       ],
-      "detail": "The developer added Sunday recovery quests whose rewards depend on guild combat-craft losses from Duel Day. Later rules assign War Prism ownership and restrict event point gains from those targets to the competing guilds. Newer notes add Friday scoring for eligible Minions, Deliverer Arks and Sacred Tribute Vessels, also for Dominion Warzone.",
+      "detail": "The developer added Sunday recovery quests whose rewards depend on guild combat-craft losses from Duel Day. Later rules assign War Prism ownership and restrict event point gains from those targets to the competing guilds. Newer notes add Friday scoring for eligible Minions, Deliverer Arks and Sacred Tribute Vessels, also for Dominion Warzone. The December 15, 2026 hot-update notice says Friday Ascendancy Minion, Deliverer Ark and Sacred Tribute Vessel scoring follows the same rules as Monday in Guild Duel and Dominion Warzone. Check the actual scoring table rather than inventing the multiplier.",
       "server_verified": false,
       "missing_fields": [
         "current reward formula",
@@ -325,12 +369,21 @@
         "shadow",
         "shadowwiki"
       ],
-      "detail": "Occupy vaults with fleets. Guides report eight smaller and two central vaults, with Awakening granting large ownership bonuses. A defeated fleet reportedly respawns at the outpost; manual repairs are unavailable. Rewards may include modules, vouchers, speedups and Valor. Coordinate vault assignments rather than treating damage alone as the objective.",
+      "detail": "Occupy vaults with fleets. Guides report eight smaller and two central vaults, with Awakening granting large ownership bonuses. A defeated fleet reportedly respawns at the outpost; manual repairs are unavailable. Rewards may include modules, vouchers, speedups and Valor. Coordinate vault assignments rather than treating damage alone as the objective. [FR] Infinity (Server 1142) reports a roughly 30-minute session and describes qualification, squad assignment, occupation, then Awakening. Vaults reportedly enter Brief Awakening every five minutes for 4 minutes 30 seconds; holding one at the end yields extra points. In its Combat Points explanation, capturing a vault grants 5,000 to each on-field participant and landing the final hit on an opposing garrison grants 50,000. Admins appoint three commanders able to mark attack, defend or rally objectives. These are historical community-described mechanics; the meaning and exact live point totals should be confirmed in the event.",
       "server_verified": false,
       "missing_fields": [
         "live capture formula",
         "reward quantities"
-      ]
+      ],
+      "reported_combat_points": {
+        "vault_capture_per_on_field_participant": 5000,
+        "enemy_garrison_final_hit": 50000,
+        "brief_awakening_interval_minutes": 5,
+        "brief_awakening_duration_seconds": 270,
+        "commanders": 3,
+        "source": "shadow",
+        "verification": "community_unverified"
+      }
     },
     {
       "id": "event.shadow_patch",
@@ -345,9 +398,10 @@
       "verification": "officially_documented",
       "sources": [
         "patch2",
-        "patch3"
+        "patch3",
+        "release_mirror2"
       ],
-      "detail": "Developer notes restrict guild departure on Battle Day. During Brief Awakening, 6–9 resource nodes can appear; gathering them restores only minor flagship damage.",
+      "detail": "Developer notes restrict guild departure on Battle Day. During Brief Awakening, 6–9 resource nodes can appear; gathering them restores only minor flagship damage. Version 1.1.154 (September 24, 2026) documented an increase to Commerce Guild rewards in Shadowfront; the size and item breakdown of the increase are not specified.",
       "server_verified": false,
       "missing_fields": [
         "live implementation"
@@ -372,9 +426,10 @@
       "sources": [
         "arms",
         "arms_min",
-        "arms_hub"
+        "arms_hub",
+        "calendar"
       ],
-      "detail": "A reported 48-hour event has five Drill Cruiser waves. Defeating Tribute Vessels during preparation may reduce wave defense; guide states 50/150/400 tributes for three tiers with estimated -10%/-20%/-30% defense. Officer rallies reportedly provide +30% damage. Stage B can be activated within 24 hours of Stage A starting; rewards are paid once based on the better result. Claim Morale Chests before Stage A closes; coordinate attendance and share damage milestones. The [FR] Infinity guide reports a minimum of 20 guild members for this event. A separate player guide describes setting the Guild Commerce Hub on an eligible neutral or captured planet. A Guild Commerce Hub is distinct from a player's individual Home Port. These are historical event-specific reports, not a universal membership rule or live Server #1130 verification.",
+      "detail": "A reported 48-hour event has five Drill Cruiser waves. Defeating Tribute Vessels during preparation may reduce wave defense; guide states 50/150/400 tributes for three tiers with estimated -10%/-20%/-30% defense. Officer rallies reportedly provide +30% damage. Stage B can be activated within 24 hours of Stage A starting; rewards are paid once based on the better result. Claim Morale Chests before Stage A closes; coordinate attendance and share damage milestones. The [FR] Infinity guide reports a minimum of 20 guild members for this event. A separate player guide describes setting the Guild Commerce Hub on an eligible neutral or captured planet. A Guild Commerce Hub is distinct from a player's individual Home Port. These are historical event-specific reports, not a universal membership rule or live Server #1130 verification. The player guide describes three reward categories: damage leaderboard, guild-wide damage milestones (including an MVP multiplier), and individual damage milestones. It reports weekly difficulty progression after clearing all five waves, with difficulty 10 visible in the recording. The older wiki describes three minutes of preparation and a maximum 30-minute stage or earlier finish on defeating the final Drill Cruiser. Guild Vouchers and Component Modules are reported rewards. Monitor the live Reward Details for actual thresholds and payouts.",
       "server_verified": false,
       "missing_fields": [
         "live thresholds",
@@ -393,7 +448,14 @@
         30
       ],
       "reported_officer_rally_damage_percent": 30,
-      "reported_minimum_guild_members": 20
+      "reported_minimum_guild_members": 20,
+      "reported_stage_preparation_minutes": 3,
+      "reported_stage_max_minutes": 30,
+      "reported_reward_tracks": [
+        "damage leaderboard",
+        "guild damage milestones",
+        "individual damage milestones"
+      ]
     },
     {
       "id": "event.trade_route",
@@ -455,14 +517,29 @@
       "verification": "community_unverified",
       "sources": [
         "frontline",
-        "patch_mirror"
+        "patch_mirror",
+        "frontline_video"
       ],
-      "detail": "Cooperative cross-server boss encounter. Participants access a shared battlefield via the event menu and coordinate against the Immortal Ascendancy Shrine. Ordinary shrines are reported unavailable during the event. Older event timing was a two-day slot; newer developer notes describe Friday testing on selected servers, so do not guarantee its availability.",
+      "detail": "Cooperative cross-server boss encounter. Participants access a shared battlefield via the event menu and coordinate against the Immortal Ascendancy Shrine. Ordinary shrines are reported unavailable during the event. Older event timing was a two-day slot; newer developer notes describe Friday testing on selected servers, so do not guarantee its availability. A May 13, 2026 FunPlus-sponsored community video by Krypton reports three full reward claims, with one additional claim for a black membership card, followed by 2,500 Guild Vouchers for each of the next ten eligible Immortal Shrine defeats. The source does not establish a current daily reset or exact full-reward loot quantities. It reports Pilgrim Guards at below 80% boss HP, whose dropped orbs grant an attack bonus, then a barrier at below 30% HP that boosts the boss's damage and resistance to damage; breaking it leaves the boss weakened. These are historical community observations, not verified on Server #1130. The December 2 notes later described event balance changes and selected-server Friday tests, so do not guarantee the older reward counts.",
       "server_verified": false,
       "missing_fields": [
         "current dates",
         "reward tiers"
-      ]
+      ],
+      "reported_historical_reward_claims": {
+        "full_claims": 3,
+        "extra_with_black_membership_card": 1,
+        "subsequent_eligible_defeats": 10,
+        "vouchers_per_subsequent_eligible_defeat": 2500,
+        "verification": "community_unverified",
+        "source": "frontline_video",
+        "reset_period": "not established"
+      },
+      "reported_boss_hp_thresholds_percent": {
+        "pilgrim_guards_below": 80,
+        "barrier_below": 30,
+        "source": "frontline_video"
+      }
     },
     {
       "id": "event.frontline_tests",
@@ -476,9 +553,10 @@
       "verification": "officially_documented",
       "sources": [
         "patch2",
-        "patch_mirror"
+        "patch_mirror",
+        "frontline_rollout"
       ],
-      "detail": "Earlier developer tests included servers 1001–1024, 1041–1064 and 1081–1104. A subsequent developer release note reproduced in AppInsider describes Friday tests on selected servers. Check the event menu rather than assuming rollout to #1130.",
+      "detail": "Earlier developer tests included servers 1001–1024, 1041–1064 and 1081–1104. A subsequent developer release note reproduced in AppInsider describes Friday tests on selected servers. Check the event menu rather than assuming rollout to #1130. The first announced trial covered 1001–1023; later trials expanded to the listed server groups. The December 2, 2026 release notes also documented changes to some event values without specifying their magnitude.",
       "server_verified": false,
       "missing_fields": [
         "current rollout list"
@@ -504,7 +582,7 @@
       "sources": [
         "blackout"
       ],
-      "detail": "Observed costs: 10 AP per Tithe Collector, 30 AP per United Tithe Fleet rally. The example has daily caps of 90 Collector Deluxe claims and 30 Fleet Event Bonus claims. With bonus claims left, reserve AP for fleet rallies; after the fleet bonus runs out, use remaining Collector Deluxe claims. Check target levels, reward counters and current AP before farming.",
+      "detail": "Observed costs: 10 AP per Tithe Collector, 30 AP per United Tithe Fleet rally. The example has daily caps of 90 Collector Deluxe claims and 30 Fleet Event Bonus claims. With bonus claims left, reserve AP for fleet rallies; after the fleet bonus runs out, use remaining Collector Deluxe claims. Check target levels, reward counters and current AP before farming. FGF Deck's separate discoverer counter shows up to 15 claims in the captured screen. Defeating Tithe Collectors can lure a United Tithe Fleet; if the lured fleet is subsequently defeated, the discoverer earns the reported discoverer reward even without joining the rally. It is separate from the participant's base kill and Event Bonus rewards. The exact chance to lure a fleet and live cap/reset are not established.",
       "server_verified": false,
       "missing_fields": [
         "current caps and targets",
@@ -513,7 +591,8 @@
       "observed_collector_ap": 10,
       "observed_fleet_ap": 30,
       "observed_collector_deluxe_daily": 90,
-      "observed_fleet_bonus_daily": 30
+      "observed_fleet_bonus_daily": 30,
+      "observed_discoverer_counter_limit": 15
     },
     {
       "id": "event.blackout_loot",
@@ -530,7 +609,7 @@
       "sources": [
         "blackout"
       ],
-      "detail": "One community capture compares 30 AP: three bonus-eligible Collectors yield 254,700 Galactic Coin and 36 Small Component Modules; one bonus-eligible Fleet yields 382,000 Coin and 52 modules. The example excludes discoverer and random bonus rewards. Target tiers and remaining daily bonuses change the comparison.",
+      "detail": "One community capture compares 30 AP: three bonus-eligible Collectors yield 254,700 Galactic Coin and 36 Small Component Modules; one bonus-eligible Fleet yields 382,000 Coin and 52 modules. The example excludes discoverer and random bonus rewards. Target tiers and remaining daily bonuses change the comparison. Once the Fleet bonus is exhausted, a kill-only Fleet at 30 AP yielded 127,300 Coin and 17 Small Component Modules in the example, versus the 254,700 Coin and 36 modules from three Deluxe Collectors. When both daily bonuses are exhausted, the guide lists approximately 4,243 vs 2,830 Coin/AP (Fleet vs Collector). Example discoverer payout: 382,100 Galactic Coin, 43,750 Food, 52 Small Component Modules, 48 Collector Orders, and a 40% chance of 100 Credits. Chance and discoverer payouts must not be added to guaranteed participant loot. A historical Exchange Shop price of 150 Collector Orders buys 100 AP, or 225 minutes of Universal speed-ups at 10 Orders per 15 min, or 200,000 Coin at 3 Orders per 4,000. Check current stock and prices.",
       "server_verified": false,
       "missing_fields": [
         "target-specific current yields"
@@ -539,7 +618,26 @@
       "example_three_collectors_coin": 254700,
       "example_one_fleet_coin": 382000,
       "example_three_collectors_small_modules": 36,
-      "example_one_fleet_small_modules": 52
+      "example_one_fleet_small_modules": 52,
+      "example_fleet_kill_only": {
+        "ap": 30,
+        "coin": 127300,
+        "small_modules": 17
+      },
+      "example_discoverer": {
+        "coin": 382100,
+        "food": 43750,
+        "small_modules": 52,
+        "collector_orders": 48,
+        "credits_chance_percent": 40,
+        "credits_if_awarded": 100
+      },
+      "example_exchange": {
+        "collector_orders_budget": 150,
+        "ap_alternative": 100,
+        "universal_speedup_minutes_alternative": 225,
+        "galactic_coin_alternative": 200000
+      }
     },
     {
       "id": "event.top100",
@@ -560,9 +658,10 @@
       "verification": "community_unverified",
       "sources": [
         "top",
-        "topold"
+        "topold",
+        "calendar"
       ],
-      "detail": "Sample stages: development, recruitment, hunting or technology/crew, flagship upgrades, mixed preparation, late competition. A community capture awards 16 points per eligible speedup minute, 1,200 per eligible Venturous Memory, 8,000 for a qualifying Lv.1–10 Tribute Vessel rally reward and 2,000 for Lv.51–60 minions. These are sample rates, not universal; day 3 and final objectives vary. Use the live Points screen.",
+      "detail": "Sample stages: development, recruitment, hunting or technology/crew, flagship upgrades, mixed preparation, late competition. A community capture awards 16 points per eligible speedup minute, 1,200 per eligible Venturous Memory, 8,000 for a qualifying Lv.1–10 Tribute Vessel rally reward and 2,000 for Lv.51–60 minions. These are sample rates, not universal; day 3 and final objectives vary. Use the live Points screen. FGF Deck displays sample Development First reward chests at 52,000, 120,000 and 280,000 points; War Preparation has example chests at 55,000, 360,000 and 820,000. To estimate required eligible speedups, subtract current points from the target and divide by the active rate, rounding up to a whole minute if needed. Example: at 274,000 aiming for 280,000 and 16 points/minute, the gap is 6,000; 375 minutes (6h 15m). One eligible 8,000-point Tribute rally corresponds to 500 minutes (8h 20m) at that rate. Points screens and day titles vary; rewards are not guaranteed. The event calendar uses UTC and may contain different overlapping events by server. Confirm the full stage start/end and scoring screen.",
       "server_verified": false,
       "missing_fields": [
         "current stage list",
@@ -571,7 +670,23 @@
       "observed_speedup_points_per_minute": 16,
       "observed_venturous_memory_points": 1200,
       "observed_eligible_tribute_points": 8000,
-      "observed_lv51_60_minion_points": 2000
+      "observed_lv51_60_minion_points": 2000,
+      "observed_development_chest_points": [
+        52000,
+        120000,
+        280000
+      ],
+      "observed_war_preparation_chest_points": [
+        55000,
+        360000,
+        820000
+      ],
+      "example_speedup_gap": {
+        "starting_points": 274000,
+        "target_points": 280000,
+        "points_per_minute": 16,
+        "minutes_required": 375
+      }
     },
     {
       "id": "event.top100_s2",
@@ -586,9 +701,11 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "patch"
+        "patch",
+        "patch_dec15",
+        "dec15_mirror"
       ],
-      "detail": "Once a server joins Season 2, the following cycle matches traders against three other servers. Additional scoring includes weapon-related quests, Deliverer Arks and recycled flagship blueprints; Prismatic Core scoring increases. Gram-only blueprint rewards change to flagship blueprint choice chests, and computational component rewards are added.",
+      "detail": "Once a server joins Season 2, the following cycle matches traders against three other servers. Additional scoring includes weapon-related quests, Deliverer Arks and recycled flagship blueprints; Prismatic Core scoring increases. Gram-only blueprint rewards change to flagship blueprint choice chests, and computational component rewards are added. The December 15, 2026 hot-update notice reiterates that these Season 2 changes apply from the next cycle after entry, not immediately to all servers. Exact new point rates are not disclosed.",
       "server_verified": false,
       "missing_fields": [
         "exact current scoring",
@@ -612,7 +729,7 @@
       "sources": [
         "trial"
       ],
-      "detail": "The observed event permits one difficulty choice per run; finishing all 28 levels unlocks the following difficulty next time. Assuming 21 regular fights at 10 AP and seven elite fights at 30 AP, the full run costs 420 AP; through level 24 it costs 360 AP under the same assumptions. Check your fight costs and allow extra attempts. Community reward captures show four gold universal fragments for Difficulty I and five for II; III shows seven through level 24.",
+      "detail": "The observed event permits one difficulty choice per run; finishing all 28 levels unlocks the following difficulty next time. Assuming 21 regular fights at 10 AP and seven elite fights at 30 AP, the full run costs 420 AP; through level 24 it costs 360 AP under the same assumptions. Check your fight costs and allow extra attempts. Community reward captures show four gold universal fragments for Difficulty I and five for II; III shows seven through level 24. FGF Deck's Difficulty I and II captures show eight and ten Epic universal fragments at level 16 respectively. Difficulty III shows two Legendary universal fragments at level 16 and five at level 24, seven total; level 28 gives 27 Deep Space Beacons in that example. Difficulty IX and X each show six gold universal fragments at level 16; the full-track totals are not established. Do not infer the missing difficulties or exact placement of I/II Legendary fragments. Check the Solo track before choosing difficulty.",
       "server_verified": false,
       "missing_fields": [
         "current difficulty reward tables",
@@ -627,6 +744,28 @@
         "I": 4,
         "II": 5,
         "III": 7
+      },
+      "observed_difficulty_examples": {
+        "I": {
+          "level16_epic_universal": 8,
+          "full_track_legendary_universal": 4
+        },
+        "II": {
+          "level16_epic_universal": 10,
+          "full_track_legendary_universal": 5
+        },
+        "III": {
+          "level16_legendary_universal": 2,
+          "level24_legendary_universal": 5,
+          "full_track_legendary_universal": 7,
+          "level28_deep_space_beacons": 27
+        },
+        "IX": {
+          "level16_legendary_universal": 6
+        },
+        "X": {
+          "level16_legendary_universal": 6
+        }
       }
     },
     {
@@ -644,7 +783,7 @@
       "sources": [
         "calendar"
       ],
-      "detail": "Observed Solo checkpoints at 1.2M, 2.4M and 4.8M points show 5, 10 and 20 Lily Fragments respectively. Guild and Solo have separate progress. Eligible commissions and upgrade actions may score on both tracks; verify via the Points information on each tab.",
+      "detail": "Observed Solo checkpoints at 1.2M, 2.4M and 4.8M points show 5, 10 and 20 Lily Fragments respectively. Guild and Solo have separate progress. Eligible commissions and upgrade actions may score on both tracks; verify via the Points information on each tab. The separate Commerce Guild track shows sample thresholds at 7.2M, 14.4M and 27M shared points; item quantities were not given for those examples. A rate example of 25 points per eligible speedup minute produces 15,000 points in ten hours. The same eligible commission can contribute on both tracks when each Points screen lists it; check the current rules rather than assuming rewards are pooled.",
       "server_verified": false,
       "missing_fields": [
         "current rewards",
@@ -663,7 +802,13 @@
           "points": 4800000,
           "lily_fragments": 20
         }
-      ]
+      ],
+      "observed_guild_milestone_points": [
+        7200000,
+        14400000,
+        27000000
+      ],
+      "observed_speedup_points_per_minute": 25
     },
     {
       "id": "event.crime",
@@ -699,9 +844,11 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "calamity"
+        "calamity",
+        "calamity_detail",
+        "calamity_scoring"
       ],
-      "detail": "Reported server-wide damage challenge with 16 rounds, eight daily starting at reset at three-hour intervals, lasting 20 minutes per round. Rewards include Cocoon fragments and modules.",
+      "detail": "Reported server-wide damage challenge with 16 rounds, eight daily starting at reset at three-hour intervals, lasting 20 minutes per round. Rewards include Cocoon fragments and modules. Older gameplay and community guides distinguish the highest single-round damage for leaderboard ranking from cumulative event damage milestones. Historical examples include 3- and 5-ship defeat reward checkpoints in a round, ten ships/waves per round, and a reward chain reaching 500M damage. [FR] Infinity reports location-specific damage that does not combine across portals and no separate placement reward for leaderboard rank in the older version. These are community claims; verify current ranking, kill requirements and reward preview.",
       "server_verified": false,
       "missing_fields": [
         "current schedule and reward tiers"
@@ -709,7 +856,13 @@
       "reported_rounds": 16,
       "reported_rounds_per_day": 8,
       "reported_interval_hours": 3,
-      "reported_round_minutes": 20
+      "reported_round_minutes": 20,
+      "reported_waves_per_round": 10,
+      "historical_ship_defeat_checkpoints": [
+        3,
+        5
+      ],
+      "historical_demonstrated_damage_milestone": 500000000
     },
     {
       "id": "event.kaboom",
@@ -746,9 +899,10 @@
       "verification": "officially_documented",
       "sources": [
         "patch",
-        "patch2"
+        "patch2",
+        "release_mirror2"
       ],
-      "detail": "Developer notes specify that equal robot kill counts are ordered by completion time. Amusement Park Defense was announced as a ground-combat event alternating with Kaboom on Sunday–Monday, first tested on servers 1001–1016. Do not assume identical ranking or rewards.",
+      "detail": "Developer notes specify that equal robot kill counts are ordered by completion time. Amusement Park Defense was announced as a ground-combat event alternating with Kaboom on Sunday–Monday, first tested on servers 1001–1016. Do not assume identical ranking or rewards. Version 1.1.189 (December 2, 2026) added automatic casting of Main Champion abilities in Amusement Park Defense. This does not establish identical rules to Kaboom or current availability for #1130.",
       "server_verified": false,
       "missing_fields": [
         "current server availability",
@@ -773,9 +927,10 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "dominance"
+        "dominance",
+        "frontline_rollout"
       ],
-      "detail": "The community guide describes a conquest event centered on Xarnas (level 9). The winning guild's leader becomes Trader Prince and can allocate titles. Reported Research Counselor: +20% research speed, +10% building speed; Construction Counselor: +20% building, +10% research; Military Counselor: +20% shipbuilding, +5% resistance. Activate a title before starting the relevant task. Title availability and queue arrangements depend on the server.",
+      "detail": "The community guide describes a conquest event centered on Xarnas (level 9). The winning guild's leader becomes Trader Prince and can allocate titles. Reported Research Counselor: +20% research speed, +10% building speed; Construction Counselor: +20% building, +10% research; Military Counselor: +20% shipbuilding, +5% resistance. Activate a title before starting the relevant task. Title availability and queue arrangements depend on the server. Developer release notes added event points for eligible PvP battles in level 9 systems while Paths to Dominance is active. The exact scoring rate and current conditions are not specified.",
       "server_verified": false,
       "missing_fields": [
         "live title buffs",
