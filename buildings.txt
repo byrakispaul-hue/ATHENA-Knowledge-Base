@@ -218,3 +218,6 @@ https://murpo.com/news/core-35-arrives
 https://fgfwiki.com/en/guides/fusion-seed-guide
 https://www.studocu.com/row/document/indian-school-wadi-kabir-international/english/foundation-galactic-frontier-new-research-building-costs-2026/177073955
 https://topgamestrategies.com/guide/foundation-galactic-frontier-troops-army-building-guide
+
+REPAIR CABIN PRODUCTION AND STORAGE
+DonatMania historical v1.1.233 chart: one Level 30 Repair Cabin produces 2,088 Repair Modules/hour, holds 150,336 modules; 24 hours at uninterrupted base rate = 50,112. Level 20 produces 1,728/hour, storage 124,416. For every listed L1–30 row, storage divided by base hourly output = 72 hours (3 days). A theoretical empty-to-full fill time with no withdrawals, modifiers, restrictions or interruptions; not a guaranteed offline cap or time to repair a fleet. Live research, crew, power and stock may change the result. Source: https://donatmania.com/wiki/foundation-galactic-frontier/ship/remontnyy-otsek (historical stored chart; not live verified for #1130; re-open unavailable during this pass).
