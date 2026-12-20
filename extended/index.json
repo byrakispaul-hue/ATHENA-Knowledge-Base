@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.8.0",
+  "catalog_version": "0.8.1",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1847,7 +1847,17 @@
             "scarab craft",
             "erebus 67",
             "misfortune",
-            "scarab"
+            "scarab",
+            "tier 5 ionic combat craft",
+            "tier 5 ion combat craft",
+            "tier 5 beam combat craft",
+            "tier 5 kinetic combat craft",
+            "t5 ionic combat craft",
+            "t5 ion combat craft",
+            "t5 beam combat craft",
+            "t5 kinetic combat craft",
+            "tier 5 ionic craft",
+            "tier 5 ion craft"
           ]
         },
         {
