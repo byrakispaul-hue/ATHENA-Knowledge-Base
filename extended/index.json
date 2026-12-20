@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.8.1",
+  "catalog_version": "0.9.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -2022,6 +2022,276 @@
             "tribute",
             "speed up|speedup|shipbuilding",
             "rally|vessel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planets-territory",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/planets-territory.json",
+      "topic": "Planet Ports, Star Ports and territory",
+      "entities": [
+        {
+          "id": "territory.home_settlement",
+          "terms": [
+            "home port settlement",
+            "set home port",
+            "change home port",
+            "heimathafen",
+            "λιμανι βασης"
+          ]
+        },
+        {
+          "id": "territory.home_recall",
+          "terms": [
+            "home port teleport",
+            "home port recall charges",
+            "recall charge regeneration",
+            "trader commissions refresh"
+          ]
+        },
+        {
+          "id": "territory.neutral",
+          "terms": [
+            "neutral port",
+            "neutral ports",
+            "neutral planetary port",
+            "neutrale hafen",
+            "ουδετερα λιμανια"
+          ]
+        },
+        {
+          "id": "territory.planet_benefits",
+          "terms": [
+            "planet port benefits",
+            "planetary port benefits",
+            "planet ownership",
+            "owning a planet",
+            "planet conquest benefits",
+            "planetenbesitz",
+            "οφελη πλανητη",
+            "κατοχη πλανητη"
+          ]
+        },
+        {
+          "id": "territory.home_buffs",
+          "terms": [
+            "home port buffs",
+            "home port bonuses",
+            "home port trade attempts",
+            "home port building speed",
+            "heimathafen bonus"
+          ]
+        },
+        {
+          "id": "territory.capacity",
+          "terms": [
+            "port ownership limit",
+            "port capacity",
+            "maximum ports",
+            "guild port limit",
+            "planet port capacity",
+            "star port capacity"
+          ]
+        },
+        {
+          "id": "territory.settlers",
+          "terms": [
+            "settling limit",
+            "settlement capacity",
+            "port settlement limit",
+            "settler limit",
+            "players per port"
+          ]
+        },
+        {
+          "id": "territory.declaration",
+          "terms": [
+            "port war declaration",
+            "declare war on a port",
+            "declare war on a star port",
+            "declare war on a planet port",
+            "port occupation requirements",
+            "first planet port",
+            "level 1 planet port"
+          ]
+        },
+        {
+          "id": "territory.battle",
+          "terms": [
+            "port battle",
+            "port occupation battle",
+            "fortress hp",
+            "port final blow",
+            "port assault window"
+          ]
+        },
+        {
+          "id": "territory.protection",
+          "terms": [
+            "port protection",
+            "port shield",
+            "lose a port",
+            "losing a planet port"
+          ]
+        },
+        {
+          "id": "territory.rewards",
+          "terms": [
+            "port occupation rewards",
+            "first occupation rewards",
+            "port participation rewards",
+            "port resource earnings"
+          ]
+        },
+        {
+          "id": "territory.star_trade",
+          "terms": [
+            "star port trade bonus",
+            "star port benefits",
+            "star port home port",
+            "star port settlement",
+            "sternhafen bonus"
+          ]
+        },
+        {
+          "id": "territory.halo",
+          "terms": [
+            "stellar halo bonus",
+            "stellar halo bonuses",
+            "stellar halo level",
+            "stellar halo buff",
+            "stellar halo",
+            "stellare halo"
+          ]
+        },
+        {
+          "id": "territory.overlord",
+          "terms": [
+            "overlord system",
+            "overlord bonus",
+            "overlord positions",
+            "overlord nomination",
+            "overlord"
+          ]
+        },
+        {
+          "id": "territory.garrison",
+          "terms": [
+            "port garrison",
+            "garrisoned fleets",
+            "garrison defense bonus",
+            "port defense bonus"
+          ]
+        },
+        {
+          "id": "territory.claim",
+          "terms": [
+            "trade network events",
+            "claim port rewards",
+            "guild ports claim"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "territory.home_settlement",
+          "all": [
+            "home port|heimathafen|λιμανι βασης",
+            "settle|choose|select|change|set|how many|install|ansiedel|εγκαταστ|επιλεξ"
+          ]
+        },
+        {
+          "id": "territory.home_recall",
+          "all": [
+            "home port|heimathafen",
+            "recall|teleport|respawn|commission|recharge|zuruckruf|ανακλη"
+          ]
+        },
+        {
+          "id": "territory.planet_benefits",
+          "all": [
+            "planet port|planetary port|planet|planetar|πλανητ",
+            "benefit|advantage|own|reward|income|vorteil|οφελ|πλεονεκτ"
+          ]
+        },
+        {
+          "id": "territory.home_buffs",
+          "all": [
+            "home port|heimathafen|λιμανι βασης",
+            "level|tier|bonus|trade attempts|building speed|daily reward|stufe|επιπεδ|μπονους"
+          ]
+        },
+        {
+          "id": "territory.capacity",
+          "all": [
+            "planet port|star port|ports|hafen",
+            "how many|maximum|max|capacity|hold|limit|kapazitat|ποσα|οριο"
+          ]
+        },
+        {
+          "id": "territory.settlers",
+          "all": [
+            "port|hafen|λιμαν",
+            "settlers|players can settle|settle in one|settling limit|200 players|150 players"
+          ]
+        },
+        {
+          "id": "territory.declaration",
+          "all": [
+            "port|planet|hafen|πλανητ",
+            "declare war|declaration|prerequisite|conquer|occupy|requirements|krieg erklar|καταληψ|προυποθ"
+          ]
+        },
+        {
+          "id": "territory.battle",
+          "all": [
+            "port|planet|fortress|hafen",
+            "final blow|last hit|who wins|most damage|one hour|battle time|assault|siegt|τελευταιο.*χτυπ"
+          ]
+        },
+        {
+          "id": "territory.protection",
+          "all": [
+            "port|planet",
+            "protection|shield|protected|lose control|schut|προστασ"
+          ]
+        },
+        {
+          "id": "territory.rewards",
+          "all": [
+            "port|planet",
+            "first occupation|participation reward|claim resource|occupation reward|belohnung|ανταμοιβ"
+          ]
+        },
+        {
+          "id": "territory.star_trade",
+          "all": [
+            "star port|sternhafen",
+            "trade|bonus|benefit|home port|settle|handel|εμπορ"
+          ]
+        },
+        {
+          "id": "territory.halo",
+          "all": [
+            "star port|sternhafen",
+            "halo|atk|int|def|combat buff"
+          ]
+        },
+        {
+          "id": "territory.garrison",
+          "all": [
+            "port|garrison",
+            "garrison|defense",
+            "war frenzy|defense bonus|defence bonus|rejoin"
+          ]
+        },
+        {
+          "id": "territory.claim",
+          "all": [
+            "home port|planet port|guild port",
+            "daily reward|claim|collect",
+            "where|how|claim|collect"
           ]
         }
       ]
