@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Port Raid and Port Parade Events",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Port Raid ground combat and historical Port Parade Race event; distinct from territory occupation Port Wars.",
+  "verification_labels": {
+    "developer_attributed": "Developer material republished by another website; not live verified.",
+    "community_unverified": "Community information; not verified on Server #1130."
+  },
+  "sources": {
+    "clash": {
+      "kind": "community_guide",
+      "title": "Clashiverse — ground combat champion guide (January 15, 2026)",
+      "url": "https://clashiverse.com/foundation-galactic-frontie-ground-attack/",
+      "checked_at": "2026-12-20"
+    },
+    "wiki": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Wiki — Best Ground Team",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/heroes/foundation-galactic-frontier-best-ground-team",
+      "checked_at": "2026-12-20"
+    },
+    "deck": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Snakebite comprehensive guide",
+      "url": "https://fgfdeck.com/guides/snakebite",
+      "checked_at": "2026-12-20"
+    },
+    "ground": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Ground Combat Guide",
+      "url": "https://fgfdeck.com/guides/ground-combat",
+      "checked_at": "2026-12-20"
+    },
+    "nov17": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation — November 17, 2026 update notice (archived official post)",
+      "url": "https://imginn.com/p/DfzhTCkmW60/",
+      "checked_at": "2026-12-20"
+    },
+    "nov27": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — November 2026 Developer Feedback (November 27)",
+      "url": "https://murpo.com/news/klara-dev-feedback-e0a62366a2d9dd676843",
+      "checked_at": "2026-12-20"
+    },
+    "nyx": {
+      "kind": "community_guild_report",
+      "title": "Nyx — Late October anniversary event summary, Server 1228",
+      "url": "https://www.nyxguild.com/news/oct-20-weapon-pass",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "portevent.assault",
+      "name": "Port Raid Commerce Guild Assault window",
+      "aliases": [
+        "port raid",
+        "port raid assault",
+        "commerce guild assault",
+        "guild assault window",
+        "port raid damage bonus",
+        "port commander"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "clash",
+        "wiki",
+        "deck"
+      ],
+      "detail": "Two community guides describe a guild-scheduled Assault window lasting 45 minutes, during which damage is enhanced. Coordinate participation and inspect the active buff before committing an attempt. The exact damage multiplier, cooldown, and attempt limits are not established.",
+      "reported_assault_duration_minutes": 45,
+      "kind": "port_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "portevent.armor",
+      "name": "Port Commander armor break duration",
+      "aliases": [
+        "port raid",
+        "port commander",
+        "port commander armor",
+        "port commander armour",
+        "port commander defense",
+        "port commander defence",
+        "port raid armor break",
+        "port raid armour break"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "clash",
+        "wiki",
+        "deck"
+      ],
+      "detail": "Community guides describe collective damage milestones breaking the Port Commander's armor and applying a defense debuff for three minutes. A suggested approach is to time ground-squad damage during both the Assault buff and armor break. The exact milestone thresholds and debuff magnitude are not documented.",
+      "reported_armor_break_debuff_minutes": 3,
+      "kind": "port_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "portevent.squad",
+      "name": "Port Raid ground squad strategy",
+      "aliases": [
+        "port raid team",
+        "port raid squad",
+        "port raid champions",
+        "port raid formation",
+        "port raid best team",
+        "port commander squad"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck",
+        "ground"
+      ],
+      "detail": "Community strategy recommends a ground squad built for concentrated damage against the Port Commander. Consider applying vulnerability before the largest damage skill, and coordinate attempts with the armor-break window. Use the actual encounter readout and existing champion levels; no universal optimal lineup or precise damage multiplier is verified.",
+      "kind": "port_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "portevent.notifications",
+      "name": "Port Raid guild notification changes",
+      "aliases": [
+        "port raid notifications",
+        "port raid messages",
+        "port raid chat",
+        "port raid spam",
+        "port commander defense is broken"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "nov17",
+        "nov27"
+      ],
+      "detail": "The November 17, 2026 hot-update announcement reported a cap on Port Raid chat messages in the Commerce Guild channel. The November 27 developer feedback reported that repeated defense-break messages flooding guild chat had been fixed, while scrolling notices were still being reviewed. The actual message cap is not disclosed.",
+      "kind": "port_event_mechanic",
+      "server_verified": false
+    },
+    {
+      "id": "portevent.parade",
+      "name": "Port Parade Race past structure and proposed quest skipping",
+      "aliases": [
+        "port parade race",
+        "port parade",
+        "parade race",
+        "port parade stops",
+        "port parade skip",
+        "skip port parade quests"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "nov27",
+        "nyx"
+      ],
+      "detail": "November 27, 2026 developer feedback acknowledged that an incomplete stop requirement could block later stops in Port Parade Race. Skipping particular quests was described as a possible future improvement, not an implemented feature. A community anniversary report for Server 1228 described 18 stops with quests and ranking rewards; do not assume the same count in later runs.",
+      "community_reported_anniversary_stops": 18,
+      "skip_quests_confirmed": false,
+      "kind": "port_event_mechanic",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Port Raid current scoring, reward table, damage multiplier, attempt limits and cooldown",
+    "Port Parade current schedule and confirmed skip functionality"
+  ]
+}
