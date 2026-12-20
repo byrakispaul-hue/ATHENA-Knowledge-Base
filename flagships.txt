@@ -1,4 +1,4 @@
-ATHENA Knowledge Base v0.2 | Flagships
+ATHENA Knowledge Base v0.3 | Flagships
 Game: Foundation: Galactic Frontier
 Updated: 2026-12-20
 Status: Mixed developer and community references. Verify current in-game statistics.
@@ -104,7 +104,7 @@ Rank 4: 600
 Rank 5: 800
 Rank 6: 1200
 
-Reported cumulative requirement: 3300 blueprints.
+Reported cumulative requirement: 3300 blueprints. Each rank cost is the reported incremental cost. From attained Rank 2 to Rank 4: 400 + 600 = 1000. From attained Rank 3 to Rank 6: 600 + 800 + 1200 = 2600. These are conditional estimates based on the community table, not a universal or live-confirmed price.
 
 This is a community example, not a confirmed universal cost table for every flagship. Verify requirements before spending resources.
 
@@ -147,7 +147,23 @@ Check current breakthrough conditions in-game.
 
 There is no universally best flagship for every player.
 
-11. SOURCES
+11. FLAGSHIP LEVEL AND CRAFT CAPACITY
+
+Flagship level cannot exceed Energy Core level. The official Epoch of Fusion Seed guide confirms that Fusion Power Systems unlocks Energy Core level 35; each full Core level from 31 through 35 raises the Flagship level cap by one. DonatMania reports matching caps for Core levels 1 through 30. Flagship upgrades consume Galactic Coins; no reliable exact per-level coin cost table is established. Energy Core construction costs (Metal, Water and later Fusion Seed building stages) are separate, as are hull promotion blueprint costs and component upgrades.
+
+Combat Craft capacity according to the Chinese regional publisher guide (2026-06-30):
+Flagship Lv 1–2: 2 craft
+Lv 3–4: 3
+Lv 5–6: 4
+Lv 7–8: 5
+Lv 9–10: 6
+Lv 11–12: 7
+Lv 13–15: 8
+Lv 16–17: 9
+Lv 18 and above: 10 (as stated in that guide).
+Capacity refers to carried fleet craft, not Hangar storage or production. The Chinese regional guide also describes four ability slots, two initially available and two unlocked through hull blueprint promotion, with additional effects and attributes. It names the management terminal unlock milestone as 反攻行动 2-3; the English client label and exact promotion ranks are not verified. These regional values and rules are not live-verified on international Server #1130. No later-level international craft capacity or bonus table is established.
+
+12. SOURCES
 
 Flagship Guide:
 https://fgfwiki.com/en/flagships
@@ -185,7 +201,19 @@ https://topgamestrategies.com/guide/foundation-galactic-frontier-equipment-gear-
 July 28, 2026 patch notes (republished):
 https://murpo.com/news/patch-notes-28-07-2026
 
-12. ACCURACY NOTES
+Official Epoch of Fusion Seed guide:
+https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue
+
+DonatMania Energy Core table:
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/energoyadro
+
+GameWith Japanese launch report (official-site hosted, sponsored report):
+https://www.foundation.game/ja/news/gamewith%E5%AE%87%E5%AE%99sf%E6%88%A6%E7%95%A5rpg%E9%8A%80%E6%B2%B3%E9%85%8D%E4%BF%A1%E9%96%8B%E5%A7%8B
+
+Chinese regional publisher flagship guide (regional applicability only):
+https://jidi.haowancheng.cn/news/%E7%B2%BE%E5%93%81%E6%94%BB%E7%95%A5-%E6%97%97%E8%88%B0%E5%85%A5%E9%97%A8%E5%85%A8%E6%96%B9%E4%BD%8D%E8%A7%A3%E6%9E%90
+
+13. ACCURACY NOTES
 
 Community guides may contain outdated or conflicting information.
 
