@@ -116,6 +116,8 @@ The Core Component determines damage style.
 
 Other components improve combat attributes.
 
+Community equipment examples (verify tooltips): three matching Epic Kinetic pieces provide +10% to the applicable combat attribute for Kinetic units; three matching Legendary Atlas MK2 pieces provide +20% ATK, DEF and INT to Kinetic formation units, and five qualifying pieces add 10 Fleet Command Points. Do not assume identical numeric bonuses for other families. Slots: Control Cube, Railgun, Omni Radar, Composite Armor and Thruster. Recorded Legendary families: Atlas MK2 (Kinetic), Galaxy Zero (Beam), Thor Gen6 (Ion).
+
 Choose components according to:
 - Flagship ability scaling.
 - Champion compatibility.
@@ -126,6 +128,8 @@ Choose components according to:
 9. PRISMATIC CORES AND BREAKTHROUGHS
 
 Prismatic Cores are used for component Empowerment. Ordinary Breakthrough is distinct. An older wiki describes a 4% starting chance and a 40th-attempt guarantee for an unspecified chance-based upgrade cycle; do not apply this as a universal guarantee. Use stage-specific Empowerment tables and the current in-game guarantee counter.
+
+The developer-attributed July 28, 2026 patch notes report level 70 component availability at server age 27 weeks and a Quick Craft feature. Potent Empowerment unlocks for the individual component at +6; a Catalyst Device allows using multiple Prismatic Cores in one attempt for extra Luck. Exact costs and odds are not established.
 
 A balanced progression strategy is to improve several flagships through stages 3, 6 and 9 rather than exhausting resources on one ship.
 
@@ -174,6 +178,12 @@ https://fgfdeck.com/guides/fleet-formations
 
 FGF Deck Valor Shop:
 https://fgfdeck.com/guides/valor-shop
+
+Equipment guide (community):
+https://topgamestrategies.com/guide/foundation-galactic-frontier-equipment-gear-guide
+
+July 28, 2026 patch notes (republished):
+https://murpo.com/news/patch-notes-28-07-2026
 
 12. ACCURACY NOTES
 
