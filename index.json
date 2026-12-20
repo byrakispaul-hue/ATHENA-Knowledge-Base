@@ -1,5 +1,5 @@
 {
-  "version": "0.4",
+  "version": "0.5",
   "language": "en",
   "files": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "file": "events.txt",
-      "topics": "Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards",
+      "topics": "Events, SvS, GvG, Dominion Warzone, Shadowfront, Operation Blackout, Trade Route Defense, Arms Race, Top 100 Traders, United Frontline, Crime Hunt, Calamity, Starry Recruitment, Kaboom, Battle Trial, Dominance, Commerce Guild Duel League, event rewards, Aromabloom Trade War, seasonal objectives, Season 2 rewards, season settlement",
       "status": "community_unverified"
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "file": "buildings.txt",
-      "topics": "Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed",
+      "topics": "Buildings, construction, HQ, core, queues, Crew Cabins, Cargo Holds, Repair Cabins, Research Office, building priorities, construction speed, Electromagnetic Shield Tower, Ore Refinery, seasonal building removal",
       "status": "community_unverified"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "file": "resources.txt",
-      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers",
+      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources",
       "status": "community_unverified"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "file": "planets.txt",
-      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion",
+      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset",
       "status": "community_unverified"
     },
     {
