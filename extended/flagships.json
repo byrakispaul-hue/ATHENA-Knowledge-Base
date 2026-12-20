@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Flagship Knowledge",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary_staged_not_connected",
+  "scope": "Supplementary ship and mechanic records; preserves original flagships.txt. Not an exhaustive ship roster or current Server #1130 verification.",
+  "verification_labels": {
+    "officially_documented": "Developer-documented; current server availability or values may differ.",
+    "community_unverified": "Community material; check the current client.",
+    "community_cross_referenced": "Consistent across distinct community guides; not official confirmation."
+  },
+  "sources": {
+    "official_fleet": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Mastering Fleet Power",
+      "url": "https://www.foundation.game/en/news/official-guide-mastering-fleet-power",
+      "checked_at": "2026-12-20"
+    },
+    "official_launch": {
+      "kind": "developer_announcement",
+      "title": "FunPlus — Steam launch announcement",
+      "url": "https://steamcommunity.com/app/4223760/?l=english",
+      "checked_at": "2026-12-20",
+      "note": "Launch promotion context, not a guarantee of current eligibility."
+    },
+    "official_app": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "wiki_flagships": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Flagships",
+      "url": "https://fgfwiki.com/en/flagships",
+      "checked_at": "2026-12-20",
+      "note": "Incomplete fields and possible inconsistencies; not a current exhaustive roster."
+    },
+    "wiki_gungnir": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Gungnir",
+      "url": "https://fgfwiki.com/en/guides/gungnir-guide",
+      "checked_at": "2026-12-20",
+      "note": "Community strategy attributed to Server #1003; maximum-upgrade context."
+    },
+    "wiki_promotion": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Flagship promotion",
+      "url": "https://foundationgalacticfrontierguides.wiki/fleet/foundation-galactic-frontier-flagship-promotion",
+      "checked_at": "2026-12-20",
+      "note": "No official promotion cost table established; summarizes community Gram video."
+    },
+    "wiki_cores": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Prismatic Cores",
+      "url": "https://fgfwiki.com/en/guides/prismatic-cores",
+      "checked_at": "2026-12-20"
+    },
+    "deck_valor": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Valor Shop",
+      "url": "https://fgfdeck.com/guides/valor-shop",
+      "checked_at": "2026-12-20",
+      "note": "Historical shop example; not guaranteed current price or stock."
+    }
+  },
+  "records": [
+    {
+      "id": "flagship.gram",
+      "kind": "flagship",
+      "name": "Gram",
+      "aliases": [
+        "Gram flagship",
+        "Relentless Strike",
+        "Blitz Assault",
+        "Get the Jump",
+        "Ship Killer"
+      ],
+      "claims": [
+        {
+          "field": "combat_role",
+          "value": "Sustained combat and energy-oriented champion support; commonly progressed early.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_flagships",
+            "wiki_promotion"
+          ]
+        },
+        {
+          "field": "relentless_strike",
+          "value": "A community video summary describes healing and champion energy regeneration with INT scaling. Another community guide describes repeated strikes; exact current effect is unresolved.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_promotion",
+            "wiki_flagships"
+          ],
+          "scope": "Do not combine the effects as confirmed or assign an unlock rank."
+        },
+        {
+          "field": "blitz_assault",
+          "value": {
+            "reported_movement_speed_bonus_percent": 15
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_promotion"
+          ],
+          "scope": "Unlock rank and current multiplier not verified."
+        },
+        {
+          "field": "get_the_jump",
+          "value": "Reported passive improvements to combat attributes; exact values unknown.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_promotion"
+          ]
+        },
+        {
+          "field": "ship_killer",
+          "value": "Reported anti-ship damage passive; exact rank and value unknown.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_flagships"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "current full ability descriptions",
+        "exact stat coefficients",
+        "promotion-specific requirements",
+        "level and rank unlock table"
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "flagship.opportunity",
+      "kind": "flagship",
+      "name": "Opportunity",
+      "aliases": [
+        "Opportunity flagship",
+        "Opportunity ship"
+      ],
+      "claims": [
+        {
+          "field": "role",
+          "value": "Trading and attack-oriented fleet use. Community guide reports cargo and trading advantages and weaker defensive capability.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_flagships"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "named abilities and rank unlocks",
+        "exact cargo capacity",
+        "trade speed and ATK bonuses",
+        "ship-specific promotion costs"
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "flagship.demerzel",
+      "kind": "flagship",
+      "name": "Demerzel",
+      "aliases": [
+        "Demerzel flagship",
+        "Demerzel Star Flagship",
+        "Tactical Oppression"
+      ],
+      "claims": [
+        {
+          "field": "tactical_oppression",
+          "value": {
+            "promotion_rank": 1,
+            "effects": [
+              "enemy attack reduction",
+              "enemy intelligence reduction"
+            ]
+          },
+          "verification": "officially_documented",
+          "sources": [
+            "official_launch"
+          ],
+          "scope": "No exact debuff coefficient or duration specified."
+        },
+        {
+          "field": "launch_login_offer",
+          "value": {
+            "login_days": 8,
+            "reward": "Demerzel Star Flagship"
+          },
+          "verification": "officially_documented",
+          "sources": [
+            "official_launch"
+          ],
+          "scope": "Historical Steam launch offer; current eligibility not confirmed."
+        },
+        {
+          "field": "combat_role",
+          "value": "Community guide reports energy disruption and arena-related utility.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_flagships"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "exact ability coefficients",
+        "all later ranks and abilities",
+        "current acquisition method",
+        "ship-specific promotion costs"
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "flagship.gungnir",
+      "kind": "flagship",
+      "name": "Gungnir",
+      "aliases": [
+        "Gungnir flagship",
+        "Gungnir ship"
+      ],
+      "claims": [
+        {
+          "field": "unlock",
+          "value": {
+            "minimum_server_age_weeks": 27,
+            "documented_in_version": "1.1.67"
+          },
+          "verification": "officially_documented",
+          "sources": [
+            "official_app"
+          ],
+          "scope": "Relative server age; not a calendar date or direct verification of Server #1130."
+        },
+        {
+          "field": "energy_management",
+          "value": {
+            "additional_energy_per_rotation": 720,
+            "enemy_energy_recovery_reduction_points": 300
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_gungnir"
+          ],
+          "scope": "Community guide describes maximum-upgrade values only."
+        },
+        {
+          "field": "stacking_combat_bonus",
+          "value": {
+            "reported_max_percent": 25
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_gungnir"
+          ],
+          "scope": "The guide does not establish exact affected attribute or stacking formula."
+        },
+        {
+          "field": "combat_role",
+          "value": "Energy-oriented combat pacing and longer engagements.",
+          "verification": "community_unverified",
+          "sources": [
+            "wiki_gungnir"
+          ]
+        }
+      ],
+      "missing_fields": [
+        "official full ability list",
+        "rank-by-rank values",
+        "acquisition price",
+        "ship-specific blueprint costs"
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "flagship.core_styles",
+      "kind": "mechanic",
+      "topic": "Flagship core and damage styles",
+      "aliases": [
+        "core component",
+        "damage style",
+        "beam",
+        "kinetic",
+        "ionic",
+        "energy type",
+        "style counter"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official_fleet"
+      ],
+      "detail": "The equipped core selects the fleet damage style independently of the hull. A favorable style matchup grants a 5% damage bonus.",
+      "server_verified": false,
+      "damage_bonus_percent": 5,
+      "styles": [
+        "Beam",
+        "Kinetic",
+        "Ionic"
+      ]
+    },
+    {
+      "id": "flagship.promotion_cost_example",
+      "kind": "mechanic",
+      "topic": "Flagship promotion blueprint costs",
+      "aliases": [
+        "flagship blueprints",
+        "promotion rank",
+        "rank 6",
+        "upgrade cost",
+        "flagship promotion",
+        "blueprint requirements"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "wiki_flagships",
+        "wiki_promotion"
+      ],
+      "detail": "Community table; the separate promotion guide did not establish official exact requirements. Do not treat this table as confirmed for every ship or current server.",
+      "server_verified": false,
+      "examples": [
+        {
+          "rank": 1,
+          "blueprints": 100,
+          "cumulative_blueprints": 100
+        },
+        {
+          "rank": 2,
+          "blueprints": 200,
+          "cumulative_blueprints": 300
+        },
+        {
+          "rank": 3,
+          "blueprints": 400,
+          "cumulative_blueprints": 700
+        },
+        {
+          "rank": 4,
+          "blueprints": 600,
+          "cumulative_blueprints": 1300
+        },
+        {
+          "rank": 5,
+          "blueprints": 800,
+          "cumulative_blueprints": 2100
+        },
+        {
+          "rank": 6,
+          "blueprints": 1200,
+          "cumulative_blueprints": 3300
+        }
+      ],
+      "total_example_blueprints": 3300
+    },
+    {
+      "id": "flagship.daybreak",
+      "kind": "mechanic",
+      "topic": "Project Daybreak flagship rewards",
+      "aliases": [
+        "daybreak",
+        "flagship event",
+        "flagship blueprint rewards"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official_launch"
+      ],
+      "detail": "The Steam launch announcement described flagship and blueprint ranking rewards from this event.",
+      "server_verified": false,
+      "scope": "Historical announcement; current event schedule and reward quantities unknown."
+    },
+    {
+      "id": "flagship.component_sources",
+      "kind": "mechanic",
+      "topic": "Flagship components and acquisition",
+      "aliases": [
+        "flagship components",
+        "component upgrades",
+        "glory shop",
+        "ascendancy shrine",
+        "tribute vessel"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official_fleet"
+      ],
+      "detail": "Additional components boost ATK, DEF and INT. The developer identifies Glory Shop, Ascendancy Shrines and Tribute Vessels as acquisition routes.",
+      "server_verified": false
+    },
+    {
+      "id": "flagship.valor_component_blueprint",
+      "kind": "mechanic",
+      "topic": "Valor Shop Legendary Flagship Component Blueprint Choice Chest",
+      "aliases": [
+        "valor shop",
+        "component blueprint",
+        "legendary flagship component blueprint",
+        "blueprint choice chest"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "deck_valor"
+      ],
+      "detail": "Community guide shows a chest allowing selection of one Legendary component blueprint. Distinct from hull promotion blueprints.",
+      "server_verified": false,
+      "example": {
+        "currency": "Valor",
+        "cost": 400,
+        "selected_component_blueprints": 1
+      },
+      "scope": "Observed example, not guaranteed current offer."
+    },
+    {
+      "id": "flagship.breakthrough",
+      "kind": "mechanic",
+      "topic": "Flagship module breakthrough and Prismatic Cores",
+      "aliases": [
+        "prismatic cores",
+        "breakthrough",
+        "module breakthrough",
+        "pity",
+        "success rate"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "wiki_cores"
+      ],
+      "detail": "Community guide reports a 4% starting chance and a guarantee at attempt 40 for its described cycle; higher stages may differ.",
+      "server_verified": false,
+      "example": {
+        "initial_success_percent": 4,
+        "guarantee_attempt": 40
+      },
+      "scope": "Not verified in current game; do not assume all levels share these odds or costs."
+    },
+    {
+      "id": "flagship.champion_resonance",
+      "kind": "mechanic",
+      "topic": "Matching champion fleet synergy",
+      "aliases": [
+        "champion synergy",
+        "champion resonance",
+        "matching champions",
+        "fleet bonus"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "official_fleet"
+      ],
+      "detail": "Matching champion energy styles grant fleet attribute bonuses.",
+      "server_verified": false,
+      "examples": [
+        {
+          "matching_champions": 2,
+          "bonus_percent": 10
+        },
+        {
+          "matching_champions": 3,
+          "bonus_percent": 20
+        }
+      ],
+      "attributes": [
+        "ATK",
+        "DEF",
+        "INT"
+      ]
+    }
+  ],
+  "missing": [
+    "Complete ship roster verified in current game",
+    "Exact level-by-level and rank-by-rank ship statistics",
+    "Exact costs for each ship and each module",
+    "Server #1130 in-game verification"
+  ]
+}
