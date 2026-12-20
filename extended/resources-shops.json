@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.5.0",
+  "dataset_version": "0.6.0",
   "dataset": "ATHENA Resources and Shops",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -188,6 +188,37 @@
       "kind": "community_guide",
       "title": "FGF Wiki — Home Port Self-Repair (Snakebite, Server #1003)",
       "url": "https://fgfwiki.com/en/guides/home-port-repair",
+      "checked_at": "2026-12-20"
+    },
+    "inventory_patch": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — September 22, 2026 patch notes, item information changes",
+      "url": "https://murpo.com/news/klara-game-news-da5d638bc6a072319b59",
+      "checked_at": "2026-12-20"
+    },
+    "inventory_release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history, inventory and Guild Loot Chest updates",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "loot_release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — v1.1.0 release notes, Guild Loot Chest validity",
+      "url": "https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "dm_trade": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Trade Network level 1–30 table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/torgovaya-set",
+      "checked_at": "2026-12-20",
+      "note": "v1.1.233 community chart; descriptive translated labels, not live Server #1130 verification."
+    },
+    "inventory_fusion": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Fusion Singularity / Fusion Seed storage display",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-fusion-singularity",
       "checked_at": "2026-12-20"
     }
   },
@@ -629,6 +660,75 @@
       ],
       "detail": "Distinguish disposable inventory items (AP Potions restore the listed points; speed-ups remove matching task time; Repair Modules are repair inputs; Hyperspace Teleport changes regional affiliation subject to eligibility) from time-limited, event-limited or conditional buffs and cooldowns. AP purchases have a reported three direct refills/day; saved potions can still be used after that purchase limit, subject to live item rules. Do not conflate AP refill purchase limit with balance cap or assume overflow. A speed-up is not an ongoing speed multiplier: use a matching queue and check event scoring. A Hyperspace Teleport is not a guaranteed server migration or ordinary tactical recall: reported regional move prerequisites are Energy Core 8+, not in a Commerce Guild, all fleets on standby. Conditional buffs: Home Port settlement benefits depend on chosen port, not timed inventory consumables; official Stellar Halo buffs of the same level do not stack. Historical title guide says hold a Counselor title before starting a construction/research task; construction benefit persists on that started task even if title later changes, but exact rules for each modifier or already-running tasks require verification. Version 1.1.36 states decree buffs and cooldowns no longer reset at start of Paths to Dominance while bounties still clear on reset. War Frenzy is a triggered PvP status, not a purchased consumable; it restricts recall, teleport, repair and (later release) star-system jumps. The 60-to-20 second change concerns Slow, not the total Frenzy timer. Aug 26 release notes state attacking a War Prism cancels Interstellar Shelter automatically; no verified universal shelter duration or purchasable shield inventory. Event buffs can be restricted to a stage/run: November 8 Amusement Park Defense Heartstring capture shows random cards and a tradeoff on Overclock Crit DMG (+35% ATK/INT, drains 50 energy every 5 seconds). Check actual buff tooltip, trigger, duration, eligible task, stacking rule, cooldown and expiry. There is no verified universal consumable list, combat-boost duration, activation cap, or additive/multiplicative stacking formula; no live #1130 check.",
       "server_verified": false
+    },
+    {
+      "id": "economy.inventory",
+      "kind": "resource_shop",
+      "name": "Inventory, Storage and Item Management",
+      "aliases": [
+        "inventory",
+        "storage tab",
+        "storage resources",
+        "storage special",
+        "resource pack",
+        "protected resources",
+        "quick use",
+        "item expiry",
+        "item expiration"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "resources",
+        "renewal",
+        "wiki",
+        "inventory_patch",
+        "inventory_release",
+        "loot_release",
+        "dm_trade",
+        "inventory_fusion"
+      ],
+      "detail": "FGF Deck community UI: Storage → Resources shows unopened resource packs; select a pack to view its unit contents, and the number under the icon counts packs rather than individual units. Compare the next upgrade's requirements with spendable balances; open only enough packs to cover the actual shortfall. In Storage → Special check Training Manuals and other item stacks before buying. Example calculation: a hypothetical 10,000-unit pack x 8 is 80,000 units; a 35,000-unit shortfall needs 4 packs, not 35,000 packs. Resource packs, spendable balances, production-room storage, protected resource capacity and special items are different concepts. The historical DonatMania Trade Network (Traders Network) chart reports protected resource capacity 11,000 at room L1, 179,000 at L20, 559,000 at L30; the protected_resource_capacity_by_level_L1_to_L30 array contains every historical level in ascending order, with index 0 representing L1. The original chart is also in building.guild_trade_rooms. It does not establish whether the value is per resource or aggregate, the precise plunder formula, or whether unopened packs are immune from plunder. No verified universal inventory cap, overflow behavior, or blanket protection. Check the live protected resource indicator and item tooltip. Developer-attributed September 22, 2026 patch notes identify Fusion Seed and Stellar Fragment as the two items whose acquisition-source display and Quick Use in item information were improved; the same wording appears in App Store release history, whose listed release date/version can differ from the original announcement. A community guide reports Fusion Seed count was added to the Resources section of Storage in an earlier update. Official v1.1.0 release history reports Guild member-earned Loot Chests valid 3 days, while chests from paid sources remain valid 7 days; do not extend these timers to all inbox mail, items, or event chests. Check individual expiration and claim timers. Eligible surplus component recycling: check current upgrade/breakthrough needs, set/slot compatibility, other fleets, exchange preview and quota before confirming. FGF Deck example: one equipped copy plus three matching spares needed for the next breakthrough means keep all four; a fifth matching copy is only a possible spare. Illustrative exchange: target 120 Loopback Tokens, balance 60, preview 20 per eligible spare implies 3 safe spares; these are example numbers not a fixed conversion rate. Community guides report Loopback and Appearance Tokens persisting across shop rotations; event currencies may expire, convert or carry over depending on their specific rules. Check season.settlement_currency and limited.hidden_conversion for separately documented settlement rules, not a universal rule. Do not equate time-limited acquisition with a timed ownership benefit. No live Server #1130 verification.",
+      "server_verified": false,
+      "reported_trade_network_L30_protected_resource_capacity": 559000,
+      "official_guild_earned_loot_chest_validity_days": 3,
+      "official_paid_source_loot_chest_validity_days": 7,
+      "developer_patch_quick_use_items": [
+        "Fusion Seed",
+        "Stellar Fragment"
+      ],
+      "developer_announcement_date": "2026-09-22",
+      "protected_resource_capacity_by_level_L1_to_L30": [
+        11000,
+        11000,
+        12000,
+        12000,
+        13000,
+        13000,
+        14000,
+        15000,
+        19000,
+        21000,
+        22000,
+        58000,
+        61000,
+        66000,
+        73000,
+        79000,
+        135000,
+        146000,
+        153000,
+        179000,
+        184000,
+        270000,
+        277000,
+        285000,
+        323000,
+        332000,
+        451000,
+        462000,
+        527000,
+        559000
+      ]
     }
   ],
   "missing": [
@@ -637,6 +737,7 @@
     "Current server-specific access, refresh and expiration rules",
     "Live production modifiers, actual net Water consumption, overall inventory and protection rules; exact offline accumulation behavior.",
     "Complete cosmetic catalog, exact individual frame/skin stats, current prices, acquisition availability, and verified stacking formula.",
-    "Full timed combat boost inventory, activation/expiration durations, cooldowns, potion overflow and stacking rules for individual effects."
+    "Full timed combat boost inventory, activation/expiration durations, cooldowns, potion overflow and stacking rules for individual effects.",
+    "Live Storage pack contents, protected resource scope, unopened-pack vulnerability, maximum item stack and inventory cap, overflow behavior, individual item/mail expiry and current recycling eligibility."
   ]
 }
