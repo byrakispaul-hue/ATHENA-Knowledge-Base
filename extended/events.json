@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.4.0",
+  "dataset_version": "0.5.0",
   "dataset": "ATHENA Events and Game Modes",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -197,6 +197,20 @@
       "title": "FunPlus — App Store release history (United Frontline tests)",
       "url": "https://apps.apple.com/cy/app/foundation-galactic-frontier/id6737595599",
       "checked_at": "2026-12-20"
+    },
+    "audit_dec8": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — December 8, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-31b5c980e96ddca7d54c",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed summary; not live verification."
+    },
+    "audit_frontline_nov27": {
+      "kind": "developer_announcement_republished",
+      "title": "Nyx — United Frontline test announcement November 26, 2026",
+      "url": "https://www.nyxguild.com/news/fgf-1575477843737968803",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed November 27 test; groups are matchmaking pools and do not include #1130."
     }
   },
   "records": [
@@ -560,9 +574,10 @@
       "sources": [
         "patch2",
         "patch_mirror",
-        "frontline_rollout"
+        "frontline_rollout",
+        "audit_frontline_nov27"
       ],
-      "detail": "Earlier developer tests included servers 1001–1024, 1041–1064 and 1081–1104. A subsequent developer release note reproduced in AppInsider describes Friday tests on selected servers. Check the event menu rather than assuming rollout to #1130. The first announced trial covered 1001–1023; later trials expanded to the listed server groups. The December 2, 2026 release notes also documented changes to some event values without specifying their magnitude.",
+      "detail": "Earlier developer tests included servers 1001–1024, 1041–1064 and 1081–1104. A subsequent developer release note reproduced in AppInsider describes Friday tests on selected servers. Check the event menu rather than assuming rollout to #1130. The first announced trial covered 1001–1023; later trials expanded to the listed server groups. The December 2, 2026 release notes also documented changes to some event values without specifying their magnitude. A November 26 announcement listed a November 27 test on three matchmaking pools: 1243–1252, 1193–1242, 1177–1192. This was a particular test date and did not include #1130; no future access is guaranteed.",
       "server_verified": false,
       "missing_fields": [
         "current rollout list"
@@ -582,13 +597,16 @@
         "tithe fleets",
         "blackout ap",
         "collector deluxe rewards",
-        "fleet event bonus rewards"
+        "fleet event bonus rewards",
+        "blackout leaderboard",
+        "blackout ranking"
       ],
       "verification": "community_unverified",
       "sources": [
-        "blackout"
+        "blackout",
+        "audit_dec8"
       ],
-      "detail": "Observed costs: 10 AP per Tithe Collector, 30 AP per United Tithe Fleet rally. The example has daily caps of 90 Collector Deluxe claims and 30 Fleet Event Bonus claims. With bonus claims left, reserve AP for fleet rallies; after the fleet bonus runs out, use remaining Collector Deluxe claims. Check target levels, reward counters and current AP before farming. FGF Deck's separate discoverer counter shows up to 15 claims in the captured screen. Defeating Tithe Collectors can lure a United Tithe Fleet; if the lured fleet is subsequently defeated, the discoverer earns the reported discoverer reward even without joining the rally. It is separate from the participant's base kill and Event Bonus rewards. The exact chance to lure a fleet and live cap/reset are not established.",
+      "detail": "Observed costs: 10 AP per Tithe Collector, 30 AP per United Tithe Fleet rally. The example has daily caps of 90 Collector Deluxe claims and 30 Fleet Event Bonus claims. With bonus claims left, reserve AP for fleet rallies; after the fleet bonus runs out, use remaining Collector Deluxe claims. Check target levels, reward counters and current AP before farming. FGF Deck's separate discoverer counter shows up to 15 claims in the captured screen. Defeating Tithe Collectors can lure a United Tithe Fleet; if the lured fleet is subsequently defeated, the discoverer earns the reported discoverer reward even without joining the rally. It is separate from the participant's base kill and Event Bonus rewards. The exact chance to lure a fleet and live cap/reset are not established. December 8 update added a visible ranking prefix for the top 200 players on the Operation Blackout leaderboard and remaining reward attempts to enemy information screens including Ascendancy Tithe Collector. The notice did not replace daily caps with new numerical values.",
       "server_verified": false,
       "missing_fields": [
         "current caps and targets",
