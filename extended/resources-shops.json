@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Resources and Shops",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -89,6 +89,33 @@
       "title": "Frontier Signal — Recycling Shop",
       "url": "https://murpo.com/news/recycle-shop",
       "checked_at": "2026-12-20"
+    },
+    "dm_water": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Water Circulation System level 1–30 table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/sistema-cirkulyacii-vody",
+      "checked_at": "2026-12-20",
+      "note": "v1.1.233 community chart; descriptive translated labels, not live Server #1130 verification."
+    },
+    "dm_food": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Galley level 1–30 table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/kambuz",
+      "checked_at": "2026-12-20",
+      "note": "v1.1.233 community chart; descriptive translated labels, not live Server #1130 verification."
+    },
+    "dm_metal": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Smelter level 1–30 table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/plavilnya",
+      "checked_at": "2026-12-20",
+      "note": "v1.1.233 community chart; descriptive translated labels, not live Server #1130 verification."
+    },
+    "power_release": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — v1.0.95 New Power System",
+      "url": "https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -121,14 +148,43 @@
         "resource production",
         "ruins excavation",
         "galaktische munzen",
-        "γαλαξιακα νομισματα"
+        "γαλαξιακα νομισματα",
+        "resource storage"
       ],
       "verification": "community_unverified",
       "sources": [
-        "resources"
+        "resources",
+        "dm_water",
+        "dm_food",
+        "dm_metal",
+        "power_release"
       ],
-      "detail": "Food: production and Tribute Vessel rewards. Water: production, pickups and commissions. Metal: production, pickups, port earnings and excavations. Coin: commissions, shipping and port income. Operation Blackout can provide Food and Coin when active.",
-      "server_verified": false
+      "detail": "Food: production and Tribute Vessel rewards. Water: production, pickups and commissions. Metal: production, pickups, port earnings and excavations. Coin: commissions, shipping and port income. Operation Blackout can provide Food and Coin when active. Base resource room charts v1.1.233 (full levels 1–30 in buildings) show each Smelter and Water Circulation room producing its own resource at the listed rate, and Galley producing Food. All listed room-level storage capacities equal 12 times the corresponding hourly output. Therefore an EMPTY room would reach the listed capacity in 12 hours at the listed constant rate if there are no withdrawals, bonuses, power interruptions or other changes; this is arithmetic, not a verified universal offline cap or total inventory limit. Level 30 examples for ONE room: Metal or Water 32,400/hour and 388,800 room storage; Food 6,480/hour and 77,760 room storage. For remaining time at a constant effective hourly production rate, divide (capacity minus current stored amount) by the rate. 24-hour uncapped theoretical output is 777,600 Metal or Water per matching room, 155,520 Food per Galley; these require continuous operation and enough collection/storage, not a guaranteed offline claim. Developer notes confirm Energy Core generates operational Power using Water, so gross Water production does not equal net retained Water. Do not confuse room production storage with the Trade Network protected-capacity indicator, fleet Cargo Holds, or total inventory. Account bonuses, power and actual room count affect results.",
+      "server_verified": false,
+      "calculated_room_storage_ratio_hours": 12,
+      "reported_level_30_room_examples": [
+        {
+          "room": "Smelter",
+          "resource": "Metal",
+          "hourly_output": 32400,
+          "room_storage_capacity": 388800,
+          "theoretical_24h_output_if_continuously_collected": 777600
+        },
+        {
+          "room": "Water Circulation System",
+          "resource": "Water",
+          "hourly_output": 32400,
+          "room_storage_capacity": 388800,
+          "theoretical_24h_output_if_continuously_collected": 777600
+        },
+        {
+          "room": "Galley",
+          "resource": "Food",
+          "hourly_output": 6480,
+          "room_storage_capacity": 77760,
+          "theoretical_24h_output_if_continuously_collected": 155520
+        }
+      ]
     },
     {
       "id": "economy.materials",
@@ -442,6 +498,7 @@
   "missing": [
     "Live prices and shop stock for Server #1130",
     "Exhaustive item exchange and resource drop tables",
-    "Current server-specific access, refresh and expiration rules"
+    "Current server-specific access, refresh and expiration rules",
+    "Live production modifiers, actual net Water consumption, overall inventory and protection rules; exact offline accumulation behavior."
   ]
 }
