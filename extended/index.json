@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.31.1",
+  "catalog_version": "0.32.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -355,7 +355,8 @@
           "terms": [
             "opportunity",
             "opportunity flagship",
-            "opportunity ship"
+            "opportunity ship",
+            "tracking missile"
           ]
         },
         {
@@ -435,6 +436,20 @@
           "id": "flagship.champion_resonance",
           "all": [
             "champion synergy|champion resonance|matching champion|same energy type|gleichen energietyp|ιδι.*ενεργ"
+          ]
+        },
+        {
+          "id": "flagship.valor_hull_chests",
+          "all": [
+            "flagship blueprint chest|gram blueprint chest|opportunity blueprint chest|flagship blueprint odds|flagship blueprint drop rate"
+          ]
+        },
+        {
+          "id": "flagship.valor_hull_chests",
+          "all": [
+            "gram|opportunity",
+            "valor|tapferkeit|ανδρει",
+            "blueprint|bauplan|σχεδι|chest"
           ]
         }
       ]
