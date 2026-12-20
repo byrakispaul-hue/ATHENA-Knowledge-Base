@@ -415,3 +415,8 @@ Sources: https://fgfwiki.com/en/events/mothers_day ; https://apps.apple.com/us/a
 
 Emerald Adventure — historical creator video (March 16, 2026) describes Magic Tops for draws and Lucky Coins for exchange, without establishing leftover conversion values or shop prices. Bingo Bash example: 34 days speedups, 200 beacons, 100 Venturous Memories; captioned credit task is ambiguous. Murphy Riley reported 5% chance for one Lucky Clover Chest on Trader Network commission completion; 3 stars two chests and 6 stars three per success. No guaranteed free unlock, current rate, cap or prize table. Not verified on Server #1130.
 Source: https://www.youtube.com/watch?v=2mX1_dqHshs
+
+Blossom Promise: Mar 23, 2026 announcement says offer Wish Slips for rewards; no exact conversion or acquisition data. Spring Wonderland #1026 Apr 3 historical creator report: Spring Eggs exchange, dice for board movement, Wish Dice choose movement; crossing start resets tiles. Extra two plunder attempts per day; seven total with Black Card. No verified current conversion or prices.
+Sources: https://apptopia.com/google-play/app/com.games.foundation/about ; https://www.youtube.com/watch?v=4_ASsnJYZe8
+Aurora Christmas Eve: announced #1130 date Dec 25, 2026 to Jan 1, 2027; Christmas Tokens earned from activities and spent at Starshine Shop before closure. No exact token conversion, prices or UTC times established. Announcement checked Dec 20, 2026, not live verification.
+Source: https://www.sotwe.com/FoundationGF_EN?lang=en
