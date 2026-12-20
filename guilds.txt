@@ -1,6 +1,13 @@
 ATHENA Knowledge Base v0.2 | Guilds
-Updated: 2026-12-16
+Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
+
+DAILY ACTIVITY AND UNITY CHESTS — QUICK REFERENCE
+
+Community player example (pre-Season 2): all five daily Activity Chests unlock at 140 Activity Points in total. Activity Points in the daily quest track are distinct from Action Points (AP) spent in combat.
+Unity Chests: donate Unity Points to the current Prince; the community example reports one Unity Chest for each Unity Point donated. Chest contents vary.
+Both figures are historical community observations, not live verified for Server #1130. Check the current activity track and donation interface for current rules.
+Source: https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks
 
 GUILD OVERVIEW
 
