@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Combat and Fleet Mechanics",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Fleet combat, Combat Craft progression, rally mechanics and Home Port recovery; preserves existing TXT files. Not an exhaustive roster or live server check.",
+  "verification_labels": {
+    "officially_documented": "Developer documented; historical rules may change and are not verified live on Server #1130.",
+    "community_unverified": "Community reports, historical observations or suggestions; not official or server-verified."
+  },
+  "sources": {
+    "fleet": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Mastering Fleet Power",
+      "url": "https://www.foundation.game/en/news/official-guide-mastering-fleet-power",
+      "checked_at": "2026-12-20"
+    },
+    "math": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Combat Math",
+      "url": "https://fgfwiki.com/guides/combat-math",
+      "checked_at": "2026-12-20"
+    },
+    "formations": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Fleet Formations",
+      "url": "https://fgfdeck.com/guides/fleet-formations",
+      "checked_at": "2026-12-20"
+    },
+    "home": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Home Port",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=vision",
+      "checked_at": "2026-12-20"
+    },
+    "patch_later": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (later changes)",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "patch_glory": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — App Store release history (Glory)",
+      "url": "https://apps.apple.com/cy/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20"
+    },
+    "repair": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Home Port Repair",
+      "url": "https://fgfwiki.com/en/guides/home-port-repair",
+      "checked_at": "2026-12-20"
+    },
+    "resources": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Resources",
+      "url": "https://fgfdeck.com/guides/resources",
+      "checked_at": "2026-12-20"
+    },
+    "craft": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Combat Craft progression",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-troops-army-building-guide",
+      "checked_at": "2026-12-20"
+    },
+    "t5_k": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T5 Misfortune",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-misfortune/",
+      "checked_at": "2026-12-20"
+    },
+    "t5_b": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T5 Scarab",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-scarab/",
+      "checked_at": "2026-12-20"
+    },
+    "t5_i": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T5 Erebus 67",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-erebus-67/",
+      "checked_at": "2026-12-20"
+    },
+    "speed": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Earning Speed-Ups",
+      "url": "https://fgfdeck.com/guides/earning-speed-ups",
+      "checked_at": "2026-12-20"
+    },
+    "ports": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Port Occupation",
+      "url": "https://www.foundation.game/en/news/official-guide-port-occupation",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "combat.counter",
+      "kind": "combat_mechanic",
+      "name": "Energy counter cycle",
+      "aliases": [
+        "energy counter system",
+        "energy counter cycle",
+        "energy matchup",
+        "energy type counter",
+        "damage type counter",
+        "konter system",
+        "κυκλος ενεργειας"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "fleet"
+      ],
+      "detail": "Developer guide: Beam counters Kinetic, Kinetic counters Ionic, Ionic counters Beam. The favorable matchup grants 5% damage advantage.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact stacking formula"
+      ],
+      "favorable_damage_bonus_percent": 5,
+      "counters": {
+        "Beam": "Kinetic",
+        "Kinetic": "Ionic",
+        "Ionic": "Beam"
+      }
+    },
+    {
+      "id": "combat.synergy",
+      "kind": "combat_mechanic",
+      "name": "Champion energy matching bonus",
+      "aliases": [
+        "matching champion bonus",
+        "champion energy matching",
+        "same energy type bonus",
+        "champion synergy bonus",
+        "energie bonus",
+        "μπονους ιδιας ενεργειας"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "fleet"
+      ],
+      "detail": "The developer's fleet power guide describes matching Champions with their assigned ships: two matching Champions grant +10% ATK, DEF and INT; three matching Champions grant +20% to those attributes.",
+      "server_verified": false,
+      "missing_fields": [
+        "precise underlying stacking calculation"
+      ],
+      "two_matching_percent": 10,
+      "three_matching_percent": 20
+    },
+    {
+      "id": "combat.stats",
+      "kind": "combat_mechanic",
+      "name": "Combat attributes",
+      "aliases": [
+        "combat attributes",
+        "combat stats meaning",
+        "damage reduction",
+        "schadensreduktion",
+        "χαρακτηριστικα μαχης",
+        "μειωση ζημιας"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "fleet"
+      ],
+      "detail": "ATK contributes to offensive damage; DEF reduces incoming damage; INT contributes to Champion ability effectiveness, including effects that scale with INT. Skill-specific scaling can differ; consult the skill text.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact ATK/DEF/INT conversion",
+        "damage reduction formula"
+      ]
+    },
+    {
+      "id": "combat.core",
+      "kind": "combat_mechanic",
+      "name": "Fleet damage style and Core Component",
+      "aliases": [
+        "fleet damage style",
+        "fleet combat style",
+        "style damage bonus",
+        "style counter bonus"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "fleet"
+      ],
+      "detail": "The flagship's equipped Core Component determines fleet combat style. A favorable style matchup grants 5% damage advantage. Do not assume it combines additively with the energy counter bonus; the stacking formula is not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "stacking between style and energy bonuses"
+      ]
+    },
+    {
+      "id": "combat.order",
+      "kind": "combat_mechanic",
+      "name": "Champion activation order",
+      "aliases": [
+        "champion activation order",
+        "skill activation order",
+        "left to right",
+        "skill sequence",
+        "reihenfolge der fahigkeiten",
+        "σειρα ενεργοποιησης"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "fleet"
+      ],
+      "detail": "The official guide states Champion abilities activate in formation order from left to right. When appropriate, set supporting effects before the damaging skill that benefits from them; no universally best trio or slot order is established.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact timing",
+        "universal optimal order"
+      ]
+    },
+    {
+      "id": "combat.formations",
+      "kind": "combat_mechanic",
+      "name": "Community fleet formation examples",
+      "aliases": [
+        "fleet formation examples",
+        "example beam fleet",
+        "example kinetic fleet",
+        "example ionic fleet",
+        "best beam trio",
+        "best kinetic trio",
+        "best ionic trio"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "formations"
+      ],
+      "detail": "Community guide examples include Beam: Aliya, Doug Rockwell, Evan; Kinetic: Eva von Trier, Cocoon, Zora; Ionic: Ajita, Jodie, Lily. These are suggested rosters, not official required slot orders or proven best formations. A guide's build assumptions may include Champion Weapons and upgrades.",
+      "server_verified": false,
+      "missing_fields": [
+        "verified optimal slot order",
+        "account-specific best fleet"
+      ]
+    },
+    {
+      "id": "combat.timeline",
+      "kind": "combat_mechanic",
+      "name": "Observed combat timing",
+      "aliases": [
+        "combat timeline",
+        "combat timing",
+        "normal attack interval",
+        "counterattack timing",
+        "champion attack interval"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "math"
+      ],
+      "detail": "One community player's historical tests on Server #1003 reported normal attacks at one-second intervals, reciprocal counterattacks, and Champion abilities first firing at second 4 then every 9 seconds in formation order in the tested setup. Not a general confirmed timer; skills, upgrades and versions can affect behavior.",
+      "server_verified": false,
+      "missing_fields": [
+        "current universal combat cadence",
+        "exact counterattack calculation"
+      ],
+      "observed_normal_attack_interval_seconds": 1,
+      "observed_first_champion_ability_seconds": 4,
+      "observed_champion_cycle_seconds": 9
+    },
+    {
+      "id": "combat.cp",
+      "kind": "combat_mechanic",
+      "name": "Command Point combat advantage",
+      "aliases": [
+        "command point advantage",
+        "command points advantage",
+        "command point difference",
+        "command point bonus",
+        "cp advantage",
+        "cp difference",
+        "command points",
+        "kommandopunkte",
+        "ποντοι διοικησης"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "math"
+      ],
+      "detail": "One historical community combat analysis on Server #1003 estimates approximately a 15% overall combat swing for a relative lead of 20 Command Points. This is not a precise formula, and must not be stated as separate +15% damage and +15% damage reduction. Displayed fleet power alone does not determine the result.",
+      "server_verified": false,
+      "missing_fields": [
+        "official CP scaling formula",
+        "individual damage and mitigation multipliers",
+        "current server values"
+      ],
+      "observed_cp_lead": 20,
+      "reported_approximate_overall_swing_percent": 15
+    },
+    {
+      "id": "combat.craft_early",
+      "kind": "combat_mechanic",
+      "name": "Combat Craft tiers 1–4",
+      "aliases": [
+        "maia",
+        "spindle k93",
+        "double edged sword",
+        "beggar",
+        "gazer g21",
+        "garrison craft",
+        "flagellant 56",
+        "solar flare t32",
+        "raven craft",
+        "army ant gi",
+        "sunspot zu",
+        "nyx 96"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "craft"
+      ],
+      "detail": "Community roster lists tiers 1–4 by Kinetic/Beam/Ionic respectively: T1 Maia / Spindle K93 / Double Edged Sword; T2 Beggar / Gazer G21 / Garrison; T3 Flagellant 56 / Solar Flare T32 / Raven; T4 Army Ant GI / Sunspot Zu / NYX 96. Exact names and stats may vary with localization and account.",
+      "server_verified": false,
+      "missing_fields": [
+        "official complete roster",
+        "current unbuffed stats"
+      ]
+    },
+    {
+      "id": "combat.craft_t5",
+      "kind": "combat_mechanic",
+      "name": "Tier 5 Combat Craft",
+      "aliases": [
+        "t5 combat craft",
+        "tier 5 combat craft",
+        "misfortune craft",
+        "scarab craft",
+        "erebus 67",
+        "misfortune",
+        "scarab"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "t5_k",
+        "t5_b",
+        "t5_i"
+      ],
+      "detail": "Community reference describes T5 Kinetic Misfortune, Beam Scarab and Ionic Erebus 67. It reports the following reference statistics (account bonuses may affect actual displayed figures).",
+      "server_verified": false,
+      "missing_fields": [
+        "official base-stat confirmation",
+        "exact unlock requirement"
+      ],
+      "reference_stats": [
+        {
+          "name": "Misfortune",
+          "style": "Kinetic",
+          "HP": 185700,
+          "ATK": 4295,
+          "DEF": 4044,
+          "INT": 4086,
+          "load": 35
+        },
+        {
+          "name": "Scarab",
+          "style": "Beam",
+          "HP": 185700,
+          "ATK": 4170,
+          "DEF": 4295,
+          "INT": 4086,
+          "load": 35
+        },
+        {
+          "name": "Erebus 67",
+          "style": "Ionic",
+          "HP": 185700,
+          "ATK": 4044,
+          "DEF": 4044,
+          "INT": 4295,
+          "load": 35
+        }
+      ]
+    },
+    {
+      "id": "combat.craft_late",
+      "kind": "combat_mechanic",
+      "name": "Tier 6 and 7 Combat Craft progression",
+      "aliases": [
+        "star fountain",
+        "fortune craft",
+        "judgment craft",
+        "tier 7 combat craft",
+        "t7 combat craft",
+        "tier 6 combat craft",
+        "t6 combat craft"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "craft"
+      ],
+      "detail": "Community screenshots identify T6 Kinetic Fortune, Beam Star Fountain and Ionic Judgment. T7 is shown as technology-locked, but the exact unlock technology/threshold and roster are unknown. Shipyard 31 requiring Energy Core 31 does not establish a T7 unlock.",
+      "server_verified": false,
+      "missing_fields": [
+        "T7 names and prerequisites",
+        "T6 unlock technology",
+        "verified craft statistics"
+      ]
+    },
+    {
+      "id": "combat.frenzy",
+      "kind": "combat_mechanic",
+      "name": "War Frenzy restrictions",
+      "aliases": [
+        "war frenzy",
+        "war frenzy restrictions",
+        "kriegsraserei",
+        "πολεμικη φρενιτιδα"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch",
+        "patch_later"
+      ],
+      "detail": "Developer release history describes War Frenzy triggered by initiating attacks against other traders: increased attack and a slow effect, disabled recall, teleport and repair. Retriggering refreshes the duration. Leaving a rally or garrison while affected can temporarily prevent rejoining; garrisoned fleets may also receive the state. Later notes reduced the associated slow from 60 seconds to 20 seconds; this is the slow effect duration, not necessarily total War Frenzy duration.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact attack bonus",
+        "total Frenzy duration",
+        "current server behavior"
+      ],
+      "slow_effect_seconds": 20,
+      "previous_slow_effect_seconds": 60
+    },
+    {
+      "id": "combat.home_logistics",
+      "kind": "combat_mechanic",
+      "name": "Home Port Logistics and Major Damage",
+      "aliases": [
+        "home port logistics",
+        "major damage",
+        "home port recall",
+        "home port teleport",
+        "fleet recall",
+        "fleet redeploy"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "home",
+        "patch"
+      ],
+      "detail": "The official Home Port guide describes recall to the vicinity of the Home Port and redeployment nearby after defeat. Release history v1.0.27 introduced Home Port Logistics reducing Major Damage while at Home Port and not in combat. War Frenzy can prevent recall, teleport and repairs. This is not evidence that destroyed Combat Craft are restored for free.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact Major Damage recovery rate",
+        "current repair costs"
+      ]
+    },
+    {
+      "id": "combat.repair",
+      "kind": "combat_mechanic",
+      "name": "Passive fleet durability and repair modules",
+      "aliases": [
+        "home port repair",
+        "passive repair",
+        "fleet durability repair",
+        "repair modules",
+        "fleet repair",
+        "repair module"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "repair",
+        "resources"
+      ],
+      "detail": "A community guide reports passive durability recovery for active fleets at their Home Port without resource expenditure; it distinguishes these from trade/hangar fleets. Repair modules can be replenished using the fleet's plus option, Rapid Production and Repair Cabin according to community guidance. Do not equate durability repair with automatic replacement of lost craft.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact passive repair rate",
+        "cost per damage point",
+        "current server recovery eligibility"
+      ]
+    },
+    {
+      "id": "combat.rally",
+      "kind": "combat_mechanic",
+      "name": "Rally participation and rewards",
+      "aliases": [
+        "rally embark now",
+        "rally participant reward",
+        "rally reward after defeat",
+        "rally participant defeated"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch_later",
+        "patch_glory"
+      ],
+      "detail": "Developer release notes describe an Embark Now option and participant/style display. Version 1.0.45 notes that participants of a successful rally remain eligible for rewards even if their fleet was defeated during the rally. Some events have specific eligibility rules.",
+      "server_verified": false,
+      "missing_fields": [
+        "full event-specific reward rules"
+      ]
+    },
+    {
+      "id": "combat.tribute_speed",
+      "kind": "combat_mechanic",
+      "name": "Ordinary Tribute rally shipbuilding speed-ups",
+      "aliases": [
+        "tribute rally speedups",
+        "tribute vessel speedups",
+        "tribute rally speed ups"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "speed"
+      ],
+      "detail": "The community speed-up guide reports an example for level 7 ordinary Tribute rallies: 15 minutes of shipbuilding speed-up for the leader and 5 minutes for a participant, for the first 50 qualifying rallies per day. Not the Sacred Tribute reward table.",
+      "server_verified": false,
+      "missing_fields": [
+        "current qualifying limits and quantities"
+      ],
+      "example_level": 7,
+      "leader_minutes": 15,
+      "participant_minutes": 5,
+      "reported_daily_qualifying_rallies": 50
+    },
+    {
+      "id": "combat.glory",
+      "kind": "combat_mechanic",
+      "name": "Glory Decay in PvP",
+      "aliases": [
+        "glory decay",
+        "glory decay exemption",
+        "ruhmverfall"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch_glory"
+      ],
+      "detail": "Developer release notes describe Glory Decay proportional to a power gap, with a later exemption for Total Power above 20 million. The source does not establish a complete current formula or every eligibility condition; check the current game text.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact decay formula",
+        "which party conditions apply",
+        "server-specific rules"
+      ],
+      "documented_exemption_total_power_above": 20000000
+    },
+    {
+      "id": "combat.halo",
+      "kind": "combat_mechanic",
+      "name": "Stellar Halo buff stacking",
+      "aliases": [
+        "stellar halo",
+        "stellar halo buffs",
+        "stellar halo stacking"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "ports"
+      ],
+      "detail": "Official Port Occupation guide describes Stellar Halo buffs from ports and says same-level buffs do not stack. It recommends coordinating garrison and port occupation. Do not infer the stacking rule for unrelated buffs.",
+      "server_verified": false,
+      "missing_fields": [
+        "different-level stacking formula",
+        "exact current buff values"
+      ]
+    }
+  ],
+  "missing": [
+    "complete damage and Command Point formula",
+    "current T7 roster and unlock requirements",
+    "live Server #1130 testing"
+  ]
+}
