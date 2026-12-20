@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Flagship Components",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -10,7 +10,8 @@
   "verification_labels": {
     "officially_documented": "Developer material; not live server verification.",
     "community_unverified": "Unofficial examples, not guaranteed current values.",
-    "developer_attributed_unverified": "Developer-attributed notes republished by a third party; not independently verified in the official archive or current server."
+    "developer_attributed_unverified": "Developer-attributed notes republished by a third party; not independently verified in the official archive or current server.",
+    "regional_publisher_documented": "Official Chinese regional publisher material; international version and Server #1130 are unverified."
   },
   "sources": {
     "official": {
@@ -73,6 +74,13 @@
       "url": "https://murpo.com/news/patch-notes-28-07-2026",
       "checked_at": "2026-12-20",
       "note": "Third-party republication of maintenance notes; current client and server not verified."
+    },
+    "cn_flagship": {
+      "kind": "regional_publisher_guide",
+      "title": "Foundation Chinese regional edition — Flagship introductory guide",
+      "url": "https://jidi.haowancheng.cn/news/%E7%B2%BE%E5%93%81%E6%94%BB%E7%95%A5-%E6%97%97%E8%88%B0%E5%85%A5%E9%97%A8%E5%85%A8%E6%96%B9%E4%BD%8D%E8%A7%A3%E6%9E%90",
+      "checked_at": "2026-12-20",
+      "note": "Published 2026-06-30; regional release, not verified in the international client or Server #1130."
     }
   },
   "records": [
@@ -116,9 +124,10 @@
         "empower",
         "older",
         "july_patch",
-        "gear"
+        "gear",
+        "cn_flagship"
       ],
-      "detail": "Use Breakthrough to extend the normal level ceiling; Empowerment increases the distinct plus-level. Matching spare items or blueprint pieces may be needed. Level-70 availability varies by server. The wiki uses breakthrough terminology for a chance-based cycle; do not assume the same system or a universal guarantee. The July 28, 2026 developer-attributed patch notes report a normal component cap of 70 at server age 27 weeks and Quick Craft for component blueprints. One historical filmed example raised an Epic component's level cap from 30 to 40 using one matching spare; later stages may differ.",
+      "detail": "Use Breakthrough to extend the normal level ceiling; Empowerment increases the distinct plus-level. Matching spare items or blueprint pieces may be needed. Level-70 availability varies by server. The wiki uses breakthrough terminology for a chance-based cycle; do not assume the same system or a universal guarantee. The July 28, 2026 developer-attributed patch notes report a normal component cap of 70 at server age 27 weeks and Quick Craft for component blueprints. One historical filmed example raised an Epic component's level cap from 30 to 40 using one matching spare; later stages may differ. The Chinese regional publisher guide reports an initial normal level cap of 30 and +10 cap increases per ordinary Breakthrough, consuming a component of the same quality and slot. The guide distinguishes base-stat growth through normal leveling (using component modules or spare components) from critical-stat gains through Breakthrough. The FGF Deck planner separately notes a final Breakthrough at level 70; do not infer a level-80 cap or exact copy counts. Confirm exact matching family, quality and slot on the actual preview.",
       "server_verified": false,
       "missing_fields": [
         "exact per-stage copy requirements",
@@ -130,6 +139,15 @@
         "from_cap": 30,
         "to_cap": 40,
         "matching_spares": 1
+      },
+      "regional_example": {
+        "initial_level_cap": 30,
+        "ordinary_breakthrough_cap_increase": 10,
+        "normal_level_materials": [
+          "component modules",
+          "eligible spare components"
+        ],
+        "regional_scope": "Chinese publisher guide, not international client confirmation"
       }
     },
     {
@@ -154,9 +172,10 @@
       "verification": "community_unverified",
       "sources": [
         "empower",
-        "older"
+        "older",
+        "gear"
       ],
-      "detail": "Observed standard cost from zero Luck. Early success can lower totals. Above +5 use the client's displayed price and attempts remaining. An alternative wiki reports 4% and a 40th-try guarantee for an unspecified cycle; not interchangeable with these stage-specific budgets. For a whole fleet, add the single Core Component subtotal to four other-slot subtotals. The single-core +0 to +3 subtotal is 192; the all-five total is 704.",
+      "detail": "Observed standard cost from zero Luck. Early success can lower totals. Above +5 use the client's displayed price and attempts remaining. An alternative wiki reports 4% and a 40th-try guarantee for an unspecified cycle; not interchangeable with these stage-specific budgets. For a whole fleet, add the single Core Component subtotal to four other-slot subtotals. The single-core +0 to +3 subtotal is 192; the all-five total is 704. For standard attempts at any stage, when the client provides remaining attempts to guarantee, multiply that count by the displayed Prismatic Core cost per attempt. This excludes separate fees and Potent Empowerment. A community-recorded example for one unspecified piece at +5 to +6 showed 15 Prismatic Cores per attempt and a displayed 6% chance; neither a guaranteed total nor a general requirement for every slot. No reliable full +6 through +9 costs or odds established.",
       "server_verified": false,
       "columns": [
         "from_plus",
@@ -214,7 +233,16 @@
           216
         ]
       ],
-      "currency": "Prismatic Core"
+      "currency": "Prismatic Core",
+      "observed_above_plus_5": {
+        "from_plus": 5,
+        "to_plus": 6,
+        "cost_per_attempt": 15,
+        "displayed_success_chance_percent": 6,
+        "component_slot": "not independently identified",
+        "guarantee_attempts": null,
+        "scope": "One historical community-reported item-specific screen, not a universal or live-verified cost."
+      }
     },
     {
       "id": "component.fleet_budget",
@@ -276,7 +304,7 @@
       "sources": [
         "empower"
       ],
-      "detail": "Reported matching-unit bonuses when all five pieces on a single fleet meet a threshold. Check which units qualify in the client.",
+      "detail": "Reported matching-unit bonuses when all five pieces on a single fleet meet a threshold. Check which units qualify in the client. Example: four slots already +3 and one non-Core slot at +2 with zero Luck; up to 78 Prismatic Cores (6 per attempt × 13 attempts) for that last slot to reach +3 and activate the first threshold. The +6 figure is an additional threshold; check current tooltip for exact stacking and qualifying units.",
       "server_verified": false,
       "thresholds": [
         {
@@ -291,7 +319,13 @@
       "missing_fields": [
         "higher thresholds",
         "current server verification"
-      ]
+      ],
+      "example_last_noncore_slot": {
+        "from_plus": 2,
+        "to_plus": 3,
+        "guarantee_budget_prismatic_cores": 78,
+        "other_four_slots_already_plus": 3
+      }
     },
     {
       "id": "component.set",
@@ -319,9 +353,10 @@
       "sources": [
         "farm",
         "gear",
-        "gram_set"
+        "gram_set",
+        "cn_flagship"
       ],
-      "detail": "A matching equipment set may confer additional benefits. The guide shows a three-piece Kinetic Elite set active on Gram. Check set membership before replacing a component. Example recipe: nine Atlas MK2 Control Cube blueprints for one item. Historical equipment tooltips reported by community guides: three matching Epic Kinetic pieces grant +10% to the applicable ATK, DEF or INT stat of Kinetic units (not necessarily all three at once). Three qualifying Legendary Atlas MK2 pieces grant +20% ATK, DEF and INT to Kinetic units in the formation; five qualifying Legendary Atlas MK2 pieces grant +10 Fleet Command Points. The five slots are Control Cube, Railgun, Omni Radar, Composite Armor and Thruster. Recorded Legendary families: Kinetic Atlas MK2, Beam Galaxy Zero, Ion Thor Gen6. Do not extrapolate Atlas numerical set bonuses to other families without their tooltips. These are equipment set effects, distinct from Champion matching synergy and Energy Resonance.",
+      "detail": "A matching equipment set may confer additional benefits. The guide shows a three-piece Kinetic Elite set active on Gram. Check set membership before replacing a component. Example recipe: nine Atlas MK2 Control Cube blueprints for one item. Historical equipment tooltips reported by community guides: three matching Epic Kinetic pieces grant +10% to the applicable ATK, DEF or INT stat of Kinetic units (not necessarily all three at once). Three qualifying Legendary Atlas MK2 pieces grant +20% ATK, DEF and INT to Kinetic units in the formation; five qualifying Legendary Atlas MK2 pieces grant +10 Fleet Command Points. The five slots are Control Cube, Railgun, Omni Radar, Composite Armor and Thruster. Recorded Legendary families: Kinetic Atlas MK2, Beam Galaxy Zero, Ion Thor Gen6. Do not extrapolate Atlas numerical set bonuses to other families without their tooltips. These are equipment set effects, distinct from Champion matching synergy and Energy Resonance. The Chinese regional guide describes the three-piece Epic +10% and Legendary +20% ATK/DEF/INT effects, and Legendary five-piece +10 command value as general matching-style set effects in its regional client. This supports the basic structure, but do not assume the same numerical set effects or affected units for every global family without its tooltip.",
       "server_verified": false,
       "example_blueprints": 9,
       "missing_fields": [
@@ -357,6 +392,13 @@
         "Kinetic": "Atlas MK2",
         "Beam": "Galaxy Zero",
         "Ionic": "Thor Gen6"
+      },
+      "regional_set_examples": {
+        "source": "cn_flagship",
+        "epic_3_pieces_stat_percent": 10,
+        "legendary_3_pieces_stat_percent": 20,
+        "legendary_5_pieces_command_points": 10,
+        "scope": "Regional publisher guide; international applicability not established."
       }
     },
     {
@@ -373,9 +415,10 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "farm"
+        "farm",
+        "gram_set"
       ],
-      "detail": "Sacred Tribute guild rallies can award Prismatic Cores. Legendary component blueprint routes include choice chests, Tribute Vessels and Shrine rewards. Community example: Lv150 Shrine, three daily reward rolls each with 40% chance; zero AP. Component blueprints craft gear, while flagship blueprints promote hulls.",
+      "detail": "Sacred Tribute guild rallies can award Prismatic Cores. Legendary component blueprint routes include choice chests, Tribute Vessels and Shrine rewards. Community example: Lv150 Shrine, three daily reward rolls each with 40% chance; zero AP. Component blueprints craft gear, while flagship blueprints promote hulls. A separate historical video described four attempts per reset, so do not generalize the three-roll example to every version or server. Reward quantity, frequency and event inventory depend on the current client. Battle Trial milestone reward previews can also be checked for random Legendary Component Blueprint chests.",
       "server_verified": false,
       "example_shrine": {
         "level": 150,
@@ -403,19 +446,22 @@
         "farm",
         "official"
       ],
-      "detail": "Community examples: Lv7 Tribute Vessel leader reward gives 29 green modules for 30 AP; Lv150 Shrine gives 12 blue modules per win for first three daily wins, zero AP. Purple spare equipment may be used for EXP, but keep set and breakthrough copies. Check current reward rules.",
+      "detail": "Community examples: Lv7 Tribute Vessel leader reward gives 29 green modules for 30 AP; Lv150 Shrine gives 12 blue modules per win for first three daily wins, zero AP. Purple spare equipment may be used for EXP, but keep set and breakthrough copies. Check current reward rules. For the reported Lv7 initiator reward, ten successful rallies give 290 green modules for 300 AP; for the reported Lv150 Shrine reward, three eligible wins give 36 blue modules for 0 AP. Neither applies to all reward tiers or participant rewards. Event reward previews (Operation Blackout: Tithe Collector / United Tithe Fleet; Arms Race guild rewards) may show additional modules.",
       "server_verified": false,
       "examples": {
         "green": {
           "tribute_level": 7,
           "modules": 29,
-          "ap": 30
+          "ap": 30,
+          "ten_wins_modules": 290,
+          "ten_wins_ap": 300
         },
         "blue": {
           "shrine_level": 150,
           "modules_per_win": 12,
           "daily_wins": 3,
-          "ap": 0
+          "ap": 0,
+          "daily_modules": 36
         },
         "glory_shop_blue_module": {
           "observed_glory": 3125,
@@ -458,9 +504,161 @@
       "detail": "The July 28, 2026 patch notes republished by MURPO describe Potent Empowerment unlocking after the individual component reaches +6. A Catalyst Device enables spending several Prismatic Cores in one attempt for additional Luck. Exact number of cores, luck gained, success odds and material availability are not established. It is not necessarily cheaper and does not guarantee success.",
       "required_component_empowerment": 6,
       "server_verified": false
+    },
+    {
+      "id": "component.quality_progression",
+      "kind": "component_mechanic",
+      "name": "Component quality tiers and Legendary to red-quality Empowerment",
+      "aliases": [
+        "component quality",
+        "component rarity",
+        "red component",
+        "red equipment",
+        "legendary to red",
+        "empowerment +9",
+        "component rarities"
+      ],
+      "verification": "regional_publisher_documented",
+      "sources": [
+        "cn_flagship"
+      ],
+      "detail": "The Chinese regional publisher describes six quality grades, by color: white, green, blue, purple, gold, red. Legendary (gold) components can be Empowered; upon reaching Empowerment +9 a Legendary component changes into the red highest quality (Chinese label 至臻) and its attributes increase further. The exact international English name of red quality and numerical stat increases are not established. This is the component's +9 Empowerment stage, not ordinary level 9, hull promotion rank or an automatic change at +6. Potent Empowerment is a separate +6 unlock reported in July patch notes.",
+      "qualities": [
+        {
+          "color": "white",
+          "translated_quality": "Common"
+        },
+        {
+          "color": "green",
+          "translated_quality": "Uncommon"
+        },
+        {
+          "color": "blue",
+          "translated_quality": "Rare"
+        },
+        {
+          "color": "purple",
+          "translated_quality": "Epic"
+        },
+        {
+          "color": "gold",
+          "translated_quality": "Legendary"
+        },
+        {
+          "color": "red",
+          "translated_quality": "Highest quality (Chinese 至臻; exact international label unknown)"
+        }
+      ],
+      "required_empowerment_plus_for_red": 9,
+      "server_verified": false,
+      "scope": "Chinese regional edition guide dated 2026-06-30; not live-verified on international Server #1130."
+    },
+    {
+      "id": "component.slot_attributes",
+      "kind": "component_mechanic",
+      "name": "Flagship component slots and typical attributes",
+      "aliases": [
+        "component stats",
+        "component attributes",
+        "slot attributes",
+        "critical chance",
+        "crit resistance",
+        "crit damage",
+        "what does railgun improve"
+      ],
+      "verification": "regional_publisher_documented",
+      "sources": [
+        "cn_flagship"
+      ],
+      "detail": "The five-slot attribute mapping below is from the Chinese regional publisher guide. Normal leveling grows the listed base attributes; Breakthrough raises applicable percentage critical attributes. Only the Core Component selects the fleet damage style. Values, exact English attribute labels and possible set or Empowerment additions need current client verification.",
+      "slots": [
+        {
+          "slot": "Control Cube (Core Component)",
+          "base_attributes": [
+            "INT",
+            "ATK"
+          ],
+          "critical_attribute": "Critical damage (%)"
+        },
+        {
+          "slot": "Railgun",
+          "base_attributes": [
+            "DEF",
+            "ATK"
+          ],
+          "critical_attribute": "Critical rate (%)"
+        },
+        {
+          "slot": "Omni Radar",
+          "base_attributes": [
+            "INT",
+            "HP"
+          ],
+          "critical_attribute": "Critical resistance (%)"
+        },
+        {
+          "slot": "Composite Armor",
+          "base_attributes": [
+            "DEF",
+            "HP"
+          ],
+          "critical_attribute": "Critical resistance (%)"
+        },
+        {
+          "slot": "Thruster",
+          "base_attributes": [
+            "DEF",
+            "HP"
+          ],
+          "critical_attribute": "Critical rate (%)"
+        }
+      ],
+      "server_verified": false,
+      "scope": "Regional guide; English slot names follow existing community usage and attribute labels are translations. No exact stat values supplied."
+    },
+    {
+      "id": "component.crafting_budget",
+      "kind": "component_mechanic",
+      "name": "Component blueprint crafting and matching-spare budget",
+      "aliases": [
+        "component craft cost",
+        "component blueprint pieces",
+        "matching copies",
+        "spare matching components",
+        "craft legendary component",
+        "breakthrough copies"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "farm",
+        "upgrade",
+        "gram_set"
+      ],
+      "detail": "Calculate matching pieces only, for the same component family and slot. FGF Deck's observed Atlas MK2 Control Cube example needs 9 blueprint pieces to craft one gear item (if 6 pieces owned, 3 more). A separate historical guide also describes a 9-piece Legendary recipe. For a planning estimate where the current craft recipe and Breakthrough copy requirement are known: missing copies = max(0, required matching spare copies minus matching spare copies owned); missing blueprint pieces = max(0, missing copies times pieces needed per copy minus matching blueprint pieces owned). Do not count the equipped item as a spare. Verify the actual current requirements, other fees and any separate final breakthrough at level 70. Do not treat 9 as a verified universal craft recipe or invent the later per-cap copy counts.",
+      "example_craft": {
+        "family": "Atlas MK2",
+        "slot": "Control Cube",
+        "blueprint_pieces_required": 9,
+        "blueprint_pieces_owned": 6,
+        "blueprint_pieces_missing": 3
+      },
+      "example_conditional_breakthrough": {
+        "matching_spare_copies_required": 3,
+        "owned_matching_spare_copies": 1,
+        "pieces_per_missing_copy": 9,
+        "matching_pieces_owned": 7,
+        "pieces_missing": 11,
+        "scope": "Illustrative calculation using user-supplied hypothetical requirements, not a confirmed stage recipe."
+      },
+      "server_verified": false,
+      "scope": "Community examples and conditional arithmetic only; current Server #1130 recipes and copy requirements unverified."
     }
   ],
   "missing": [
-    "Full equipment roster, exact remaining set stats, all-level costs, Potent Empowerment resource and Luck table, and current Server #1130 verification."
+    "Full equipment roster and exact numerical per-level base stats",
+    "Full normal-level module/EXP/coin cost table and per-stage matching-copy requirements",
+    "Exact +6 through +9 Empowerment and Potent Empowerment costs and Luck table",
+    "International confirmation of +9 red-grade name and regional slot attributes",
+    "Current Server #1130 verification"
   ]
 }
