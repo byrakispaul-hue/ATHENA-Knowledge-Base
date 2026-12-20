@@ -337,3 +337,5 @@ Event-specific guild membership thresholds (community reported):
 These are distinct event requirements; do not conclude that all guild events require 20 members.
 
 SEASON 2 TRANSITION: The September 7 developer follow-up FAQ, republished by Frontier News, confirms that entering S2 retains current guild membership, guild level and guild research. Guilds do not disband; servers are not merged. Players start across random interconnected outer regions and can regroup or teleport to the Hub once their Guild Leader establishes it. Historical announced rules; not live-verified on Server #1130. Source: https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e
+
+December 8, 2026 update: Guild Marks countdowns and expiry reminders, pin and attach marks to announcements, Hub welcome effect and quick-welcome. Guild Gift Level based on previous day's Gift Points. Nov 17 update raised Guild Gift Loot Chest stack cap to 999 (not total inventory). Developer-attributed, not live verified. Sources: https://murpo.com/news/klara-patch-notes-31b5c980e96ddca7d54c ; https://imginn.com/p/DfzhTCkmW60/
