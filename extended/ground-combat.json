@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Ground Combat and Prime Radiant",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Ground squad tactics, Prime Radiant, Strikeback, story milestones and Combat Lab; excludes existing fleet formulas and other event records.",
+  "verification_labels": {
+    "officially_documented": "Developer material; not checked live on Server #1130.",
+    "developer_attributed": "Developer announcement republished by a third party; historical and not live verified.",
+    "community_unverified": "Community observation or strategy; not verified on Server #1130."
+  },
+  "sources": {
+    "faq": {
+      "kind": "developer_guide",
+      "title": "Foundation — Frequently Asked Questions",
+      "url": "https://www.foundation.game/en/news/frequently-asked-questions",
+      "checked_at": "2026-12-20"
+    },
+    "tips": {
+      "kind": "developer_guide",
+      "title": "Foundation — 10 Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "ground": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Ground Combat",
+      "url": "https://fgfdeck.com/guides/ground-combat",
+      "checked_at": "2026-12-20"
+    },
+    "progression": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Champion Progression",
+      "url": "https://fgfdeck.com/guides/champion-progression",
+      "checked_at": "2026-12-20"
+    },
+    "prime": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Daily Tasks and Rewards",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks",
+      "checked_at": "2026-12-20"
+    },
+    "achievements": {
+      "kind": "community_guide",
+      "title": "FGF Guide — Steam achievement list",
+      "url": "https://foundationgalacticfrontierguide.wiki/data/achievement-list/",
+      "checked_at": "2026-12-20"
+    },
+    "strikeback": {
+      "kind": "community_guide",
+      "title": "TrueSteamAchievements — Let Me Solo The Ascendancy",
+      "url": "https://truesteamachievements.com/a3758093/let-me-solo-the-ascendancy-achievement",
+      "checked_at": "2026-12-20"
+    },
+    "lab": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation Combat Lab announcement, 12 September 2026 — Frontier News",
+      "url": "https://murpo.com/news/klara-game-news-86399367e2f1b8922638",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "s2": {
+      "kind": "developer_announcement_republished",
+      "title": "Foundation Season 2 transition FAQ — Frontier News",
+      "url": "https://murpo.com/news/klara-dev-feedback-abb02d696af5bfcc385e",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "ground.squad",
+      "kind": "ground_combat_mechanic",
+      "name": "Ground gameplay structure",
+      "aliases": [
+        "ground combat",
+        "ground squad",
+        "ground gameplay",
+        "ground battle",
+        "ground team",
+        "bodenkampf",
+        "μαχη εδαφους",
+        "μαχες εδαφους"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "faq",
+        "tips"
+      ],
+      "detail": "Ground encounters use a squad of three champions in tactical third-person combat on planets and in space ruins. Champions have distinct ground and space abilities. Read the correct ability descriptions for the encounter; do not automatically apply fleet formation order, fleet damage style or fleet-only bonuses to ground fights.",
+      "server_verified": false,
+      "missing_fields": [
+        "ground combat formulas",
+        "current stage requirements"
+      ],
+      "squad_size": 3
+    },
+    {
+      "id": "ground.starter",
+      "kind": "ground_combat_mechanic",
+      "name": "Starter PvE ground formation",
+      "aliases": [
+        "starter ground squad",
+        "starter ground team",
+        "beginner ground squad"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "ground"
+      ],
+      "detail": "A community example uses Cocoon as the protector, Doug Rockwell for attacks and Vulnerability, and Klara for healing. Keep the protector between opponents and fragile allies where practical and stay within the healer's reach. Compare actual ground skill levels before substituting champions.",
+      "server_verified": false,
+      "missing_fields": [
+        "optimal formation",
+        "skill scaling"
+      ]
+    },
+    {
+      "id": "ground.waves",
+      "kind": "ground_combat_mechanic",
+      "name": "Ground wave grouping and area attacks",
+      "aliases": [
+        "ground wave",
+        "ground waves",
+        "ground aoe",
+        "wave grouping"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "ground"
+      ],
+      "detail": "For groups of enemies, the guide recommends letting enemies cluster, gathering them with Zora Dominii, then using Evan Rogers' area attack. Preserve powerful cooldowns when ordinary attacks can finish stragglers. Kama Moai and Lily are reported alternative area damage picks.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact cooldowns",
+        "damage multipliers"
+      ]
+    },
+    {
+      "id": "ground.boss",
+      "kind": "ground_combat_mechanic",
+      "name": "Ground boss setup and damage timing",
+      "aliases": [
+        "ground boss",
+        "ground bosses",
+        "boss vulnerability"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "ground",
+        "progression"
+      ],
+      "detail": "Community guidance recommends using Doug Rockwell's Vulnerability before Evan Rogers' major Tactical Ability. If a durable team runs out of time, test a higher single-target damage option rather than automatically adding another healer. Riian Dessos is a reported single-target option. Exact timing and gains depend on development.",
+      "server_verified": false,
+      "missing_fields": [
+        "vulnerability value",
+        "exact timing"
+      ]
+    },
+    {
+      "id": "ground.survival",
+      "kind": "ground_combat_mechanic",
+      "name": "Ground combat troubleshooting",
+      "aliases": [
+        "ground survival",
+        "ground squad wipe",
+        "ground combat troubleshooting"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "ground"
+      ],
+      "detail": "If the frontline dies early, retain healing and compare a stronger protector. If the team remains alive but the timer expires, prioritize single-target output and better debuff timing. For spread-out waves, reserve grouping and area damage for dense clusters. Change one factor per attempt.",
+      "server_verified": false,
+      "missing_fields": [
+        "encounter specific optimal squad"
+      ]
+    },
+    {
+      "id": "ground.prime_income",
+      "kind": "ground_combat_mechanic",
+      "name": "Prime Radiant passive food income example",
+      "aliases": [
+        "prime radiant zone 10",
+        "prime radiant food",
+        "prime radiant income",
+        "radiant passive income"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "prime"
+      ],
+      "detail": "One community guide records roughly 29,000 Food per hour after its player completed Prime Radiant Zone 10, equivalent to about 700,000 Food per day. The example is not a guaranteed rate at that zone. Check your own income and claim interface.",
+      "server_verified": false,
+      "missing_fields": [
+        "exact income by stage",
+        "AFK accumulation cap",
+        "current reward rates"
+      ],
+      "observed_food_per_hour": 29000,
+      "approx_food_per_24h": 700000
+    },
+    {
+      "id": "ground.strikeback",
+      "kind": "ground_combat_mechanic",
+      "name": "Strikeback Chapter 8 achievement",
+      "aliases": [
+        "let me solo the ascendancy",
+        "strikeback chapter 8",
+        "strikeback ch 8"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievements",
+        "strikeback"
+      ],
+      "detail": "The recorded Steam achievement Let Me Solo The Ascendancy requires finishing every stage of Strikeback Chapter 8. This condition is not an activity unlock level or a guarantee of other rewards.",
+      "server_verified": false,
+      "missing_fields": [
+        "energy core unlock",
+        "stage rewards",
+        "AP costs"
+      ]
+    },
+    {
+      "id": "ground.story",
+      "kind": "ground_combat_mechanic",
+      "name": "Main story chapter achievements",
+      "aliases": [
+        "die another day",
+        "the merchant princes",
+        "mortal after all",
+        "start of a long journey",
+        "story chapter 4",
+        "story chapter 10",
+        "story chapter 18",
+        "story chapter 26"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "achievements"
+      ],
+      "detail": "The Steam achievement list associates Die Another Day with story chapter 4, The Merchant Princes with chapter 10, Mortal, After All with chapter 18, and Start of a Long Journey with chapter 26. These are completion milestones, not chapter unlock requirements.",
+      "server_verified": false,
+      "missing_fields": [
+        "chapter prerequisites",
+        "rewards"
+      ]
+    },
+    {
+      "id": "ground.lab_overview",
+      "kind": "ground_combat_mechanic",
+      "name": "Combat Lab structure and original testing",
+      "aliases": [
+        "combat lab",
+        "boss rush",
+        "combat laboratory"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "lab",
+        "patch"
+      ],
+      "detail": "The September 2026 developer announcement described seven stages with randomly chosen bosses. Clear all bosses in the current stage to advance. Original testing was limited to servers 1001–1016; this does not establish current availability on other servers.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server eligibility",
+        "unlock level",
+        "event schedule"
+      ],
+      "stages": 7,
+      "initial_test_servers": "1001–1016"
+    },
+    {
+      "id": "ground.lab_buffs",
+      "kind": "ground_combat_mechanic",
+      "name": "Combat Lab random buffs and stage rewards",
+      "aliases": [
+        "combat lab buff",
+        "combat lab buffs",
+        "combat lab rewards"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "lab"
+      ],
+      "detail": "The original announcement describes a random bonus for each stage, with an option to reroll it. The bonus applies to that stage alone. Stage-clear rewards can be collected once in each event period.",
+      "server_verified": false,
+      "missing_fields": [
+        "reroll cost",
+        "reward contents"
+      ],
+      "stage_reward_claims_per_event": 1
+    },
+    {
+      "id": "ground.lab_assists",
+      "kind": "ground_combat_mechanic",
+      "name": "Combat Lab daily help limits",
+      "aliases": [
+        "combat lab help",
+        "combat lab assists",
+        "combat lab assistance"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "lab"
+      ],
+      "detail": "The original event rules allow three help requests a day. Each received assist gives ten percentage points of bonus damage, capped at 100%; it resets each day. Players who assist others can receive help rewards up to ten times daily.",
+      "server_verified": false,
+      "missing_fields": [
+        "reset time",
+        "current eligibility"
+      ],
+      "help_requests_per_day": 3,
+      "damage_bonus_per_assist_percent": 10,
+      "max_assist_bonus_percent": 100,
+      "help_reward_claims_daily": 10
+    },
+    {
+      "id": "ground.lab_rank",
+      "kind": "ground_combat_mechanic",
+      "name": "Combat Lab Stage 7 and leaderboard",
+      "aliases": [
+        "combat lab stage 7",
+        "combat lab ranking",
+        "combat lab leaderboard"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "lab"
+      ],
+      "detail": "After finishing the seven stages, announced rules allow repeat attempts at Stage 7 with an automatic 100% damage bonus. Ranking prioritizes the highest completed stage, then the quicker completion time, then the earlier achievement of the result.",
+      "server_verified": false,
+      "missing_fields": [
+        "ranking rewards",
+        "current replay rules"
+      ],
+      "replay_stage": 7,
+      "replay_damage_bonus_percent": 100
+    },
+    {
+      "id": "ground.s2_carry",
+      "kind": "ground_combat_mechanic",
+      "name": "Unfinished Season 1 campaign and Strikeback at transition",
+      "aliases": [
+        "season 1 strikeback",
+        "unfinished strikeback",
+        "season 2 strikeback"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "s2"
+      ],
+      "detail": "A republished developer FAQ says unfinished Season 1 story, Strikeback and exploration activities cannot be continued after entering Season 2; associated outstanding rewards are to be provided. It does not specify the exact compensation amounts or delivery timing for every activity.",
+      "server_verified": false,
+      "missing_fields": [
+        "compensation amount",
+        "delivery timing",
+        "current season rules"
+      ]
+    }
+  ],
+  "missing": [
+    "Prime Radiant exact unlock and stage rewards, AFK cap",
+    "Strikeback exact unlock, AP costs and stage rewards",
+    "Combat Lab current server availability",
+    "Full ground skill and damage formulas"
+  ]
+}
