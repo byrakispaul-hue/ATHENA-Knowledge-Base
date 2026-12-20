@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Disciple Hunting Grounds",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -47,6 +47,13 @@
       "title": "FunPlus — App Store release history (later changes)",
       "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=ipad",
       "checked_at": "2026-12-20"
+    },
+    "audit_dec15": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — December 15, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-70f3b4e32167bdd1dda4",
+      "checked_at": "2026-12-20",
+      "note": "Republished developer update; not a current server-client check."
     }
   },
   "records": [
@@ -60,13 +67,16 @@
         "disciple hunting",
         "jagdgrunde",
         "κυνηγοτοποι",
-        "κυνηγοτοπος"
+        "κυνηγοτοπος",
+        "hunting ground roaming enemies",
+        "season 2 hunting ground"
       ],
       "verification": "community_unverified",
       "sources": [
-        "guide"
+        "guide",
+        "audit_dec15"
       ],
-      "detail": "A historical guide describes a one-day event recurring at two-week intervals, with active combat areas changing every three hours. Check the current event timetable and server eligibility.",
+      "detail": "A historical guide describes a one-day event recurring at two-week intervals, with active combat areas changing every three hours. Check the current event timetable and server eligibility. December 15 update notice says roaming NPC enemies no longer spawn in the Season 2 Hunting Ground Star System to reduce lag. This is a seasonal NPC-spawn change, not removal of the event, Glory Orbs or player combat, nor a change to local #1130 AOTA rules.",
       "reported_recurrence_days": 14,
       "reported_event_duration_hours": 24,
       "reported_zone_rotation_hours": 3,
