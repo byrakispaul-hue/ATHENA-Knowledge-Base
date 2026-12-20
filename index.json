@@ -1,5 +1,5 @@
 {
-  "version": "0.30.0",
+  "version": "0.31.0",
   "language": "en",
   "files": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "file": "flagships.txt",
-      "topics": "Flagships, Gram, Opportunity, Demerzel, Gungnir, modules, components, core components, breakthroughs, Prismatic Cores, ship upgrades, Flagship level progression, Energy Core cap, Galactic Coins, craft capacity, fleet craft slots, hull promotion rank and ability slots",
+      "topics": "Flagships, Gram, Opportunity, Demerzel, Gungnir, modules, components, core components, breakthroughs, Prismatic Cores, ship upgrades, Flagship level progression, Energy Core cap, Galactic Coins, craft capacity, fleet craft slots, hull promotion rank and ability slots, Component quality tiers, slot attributes, +9 red-quality Empowerment, matching-copy budgets, component crafting",
       "status": "community_unverified"
     },
     {
