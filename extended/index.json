@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.10.0",
+  "catalog_version": "0.11.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1376,6 +1376,182 @@
           "all": [
             "magnetic resistance|magnetic storm resistance|magnetsturm|μαγνητικη αντισταση",
             "how does|how do|work|mechanic|funktionier|πως"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crew-nexus",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/crew-nexus.json",
+      "topic": "Heroic and construction crew, recruitment and Echo Hub",
+      "entities": [
+        {
+          "id": "crew.unlock",
+          "terms": [
+            "crew system",
+            "crew unlock",
+            "crew summoning module",
+            "crew nexus"
+          ]
+        },
+        {
+          "id": "crew.assignment",
+          "terms": [
+            "construction crew",
+            "heroic crew",
+            "building crew",
+            "ship crew",
+            "crew assignment"
+          ]
+        },
+        {
+          "id": "crew.recruit",
+          "terms": [
+            "crew recruitment",
+            "crew summons",
+            "crew summon",
+            "deep space beacon",
+            "deep space beacons"
+          ]
+        },
+        {
+          "id": "crew.slots",
+          "terms": [
+            "nexus slots",
+            "crew slots",
+            "crew slot",
+            "echo hub stage",
+            "nexus level"
+          ]
+        },
+        {
+          "id": "crew.modules",
+          "terms": [
+            "echo module",
+            "echo modules",
+            "echo of deep space",
+            "echoes of deep space",
+            "echo hub breakthrough",
+            "echo hub enhancement"
+          ]
+        },
+        {
+          "id": "crew.beacon_prices",
+          "terms": [
+            "beacon cost",
+            "beacon price",
+            "beacon prices",
+            "crew beacon cost"
+          ]
+        },
+        {
+          "id": "crew.echo_prices",
+          "terms": [
+            "echo material price",
+            "echo hub material cost"
+          ]
+        },
+        {
+          "id": "crew.types",
+          "terms": [
+            "warrior crew",
+            "sage crew",
+            "two warriors",
+            "two sages",
+            "same crew type"
+          ]
+        },
+        {
+          "id": "crew.lor",
+          "terms": [
+            "lor",
+            "lor sage"
+          ]
+        },
+        {
+          "id": "crew.counter",
+          "terms": [
+            "ling chen",
+            "crew py"
+          ]
+        },
+        {
+          "id": "crew.telemetry",
+          "terms": [
+            "network telemetry officer",
+            "telemetry officer"
+          ]
+        },
+        {
+          "id": "crew.rue",
+          "terms": [
+            "rue corintha",
+            "corintha"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "crew.unlock",
+          "all": [
+            "crew|echo hub|crew nexus",
+            "unlock|available|energy core|freischalt|ξεκλειδ"
+          ]
+        },
+        {
+          "id": "crew.assignment",
+          "all": [
+            "crew",
+            "assign|roles|types|profession|production|economic|building bonus"
+          ]
+        },
+        {
+          "id": "crew.recruit",
+          "all": [
+            "crew",
+            "summon|recruit|guarantee|pull"
+          ]
+        },
+        {
+          "id": "crew.slots",
+          "all": [
+            "crew|echo hub|crew nexus|nexus slot",
+            "slot|slots|platze|θεσεις"
+          ]
+        },
+        {
+          "id": "crew.modules",
+          "all": [
+            "echo hub|crew nexus",
+            "enhance|breakthrough|upgrade|material"
+          ]
+        },
+        {
+          "id": "crew.beacon_prices",
+          "all": [
+            "deep space beacon|beacons",
+            "price|cost|how much|valor|intel|glory|voucher"
+          ]
+        },
+        {
+          "id": "crew.echo_prices",
+          "all": [
+            "echo module|echo of deep space|echoes of deep space",
+            "price|cost|how much|valor|vouchers"
+          ]
+        },
+        {
+          "id": "crew.types",
+          "all": [
+            "crew|nexus",
+            "warrior|sage|same type|stack"
+          ]
+        },
+        {
+          "id": "crew.counter",
+          "all": [
+            "crew|counterstrike|counterattack",
+            "\\bpy\\b"
           ]
         }
       ]
