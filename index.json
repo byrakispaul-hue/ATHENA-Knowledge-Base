@@ -1,5 +1,5 @@
 {
-  "version": "0.27.0",
+  "version": "0.28.0",
   "language": "en",
   "files": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "file": "champions.txt",
-      "topics": "Champion Recruitment Hall, Venturous Recruitment, regular recruitment guarantees, Venturous Memory, Starry Recruitment, featured recruitment, Starry Memory cumulative milestones, Champions, heroes, abilities, skills, synergy, crew, energy compatibility, promotion, Champion development, combinations, Heroic Crew, Construction Crew, crew recruitment, Warrior and Sage crew, crew Nexus and Echo Hub, Ground Combat abilities and three-Champion squads, Named Champion Weapons, Stellar Edict, Glimmer Oathkeeper, Particle Counterflow, Particle Storm, Radiant Aurora, Shock Force, Eva and Aliya exclusive weapons, Weapon Pass, Arena Store weapon availability; numeric space skill coefficients, Corrosive Swarm trigger cap, Lily Rupture Effect explosions, Eva Kinetic Overload trigger cap, Evan laser duration, star promotion and skill level caps; Zora Unyielding Decree projectile count, Cocoon Danger Awareness shield, Aliya Beam Sync duration, Jodie Trace Pursuit Ion Resonance, Kama ionic sphere coefficients",
+      "topics": "Champion Recruitment Hall, Venturous Recruitment, regular recruitment guarantees, Venturous Memory, Starry Recruitment, featured recruitment, Starry Memory cumulative milestones, Champions, heroes, abilities, skills, synergy, crew, energy compatibility, promotion, Champion development, combinations, Heroic Crew, Construction Crew, crew recruitment, Warrior and Sage crew, crew Nexus and Echo Hub, Ground Combat abilities and three-Champion squads, Named Champion Weapons, Stellar Edict, Glimmer Oathkeeper, Particle Counterflow, Particle Storm, Radiant Aurora, Shock Force, Eva and Aliya exclusive weapons, Weapon Pass, Arena Store weapon availability; numeric space skill coefficients, Corrosive Swarm trigger cap, Lily Rupture Effect explosions, Eva Kinetic Overload trigger cap, Evan laser duration, star promotion and skill level caps; Zora Unyielding Decree projectile count, Cocoon Danger Awareness shield, Aliya Beam Sync duration, Jodie Trace Pursuit Ion Resonance, Kama ionic sphere coefficients; Doug Crisis Response, Ajita Warm Up and Party Time, Lani Hot Pursuit, Riian rockets, Lucius beam cannon, Klara and Phade healing coefficients; Ramos Final Radiance and Teresa Emergency Intervention/Vital Barrier/Cellular Regeneration/Experimental Therapy",
       "status": "community_unverified"
     },
     {
