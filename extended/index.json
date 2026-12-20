@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.35.0",
+  "catalog_version": "0.36.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -824,6 +824,242 @@
             "shield tower level 5",
             "electromagnetic shield tower level 5",
             "550 resistance"
+          ]
+        },
+        {
+          "id": "research.modular_structure",
+          "terms": [
+            "modular structure",
+            "modular construction",
+            "modulare struktur"
+          ]
+        },
+        {
+          "id": "research.metalworking",
+          "terms": [
+            "metalworking",
+            "metal processing",
+            "metal processing research"
+          ]
+        },
+        {
+          "id": "research.ice_crystal",
+          "terms": [
+            "ice crystal purification",
+            "ice crystal refining",
+            "ice crystal research"
+          ]
+        },
+        {
+          "id": "research.agrarian",
+          "terms": [
+            "agrarian genetics",
+            "agricultural genetics"
+          ]
+        },
+        {
+          "id": "research.advanced_tools",
+          "terms": [
+            "advanced instruments",
+            "advanced tools research",
+            "cutting edge instruments",
+            "cutting edge tools"
+          ]
+        },
+        {
+          "id": "research.trade_engine",
+          "terms": [
+            "trade shipping engine",
+            "trade transport engine",
+            "trade engine research"
+          ]
+        },
+        {
+          "id": "research.cargo_stabilization",
+          "terms": [
+            "cargo stabilization",
+            "cargo stabilisation"
+          ]
+        },
+        {
+          "id": "research.repair_production",
+          "terms": [
+            "repair module production line",
+            "repair module production research"
+          ]
+        },
+        {
+          "id": "research.shipyard_tech",
+          "terms": [
+            "kinetic shipyard modification",
+            "beam shipyard modification",
+            "photon shipyard modification",
+            "ion shipyard modification",
+            "ionic shipyard modification"
+          ]
+        },
+        {
+          "id": "research.hull",
+          "terms": [
+            "hull modification",
+            "fleet hull research",
+            "ship hull modification"
+          ]
+        },
+        {
+          "id": "research.style_attack",
+          "terms": [
+            "kinetic power research",
+            "beam power research",
+            "ion power research",
+            "ionic power research"
+          ]
+        },
+        {
+          "id": "research.style_defense",
+          "terms": [
+            "kinetic plating",
+            "beam plating",
+            "ion plating",
+            "ionic plating"
+          ]
+        },
+        {
+          "id": "research.style_int",
+          "terms": [
+            "kinetic ai research",
+            "beam ai research",
+            "ion ai research",
+            "ionic ai research",
+            "kinetic int research",
+            "beam int research",
+            "ion int research"
+          ]
+        },
+        {
+          "id": "research.all_defense",
+          "terms": [
+            "armor reinforcement research",
+            "armour reinforcement research",
+            "plating reinforcement"
+          ]
+        },
+        {
+          "id": "research.all_attack",
+          "terms": [
+            "firepower reinforcement",
+            "firepower enhancement research"
+          ]
+        },
+        {
+          "id": "research.all_int",
+          "terms": [
+            "fleet ai improvement",
+            "ai improvement research"
+          ]
+        },
+        {
+          "id": "research.command_strength",
+          "terms": [
+            "command strength",
+            "command power research",
+            "command force research"
+          ]
+        },
+        {
+          "id": "research.mod_weapon",
+          "terms": [
+            "kinetic weapon modification",
+            "beam weapon modification",
+            "ion weapon modification",
+            "ionic weapon modification"
+          ]
+        },
+        {
+          "id": "research.mod_int",
+          "terms": [
+            "kinetic int modification",
+            "beam int modification",
+            "ion int modification",
+            "ionic int modification"
+          ]
+        },
+        {
+          "id": "research.mod_air",
+          "terms": [
+            "air combat optimization",
+            "air combat optimisation"
+          ]
+        },
+        {
+          "id": "research.mod_armor",
+          "terms": [
+            "kinetic armor modification",
+            "beam armor modification",
+            "ion armor modification",
+            "kinetic plating modification",
+            "beam plating modification",
+            "ion plating modification"
+          ]
+        },
+        {
+          "id": "research.mod_hull",
+          "terms": [
+            "kinetic hull modification",
+            "beam hull modification",
+            "ion hull modification"
+          ]
+        },
+        {
+          "id": "research.mod_density",
+          "terms": [
+            "armor density improvement",
+            "armour density improvement",
+            "armor density research"
+          ]
+        },
+        {
+          "id": "research.mod_all_weapon",
+          "terms": [
+            "combat craft weapon modification",
+            "fighter weapon modification"
+          ]
+        },
+        {
+          "id": "research.mod_all_armor",
+          "terms": [
+            "combat craft armor modification",
+            "fighter armor modification"
+          ]
+        },
+        {
+          "id": "research.mod_all_int",
+          "terms": [
+            "combat craft int modification",
+            "fighter int modification"
+          ]
+        },
+        {
+          "id": "research.mod_all_hull",
+          "terms": [
+            "combat craft hull modification",
+            "fighter hull modification"
+          ]
+        },
+        {
+          "id": "research.mod_decision",
+          "terms": [
+            "decision network optimization",
+            "decision network optimisation",
+            "decision making network"
+          ]
+        },
+        {
+          "id": "research.mod_production",
+          "terms": [
+            "kinetic production line optimization",
+            "beam production line optimization",
+            "ion production line optimization"
           ]
         }
       ],
