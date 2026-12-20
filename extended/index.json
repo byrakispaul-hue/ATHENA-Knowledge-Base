@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.29.0",
+  "catalog_version": "0.30.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -5037,7 +5037,54 @@
             "champion awakening levels",
             "legendary star costs",
             "killer bee star costs",
-            "eva star costs"
+            "eva star costs",
+            "aliya star costs"
+          ]
+        },
+        {
+          "id": "skill.zora",
+          "terms": [
+            "unyielding decree",
+            "zora skill values",
+            "zora skill multipliers",
+            "zora missiles"
+          ]
+        },
+        {
+          "id": "skill.cocoon",
+          "terms": [
+            "danger awareness",
+            "cocoon shield",
+            "cocoon skill values",
+            "cocoon skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.aliya",
+          "terms": [
+            "beam sync",
+            "aliya healing",
+            "aliya skill values",
+            "aliya skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.jodie",
+          "terms": [
+            "trace pursuit",
+            "ion resonance",
+            "ionic resonance",
+            "jodie skill values",
+            "jodie skill multipliers"
+          ]
+        },
+        {
+          "id": "skill.kama",
+          "terms": [
+            "kama moai skills",
+            "kama moai skill values",
+            "kama skill multipliers",
+            "kama ionic spheres"
           ]
         }
       ],
@@ -5073,9 +5120,44 @@
         {
           "id": "skill.stars",
           "all": [
-            "killer bee|eva von trier|\\beva\\b",
+            "killer bee|eva von trier|\\beva\\b|\\baliya\\b",
             "star|stars",
             "fragment|shard|cost|cap|promotion"
+          ]
+        },
+        {
+          "id": "skill.zora",
+          "all": [
+            "\\bzora\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|shield|heal|missile|projectile|rocket|discharge|sphere|resonance|beam sync"
+          ]
+        },
+        {
+          "id": "skill.cocoon",
+          "all": [
+            "\\bcocoon\\b|unyielding loyalty",
+            "skill|awaken|multiplier|coefficient|trigger|passive|shield|heal|missile|projectile|rocket|discharge|sphere|resonance|beam sync"
+          ]
+        },
+        {
+          "id": "skill.aliya",
+          "all": [
+            "\\baliya\\b|fist of luminism",
+            "skill|awaken|multiplier|coefficient|trigger|passive|shield|heal|missile|projectile|rocket|discharge|sphere|resonance|beam sync"
+          ]
+        },
+        {
+          "id": "skill.jodie",
+          "all": [
+            "\\bjodie\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|shield|heal|missile|projectile|rocket|discharge|sphere|resonance|beam sync"
+          ]
+        },
+        {
+          "id": "skill.kama",
+          "all": [
+            "\\bkama\\b",
+            "skill|awaken|multiplier|coefficient|trigger|passive|shield|heal|missile|projectile|rocket|discharge|sphere|resonance|beam sync"
           ]
         }
       ]
