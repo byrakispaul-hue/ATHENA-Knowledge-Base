@@ -1,5 +1,5 @@
 {
-  "version": "0.41.0",
+  "version": "0.42.0",
   "language": "en",
   "files": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "file": "combat.txt",
-      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP, War Frenzy, Glory Decay, combat timing, Command Point advantage, counterattack, Glory Arena, Valor Arena, Holo Arena, Peerless Master, arena defense and counterattack scoring, exact damage formula limitations, relative Command Points no per-point formula, DR and HP, War Frenzy star-system jump restriction, garrison shared Frenzy, controlled battle reports, Glory Protection, Season 2 resistance damage modifiers, Champion cast order and matching-style formation examples, fourth battle queue two Kinetic fleets, PvP burst and PvE sustain strategy",
+      "topics": "Combat, damage types, Beam, Kinetic, Ionic, counters, CP, ATK, DEF, INT, damage reduction, combat formulas, battle mechanics, PvP, War Frenzy, Glory Decay, combat timing, Command Point advantage, counterattack, Glory Arena, Valor Arena, Holo Arena, Peerless Master, arena defense and counterattack scoring, exact damage formula limitations, relative Command Points no per-point formula, DR and HP, War Frenzy star-system jump restriction, garrison shared Frenzy, controlled battle reports, Glory Protection, Season 2 resistance damage modifiers, Champion cast order and matching-style formation examples, fourth battle queue two Kinetic fleets, PvP burst and PvE sustain strategy, PvP target selection checklist, PvE farming strategy, AP and reward efficiency, Battle Report diagnosis, counter choice vs Power, choosing minions or Tribute Vessels, Shrine Lv 150 blueprint farming",
       "status": "community_unverified"
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "file": "fleets.txt",
-      "topics": "Fleet composition, escorts, repair, formation, fleet power, fleet configuration, survivability, Auto-Raid, fleet optimization, Combat Craft tiers T1–T7, Shipyard, Hangar, fleet logistics, major damage, rally mechanics, craft losses, Combat Craft progression, Combat Craft production costs per craft, Metal and Water and Galactic Coin costs, T1 T2 T3 T4 T5 T6 T7 craft names and reference stats HP ATK DEF INT Load, matching Kinetic Beam Ionic Shipyard levels, Tier 7 Combat Craft technology, Research Center level 30, Maia, Spindle K93, Double Edged Sword, Beggar, Gazer G21, Garrison, Flagellant 56, Solar Flare T32, Raven, Army Ant GI, Sunspot Zu, NYX 96, Misfortune, Scarab, Erebus 67, Fortune, Star Fountain, Judgment, rally host stats event-context, rally timer options, R4 R5 cancel rally, War Frenzy star system jumps and Home Port recall regeneration, ordered Beam Kinetic Ionic formation examples, fourth battle queue two Kinetic fleets, champion roster combinations, sustain and burst, flagship assignment",
+      "topics": "Fleet composition, escorts, repair, formation, fleet power, fleet configuration, survivability, Auto-Raid, fleet optimization, Combat Craft tiers T1–T7, Shipyard, Hangar, fleet logistics, major damage, rally mechanics, craft losses, Combat Craft progression, Combat Craft production costs per craft, Metal and Water and Galactic Coin costs, T1 T2 T3 T4 T5 T6 T7 craft names and reference stats HP ATK DEF INT Load, matching Kinetic Beam Ionic Shipyard levels, Tier 7 Combat Craft technology, Research Center level 30, Maia, Spindle K93, Double Edged Sword, Beggar, Gazer G21, Garrison, Flagellant 56, Solar Flare T32, Raven, Army Ant GI, Sunspot Zu, NYX 96, Misfortune, Scarab, Erebus 67, Fortune, Star Fountain, Judgment, rally host stats event-context, rally timer options, R4 R5 cancel rally, War Frenzy star system jumps and Home Port recall regeneration, ordered Beam Kinetic Ionic formation examples, fourth battle queue two Kinetic fleets, champion roster combinations, sustain and burst, flagship assignment, PvP and PvE readiness, combat report review, AP efficiency, recovery planning",
       "status": "community_unverified"
     },
     {
