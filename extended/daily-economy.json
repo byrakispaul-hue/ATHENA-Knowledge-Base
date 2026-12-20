@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "daily-economy",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -60,12 +60,18 @@
       "verification": "community_unverified",
       "sources": [
         "daily",
-        "beginner"
+        "beginner",
+        "video"
       ],
-      "detail": "A pre-Season 2 player reported five daily Activity chests unlocked at 140 total activity points. Check the actual activity track and claim earned rewards.",
+      "detail": "A pre-Season 2 player reported five daily Activity chests unlocked at 140 total activity points. Check the actual activity track and claim earned rewards. In the same historical player's estimate, all five chests together contained approximately 1,256,000 combined development resources, 780,000 Galactic Coin and 240 minutes of speed-ups, plus miscellaneous items and Unity Points. This is a total for five chests, not one chest.",
       "example_points": 140,
       "example_chests": 5,
-      "server_verified": false
+      "server_verified": false,
+      "reported_five_chest_total": {
+        "combined_resources": 1256000,
+        "galactic_coin": 780000,
+        "speedup_minutes": 240
+      }
     },
     {
       "id": "daily.unity",
@@ -81,11 +87,18 @@
       "kind": "daily_economy",
       "verification": "community_unverified",
       "sources": [
-        "daily"
+        "daily",
+        "video"
       ],
-      "detail": "The player describes donating Unity Points to the current Prince for Unity Chests at a 1:1 ratio. Contents vary; reported drops include Champion Fragments, Prismatic Cores and Coin.",
+      "detail": "The player describes donating Unity Points to the current Prince for Unity Chests at a 1:1 ratio. Contents vary; reported drops include Champion Fragments, Prismatic Cores and Coin. In the historical sample, ten chests yielded about 400,000 combined Water/Metal, 80,000 Galactic Coin and 90 minutes of speed-ups, plus variable items. Ten is the sample size, not a verified daily cap.",
       "reported_chests_per_point": 1,
-      "server_verified": false
+      "server_verified": false,
+      "reported_ten_chest_example": {
+        "chests": 10,
+        "combined_water_metal": 400000,
+        "galactic_coin": 80000,
+        "speedup_minutes": 90
+      }
     },
     {
       "id": "daily.tribute",
@@ -104,10 +117,16 @@
         "daily",
         "video"
       ],
-      "detail": "The reported routine used ten maximum-reward rallies, with reduced rewards afterward. The ten-rally sample yielded around 1,000 Credits; this is not a verified daily cap or guaranteed payout.",
+      "detail": "The reported routine used ten maximum-reward rallies, with reduced rewards afterward. The ten-rally sample yielded around 1,000 Credits; this is not a verified daily cap or guaranteed payout. The same ten-rally sample also reported approximately 2.8 million combined Water/Metal, 990,000 Food and 200 minutes of speed-ups; the guide mentions computational-component-related items, but does not establish their exact item-to-resource conversion. Do not treat these as universal drops.",
       "example_max_reward_rallies": 10,
       "example_credits": 1000,
-      "server_verified": false
+      "server_verified": false,
+      "reported_ten_rally_example": {
+        "combined_water_metal": 2800000,
+        "food": 990000,
+        "credits": 1000,
+        "speedup_minutes": 200
+      }
     },
     {
       "id": "daily.excavation",
@@ -125,11 +144,17 @@
         "daily",
         "video"
       ],
-      "detail": "The player averaged about 500 Credits and at least 5.2 million combined Water and Metal (called iron in the guide) from five legendary excavations.",
+      "detail": "The player averaged about 500 Credits and at least 5.2 million combined Water and Metal (called iron in the guide) from five legendary excavations. The example also included around 400,000 Galactic Coin and 300 minutes of speed-ups across five excavations. Items and quantities differ by excavation. These are historical totals, not a guaranteed single-excavation payout.",
       "example_excavations": 5,
       "example_credits": 500,
       "example_water_metal_combined": 5200000,
-      "server_verified": false
+      "server_verified": false,
+      "reported_five_excavation_example": {
+        "combined_water_metal_at_least": 5200000,
+        "galactic_coin": 400000,
+        "credits": 500,
+        "speedup_minutes": 300
+      }
     },
     {
       "id": "daily.network",
@@ -139,15 +164,43 @@
         "daily trader network",
         "home port dividend",
         "trader network dividend",
-        "daily network quests"
+        "daily network quests",
+        "trader network quests",
+        "trader commission rewards",
+        "legendary commissions",
+        "daily commissions"
       ],
       "kind": "daily_economy",
       "verification": "community_unverified",
       "sources": [
-        "daily"
+        "daily",
+        "video"
       ],
-      "detail": "The example included roughly thirty commissions, ten of each of green, blue and legendary. It describes a dividend after unlocking all 25 network entries; commission and dividend availability vary.",
-      "server_verified": false
+      "detail": "The example included roughly thirty commissions, ten of each of green, blue and legendary. It describes a dividend after unlocking all 25 network entries; commission and dividend availability vary. The June 18, 2026 sponsored player video as summarized by the fan guide reports these estimated rewards per TEN quests of each tier: green 353,000 combined Water and Metal and 637,000 Galactic Coin; blue 415,000 combined Water and Metal and 750,000 Coin; legendary 540,000 combined Water and Metal and 975,000 Coin. Totals for those three batches: about 1,308,000 combined Water/Metal and 2,362,000 Coin. Blue help and other missions can pay differently. These are averages from one account, not per-quest guaranteed rewards or a verified universal daily quota. The source does not establish how the combined material amount divides between Water and Metal.",
+      "server_verified": false,
+      "observed_commissions_per_batch": 10,
+      "reported_batch_averages": [
+        {
+          "tier": "green",
+          "combined_water_metal": 353000,
+          "galactic_coin": 637000
+        },
+        {
+          "tier": "blue",
+          "combined_water_metal": 415000,
+          "galactic_coin": 750000
+        },
+        {
+          "tier": "legendary",
+          "combined_water_metal": 540000,
+          "galactic_coin": 975000
+        }
+      ],
+      "calculated_example_total_three_batches": {
+        "quests": 30,
+        "combined_water_metal": 1308000,
+        "galactic_coin": 2362000
+      }
     },
     {
       "id": "daily.port",
@@ -165,7 +218,7 @@
       "sources": [
         "home"
       ],
-      "detail": "Open Guild, then Ports, then Claim for eligible territorial resource income. Neutral Ports yield no guild resource earnings. The personal Home Port Daily Reward instead depends on completing Trade Network Events; its tier follows Home Port level.",
+      "detail": "Open Guild, then Ports, then Claim for eligible territorial resource income. Neutral Ports yield no guild resource earnings. The personal Home Port Daily Reward instead depends on completing Trade Network Events; its tier follows Home Port level. Claim availability is different from the personal Daily Reward; the exact accumulation cap, earnings and refresh timing depend on the held ports and are not given by the official guide. The separate community example in daily.routine is not an official port yield.",
       "server_verified": false
     },
     {
@@ -186,10 +239,11 @@
         "video",
         "daily"
       ],
-      "detail": "One sponsored June 2026 player video estimated approximately 1,500 Credits and 1,100 minutes of speedups per day, with over 11.6 million combined Water and Metal, over 1.6 million Food and 3.8 million Galactic Coin. Variable drops and account progression affect totals; sponsorship is not developer verification.",
+      "detail": "One sponsored June 2026 player video estimated approximately 1,500 Credits and 1,100 minutes of speedups per day, with over 11.6 million combined Water and Metal, over 1.6 million Food and 3.8 million Galactic Coin. Variable drops and account progression affect totals; sponsorship is not developer verification. The companion fan-guide summary gives 11,692,000 combined Water/Metal and rounds Coin to almost 4 million; treat this as the same historical estimate, not independent evidence. These combined totals must not be interpreted as that quantity of EACH resource.",
       "example_credits": 1500,
       "example_speedup_minutes": 1100,
-      "server_verified": false
+      "server_verified": false,
+      "reported_combined_water_metal": 11692000
     },
     {
       "id": "daily.routine",
@@ -200,17 +254,25 @@
         "daily tasks",
         "daily missions",
         "daily login routine",
-        "daily progression"
+        "daily progression",
+        "guild port income",
+        "guild port earnings"
       ],
       "kind": "daily_economy",
       "verification": "community_unverified",
       "sources": [
         "beginner",
         "resources",
-        "home"
+        "home",
+        "daily",
+        "video"
       ],
-      "detail": "Collect earned rewards, choose commissions for scarce materials, maintain construction and research, and use AP only where the reward preview and difficulty suit your account. Coordinate speedup use with event scoring. Guild-controlled Planet Ports can provide additional income.",
-      "server_verified": false
+      "detail": "Collect earned rewards, choose commissions for scarce materials, maintain construction and research, and use AP only where the reward preview and difficulty suit your account. Coordinate speedup use with event scoring. Guild-controlled Planet Ports can provide additional income. The sponsored June 2026 player's example of daily Guild Port income was 648,000 combined Water/Metal and 240,000 Galactic Coin, dependent on that guild's territory. No verified universal offline accumulation duration. Prime Radiant food income is covered in ground-combat: reported roughly 29,000 per hour after Zone 10, not a guaranteed stage rate.",
+      "server_verified": false,
+      "reported_guild_port_income_example": {
+        "combined_water_metal_per_day": 648000,
+        "galactic_coin_per_day": 240000
+      }
     }
   ],
   "missing": [
