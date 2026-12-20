@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Ore Refinery Production and Upgrades",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -17,6 +17,12 @@
       "kind": "community_guide",
       "title": "FGF Deck — Ore Refinery Upgrade Guide (chart by Samira)",
       "url": "https://fgfdeck.com/guides/ore-refinery",
+      "checked_at": "2026-12-20"
+    },
+    "nov_balance": {
+      "kind": "community_update_summary",
+      "title": "Frontier News — November 9, 2026 balance update",
+      "url": "https://murpo.com/news/klara-game-news-c017d5caf658734ff131",
       "checked_at": "2026-12-20"
     }
   },
@@ -39,9 +45,10 @@
       "kind": "seasonal_refinery",
       "verification": "community_unverified",
       "sources": [
-        "deck"
+        "deck",
+        "nov_balance"
       ],
-      "detail": "The community chart starts each level 1 refinery at 40 Resistance Crystals per hour. Level 9 is listed at 103 per hour. Upgrading a single refinery from level 1 to 9 costs 80,280 Magnetic Ore in that example. The guide recommends opening new refinery slots as eligible; exact slot gates should be checked in game.",
+      "detail": "The community chart starts each level 1 refinery at 40 Resistance Crystals per hour. Level 9 is listed at 103 per hour. Upgrading a single refinery from level 1 to 9 costs 80,280 Magnetic Ore in that example. The guide recommends opening new refinery slots as eligible; exact slot gates should be checked in game. The November 9, 2026 update summary reports changes to refinery requirements and ore output without exact figures; the chart's relationship to that balance version is not independently established. Confirm live prices and outputs.",
       "server_verified": false,
       "missing_fields": [
         "individual slot unlock requirements"
@@ -63,9 +70,10 @@
       "kind": "seasonal_refinery",
       "verification": "community_unverified",
       "sources": [
-        "deck"
+        "deck",
+        "nov_balance"
       ],
-      "detail": "The cited example lists 54,010 Magnetic Ore for level 15 to 16 per refinery, increasing crystal production from 155 to 169 per hour (14 extra per hour).",
+      "detail": "The cited example lists 54,010 Magnetic Ore for level 15 to 16 per refinery, increasing crystal production from 155 to 169 per hour (14 extra per hour). The November 9, 2026 update summary reports changes to refinery requirements and ore output without exact figures; the chart's relationship to that balance version is not independently established. Confirm live prices and outputs.",
       "server_verified": false,
       "missing_fields": [
         "current upgrade timer"
@@ -87,9 +95,10 @@
       "kind": "seasonal_refinery",
       "verification": "community_unverified",
       "sources": [
-        "deck"
+        "deck",
+        "nov_balance"
       ],
-      "detail": "For a single refinery, the community chart reports that level 20 to 21 costs 87,360 Magnetic Ore. Hourly Resistance Crystal output increases from 210 to 242, a gain of 32. The ratio is 2,730 Magnetic Ore per additional Crystal/hour; not the price of an individual crystal.",
+      "detail": "For a single refinery, the community chart reports that level 20 to 21 costs 87,360 Magnetic Ore. Hourly Resistance Crystal output increases from 210 to 242, a gain of 32. The ratio is 2,730 Magnetic Ore per additional Crystal/hour; not the price of an individual crystal. The November 9, 2026 update summary reports changes to refinery requirements and ore output without exact figures; the chart's relationship to that balance version is not independently established. Confirm live prices and outputs.",
       "server_verified": false,
       "missing_fields": [
         "current server price"
@@ -113,9 +122,10 @@
       "kind": "seasonal_refinery",
       "verification": "community_unverified",
       "sources": [
-        "deck"
+        "deck",
+        "nov_balance"
       ],
-      "detail": "The guide's approximate budget of 849,000 Magnetic Ore takes one refinery from level 16 to 25, raising production from 169 to 400 Crystals/hour (+231). Starting with four level 16 refineries and that same budget, spreading upgrades evenly only reaches level 19 on all four in the example (+100/hour total). This is a strategy comparison, not a mandatory rule. Some individual costs are estimates.",
+      "detail": "The guide's approximate budget of 849,000 Magnetic Ore takes one refinery from level 16 to 25, raising production from 169 to 400 Crystals/hour (+231). Starting with four level 16 refineries and that same budget, spreading upgrades evenly only reaches level 19 on all four in the example (+100/hour total). This is a strategy comparison, not a mandatory rule. Some individual costs are estimates. The November 9, 2026 update summary reports changes to refinery requirements and ore output without exact figures; the chart's relationship to that balance version is not independently established. Confirm live prices and outputs.",
       "server_verified": false,
       "missing_fields": [
         "precise current estimated step costs"
@@ -136,9 +146,10 @@
       "kind": "seasonal_refinery",
       "verification": "community_unverified",
       "sources": [
-        "deck"
+        "deck",
+        "nov_balance"
       ],
-      "detail": "The guide estimates 572,000 Magnetic Ore for one refinery's level 25 to 28 upgrades, increasing hourly output from 400 to 541 (+141). With four level 25 refineries, that budget could alternatively buy three level 26 upgrades (+120/hour total). The guide favors taking one refinery to level 28 at a time; when all four reach 28, it suggests finishing the remaining levels across them.",
+      "detail": "The guide estimates 572,000 Magnetic Ore for one refinery's level 25 to 28 upgrades, increasing hourly output from 400 to 541 (+141). With four level 25 refineries, that budget could alternatively buy three level 26 upgrades (+120/hour total). The guide favors taking one refinery to level 28 at a time; when all four reach 28, it suggests finishing the remaining levels across them. The November 9, 2026 update summary reports changes to refinery requirements and ore output without exact figures; the chart's relationship to that balance version is not independently established. Confirm live prices and outputs.",
       "server_verified": false,
       "missing_fields": [
         "precise current estimated step costs"
@@ -159,9 +170,10 @@
       "kind": "seasonal_refinery",
       "verification": "community_unverified",
       "sources": [
-        "deck"
+        "deck",
+        "nov_balance"
       ],
-      "detail": "The chart reports 642 Resistance Crystals per hour for a level 30 refinery. The estimated cost from level 28 to 30 is about 516,000 Magnetic Ore per refinery, adding 101 Crystals/hour. Four level 30 refineries at that example rate produce 2,568 per hour before any other modifiers. Level 30 is the chart's maximum level, not proof of the current live cap.",
+      "detail": "The chart reports 642 Resistance Crystals per hour for a level 30 refinery. The estimated cost from level 28 to 30 is about 516,000 Magnetic Ore per refinery, adding 101 Crystals/hour. Four level 30 refineries at that example rate produce 2,568 per hour before any other modifiers. Level 30 is the chart's maximum level, not proof of the current live cap. The November 9, 2026 update summary reports changes to refinery requirements and ore output without exact figures; the chart's relationship to that balance version is not independently established. Confirm live prices and outputs.",
       "server_verified": false,
       "missing_fields": [
         "live level cap",
