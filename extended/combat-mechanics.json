@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.1",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Combat and Fleet Mechanics",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -101,6 +101,106 @@
       "title": "FunPlus — Port Occupation",
       "url": "https://www.foundation.game/en/news/official-guide-port-occupation",
       "checked_at": "2026-12-20"
+    },
+    "dm_fighters": {
+      "kind": "community_guide",
+      "title": "DonatMania — Combat Craft T1–T7 production costs",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/fighters",
+      "checked_at": "2026-12-20",
+      "note": "Game version 1.1.233. Costs are per new craft; not upgrade costs, research costs or live Server #1130 prices. Russian localization."
+    },
+    "dm_mod": {
+      "kind": "community_guide",
+      "title": "DonatMania — Combat Craft Modification research",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/research/fighter-mods",
+      "checked_at": "2026-12-20",
+      "note": "Game version 1.1.233; T7 unlock-node requirements, not full prerequisite chain."
+    },
+    "dm_production": {
+      "kind": "community_guide",
+      "title": "DonatMania — economic research",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/research",
+      "checked_at": "2026-12-20",
+      "note": "Game version 1.1.233; shipyard research production-speed bonuses, not craft production durations."
+    },
+    "t1_k": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T1 Maia",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t1-combat-craft-maia/",
+      "checked_at": "2026-12-20"
+    },
+    "t1_b": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T1 Spindle K93",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t1-combat-craft-spindle-k93/",
+      "checked_at": "2026-12-20"
+    },
+    "t1_i": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T1 Double Edged Sword",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t1-combat-craft-double-edged-sword/",
+      "checked_at": "2026-12-20"
+    },
+    "t2_k": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T2 Beggar",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t2-combat-craft-beggar/",
+      "checked_at": "2026-12-20"
+    },
+    "t2_b": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T2 Gazer G21",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t2-combat-craft-gazer-g21/",
+      "checked_at": "2026-12-20"
+    },
+    "t2_i": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T2 Garrison",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t2-combat-craft-garrison/",
+      "checked_at": "2026-12-20"
+    },
+    "t3_k": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T3 Flagellant 56",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t3-flagellant-56/",
+      "checked_at": "2026-12-20"
+    },
+    "t3_b": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T3 Solar Flare T32",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t3-solar-flare-t32/",
+      "checked_at": "2026-12-20"
+    },
+    "t3_i": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T3 Raven",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t3-combat-craft-raven/",
+      "checked_at": "2026-12-20"
+    },
+    "t4_k": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T4 Army Ant GI",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t4-combat-craft-army-ant-gi/",
+      "checked_at": "2026-12-20"
+    },
+    "t4_b": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T4 Sunspot Zu",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t4-combat-craft-sunspot-zu/",
+      "checked_at": "2026-12-20"
+    },
+    "t4_i": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T4 NYX 96",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t4-combat-craft-nyx-96/",
+      "checked_at": "2026-12-20"
+    },
+    "t6_b": {
+      "kind": "community_guide",
+      "title": "Hyp4r — T6 Star Fountain",
+      "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t6-combat-craft-star-fountain/",
+      "checked_at": "2026-12-20",
+      "note": "Article heading/prose says T6; table heading says T5, apparently a typo. Reference observation only."
     }
   },
   "records": [
@@ -317,18 +417,215 @@
         "raven craft",
         "army ant gi",
         "sunspot zu",
-        "nyx 96"
+        "nyx 96",
+        "solar flare 32",
+        "double edge sword"
       ],
       "verification": "community_unverified",
       "sources": [
-        "craft"
+        "dm_fighters",
+        "t1_k",
+        "t1_b",
+        "t1_i",
+        "t2_k",
+        "t2_b",
+        "t2_i",
+        "t3_k",
+        "t3_b",
+        "t3_i",
+        "t4_k",
+        "t4_b",
+        "t4_i"
       ],
-      "detail": "Community roster lists tiers 1–4 by Kinetic/Beam/Ionic respectively: T1 Maia / Spindle K93 / Double Edged Sword; T2 Beggar / Gazer G21 / Garrison; T3 Flagellant 56 / Solar Flare T32 / Raven; T4 Army Ant GI / Sunspot Zu / NYX 96. Exact names and stats may vary with localization and account.",
+      "detail": "Community roster and reported reference stats of all 12 T1–T4 craft. The individual Hyp4r articles provide numeric examples, not official or necessarily unbuffed base stats. Actual values can differ with account, research and other bonuses. T1 reports have inconsistent counter advice; use the developer-documented counter record instead.",
       "server_verified": false,
       "missing_fields": [
-        "official complete roster",
-        "current unbuffed stats"
-      ]
+        "official unbuffed stats",
+        "production duration"
+      ],
+      "reference_stat_columns": [
+        "tier",
+        "style",
+        "name",
+        "HP",
+        "ATK",
+        "DEF",
+        "INT",
+        "load",
+        "source_key"
+      ],
+      "reference_stat_rows": [
+        [
+          1,
+          "Kinetic",
+          "Maia",
+          16000,
+          360,
+          370,
+          352,
+          15,
+          "t1_k"
+        ],
+        [
+          1,
+          "Beam",
+          "Spindle K93",
+          16000,
+          370,
+          349,
+          352,
+          15,
+          "t1_b"
+        ],
+        [
+          1,
+          "Ionic",
+          "Double Edged Sword",
+          16000,
+          349,
+          349,
+          370,
+          15,
+          "t1_i"
+        ],
+        [
+          2,
+          "Kinetic",
+          "Beggar",
+          40000,
+          927,
+          873,
+          882,
+          20,
+          "t2_k"
+        ],
+        [
+          2,
+          "Beam",
+          "Gazer G21",
+          40000,
+          900,
+          927,
+          882,
+          20,
+          "t2_b"
+        ],
+        [
+          2,
+          "Ionic",
+          "Garrison",
+          40000,
+          873,
+          873,
+          927,
+          20,
+          "t2_i"
+        ],
+        [
+          3,
+          "Kinetic",
+          "Flagellant 56",
+          80000,
+          1854,
+          1746,
+          1764,
+          25,
+          "t3_k"
+        ],
+        [
+          3,
+          "Beam",
+          "Solar Flare T32",
+          80000,
+          1800,
+          1854,
+          1764,
+          25,
+          "t3_b"
+        ],
+        [
+          3,
+          "Ionic",
+          "Raven",
+          80000,
+          1746,
+          1746,
+          1854,
+          25,
+          "t3_i"
+        ],
+        [
+          4,
+          "Kinetic",
+          "Army Ant GI",
+          128100,
+          2966,
+          2793,
+          2822,
+          30,
+          "t4_k"
+        ],
+        [
+          4,
+          "Beam",
+          "Sunspot Zu",
+          128100,
+          2880,
+          2966,
+          2822,
+          30,
+          "t4_b"
+        ],
+        [
+          4,
+          "Ionic",
+          "NYX 96",
+          128100,
+          2793,
+          2793,
+          2966,
+          30,
+          "t4_i"
+        ]
+      ],
+      "production_columns": [
+        "tier",
+        "metal",
+        "water",
+        "galactic_coin",
+        "matching_shipyard_level"
+      ],
+      "production_rows": [
+        [
+          1,
+          7500,
+          7500,
+          null,
+          1
+        ],
+        [
+          2,
+          78750,
+          78750,
+          null,
+          10
+        ],
+        [
+          3,
+          165000,
+          165000,
+          null,
+          15
+        ],
+        [
+          4,
+          450000,
+          450000,
+          null,
+          20
+        ]
+      ],
+      "production_scope": "Community table v1.1.233, per ONE newly manufactured Combat Craft, same listed costs across Kinetic, Beam and Ionic styles. Multiply each known resource cost by number of new craft. Null coin means no coin is listed, not independent confirmation of zero. T7 also needs its own research unlock. This is not a building upgrade, tier conversion, repair or research cost. Production time is not documented in this table. Not verified on Server #1130."
     },
     {
       "id": "combat.craft_t5",
@@ -357,13 +654,14 @@
       "sources": [
         "t5_k",
         "t5_b",
-        "t5_i"
+        "t5_i",
+        "dm_fighters"
       ],
-      "detail": "The reported name of the Tier 5 Ionic (Ion) Combat Craft is Erebus 67. The Tier 5 Beam Combat Craft is Scarab; the Tier 5 Kinetic Combat Craft is Misfortune. These names and reference statistics are from community sources, not verified live on Server #1130. Actual displayed stats may be affected by account bonuses.",
+      "detail": "The reported name of the Tier 5 Ionic (Ion) Combat Craft is Erebus 67. The Tier 5 Beam Combat Craft is Scarab; the Tier 5 Kinetic Combat Craft is Misfortune. These names and reference statistics are from community sources, not verified live on Server #1130. Actual displayed stats may be affected by account bonuses. DonatMania v1.1.233 lists Shipyard level 25 of the corresponding type for T5.",
       "server_verified": false,
       "missing_fields": [
         "official base-stat confirmation",
-        "exact unlock requirement"
+        "production duration"
       ],
       "reference_stats": [
         {
@@ -398,7 +696,24 @@
         "Ionic": "Erebus 67",
         "Beam": "Scarab",
         "Kinetic": "Misfortune"
-      }
+      },
+      "production_columns": [
+        "tier",
+        "metal",
+        "water",
+        "galactic_coin",
+        "matching_shipyard_level"
+      ],
+      "production_rows": [
+        [
+          5,
+          780000,
+          780000,
+          182000,
+          25
+        ]
+      ],
+      "production_scope": "Community table v1.1.233, per ONE newly manufactured Combat Craft, same listed costs across Kinetic, Beam and Ionic styles. Multiply each known resource cost by number of new craft. Null coin means no coin is listed, not independent confirmation of zero. T7 also needs its own research unlock. This is not a building upgrade, tier conversion, repair or research cost. Production time is not documented in this table. Not verified on Server #1130."
     },
     {
       "id": "combat.craft_late",
@@ -411,18 +726,227 @@
         "tier 7 combat craft",
         "t7 combat craft",
         "tier 6 combat craft",
-        "t6 combat craft"
+        "t6 combat craft",
+        "judgement craft"
       ],
       "verification": "community_unverified",
       "sources": [
-        "craft"
+        "craft",
+        "t6_b",
+        "dm_fighters",
+        "dm_mod"
       ],
-      "detail": "Community screenshots identify T6 Kinetic Fortune, Beam Star Fountain and Ionic Judgment. T7 is shown as technology-locked, but the exact unlock technology/threshold and roster are unknown. Shipyard 31 requiring Energy Core 31 does not establish a T7 unlock.",
+      "detail": "Previously collected community screenshots report T6 Kinetic Fortune, Beam Star Fountain and Ionic Judgment. DonatMania v1.1.233 lists a matching style shipyard at level 30 for T6. T7 is a distinct technology unlock: three style-specific one-level research nodes in Combat Craft Modification, each listing Research Center level 30 and its corresponding style shipyard level 30. This is not a complete prerequisite chain. Do not equate Shipyard level 31, 40% Epoch threshold, or 80% specialization threshold with T7 unlock.",
       "server_verified": false,
       "missing_fields": [
-        "T7 names and prerequisites",
-        "T6 unlock technology",
-        "verified craft statistics"
+        "official English T7 names",
+        "T6 Kinetic and Ionic stats",
+        "all T7 stats",
+        "full T7 research prerequisite chain and research cost",
+        "craft production duration"
+      ],
+      "craft_names_by_style": {
+        "T6": {
+          "Kinetic": "Fortune",
+          "Beam": "Star Fountain",
+          "Ionic": "Judgment"
+        },
+        "T7": {
+          "Kinetic": "Боевая птица",
+          "Beam": "Вершитель судеб",
+          "Ionic": "Отшельник"
+        }
+      },
+      "t7_name_scope": "T7 names above are the Russian source labels only. Their literal meanings are battle bird, arbiter of destinies, and hermit; these are not verified official English names. Use tier and style if asked for an English name.",
+      "reference_stat_columns": [
+        "tier",
+        "style",
+        "name",
+        "HP",
+        "ATK",
+        "DEF",
+        "INT",
+        "load",
+        "source_key"
+      ],
+      "reference_stat_rows": [
+        [
+          6,
+          "Beam",
+          "Star Fountain",
+          241400,
+          5420,
+          5582,
+          5311,
+          40,
+          "t6_b"
+        ]
+      ],
+      "reference_stats_scope": "Only T6 Beam numeric stats located; the source has a T5 table-label typo despite identifying the craft as T6 in the heading and text. Do not infer the other stats.",
+      "production_columns": [
+        "tier",
+        "metal",
+        "water",
+        "galactic_coin",
+        "matching_shipyard_level"
+      ],
+      "production_rows": [
+        [
+          6,
+          1350000,
+          1350000,
+          945000,
+          30
+        ],
+        [
+          7,
+          2000000,
+          2000000,
+          1400000,
+          30
+        ]
+      ],
+      "production_scope": "Community table v1.1.233, per ONE newly manufactured Combat Craft, same listed costs across Kinetic, Beam and Ionic styles. Multiply each known resource cost by number of new craft. Null coin means no coin is listed, not independent confirmation of zero. T7 also needs its own research unlock. This is not a building upgrade, tier conversion, repair or research cost. Production time is not documented in this table. Not verified on Server #1130.",
+      "reported_t7_unlock_node": {
+        "level": 1,
+        "research_center_level": 30,
+        "matching_shipyard_level": 30,
+        "tree": "Combat Craft Modification"
+      }
+    },
+    {
+      "id": "combat.craft_production",
+      "kind": "combat_mechanic",
+      "name": "Combat Craft production and progression T1–T7",
+      "aliases": [],
+      "verification": "community_unverified",
+      "sources": [
+        "dm_fighters",
+        "dm_mod",
+        "dm_production"
+      ],
+      "detail": "Community table v1.1.233, per ONE newly manufactured Combat Craft, same listed costs across Kinetic, Beam and Ionic styles. Multiply each known resource cost by number of new craft. Null coin means no coin is listed, not independent confirmation of zero. T7 also needs its own research unlock. This is not a building upgrade, tier conversion, repair or research cost. Production time is not documented in this table. Not verified on Server #1130.",
+      "server_verified": false,
+      "production_columns": [
+        "tier",
+        "metal",
+        "water",
+        "galactic_coin",
+        "matching_shipyard_level"
+      ],
+      "production_rows": [
+        [
+          1,
+          7500,
+          7500,
+          null,
+          1
+        ],
+        [
+          2,
+          78750,
+          78750,
+          null,
+          10
+        ],
+        [
+          3,
+          165000,
+          165000,
+          null,
+          15
+        ],
+        [
+          4,
+          450000,
+          450000,
+          null,
+          20
+        ],
+        [
+          5,
+          780000,
+          780000,
+          182000,
+          25
+        ],
+        [
+          6,
+          1350000,
+          1350000,
+          945000,
+          30
+        ],
+        [
+          7,
+          2000000,
+          2000000,
+          1400000,
+          30
+        ]
+      ],
+      "reported_t7_unlock_node": {
+        "level": 1,
+        "research_center_level": 30,
+        "matching_shipyard_level": 30,
+        "tree": "Combat Craft Modification"
+      },
+      "craft_names_columns": [
+        "tier",
+        "Kinetic",
+        "Beam",
+        "Ionic"
+      ],
+      "craft_names_rows": [
+        [
+          1,
+          "Maia",
+          "Spindle K93",
+          "Double Edged Sword"
+        ],
+        [
+          2,
+          "Beggar",
+          "Gazer G21",
+          "Garrison"
+        ],
+        [
+          3,
+          "Flagellant 56",
+          "Solar Flare T32",
+          "Raven"
+        ],
+        [
+          4,
+          "Army Ant GI",
+          "Sunspot Zu",
+          "NYX 96"
+        ],
+        [
+          5,
+          "Misfortune",
+          "Scarab",
+          "Erebus 67"
+        ],
+        [
+          6,
+          "Fortune",
+          "Star Fountain",
+          "Judgment"
+        ],
+        [
+          7,
+          "Боевая птица",
+          "Вершитель судеб",
+          "Отшельник"
+        ]
+      ],
+      "name_scope": "T1–T6 English names are community reports; T7 Russian source labels are not confirmed English names. For exact stats use the separate tier records.",
+      "production_speed": "Economic research reports separate Style Shipyard Modification I–IV bonuses; the final levels of progressively gated tiers report +1.5%, +3%, +6%, +9.5% production speed. Combat Craft Modification production-line optimization reports +15% at level 10, Research Center 29. Do not sum without verification, and do not infer base production duration.",
+      "missing_fields": [
+        "exact per-craft production time",
+        "official English T7 names",
+        "live Server #1130 verification"
       ]
     },
     {
@@ -593,7 +1117,9 @@
   ],
   "missing": [
     "complete damage and Command Point formula",
-    "current T7 roster and unlock requirements",
+    "official English T7 roster and full prerequisite chain",
+    "T6 Kinetic/Ionic and T7 reference stats",
+    "craft production durations",
     "live Server #1130 testing"
   ]
 }
