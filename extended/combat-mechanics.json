@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Combat and Fleet Mechanics",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -201,6 +201,74 @@
       "url": "https://hyp4r.com/motorblog/foundation-galactic-frontier-t6-combat-craft-star-fountain/",
       "checked_at": "2026-12-20",
       "note": "Article heading/prose says T6; table heading says T5, apparently a typo. Reference observation only."
+    },
+    "cn_style": {
+      "kind": "regional_publisher_guide",
+      "title": "Foundation Chinese regional edition — Flagship overview (official TapTap moderator, June 30, 2026)",
+      "url": "https://www.taptap.cn/moment/821071722261250720",
+      "checked_at": "2026-12-20"
+    },
+    "cn_ground": {
+      "kind": "regional_publisher_guide",
+      "title": "Foundation Chinese regional edition — Day 3 guide (official TapTap moderator)",
+      "url": "https://www.taptap.cn/moment/814533851979188272",
+      "checked_at": "2026-12-20"
+    },
+    "arms_rally": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Guides — Arms Race (recorded player guide)",
+      "url": "https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-arms-race",
+      "checked_at": "2026-12-20"
+    },
+    "gear_cp": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — equipment guide (Atlas tooltip)",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-equipment-gear-guide",
+      "checked_at": "2026-12-20"
+    },
+    "dm_fleet": {
+      "kind": "community_guide",
+      "title": "DonatMania — Fleet technologies",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/research/fleet",
+      "checked_at": "2026-12-20",
+      "note": "Independent Russian-language table, labeled game version 1.1.233. English names are descriptive translations, not confirmed UI names."
+    },
+    "dm_mod_cp": {
+      "kind": "community_guide",
+      "title": "DonatMania — Combat Craft Modification",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/research/fighter-mods",
+      "checked_at": "2026-12-20",
+      "note": "Independent Russian-language table, labeled game version 1.1.233. English names are descriptive translations, not confirmed UI names."
+    },
+    "dec2_mirror": {
+      "kind": "developer_release_notes_republished",
+      "title": "Popcurve — reproduced FunPlus version 1.1.189 release notes (December 2, 2026)",
+      "url": "https://popcurve.app/apps/foundation/versions",
+      "checked_at": "2026-12-20"
+    },
+    "dec15": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — December update release history",
+      "url": "https://apps.apple.com/lv/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "dec15_mirror": {
+      "kind": "developer_release_notes_republished",
+      "title": "FoundationGF_EN — December 15, 2026 hot-update notice (social post mirror)",
+      "url": "https://www.sotwe.com/foundationgf_en",
+      "checked_at": "2026-12-20"
+    },
+    "math_diagnosis": {
+      "kind": "community_guide",
+      "title": "Top Game Strategies — Combat guide",
+      "url": "https://topgamestrategies.com/guide/foundation-galactic-frontier-attacking-combat-guide",
+      "checked_at": "2026-12-20"
+    },
+    "ten_tips": {
+      "kind": "developer_guide",
+      "title": "FunPlus — 10 Tips",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
     }
   },
   "records": [
@@ -247,9 +315,11 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "fleet"
+        "fleet",
+        "cn_style",
+        "ten_tips"
       ],
-      "detail": "The developer's fleet power guide describes matching Champions with their assigned ships: two matching Champions grant +10% ATK, DEF and INT; three matching Champions grant +20% to those attributes.",
+      "detail": "The developer's fleet power guide describes matching Champions with their assigned ships: two matching Champions grant +10% ATK, DEF and INT; three matching Champions grant +20% to those attributes. For a fixed lineup, the published two-to-three match bonus changes by ten percentage points on each named stat, not a confirmed ten-percent increase in final battle damage. The regional moderator guide describes matching heroes to flagship Style; use the international client’s actual formation bonus display to confirm eligible heroes, particularly with mixed fleets. Do not generalize the space-fleet numerical bonus to ground combat.",
       "server_verified": false,
       "missing_fields": [
         "precise underlying stacking calculation"
@@ -267,17 +337,27 @@
         "damage reduction",
         "schadensreduktion",
         "χαρακτηριστικα μαχης",
-        "μειωση ζημιας"
+        "μειωση ζημιας",
+        "damage formula",
+        "damage calculation"
       ],
       "verification": "officially_documented",
       "sources": [
-        "fleet"
+        "fleet",
+        "math",
+        "math_diagnosis",
+        "dec2_mirror",
+        "dec15",
+        "dec15_mirror"
       ],
-      "detail": "ATK contributes to offensive damage; DEF reduces incoming damage; INT contributes to Champion ability effectiveness, including effects that scale with INT. Skill-specific scaling can differ; consult the skill text.",
+      "detail": "ATK contributes to offensive damage; DEF reduces incoming damage; INT contributes to Champion ability effectiveness, including effects that scale with INT. Skill-specific scaling can differ; consult the skill text. HP is a survival attribute. Damage Reduction (DR) and Damage Increase are modifiers distinct from the underlying DEF and ATK stats. Snakebite's June 7, 2026 community analysis describes ATK as contributing to normal hits, counterattacks and ATK-scaled skills; INT contributes to ability performance; DR reduces incoming damage. These community descriptions do not establish the order, caps or arithmetic of modifiers. The developer's fleet guide publishes no complete equation for actual damage, healing, DEF mitigation, critical hit probability, stacking, or damage reduction. Never present an assumed ATK/DEF ratio, a subtraction model or an additive/multiplicative stacking rule as the game's verified formula. A practical controlled comparison changes one factor at a time (same target, fleet, craft tier/count, active buffs, resistance, skills and comparable conditions), then compares repeated battle reports; percentage change = (new measured value − old measured value) / old measured value ×100 for a nonzero baseline. This is arithmetic on observed results, not an in-game damage formula. For Season 2 PvE only, December 2 release notes reduced enemy resistance and the reduction in damage enemies receive when their Resistance exceeds the player's. The December 15 update notice states that the settlement phase applies extra outgoing damage and mitigates incoming damage against formerly resistance-bearing enemies when resistance is removed. Exact modifiers are not disclosed; do not use these season modifiers in an ordinary PvP calculation.",
       "server_verified": false,
       "missing_fields": [
         "exact ATK/DEF/INT conversion",
-        "damage reduction formula"
+        "damage reduction formula",
+        "complete normal attack, critical hit, skill damage and counterattack equations",
+        "modifier caps and stacking order",
+        "fleet HP and durability conversion"
       ]
     },
     {
@@ -292,9 +372,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "fleet"
+        "fleet",
+        "cn_style"
       ],
-      "detail": "The flagship's equipped Core Component determines fleet combat style. A favorable style matchup grants 5% damage advantage. Do not assume it combines additively with the energy counter bonus; the stacking formula is not established.",
+      "detail": "The flagship's equipped Core Component determines fleet combat style. A favorable style matchup grants 5% damage advantage. Do not assume it combines additively with the energy counter bonus; the stacking formula is not established. The June 30 official regional TapTap guide likewise identifies the central Control Cube/Core Component as the Style-setting slot and says it also changes normal-attack projectile and damage type; other component slots do not change Style. The latter projectile detail is regionally documented, not verified in the international build. Do not equate damage Style, the Combat Craft Energy Type matchup, Champion matching or equipment set effects, and do not multiply their advertised percentages into a guaranteed total.",
       "server_verified": false,
       "missing_fields": [
         "stacking between style and energy bonuses"
@@ -314,9 +395,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "fleet"
+        "fleet",
+        "ten_tips"
       ],
-      "detail": "The official guide states Champion abilities activate in formation order from left to right. When appropriate, set supporting effects before the damaging skill that benefits from them; no universally best trio or slot order is established.",
+      "detail": "The official guide states Champion abilities activate in formation order from left to right. When appropriate, set supporting effects before the damaging skill that benefits from them; no universally best trio or slot order is established. An official strategic example places champions whose support or debuff effects prepare later attacks first. Use actual skill wording and timing rather than assuming every support champion must always be in slot one. The formation order claim refers to space combat and does not establish a ground-squad order rule.",
       "server_verified": false,
       "missing_fields": [
         "exact timing",
@@ -362,7 +444,7 @@
       "sources": [
         "math"
       ],
-      "detail": "One community player's historical tests on Server #1003 reported normal attacks at one-second intervals, reciprocal counterattacks, and Champion abilities first firing at second 4 then every 9 seconds in formation order in the tested setup. Not a general confirmed timer; skills, upgrades and versions can affect behavior.",
+      "detail": "One community player's historical tests on Server #1003 reported normal attacks at one-second intervals, reciprocal counterattacks, and Champion abilities first firing at second 4 then every 9 seconds in formation order in the tested setup. Not a general confirmed timer; skills, upgrades and versions can affect behavior. For that specific observed nine-second interval, nominal repeated skill times would be 4, 13, 22 and 31 seconds if uninterrupted. This is a calculation from the historical report, not a current universal schedule and not a guarantee of trigger/cooldown behavior.",
       "server_verified": false,
       "missing_fields": [
         "current universal combat cadence",
@@ -385,13 +467,17 @@
         "cp difference",
         "command points",
         "kommandopunkte",
-        "ποντοι διοικησης"
+        "ποντοι διοικησης",
+        "command point"
       ],
       "verification": "community_unverified",
       "sources": [
-        "math"
+        "math",
+        "gear_cp",
+        "dm_fleet",
+        "dm_mod_cp"
       ],
-      "detail": "One historical community combat analysis on Server #1003 estimates approximately a 15% overall combat swing for a relative lead of 20 Command Points. This is not a precise formula, and must not be stated as separate +15% damage and +15% damage reduction. Displayed fleet power alone does not determine the result.",
+      "detail": "One historical community combat analysis on Server #1003 estimates approximately a 15% overall combat swing for a relative lead of 20 Command Points. This is not a precise formula, and must not be stated as separate +15% damage and +15% damage reduction. Displayed fleet power alone does not determine the result. CP is a relative combat attribute, not a synonym for total fleet Power or percent damage; do not treat it as a spending currency without evidence. The community estimate of approximately 15% for a 20-CP lead does not establish a per-point linear slope (do not extrapolate 1 CP = 0.75%, or infer precise values for other gaps). Example documented community sources of flat Fleet Command Points include a recorded five-piece Legendary Atlas MK2 tooltip (+10 CP) and DonatMania v1.1.233 research tables (Command Strength tiers I–VI respective maximum-level bonuses +3, +3, +4, +4, +5 and +10 CP; the translated Decision Network Optimization node at level 10 is +10 CP). These are separate individual effects rather than a verified combined total; refer to research and flagship-component datasets. Their numeric effects are not guaranteed on Server #1130.",
       "server_verified": false,
       "missing_fields": [
         "official CP scaling formula",
@@ -399,7 +485,17 @@
         "current server values"
       ],
       "observed_cp_lead": 20,
-      "reported_approximate_overall_swing_percent": 15
+      "reported_approximate_overall_swing_percent": 15,
+      "reported_research_max_individual_cp": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        10
+      ],
+      "reported_atlas_five_piece_cp": 10,
+      "reported_decision_network_lv10_cp": 10
     },
     {
       "id": "combat.craft_early",
@@ -964,7 +1060,7 @@
         "patch",
         "patch_later"
       ],
-      "detail": "War Frenzy does NOT allow fleets to recall, teleport or repair while it is active. Developer release history describes the state triggering when initiating attacks against other traders: increased attack and slow, disabled recall, teleport and repair. Retriggering refreshes the duration. Leaving a rally or garrison while affected can temporarily prevent rejoining; garrisoned fleets may also receive the state. Later notes reduced the associated slow from 60 seconds to 20 seconds; this is the slow effect duration, not necessarily total War Frenzy duration.",
+      "detail": "War Frenzy does NOT allow fleets to recall, teleport or repair while it is active. Developer release history describes the state triggering when initiating attacks against other traders: increased attack and slow, disabled recall, teleport and repair. Retriggering refreshes the duration. Leaving a rally or garrison while affected can temporarily prevent rejoining; garrisoned fleets may also receive the state. Later notes reduced the associated slow from 60 seconds to 20 seconds; this is the slow effect duration, not necessarily total War Frenzy duration. The version 1.1.0 March 23, 2026 release notes additionally prohibit star-system jumps by a flagship with active War Frenzy. The historical November 2025 rules also state that Port-garrison fleets receive a baseline DEF bonus; if a fleet in the Port garrison triggers War Frenzy, the other garrisoned fleets receive that status as well. The event-specific flanking slow and Frenzy in Disciple Hunting Grounds were removed in favor of the standard system. The magnitude of the port defense bonus and full status duration are unverified.",
       "server_verified": false,
       "missing_fields": [
         "exact attack bonus",
@@ -977,7 +1073,10 @@
         "recall": false,
         "teleport": false,
         "repair": false
-      }
+      },
+      "star_system_jumps_allowed": false,
+      "slow_duration_seconds": 20,
+      "port_garrison_frenzy_shared": true
     },
     {
       "id": "combat.home_logistics",
@@ -996,7 +1095,7 @@
         "home",
         "patch"
       ],
-      "detail": "The official Home Port guide describes recall to the vicinity of the Home Port and redeployment nearby after defeat. Release history v1.0.27 introduced Home Port Logistics reducing Major Damage while at Home Port and not in combat. War Frenzy can prevent recall, teleport and repairs. This is not evidence that destroyed Combat Craft are restored for free.",
+      "detail": "The official Home Port guide describes recall to the vicinity of the Home Port and redeployment nearby after defeat. Release history v1.0.27 introduced Home Port Logistics reducing Major Damage while at Home Port and not in combat. War Frenzy can prevent recall, teleport and repairs. This is not evidence that destroyed Combat Craft are restored for free. The Home Port guide specifies recall teleport regeneration at 15-minute intervals and random redeployment near the Home Port on fleet defeat. This is a recall-charge timing statement, not a universal repair timer or confirmation that defeated Combat Craft have survived.",
       "server_verified": false,
       "missing_fields": [
         "exact Major Damage recovery rate",
@@ -1036,18 +1135,23 @@
         "rally embark now",
         "rally participant reward",
         "rally reward after defeat",
-        "rally participant defeated"
+        "rally participant defeated",
+        "rally leader stats",
+        "rally host stats"
       ],
       "verification": "officially_documented",
       "sources": [
         "patch_later",
-        "patch_glory"
+        "patch_glory",
+        "arms_rally"
       ],
-      "detail": "Developer release notes describe an Embark Now option and participant/style display. Version 1.0.45 notes that participants of a successful rally remain eligible for rewards even if their fleet was defeated during the rally. Some events have specific eligibility rules.",
+      "detail": "Developer release notes describe an Embark Now option and participant/style display. Version 1.0.45 notes that participants of a successful rally remain eligible for rewards even if their fleet was defeated during the rally. Some events have specific eligibility rules. Official March 2026 notes allow R4/R5 members to cancel member-started rally deployments. April 1 notes shortened the automatic join post-battle delay, replaced the 15-minute rally timer option with a 3-minute option, and left the exact remaining delay unspecified. September 24 notes prioritize a player's own rallies in the list. An Arms Race community video summary says the rally host's stats benefit joiners and matching the host's Energy Type may improve their damage. This is an event-context observation, not an official universal rule that every host stat transfers or that a fixed bonus applies in all rallies. Exact rally capacity and inherited stat formula remain unverified. Consult the in-game Encyclopedia Galactica → Rally Up for current rules.",
       "server_verified": false,
       "missing_fields": [
         "full event-specific reward rules"
-      ]
+      ],
+      "reported_default_timer_added_minutes": 3,
+      "reported_default_timer_removed_minutes": 15
     },
     {
       "id": "combat.tribute_speed",
@@ -1083,9 +1187,10 @@
       ],
       "verification": "officially_documented",
       "sources": [
-        "patch_glory"
+        "patch_glory",
+        "ten_tips"
       ],
-      "detail": "Developer release notes describe Glory Decay proportional to a power gap, with a later exemption for Total Power above 20 million. The source does not establish a complete current formula or every eligibility condition; check the current game text.",
+      "detail": "Developer release notes describe Glory Decay proportional to a power gap, with a later exemption for Total Power above 20 million. The source does not establish a complete current formula or every eligibility condition; check the current game text. Release notes also added an in-game Glory Protection encyclopedia entry; Glory Protection and Glory Decay are related concepts but not interchangeable. The cited exemption refers literally to Total Power above 20,000,000 (not exactly 20,000,000, not a single fleet’s Power); no exact Glory Protection thresholds or complete gain/loss formula are established.",
       "server_verified": false,
       "missing_fields": [
         "exact decay formula",
