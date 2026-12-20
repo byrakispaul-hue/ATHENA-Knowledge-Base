@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.6.0",
+  "dataset_version": "0.7.0",
   "dataset": "ATHENA Season 2",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -162,6 +162,34 @@
       "url": "https://www.youtube.com/watch?v=tvJtPh4Vf-U",
       "checked_at": "2026-12-20",
       "note": "Older creator description reports a Star Treasure benefit associated with the leader holding a Border Lord title; not a Season 2 Nexus Star rule."
+    },
+    "audit_dec8": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — December 8, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-31b5c980e96ddca7d54c",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed summary; not live verification."
+    },
+    "rollout_nov9": {
+      "kind": "developer_announcement_republished",
+      "title": "Nyx — Season 2 announcement for servers 1017–1112",
+      "url": "https://www.nyxguild.com/news/fgf-1565002631578128467",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed launch schedule November 9, 2026 UTC."
+    },
+    "rollout_nov23": {
+      "kind": "developer_announcement_republished",
+      "title": "Nyx — Season 2 announcement for servers 1113–1192",
+      "url": "https://www.nyxguild.com/news/fgf-1570367432822882354",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed preview November 16–22 and launch November 23, 2026 UTC; #1130 in range."
+    },
+    "rollout_dec21": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — Season 2 launch for servers 1193–1240",
+      "url": "https://murpo.com/news/klara-game-news-a2d7b7b72c5a0634cb95",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed announcement; preview Dec 14–20, launch Dec 21 UTC, not #1130."
     }
   },
   "records": [
@@ -188,10 +216,10 @@
         "transition_faq",
         "transition_mirror"
       ],
-      "detail": "The new province is Siwenna (called Sivana in the launch press release). The Ascendancy Court controls it, with its emperor as the final antagonist. Seasonal content includes magnetic storms, individual and guild objectives, and Aromabloom Trade War. The initial developer-announced launch was 14 September 2026 for servers 1–16; this is not a universal launch or end date. Check the season event page for your server. The September 2026 developer FAQs, reproduced by third-party sites, stated that servers open for at least 90 days would become eligible for wider rollout once validation was complete, with launch dates announced separately. The initial servers 1–16 were scheduled from September 14 through December 7, 2026. Other servers begin independently at phase 1; four phases are initial exploration, movement toward the central systems, cross-server competition including Dominion Warzone, and settlement/celebration. Entry into Siwenna occurs automatically at login; regular account progression (including champions and ships) remains. Unfinished Season 1 story, Strikeback and exploration cannot be continued, but corresponding rewards are compensated, including rewards for unfinished portions. Guilds stay intact: membership, existing guild research and guild levels carry over without needing to restart. Each server has its own separate map; the four starting regions are within a server's map, not a server merger. Players start in random outer regions, can travel to regroup, and can teleport to the Guild Hub after the Guild Leader establishes it. The launch FAQ described a pre-season Interstellar Migration event and suspension of migration during the season, including between S1 and S2 servers. These are historical announced transition rules, not a live check for Server #1130.",
+      "detail": "The new province is Siwenna (called Sivana in the launch press release). The Ascendancy Court controls it, with its emperor as the final antagonist. Seasonal content includes magnetic storms, individual and guild objectives, and Aromabloom Trade War. The initial developer-announced launch was 14 September 2026 for servers 1–16; this is not a universal launch or end date. Check the season event page for your server. The September 2026 developer FAQs, reproduced by third-party sites, stated that servers open for at least 90 days would become eligible for wider rollout once validation was complete, with launch dates announced separately. The initial servers 1–16 were scheduled from September 14 through December 7, 2026. Other servers begin independently at phase 1; four phases are initial exploration, movement toward the central systems, cross-server competition including Dominion Warzone, and settlement/celebration. Entry into Siwenna occurs automatically at login; regular account progression (including champions and ships) remains. Unfinished Season 1 story, Strikeback and exploration cannot be continued, but corresponding rewards are compensated, including rewards for unfinished portions. Guilds stay intact: membership, existing guild research and guild levels carry over without needing to restart. Each server has its own separate map; the four starting regions are within a server's map, not a server merger. Players start in random outer regions, can travel to regroup, and can teleport to the Guild Hub after the Guild Leader establishes it. The launch FAQ described a pre-season Interstellar Migration event and suspension of migration during the season, including between S1 and S2 servers. These are historical announced transition rules, not a live check for Server #1130. Announced later wave dates including #1130 are documented separately in season.rollout.",
       "server_verified": false,
       "missing_fields": [
-        "Server #1130 dates and eligibility",
+        "live Server #1130 season dates/status",
         "current migration status"
       ],
       "reported_rollout_eligibility_min_server_age_days": 90,
@@ -266,9 +294,10 @@
       "sources": [
         "launch",
         "nov_balance",
-        "dec2_mirror"
+        "dec2_mirror",
+        "audit_dec8"
       ],
-      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty. Frontier News reports that the November 9, 2026 balance update increased shield-tower resistance and eased the difficulty of level 1 Tribute Vessels. Exact changes were not published in the summary; older numerical values must not be presented as current guarantees. The December 2, 2026 release notes describe reduced enemy map Resistance and lower enemy damage mitigation when their Resistance is above the player's. The exact numerical changes are not specified.",
+      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty. Frontier News reports that the November 9, 2026 balance update increased shield-tower resistance and eased the difficulty of level 1 Tribute Vessels. Exact changes were not published in the summary; older numerical values must not be presented as current guarantees. The December 2, 2026 release notes describe reduced enemy map Resistance and lower enemy damage mitigation when their Resistance is above the player's. The exact numerical changes are not specified. The December 8 patch added a guide listing Resistance-bearing enemies and their related stats; the actual current stat values are not in the announcement.",
       "server_verified": false,
       "missing_fields": [
         "exact damage equation",
@@ -362,9 +391,10 @@
       "sources": [
         "launch",
         "trailer",
-        "aromabloom_guide"
+        "aromabloom_guide",
+        "audit_dec8"
       ],
-      "detail": "The developer announced Aromabloom Trade War as a Season 2 guild PvE activity involving treasure discovery, analysis and defence against NPC Ascendancy fleets. A Frontier News community launch guide reports that a Commerce Guild must have at least 20 members and at least one captured, non-neutral planet designated as its Commerce Guild Hub. Trader Commissions increase Chest Analysis; an administrator may launch or schedule the event at 100% or greater analysis, but not while the Hub is under a war declaration. The guide reports one launch and reward claim per week, and unused analysis carries to the next cycle. The event occurs near the Hub with a three-minute preparation phase and up to 30 minutes of defence; it ends when all enemies are defeated, chest integrity falls to zero, or time expires. Reported reward rating thresholds based on remaining chest integrity: C=0%, B=1–49%, A=50–79%, S=80–99%, SS=100% or higher. These detailed requirements and ratings are historical community-reported values, not verified in the live international client on Server #1130. Check the current event eligibility screen.",
+      "detail": "The developer announced Aromabloom Trade War as a Season 2 guild PvE activity involving treasure discovery, analysis and defence against NPC Ascendancy fleets. A Frontier News community launch guide reports that a Commerce Guild must have at least 20 members and at least one captured, non-neutral planet designated as its Commerce Guild Hub. Trader Commissions increase Chest Analysis; an administrator may launch or schedule the event at 100% or greater analysis, but not while the Hub is under a war declaration. The guide reports one launch and reward claim per week, and unused analysis carries to the next cycle. The event occurs near the Hub with a three-minute preparation phase and up to 30 minutes of defence; it ends when all enemies are defeated, chest integrity falls to zero, or time expires. Reported reward rating thresholds based on remaining chest integrity: C=0%, B=1–49%, A=50–79%, S=80–99%, SS=100% or higher. These detailed requirements and ratings are historical community-reported values, not verified in the live international client on Server #1130. Check the current event eligibility screen. The December 8 update says high-difficulty Aromabloom runs have fewer Pulse Disruptors; no revised wave counts or reward quantities are published.",
       "server_verified": false,
       "missing_fields": [
         "live event schedule and eligibility",
@@ -592,10 +622,71 @@
         "title holder and benefits",
         "Star Treasure eligibility, reward contents and claim timing"
       ]
+    },
+    {
+      "id": "season.rollout",
+      "kind": "season_mechanic",
+      "name": "Season 2 announced server rollout dates",
+      "aliases": [
+        "season 2 launch",
+        "season 2 rollout",
+        "season preview",
+        "season 2 start date",
+        "season launch date",
+        "siwenna launch"
+      ],
+      "verification": "developer_faq_republished",
+      "sources": [
+        "launch_faq",
+        "rollout_nov9",
+        "rollout_nov23",
+        "rollout_dec21"
+      ],
+      "detail": "Initial rollout: developer FAQ lists September 14, 2026 for servers 1–16. Developer-attributed wave announcements specify 1017–1112: November 2–8 preview/pre-download, November 9, 2026 launch UTC; 1113–1192: November 16–22 preview, November 23, 2026 launch UTC. Server #1130 belongs to 1113–1192: its announced launch was November 23, 2026 UTC, not a live check or exact hour. Servers 1193–1240: December 14–20 preview and December 21, 2026 announced launch UTC, which is not the #1130 wave. No verified current #1130 end date; check season event page. Launch and end dates are different, and each server begins its own staged season.",
+      "announced_later_waves": [
+        {
+          "servers": [
+            1017,
+            1112
+          ],
+          "preview": [
+            "2026-11-02",
+            "2026-11-08"
+          ],
+          "launch_utc": "2026-11-09"
+        },
+        {
+          "servers": [
+            1113,
+            1192
+          ],
+          "preview": [
+            "2026-11-16",
+            "2026-11-22"
+          ],
+          "launch_utc": "2026-11-23"
+        },
+        {
+          "servers": [
+            1193,
+            1240
+          ],
+          "preview": [
+            "2026-12-14",
+            "2026-12-20"
+          ],
+          "launch_utc": "2026-12-21"
+        }
+      ],
+      "server_verified": false,
+      "missing_fields": [
+        "exact UTC start hour",
+        "live #1130 status and end date"
+      ]
     }
   ],
   "missing": [
-    "Live Server #1130 season dates and status",
+    "Live Server #1130 season status and exact end date (announced launch wave now documented)",
     "Exact resistance scaling and unlock requirements",
     "Full seasonal shop and rewards tables",
     "Pathbreaker Operation current stages, AP, resistance thresholds, routes, rewards and eligibility.",
