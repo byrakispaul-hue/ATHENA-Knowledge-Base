@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.3.0",
+  "dataset_version": "0.4.0",
   "dataset": "ATHENA Season 2",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -101,6 +101,24 @@
       "kind": "community_guide",
       "title": "FGF Deck — Ore Refinery upgrade guide",
       "url": "https://fgfdeck.com/guides/ore-refinery",
+      "checked_at": "2026-12-20"
+    },
+    "dec2_mirror": {
+      "kind": "developer_release_notes_republished",
+      "title": "Popcurve — reproduced FunPlus version 1.1.189 release notes (December 2, 2026)",
+      "url": "https://popcurve.app/apps/foundation/versions",
+      "checked_at": "2026-12-20"
+    },
+    "dec15": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus — December update release history",
+      "url": "https://apps.apple.com/lv/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "dec15_mirror": {
+      "kind": "developer_release_notes_republished",
+      "title": "FoundationGF_EN — December 15, 2026 hot-update notice (social post mirror)",
+      "url": "https://www.sotwe.com/foundationgf_en",
       "checked_at": "2026-12-20"
     }
   },
@@ -205,9 +223,10 @@
       "verification": "officially_documented",
       "sources": [
         "launch",
-        "nov_balance"
+        "nov_balance",
+        "dec2_mirror"
       ],
-      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty. Frontier News reports that the November 9, 2026 balance update increased shield-tower resistance and eased the difficulty of level 1 Tribute Vessels. Exact changes were not published in the summary; older numerical values must not be presented as current guarantees.",
+      "detail": "Magnetic storms reduce fleet effectiveness in PvE. Seasonal activities supply resources for resistance-building upgrades; sufficiently advanced upgrades can remove the storm penalty. Frontier News reports that the November 9, 2026 balance update increased shield-tower resistance and eased the difficulty of level 1 Tribute Vessels. Exact changes were not published in the summary; older numerical values must not be presented as current guarantees. The December 2, 2026 release notes describe reduced enemy map Resistance and lower enemy damage mitigation when their Resistance is above the player's. The exact numerical changes are not specified.",
       "server_verified": false,
       "missing_fields": [
         "exact damage equation",
@@ -438,9 +457,11 @@
       "verification": "developer_faq_republished",
       "sources": [
         "faq",
-        "faq2"
+        "faq2",
+        "dec15",
+        "dec15_mirror"
       ],
-      "detail": "The FAQ says players remain in Siwenna after settlement; seasonal storms disappear along with both player and monster storm resistance. Season 2 does not repeat on that server. Ending times differ among servers; the first group (1–16) was scheduled to finish 7 December 2026.",
+      "detail": "The FAQ says players remain in Siwenna after settlement; seasonal storms disappear along with both player and monster storm resistance. Season 2 does not repeat on that server. Ending times differ among servers; the first group (1–16) was scheduled to finish 7 December 2026. The December 15 hot-update notice additionally states that the settlement phase grants automatic outgoing damage bonuses and incoming damage mitigation against enemies formerly affected by Resistance, to balance their encounters when Resistance is removed. The numerical bonuses are not published and their implementation on Server #1130 is unverified.",
       "server_verified": false,
       "missing_fields": [
         "Server #1130 end date"
