@@ -204,3 +204,16 @@ This is documented by FunPlus, not a live check of Server #1130.
 
 Official source:
 https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue
+
+COMBAT CRAFT T5 ADDENDUM (2026-12-20)
+
+Community references identify Tier 5 Combat Craft as:
+Kinetic: Misfortune.
+Beam: Scarab.
+Ionic (Ion): Erebus 67.
+These are community-reported names, not live-verified on Server #1130.
+
+Sources:
+https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-misfortune/
+https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-scarab/
+https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-erebus-67/
