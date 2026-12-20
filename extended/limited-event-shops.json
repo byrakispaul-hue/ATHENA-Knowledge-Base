@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Limited-Time Event Shops and Festival Mechanics",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Temporary event currencies, reward tracks, exchange examples and festival mechanics. Historical examples are not live shop offers.",
+  "scope": "Temporary event currencies, reward tracks, exchange examples and festival mechanics. Historical examples are not live shop offers. Shared Moonlight activities, Lunar Ruins and currency conversion are documented for the dated September 2026 run.",
   "verification_labels": {
     "developer_attributed": "Developer material republished by another website; not live verified.",
     "community_unverified": "Community example; not verified on Server #1130."
@@ -41,6 +41,48 @@
       "title": "Foundation official account — Bountiful Ark Thanksgiving announcement (archived)",
       "url": "https://www.instalker.org/FoundationGF_EN/status/2124865556310376645",
       "checked_at": "2026-12-20"
+    },
+    "moon_patch": {
+      "kind": "developer_release_notes_republished",
+      "title": "Frontier News — September 14, 2026 patch notes",
+      "url": "https://murpo.com/news/klara-patch-notes-90be52389c8ccd069e63",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed update explicitly announces the Shared Moonlight special operation."
+    },
+    "moon_app": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — App Store version 1.1.153 (September 16, 2026)",
+      "url": "https://apps.apple.com/fi/app/foundation-galactic-frontier/id6737595599",
+      "checked_at": "2026-12-20",
+      "note": "Release history confirms the named event, not its detailed dated shop terms."
+    },
+    "moon_announcement": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — Shared Moonlight event announcement, September 14, 2026 (Instagram mirror)",
+      "url": "https://imginn.com/p/DdRMdlMAe6B/",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed event schedule, six activities, 100 layers and limited rewards; historical announcement, not live verification."
+    },
+    "moon_ruins": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — Explore the Lunar Ruins, September 19, 2026 (Instagram mirror)",
+      "url": "https://imginn.com/p/DdeEjLFnXwz/",
+      "checked_at": "2026-12-20",
+      "note": "Developer-attributed prospecting dates, prize switching, special layers, coin exchange and 10 Credits per unused Moonsoil Digger."
+    },
+    "moon_softonic": {
+      "kind": "news_report",
+      "title": "Softonic — Shared Moonlight event, September 16, 2026 (updated September 30)",
+      "url": "https://en.softonic.com/articles/foundation-galactic-frontier-launches-shared-moonlight-not-polymorphs-foundation",
+      "checked_at": "2026-12-20",
+      "note": "Secondary reporting of the same announced event features and server ranges; not independent live observation."
+    },
+    "moon_video": {
+      "kind": "sponsored_community_video",
+      "title": "Krypton — NEW Shared Moonlight Event Full F2P Breakdown, September 17, 2026",
+      "url": "https://www.youtube.com/watch?v=hzVU134zHMo",
+      "checked_at": "2026-12-20",
+      "note": "Creator description explicitly says test-server early access and subject to change. Video description lists the activity topics; does not establish exact numerical odds, offers or costs."
     }
   },
   "records": [
@@ -251,9 +293,136 @@
       "card_choices_per_draw": 1,
       "kind": "limited_event_mechanic",
       "server_verified": false
+    },
+    {
+      "id": "limited.shared_moonlight",
+      "kind": "limited_event_mechanic",
+      "name": "Shared Moonlight special operation — event activities and historical schedule",
+      "aliases": [
+        "shared moonlight",
+        "moonlight battlepass",
+        "moonlight battle pass",
+        "bingo bash",
+        "full moon charge up",
+        "moonlight points",
+        "shared moonlight sign in"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "moon_patch",
+        "moon_app",
+        "moon_announcement",
+        "moon_softonic",
+        "moon_video"
+      ],
+      "detail": "Shared Moonlight was a limited-time special operation announced in the September 14, 2026 patch and App Store version 1.1.153, not necessarily tied to entering Siwenna. The September 14 official-account announcement (reproduced by a third-party mirror) gave overall event dates of September 15–21, 2026 for servers 1001–1016 and September 21–27 for servers 1017–1247. Thus #1130 falls within the latter published server range; this is a historical announced schedule, not proof of actual availability or live verification. Six activities were described: (1) Shared Moonlight Sign-In, login rewards; (2) Bingo Bash, board objectives and row-completion prizes; (3) Moonlight Battlepass, daily and target quests awarding Moonlight Points for milestone rewards; (4) Lunar Soil Prospecting, choose a grand prize and progress through up to 100 soil layers; (5) Moonlit Treasures, lunar coins exchanged in Moonlit Market; (6) Full Moon Charge-Up, purchase-point-based daily chance draws, not guaranteed prize acquisition. Historical limited rewards included a ship skin, name and avatar frames, a Killing Effect, and one Festival crew choice from Holly Nico, Murphy Riley or Boka Lape. The September 19 prospecting notice listed a shorter excavation period; do not confuse it with the overall event closing date. Exact current eligibility, offer prices, draw odds, bingo task list, reward quantities and future recurrence are not established. Check the current event calendar and rules.",
+      "server_verified": false,
+      "announced_event_dates": [
+        {
+          "server_min": 1001,
+          "server_max": 1016,
+          "start": "2026-09-15",
+          "end": "2026-09-21"
+        },
+        {
+          "server_min": 1017,
+          "server_max": 1247,
+          "start": "2026-09-21",
+          "end": "2026-09-27"
+        }
+      ],
+      "festival_crew_choices": [
+        "Holly Nico",
+        "Murphy Riley",
+        "Boka Lape"
+      ],
+      "missing_fields": [
+        "exact UTC start/close times and live schedule",
+        "task thresholds, shop prices, claim quantities",
+        "draw probability and future recurrence"
+      ]
+    },
+    {
+      "id": "limited.lunar_ruins",
+      "kind": "limited_event_mechanic",
+      "name": "Lunar Ruins — Moonsoil Diggers and special layers",
+      "aliases": [
+        "lunar ruins",
+        "lunar soil prospecting",
+        "lunar soil",
+        "moonsoil digger",
+        "moonsoil diggers",
+        "moonsoil",
+        "special lunar soil layer",
+        "special lunar soil layers"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "moon_announcement",
+        "moon_ruins",
+        "moon_video"
+      ],
+      "detail": "The developer-attributed September 19, 2026 Lunar Ruins notice (official account post reproduced by a mirror) specifies that Moonsoil Diggers are earned in various Shared Moonlight activities and used to excavate lunar soil. Choose one Grand Prize before digging a layer; finding that chosen prize immediately moves the player to the next layer. Before finding it, a player can change the selected Grand Prize without losing excavation progress. The September 14 event announcement describes 100 layers. Every fifth layer is a Special Lunar Soil Layer with improved treasures; if all 100 advertised layers are available and counted from layer 1, the arithmetic yields 20 special layers. Exact tiles per layer, number of diggers per excavation, drop odds and specific reward quantities are not established. Unused Moonsoil Diggers automatically convert at event end at 10 standard Credits each, according to the September 19 announcement. For example, 35 unused Diggers would produce 350 Credits under that rule; do not apply this rate to Crescent Coins, Full Moon Coins, Moonlight Points or other event tokens. The Lunar Ruins activity was advertised September 15–20, 2026 on servers 1001–1016 and September 21–26 on 1017–1247, one calendar day shorter at the end than the overall Shared Moonlight dates. #1130 falls in the latter published range; exact closing UTC times, current availability and future conversions are not verified. Check current excavation rules, countdown and conversion notice.",
+      "server_verified": false,
+      "announced_layer_count": 100,
+      "special_layer_interval": 5,
+      "conditional_special_layers_total": 20,
+      "unused_digger_conversion": {
+        "item": "Moonsoil Digger",
+        "credits_per_item": 10,
+        "trigger": "event end",
+        "example_unused": 35,
+        "example_credits": 350
+      },
+      "announced_prospecting_dates": [
+        {
+          "server_min": 1001,
+          "server_max": 1016,
+          "start": "2026-09-15",
+          "end": "2026-09-20"
+        },
+        {
+          "server_min": 1017,
+          "server_max": 1247,
+          "start": "2026-09-21",
+          "end": "2026-09-26"
+        }
+      ],
+      "missing_fields": [
+        "exact dig cost, tile count and prize drop odds",
+        "full layer loot table",
+        "current schedule and conversion rules"
+      ]
+    },
+    {
+      "id": "limited.moonlit_market",
+      "kind": "limited_event_mechanic",
+      "name": "Moonlit Market — Crescent Coins and Full Moon Coins",
+      "aliases": [
+        "moonlit market",
+        "moonlit treasures",
+        "crescent coin",
+        "crescent coins",
+        "full moon coin",
+        "full moon coins"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "moon_announcement",
+        "moon_ruins",
+        "moon_softonic"
+      ],
+      "detail": "Historical September 2026 Shared Moonlight announcements describe two limited exchange currencies, Crescent Coins and Full Moon Coins. They can be uncovered through Lunar Ruins excavation and earned through event activities, and used in Moonlit Market to exchange for event rewards. Moonlight Points unlock Moonlight Battlepass milestones and are distinct from exchange coins. Moonsoil Diggers are prospecting items; only their announced unused-item conversion of 10 Credits per Digger is documented. No verifiable historical rate was found for unused Crescent Coins, Full Moon Coins or Moonlight Points, nor a confirmed price table, stock, purchase limits, conversion deadline or current repeat-event rules. Do not infer the coin conversion rate from Moonsoil Diggers or another festival. Check the specific market countdown, conversion notice, current stock and reward preview on Server #1130.",
+      "server_verified": false,
+      "missing_fields": [
+        "current currency earning quantities and shop prices",
+        "unused Crescent/Full Moon Coin or Moonlight Points conversion rates",
+        "closing UTC and purchase limits"
+      ]
     }
   ],
   "missing": [
-    "Current event availability, current offers and purchase limits, conversion rules not specifically documented"
+    "Current event availability, current offers and purchase limits, conversion rules not specifically documented",
+    "Shared Moonlight current recurrence, individual task/loot/price tables, chance mechanics and Lunar Ruins dig costs; unused lunar coin and Moonlight Points conversion not documented."
   ]
 }
