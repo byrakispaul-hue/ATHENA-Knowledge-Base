@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.1.1",
   "dataset": "ATHENA Combat and Fleet Mechanics",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -341,7 +341,17 @@
         "scarab craft",
         "erebus 67",
         "misfortune",
-        "scarab"
+        "scarab",
+        "tier 5 ionic combat craft",
+        "tier 5 ion combat craft",
+        "tier 5 beam combat craft",
+        "tier 5 kinetic combat craft",
+        "t5 ionic combat craft",
+        "t5 ion combat craft",
+        "t5 beam combat craft",
+        "t5 kinetic combat craft",
+        "tier 5 ionic craft",
+        "tier 5 ion craft"
       ],
       "verification": "community_unverified",
       "sources": [
@@ -349,7 +359,7 @@
         "t5_b",
         "t5_i"
       ],
-      "detail": "Community reference describes T5 Kinetic Misfortune, Beam Scarab and Ionic Erebus 67. It reports the following reference statistics (account bonuses may affect actual displayed figures).",
+      "detail": "The reported name of the Tier 5 Ionic (Ion) Combat Craft is Erebus 67. The Tier 5 Beam Combat Craft is Scarab; the Tier 5 Kinetic Combat Craft is Misfortune. These names and reference statistics are from community sources, not verified live on Server #1130. Actual displayed stats may be affected by account bonuses.",
       "server_verified": false,
       "missing_fields": [
         "official base-stat confirmation",
@@ -383,7 +393,12 @@
           "INT": 4295,
           "load": 35
         }
-      ]
+      ],
+      "craft_names_by_style": {
+        "Ionic": "Erebus 67",
+        "Beam": "Scarab",
+        "Kinetic": "Misfortune"
+      }
     },
     {
       "id": "combat.craft_late",
@@ -425,7 +440,7 @@
         "patch",
         "patch_later"
       ],
-      "detail": "Developer release history describes War Frenzy triggered by initiating attacks against other traders: increased attack and a slow effect, disabled recall, teleport and repair. Retriggering refreshes the duration. Leaving a rally or garrison while affected can temporarily prevent rejoining; garrisoned fleets may also receive the state. Later notes reduced the associated slow from 60 seconds to 20 seconds; this is the slow effect duration, not necessarily total War Frenzy duration.",
+      "detail": "War Frenzy does NOT allow fleets to recall, teleport or repair while it is active. Developer release history describes the state triggering when initiating attacks against other traders: increased attack and slow, disabled recall, teleport and repair. Retriggering refreshes the duration. Leaving a rally or garrison while affected can temporarily prevent rejoining; garrisoned fleets may also receive the state. Later notes reduced the associated slow from 60 seconds to 20 seconds; this is the slow effect duration, not necessarily total War Frenzy duration.",
       "server_verified": false,
       "missing_fields": [
         "exact attack bonus",
@@ -433,7 +448,12 @@
         "current server behavior"
       ],
       "slow_effect_seconds": 20,
-      "previous_slow_effect_seconds": 60
+      "previous_slow_effect_seconds": 60,
+      "actions_allowed_while_active": {
+        "recall": false,
+        "teleport": false,
+        "repair": false
+      }
     },
     {
       "id": "combat.home_logistics",
