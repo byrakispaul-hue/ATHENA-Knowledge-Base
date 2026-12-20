@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.24.0",
+  "catalog_version": "0.25.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -4658,6 +4658,82 @@
             "close notifications",
             "notification close button",
             "scrollende benachrichtigungen"
+          ]
+        }
+      ],
+      "rules": []
+    },
+    {
+      "id": "province-governance",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/province-governance.json",
+      "topic": "Trader Prince commendations, decrees, title buffs and title queue",
+      "entities": [
+        {
+          "id": "governance.commendation",
+          "terms": [
+            "prince s commendation",
+            "prince s commendations",
+            "prince commendation",
+            "prince commendations",
+            "grant commendations",
+            "grant a commendation",
+            "prince awards",
+            "furstenbelobigung"
+          ]
+        },
+        {
+          "id": "governance.decrees",
+          "terms": [
+            "prince s decree",
+            "prince s decrees",
+            "prince decree",
+            "prince decrees",
+            "decree cooldown",
+            "decree cooldowns",
+            "decree reset",
+            "bounty effects",
+            "bounty effect",
+            "prince buff reset"
+          ]
+        },
+        {
+          "id": "governance.acting",
+          "terms": [
+            "acting prince",
+            "acting trader prince",
+            "handelnder prinz",
+            "amtierender prinz"
+          ]
+        },
+        {
+          "id": "governance.strategic",
+          "terms": [
+            "strategic counselor",
+            "strategic counsellor",
+            "strategischer berater"
+          ]
+        },
+        {
+          "id": "governance.internal",
+          "terms": [
+            "internal affairs title",
+            "internal affairs",
+            "innere angelegenheiten"
+          ]
+        },
+        {
+          "id": "governance.title_queue",
+          "terms": [
+            "title queue",
+            "counselor queue",
+            "counsellor queue",
+            "auto accept titles",
+            "title auto accept",
+            "title transfer",
+            "transfer the prince title",
+            "title launch rule",
+            "title buff after leaving",
+            "titelschlange"
           ]
         }
       ],
