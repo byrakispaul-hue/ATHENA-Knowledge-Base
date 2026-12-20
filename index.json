@@ -1,5 +1,5 @@
 {
-  "version": "0.19.1",
+  "version": "0.20.0",
   "language": "en",
   "files": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "file": "strategy.txt",
-      "topics": "Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice, Interstellar Migration, server transfer eligibility, Migration Permits, new character server selection, server groups, Trader Era, server progression and Hyperspace Teleport, Prime Radiant, Strikeback and story campaign milestones, Arena matchmaking and lineup strategy",
+      "topics": "Game account binding and linking (Settings → Account), cross-platform shared progress, official standalone PC client, Steam account compatibility, switching devices, account recovery, Repair button for corrupted game resources (not fleet repair), desktop chat keyboard shortcut, FunPlus customer support, Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice, Interstellar Migration, server transfer eligibility, Migration Permits, new character server selection, server groups, Trader Era, server progression and Hyperspace Teleport, Prime Radiant, Strikeback and story campaign milestones, Arena matchmaking and lineup strategy",
       "status": "community_unverified"
     },
     {
