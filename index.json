@@ -1,5 +1,5 @@
 {
-  "version": "0.11",
+  "version": "0.12",
   "language": "en",
   "files": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "file": "resources.txt",
-      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking",
+      "topics": "Resources, vouchers, credits, recycling, shops, currencies, materials, speedups, resource priorities, economy, resource management, Action Points (AP), AP natural regeneration, recovery rate, refill, AP potions, daily refill costs, Galactic Coin, food, water, metal, Glory Shop, Valor Shop, Intel Exchange, Guild Shop discounts, Renewal Shop, Loopback Tokens, Appearance Shop, Supply Vouchers, Resistance Crystals, Magnetic Ore, Siwenna Medals, Trader Medals, seasonal resources, Deep Space Beacons, Echo Modules, Echoes of Deep Space, Trade Shipping, Regular Orders, Urgent Orders, shipping reward per hour, Trader Commissions, Trader Network, Reputation objectives, shipment hacking, Ruins Excavation, Ruins Raiders, Ascendancy Shrine rewards, Tribute Vessel modules, Chrono Map Search",
       "status": "community_unverified"
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "file": "planets.txt",
-      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges",
+      "topics": "Planets, Planet Ports, Star Ports, Home Port, Siwenna, settlement, occupation, territory, planetary benefits, magnetic resistance, territorial expansion, Season 2, The Usurper, Sivana, Orun, Magnetic Storm Resistance, Occupation Points, seasonal settlement, resistance reset, Stellar Halo, Overlord positions, port ownership limits, settlement capacity, War Declarations, Fortress HP, first occupation rewards, garrison defense, Star Port trade bonus, Home Port building speed and recall charges, star-system exploration progress, planet analysis achievements",
       "status": "community_unverified"
     },
     {
