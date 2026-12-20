@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.4.0",
+  "dataset_version": "0.5.0",
   "dataset": "ATHENA Season 2",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -120,6 +120,13 @@
       "title": "FoundationGF_EN — December 15, 2026 hot-update notice (social post mirror)",
       "url": "https://www.sotwe.com/foundationgf_en",
       "checked_at": "2026-12-20"
+    },
+    "membership_pass_detail": {
+      "kind": "community_guide",
+      "title": "Foundation Galactic Frontier Wiki — Season 2 gameplay",
+      "url": "https://www.foundationgalactic-frontier.wiki/en/events/foundation-galactic-frontier-season-2",
+      "checked_at": "2026-12-20",
+      "note": "November 17, 2026 historical creator-session summary; same gameplay context, not independent evidence."
     }
   },
   "records": [
@@ -284,9 +291,10 @@
         "guide",
         "nov_balance",
         "refinery_deck",
-        "launch_faq"
+        "launch_faq",
+        "membership_pass_detail"
       ],
-      "detail": "The Shield Tower increases resistance and is upgraded with Resistance Crystals. Ore Refineries process season ore into crystals; exploration and first defeats of distinct Ascendancy minion levels are reported material sources. Open crystal crates before upgrading. Guild exchanges of anti-magnetic devices are another reported resistance source. Higher refinery levels reportedly increase output and capacity. A historical gameplay example reports level 5 Shield Tower giving 550 resistance, two of five daily anti-magnetic-device exchanges completed, and a paid season pass offering one additional refinery, 300 resistance and 3% construction speed. These are examples from that recorded configuration, not guaranteed bonuses or limits. FGF Deck publishes historical per-refinery level 1–30 example costs and output (see dedicated ore-refinery dataset). Frontier News reports November 9 changes increasing tower resistance and optimizing refinery requirements and ore output, with no numerical amounts stated. The Shield Tower's exact current resistance table and refinery unlock gates remain unverified. Magnetic Ore and Resistance Crystals are separate from base Water/Metal; they must be obtained through the season and are cleared at its settlement according to the launch/settlement FAQs.",
+      "detail": "The Shield Tower increases resistance and is upgraded with Resistance Crystals. Ore Refineries process season ore into crystals; exploration and first defeats of distinct Ascendancy minion levels are reported material sources. Open crystal crates before upgrading. Guild exchanges of anti-magnetic devices are another reported resistance source. Higher refinery levels reportedly increase output and capacity. A historical gameplay example reports level 5 Shield Tower giving 550 resistance, two of five daily anti-magnetic-device exchanges completed, and a paid season pass offering one additional refinery, 300 resistance and 3% construction speed. These are examples from that recorded configuration, not guaranteed bonuses or limits. FGF Deck publishes historical per-refinery level 1–30 example costs and output (see dedicated ore-refinery dataset). Frontier News reports November 9 changes increasing tower resistance and optimizing refinery requirements and ore output, with no numerical amounts stated. The Shield Tower's exact current resistance table and refinery unlock gates remain unverified. Magnetic Ore and Resistance Crystals are separate from base Water/Metal; they must be obtained through the season and are cleared at its settlement according to the launch/settlement FAQs. The community gameplay summary also describes upfront pass crystal drops (3,000 plus three 10,000 stacks) and daily drops over seven days. A pass is optional; do not infer a current purchase requirement, resistance cap or guaranteed current quantities from that older recording.",
       "server_verified": false,
       "missing_fields": [
         "complete current shield tower resistance and upgrade cost table",
