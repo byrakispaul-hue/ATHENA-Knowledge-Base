@@ -1,19 +1,20 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.3.0",
   "dataset": "ATHENA Champion Skill Measurements",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Nine champions' selected space ability coefficients and three champion star progression examples, not current official tooltips.",
+  "scope": "Selected space combat coefficients for 16 champions; five matching star promotion examples. Values are historical community reports, not live official stats. Ramos Moai and Teresa Lopez have no verified numeric skill coefficients in the available sources.",
   "verification_labels": {
     "community_unverified": "Historical community reference; not officially confirmed or verified live on Server #1130."
   },
   "limitations": [
     "Skill-level ranges are endpoints from source, not a complete per-level table. No interpolation.",
     "English skill names linked to existing records; translated passive descriptions are explanatory.",
-    "No guaranteed damage calculation or universal promotion/recruitment cost."
+    "No guaranteed damage calculation or universal promotion/recruitment cost.",
+    "Pre-awakening level-30 coefficient is a chart endpoint, not necessarily obtainable before star 15. Do not claim a player can actually reach it unawakened; use the current skill level and star cap."
   ],
   "sources": {
     "bee": {
@@ -85,494 +86,74 @@
       "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/kama-moai",
       "checked_at": "2026-12-20",
       "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "ajita": {
+      "kind": "community_guide",
+      "title": "Donatmania — Ajita skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/adzhita",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "doug": {
+      "kind": "community_guide",
+      "title": "Donatmania — Doug Rockwell skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/dag-rokuell",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "lani": {
+      "kind": "community_guide",
+      "title": "Donatmania — Lani Verita skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/lani-verita",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "riian": {
+      "kind": "community_guide",
+      "title": "Donatmania — Riian Dessos skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/rian-dessos",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "lucius": {
+      "kind": "community_guide",
+      "title": "Donatmania — Lucius Pullo skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/luciy-pullo",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "klara": {
+      "kind": "community_guide",
+      "title": "Donatmania — Klara skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/klara",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "phade": {
+      "kind": "community_guide",
+      "title": "Donatmania — Phade skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/feyd",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
     }
   },
   "records": [
-    {
-      "id": "skill.bee",
-      "name": "Killer Bee numerical space skills",
-      "aliases": [
-        "corrosive swarm",
-        "hive will",
-        "killer bee skill values",
-        "killer bee skill multipliers"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "skill": "Corrosive Swarm",
-            "damage_pct_INT_per_trigger_at_skill_levels_1_and_30": [
-              33.6,
-              80
-            ],
-            "healing_pct_INT_per_trigger_at_skill_levels_1_and_30": [
-              16.8,
-              40
-            ],
-            "trigger_cap_before_awakening": 25,
-            "trigger_cap_after_awakening": 30,
-            "awakening_star_level": 15,
-            "duration_seconds_reported": 4.5,
-            "note": "A cap is not guaranteed actual triggers or actual final damage."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "bee"
-          ]
-        },
-        {
-          "field": "duration_conflict",
-          "value": "Another community guide reports 3 seconds, versus 4.5 seconds in Donatmania. Current duration requires in-game verification.",
-          "verification": "community_unverified",
-          "sources": [
-            "bee",
-            "bee_older"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Hive Will (unlocks star 5): Kinetic formation INT and DEF +5.88–14%; awakened at star 20: +7.56–18%. Third passive (star 10): swarm damage +37.8–90% and healing +18.9–45%; awakened at star 25: damage +42–100%, healing +21–50%. Star 30 signature: champion ability damage +5%, incoming champion ability damage -5%. Ranges are reported skill-level endpoints, not current values at every star.",
-          "verification": "community_unverified",
-          "sources": [
-            "bee"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.evan",
-      "name": "Evan Rogers numerical space skills",
-      "aliases": [
-        "evan rogers skill values",
-        "evan rogers skill multipliers",
-        "evan awakening",
-        "evan laser",
-        "evan lasers"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": "Community chart reports 2 lasers, damage coefficient per tick 105–250% formation ATK, tick interval 0.2 seconds; duration per laser 2 seconds, rising to 3 seconds at star 15 awakening. Do not infer a total cast coefficient: the source's aggregate wording is ambiguous. This is separate from the official spotlight's six-second fleet attack damage effect; exact magnitude of that effect is not established.",
-          "verification": "community_unverified",
-          "sources": [
-            "evan"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Beam (translated photon) flagship/craft ATK +10.45–23.5%, awakened at star 20: +22.45–35.5%. Star 10 passive: laser damage +8.4–20%, awakened at star 25: +12.6–30%. Star 30 signature reports +10% formation champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "evan"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.eva",
-      "name": "Eva von Trier numerical space skills",
-      "aliases": [
-        "tough love",
-        "kinetic overload",
-        "eva skill values",
-        "eva skill multipliers"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "skill": "Tough Love",
-            "rocket_count": 6,
-            "damage_per_rocket_pct_formation_INT_range": [
-              88.2,
-              210
-            ],
-            "nominal_sum_pct_formation_INT_range": [
-              529.2,
-              1260
-            ],
-            "kinetic_overload_awakened_trigger_cap": 17,
-            "awakening_star_level": 15,
-            "note": "Nominal coefficient is not actual final damage. Unawakened overload cap and exact bonus per trigger not established in this source."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "eva"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Kinetic formation INT +9.56–20%, awakened at star 20: +19.56–30%. Star 10 passive: enemy champion ability damage reduction 8.4–20% for 1.5 seconds on active cast; awakened at star 25: 12.6–30%. Star 30 signature: champion ability damage +5%, incoming champion ability damage -5%.",
-          "verification": "community_unverified",
-          "sources": [
-            "eva"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.lily",
-      "name": "Lily numerical space skills",
-      "aliases": [
-        "rupture effect",
-        "lily skill values",
-        "lily skill multipliers",
-        "lily explosions"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "skill": "Rupture Effect",
-            "explosions_before_awakening": 3,
-            "explosions_after_awakening": 5,
-            "awakening_star_level": 15,
-            "damage_per_explosion_pct_formation_ATK_range": [
-              285.6,
-              680
-            ],
-            "note": "Nominal coefficients exclude other bonuses; actual damage differs."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "lily"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Ionic formation ATK +10.45–23.5%, awakened at star 20: +22.45–35.5%. Star 10 passive: explosion damage +8.4–20%, awakened at star 25: +12.6–30%. Star 30 signature reports +10% formation champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "lily"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.stars",
-      "name": "Example champion star promotion and skill caps",
-      "aliases": [
-        "champion star costs",
-        "champion star cost",
-        "champion star levels",
-        "champion promotion costs",
-        "champion promotion table",
-        "champion skill caps",
-        "champion skill cap",
-        "champion awakening levels",
-        "legendary star costs",
-        "killer bee star costs",
-        "eva star costs",
-        "aliya star costs"
-      ],
-      "claims": [
-        {
-          "field": "star_cost_example",
-          "value": {
-            "scope": "Matching community tables for Killer Bee, Eva von Trier and Aliya only; do not assume all champions have identical costs. Not a recruitment cost.",
-            "fragment_cost_for_each_destination_star": {
-              "26": 60,
-              "27": 70,
-              "28": 80,
-              "29": 90,
-              "30": 100,
-              "6–10": 20,
-              "11–15": 30,
-              "16–20": 40,
-              "21–25": 50
-            },
-            "calculated_fragment_totals": {
-              "5_to_15": 250,
-              "15_to_20": 200,
-              "20_to_25": 250,
-              "25_to_30": 400,
-              "5_to_30": 1100
-            },
-            "skill_level_caps_by_star": {
-              "5": 10,
-              "10": 14,
-              "15": 18,
-              "20": 22,
-              "25": 26,
-              "30": 30
-            },
-            "space_unlocks_and_awakenings": {
-              "star_5": "second skill unlock",
-              "star_10": "third skill unlock",
-              "star_15": "active awakening",
-              "star_20": "second skill awakening",
-              "star_25": "third skill awakening",
-              "star_30": "signature unlock"
-            },
-            "note": "Star 5 to 30 excludes recruitment and skill manuals. Do not conflate champion level, star level and skill level."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "bee",
-            "eva",
-            "aliya"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.zora",
-      "name": "Zora Dominii numerical space skills",
-      "aliases": [
-        "unyielding decree",
-        "zora skill values",
-        "zora skill multipliers",
-        "zora missiles"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "skill": "Unyielding Decree",
-            "projectiles_before_awakening": 8,
-            "projectiles_after_awakening": 11,
-            "awakening_star_level": 15,
-            "damage_per_projectile_pct_formation_INT_range": [
-              126,
-              300
-            ],
-            "note": "Skill-level endpoints, not guaranteed final damage."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "zora"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Kinetic formation INT +9.56–20%; awakened at star 20: +19.56–30%. Star 10 passive: active projectile damage +8.4–20%; awakened at star 25: +12.6–30%. Star 30 signature: +10% formation champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "zora"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.cocoon",
-      "name": "Cocoon numerical space skills",
-      "aliases": [
-        "danger awareness",
-        "cocoon shield",
-        "cocoon skill values",
-        "cocoon skill multipliers"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "skill": "Danger Awareness",
-            "shield_pct_formation_DEF_before_awakening_range": [
-              504,
-              1200
-            ],
-            "shield_pct_formation_DEF_after_awakening_range": [
-              630,
-              1500
-            ],
-            "awakening_star_level": 15,
-            "duration_seconds": 3,
-            "incoming_damage_reduction_pct": 10,
-            "note": "Percentages of formation DEF, not HP. Endpoints represent skill levels 1 and 30; star caps limit achievable skill level."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "cocoon"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Kinetic formation DEF +9.56–20%; at star 20 awakening +19.56–30%. Star 10 passive: on active cast heal 75.6–180% of formation DEF; at star 25 awakening 100.8–240%. Star 30 signature: 10% less incoming champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "cocoon"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.aliya",
-      "name": "Aliya numerical space skills",
-      "aliases": [
-        "beam sync",
-        "aliya healing",
-        "aliya skill values",
-        "aliya skill multipliers"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "energy_cannons": 2,
-            "active_fire_duration_seconds": 1.5,
-            "damage_tick_interval_seconds": 0.3,
-            "damage_pct_formation_INT_per_tick_range": [
-              84,
-              200
-            ],
-            "awakened_beam_sync_duration_seconds": 5,
-            "awakening_star_level": 15,
-            "note": "Unawakened Beam Sync duration and bonus magnitude not established here; fire duration and buff duration differ. No inferred total damage."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "aliya"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Beam formation INT +9.56–20%; awakened at star 20 +19.56–30%. Star 10 passive: on cast restore 50.4–120% formation INT as HP; awakened at star 25 75.6–180%. Star 30 signature: +5% champion ability damage and -5% incoming champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "aliya"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.jodie",
-      "name": "Jodie Béart numerical space skills",
-      "aliases": [
-        "trace pursuit",
-        "ion resonance",
-        "ionic resonance",
-        "jodie skill values",
-        "jodie skill multipliers"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "skill": "Trace Pursuit",
-            "arc_discharge_count": 4,
-            "damage_per_discharge_pct_formation_ATK_range": [
-              126,
-              300
-            ],
-            "awakened_ion_resonance_trigger_cap": 9,
-            "awakening_star_level": 15,
-            "note": "Unawakened resonance cap and per-trigger bonus not established. Four active discharges are distinct from the resonance trigger cap."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "jodie"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Ionic formation ATK +9.56–20%; at star 20 +19.56–30%. Star 10 passive: discharge damage +6.3–15%; at star 25 +10.5–25%. Star 30 signature: +5% allied champion ability damage and -5% incoming champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "jodie"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    },
-    {
-      "id": "skill.kama",
-      "name": "Kama Moai numerical space skills",
-      "aliases": [
-        "kama moai skills",
-        "kama moai skill values",
-        "kama skill multipliers",
-        "kama ionic spheres"
-      ],
-      "claims": [
-        {
-          "field": "active_space",
-          "value": {
-            "ionic_spheres": 2,
-            "damage_per_sphere_pct_formation_INT_before_awakening_range": [
-              201.6,
-              480
-            ],
-            "damage_per_sphere_pct_formation_INT_after_awakening_range": [
-              243.6,
-              580
-            ],
-            "awakening_star_level": 15,
-            "note": "Awakening changes coefficient, not reported count."
-          },
-          "verification": "community_unverified",
-          "sources": [
-            "kama"
-          ]
-        },
-        {
-          "field": "space_passives",
-          "value": "Star 5 passive: Ionic formation INT +6.2–12%; at star 20 +12.2–18%. Star 10 passive: sphere damage +4.2–10%; at star 25 +6.3–15%. Star 30 signature: +5% formation champion ability damage.",
-          "verification": "community_unverified",
-          "sources": [
-            "kama"
-          ]
-        }
-      ],
-      "server_verified": false,
-      "missing_fields": [
-        "verified_current_skill_tooltips",
-        "base_character_stats",
-        "complete_level_by_level_skill_coefficients"
-      ]
-    }
+    {"id":"skill.bee","name":"Killer Bee numerical space skills","aliases":["corrosive swarm","hive will","killer bee skill values","killer bee skill multipliers"],"claims":[{"field":"active_space","value":{"skill":"Corrosive Swarm","damage_pct_INT_per_trigger_at_skill_levels_1_and_30":[33.6,80],"healing_pct_INT_per_trigger_at_skill_levels_1_and_30":[16.8,40],"trigger_cap_before_awakening":25,"trigger_cap_after_awakening":30,"awakening_star_level":15,"duration_seconds_reported":4.5,"note":"A cap is not guaranteed actual triggers or actual final damage."},"verification":"community_unverified","sources":["bee"]},{"field":"duration_conflict","value":"Another community guide reports 3 seconds, versus 4.5 seconds in Donatmania. Current duration requires in-game verification.","verification":"community_unverified","sources":["bee","bee_older"]},{"field":"space_passives","value":"Hive Will (unlocks star 5): Kinetic formation INT and DEF +5.88–14%; awakened at star 20: +7.56–18%. Third passive (star 10): swarm damage +37.8–90% and healing +18.9–45%; awakened at star 25: damage +42–100%, healing +21–50%. Star 30 signature: champion ability damage +5%, incoming champion ability damage -5%. Ranges are reported skill-level endpoints, not current values at every star.","verification":"community_unverified","sources":["bee"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.evan","name":"Evan Rogers numerical space skills","aliases":["evan rogers skill values","evan rogers skill multipliers","evan awakening","evan laser","evan lasers"],"claims":[{"field":"active_space","value":"Community chart reports 2 lasers, damage coefficient per tick 105–250% formation ATK, tick interval 0.2 seconds; duration per laser 2 seconds, rising to 3 seconds at star 15 awakening. Do not infer a total cast coefficient: the source's aggregate wording is ambiguous. This is separate from the official spotlight's six-second fleet attack damage effect; exact magnitude of that effect is not established.","verification":"community_unverified","sources":["evan"]},{"field":"space_passives","value":"Star 5 passive: Beam (translated photon) flagship/craft ATK +10.45–23.5%, awakened at star 20: +22.45–35.5%. Star 10 passive: laser damage +8.4–20%, awakened at star 25: +12.6–30%. Star 30 signature reports +10% formation champion ability damage.","verification":"community_unverified","sources":["evan"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.eva","name":"Eva von Trier numerical space skills","aliases":["tough love","kinetic overload","eva skill values","eva skill multipliers"],"claims":[{"field":"active_space","value":{"skill":"Tough Love","rocket_count":6,"damage_per_rocket_pct_formation_INT_range":[88.2,210],"nominal_sum_pct_formation_INT_range":[529.2,1260],"kinetic_overload_awakened_trigger_cap":17,"awakening_star_level":15,"note":"Nominal coefficient is not actual final damage. Unawakened overload cap and exact bonus per trigger not established in this source."},"verification":"community_unverified","sources":["eva"]},{"field":"space_passives","value":"Star 5 passive: Kinetic formation INT +9.56–20%, awakened at star 20: +19.56–30%. Star 10 passive: enemy champion ability damage reduction 8.4–20% for 1.5 seconds on active cast; awakened at star 25: 12.6–30%. Star 30 signature: champion ability damage +5%, incoming champion ability damage -5%.","verification":"community_unverified","sources":["eva"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.lily","name":"Lily numerical space skills","aliases":["rupture effect","lily skill values","lily skill multipliers","lily explosions"],"claims":[{"field":"active_space","value":{"skill":"Rupture Effect","explosions_before_awakening":3,"explosions_after_awakening":5,"awakening_star_level":15,"damage_per_explosion_pct_formation_ATK_range":[285.6,680],"note":"Nominal coefficients exclude other bonuses; actual damage differs."},"verification":"community_unverified","sources":["lily"]},{"field":"space_passives","value":"Star 5 passive: Ionic formation ATK +10.45–23.5%, awakened at star 20: +22.45–35.5%. Star 10 passive: explosion damage +8.4–20%, awakened at star 25: +12.6–30%. Star 30 signature reports +10% formation champion ability damage.","verification":"community_unverified","sources":["lily"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.stars","name":"Example champion star promotion and skill caps","aliases":["champion star costs","champion star cost","champion star levels","champion promotion costs","champion promotion table","champion skill caps","champion skill cap","champion awakening levels","legendary star costs","killer bee star costs","eva star costs","aliya star costs","ajita star costs","doug rockwell star costs"],"claims":[{"field":"star_cost_example","value":{"scope":"Matching community tables for Killer Bee, Eva von Trier, Aliya, Ajita and Doug Rockwell only; do not assume all champions have identical costs. Not a recruitment cost.","fragment_cost_for_each_destination_star":{"26":60,"27":70,"28":80,"29":90,"30":100,"6–10":20,"11–15":30,"16–20":40,"21–25":50},"calculated_fragment_totals":{"5_to_15":250,"15_to_20":200,"20_to_25":250,"25_to_30":400,"5_to_30":1100},"skill_level_caps_by_star":{"5":10,"10":14,"15":18,"20":22,"25":26,"30":30},"space_unlocks_and_awakenings":{"star_5":"second skill unlock","star_10":"third skill unlock","star_15":"active awakening","star_20":"second skill awakening","star_25":"third skill awakening","star_30":"signature unlock"},"note":"Star 5 to 30 excludes recruitment and skill manuals. Do not conflate champion level, star level and skill level."},"verification":"community_unverified","sources":["bee","eva","aliya","ajita","doug"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.zora","name":"Zora Dominii numerical space skills","aliases":["unyielding decree","zora skill values","zora skill multipliers","zora missiles"],"claims":[{"field":"active_space","value":{"skill":"Unyielding Decree","projectiles_before_awakening":8,"projectiles_after_awakening":11,"awakening_star_level":15,"damage_per_projectile_pct_formation_INT_range":[126,300],"note":"Skill-level endpoints, not guaranteed final damage."},"verification":"community_unverified","sources":["zora"]},{"field":"space_passives","value":"Star 5 passive: Kinetic formation INT +9.56–20%; awakened at star 20: +19.56–30%. Star 10 passive: active projectile damage +8.4–20%; awakened at star 25: +12.6–30%. Star 30 signature: +10% formation champion ability damage.","verification":"community_unverified","sources":["zora"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.cocoon","name":"Cocoon numerical space skills","aliases":["danger awareness","cocoon shield","cocoon skill values","cocoon skill multipliers"],"claims":[{"field":"active_space","value":{"skill":"Danger Awareness","shield_pct_formation_DEF_before_awakening_range":[504,1200],"shield_pct_formation_DEF_after_awakening_range":[630,1500],"awakening_star_level":15,"duration_seconds":3,"incoming_damage_reduction_pct":10,"note":"Percentages of formation DEF, not HP. Endpoints represent skill levels 1 and 30; star caps limit achievable skill level."},"verification":"community_unverified","sources":["cocoon"]},{"field":"space_passives","value":"Star 5 passive: Kinetic formation DEF +9.56–20%; at star 20 awakening +19.56–30%. Star 10 passive: on active cast heal 75.6–180% of formation DEF; at star 25 awakening 100.8–240%. Star 30 signature: 10% less incoming champion ability damage.","verification":"community_unverified","sources":["cocoon"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.aliya","name":"Aliya numerical space skills","aliases":["beam sync","aliya healing","aliya skill values","aliya skill multipliers"],"claims":[{"field":"active_space","value":{"energy_cannons":2,"active_fire_duration_seconds":1.5,"damage_tick_interval_seconds":0.3,"damage_pct_formation_INT_per_tick_range":[84,200],"awakened_beam_sync_duration_seconds":5,"awakening_star_level":15,"note":"Unawakened Beam Sync duration and bonus magnitude not established here; fire duration and buff duration differ. No inferred total damage."},"verification":"community_unverified","sources":["aliya"]},{"field":"space_passives","value":"Star 5 passive: Beam formation INT +9.56–20%; awakened at star 20 +19.56–30%. Star 10 passive: on cast restore 50.4–120% formation INT as HP; awakened at star 25 75.6–180%. Star 30 signature: +5% champion ability damage and -5% incoming champion ability damage.","verification":"community_unverified","sources":["aliya"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.jodie","name":"Jodie Béart numerical space skills","aliases":["trace pursuit","ion resonance","ionic resonance","jodie skill values","jodie skill multipliers"],"claims":[{"field":"active_space","value":{"skill":"Trace Pursuit","arc_discharge_count":4,"damage_per_discharge_pct_formation_ATK_range":[126,300],"awakened_ion_resonance_trigger_cap":9,"awakening_star_level":15,"note":"Unawakened resonance cap and per-trigger bonus not established. Four active discharges are distinct from the resonance trigger cap."},"verification":"community_unverified","sources":["jodie"]},{"field":"space_passives","value":"Star 5 passive: Ionic formation ATK +9.56–20%; at star 20 +19.56–30%. Star 10 passive: discharge damage +6.3–15%; at star 25 +10.5–25%. Star 30 signature: +5% allied champion ability damage and -5% incoming champion ability damage.","verification":"community_unverified","sources":["jodie"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.kama","name":"Kama Moai numerical space skills","aliases":["kama moai skills","kama moai skill values","kama skill multipliers","kama ionic spheres"],"claims":[{"field":"active_space","value":{"ionic_spheres":2,"damage_per_sphere_pct_formation_INT_before_awakening_range":[201.6,480],"damage_per_sphere_pct_formation_INT_after_awakening_range":[243.6,580],"awakening_star_level":15,"note":"Awakening changes coefficient, not reported count."},"verification":"community_unverified","sources":["kama"]},{"field":"space_passives","value":"Star 5 passive: Ionic formation INT +6.2–12%; at star 20 +12.2–18%. Star 10 passive: sphere damage +4.2–10%; at star 25 +6.3–15%. Star 30 signature: +5% formation champion ability damage.","verification":"community_unverified","sources":["kama"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.ajita","name":"Ajita numerical space skills","aliases":["warm up","ajita healing","ajita skill multipliers","ajita party time"],"claims":[{"field":"active_space","value":{"skill":"Warm Up!","healing_pct_formation_ATK_before_awakening_range":[630,1500],"healing_pct_formation_ATK_after_awakening_range":[840,2000],"awakening_star_level":15},"verification":"community_unverified","sources":["ajita"]},{"field":"space_passives","value":"Star 5 passive: Ionic formation ATK +9.56–20%; awakened at star 20 +19.56–30%. Star 10 passive (Party Time!): counterattack damage reduction 6.3–15% for 3 seconds on cast; at star 25 +10.5–25% reduction. Star 30 signature: incoming champion ability damage reduced 10%.","verification":"community_unverified","sources":["ajita"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.doug","name":"Doug Rockwell numerical space skills","aliases":["crisis response","veteran s rally","doug healing","doug rockwell skill multipliers"],"claims":[{"field":"active_space","value":{"skill":"Crisis Response","healing_pct_formation_DEF_per_second_before_awakening_range":[189,450],"healing_pct_formation_DEF_per_second_after_awakening_range":[231,550],"duration_seconds":3,"awakening_star_level":15,"note":"Per-second healing, not a single cast total."},"verification":"community_unverified","sources":["doug"]},{"field":"space_passives","value":"Star 5 passive: Beam formation DEF +9.56–20%; star 20 +19.56–30%. Star 10 passive: normal-attack damage reduction 8.4–20% for 3 seconds when casting; star 25 12.6–30%. Star 30 signature: incoming champion ability damage reduced 10%.","verification":"community_unverified","sources":["doug"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.lani","name":"Lani Verita numerical space skills","aliases":["hot pursuit","lani missiles","lani skill multipliers"],"claims":[{"field":"active_space","value":{"skill":"Hot Pursuit","projectiles_before_awakening":5,"projectiles_after_awakening":6,"damage_per_projectile_pct_formation_ATK_range":[84,200],"awakening_star_level":15},"verification":"community_unverified","sources":["lani"]},{"field":"space_passives","value":"Star 5 passive: Kinetic formation ATK +6.2–12%; star 20 +12.2–18%. Star 10 passive: active projectile damage +4.2–10%; star 25 +6.3–15%. Star 30 signature: formation champion ability damage +5%.","verification":"community_unverified","sources":["lani"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.riian","name":"Riian Dessos numerical space skills","aliases":["riian rockets","riian skill multipliers","riian normal attack bonus"],"claims":[{"field":"active_space","value":{"kinetic_rocket_count":4,"damage_per_rocket_pct_formation_ATK_before_awakening_range":[84,200],"damage_per_rocket_pct_formation_ATK_after_awakening_range":[105,250],"awakening_star_level":15},"verification":"community_unverified","sources":["riian"]},{"field":"space_passives","value":"Star 5 passive: Kinetic formation ATK +6.2–12%; star 20 +12.2–18%. Star 10 passive: normal attack damage +8.4–20% for 3 seconds on cast; star 25 +10.5–25%. Star 30 signature: champion ability damage +2.5% and incoming champion ability damage reduced 2.5%.","verification":"community_unverified","sources":["riian"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.lucius","name":"Lucius Pullo numerical space skills","aliases":["lucius skill multipliers","lucius beam cannon","lucius normal attack bonus"],"claims":[{"field":"active_space","value":{"beam_cannon_count":1,"duration_seconds":2,"tick_interval_seconds":0.5,"damage_per_tick_pct_formation_ATK_before_awakening_range":[100.8,240],"damage_per_tick_pct_formation_ATK_after_awakening_range":[121.8,290],"awakening_star_level":15},"verification":"community_unverified","sources":["lucius"]},{"field":"space_passives","value":"Star 5 passive: Beam formation ATK +6.2–12%; star 20 +12.2–18%. Star 10 passive: normal attack damage +10.5–25% for 2 seconds on cast; star 25 +12.6–30%. Star 30 signature: champion ability damage +5%.","verification":"community_unverified","sources":["lucius"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.klara","name":"Klara numerical space skills","aliases":["klara healing","klara nano repair","klara nanorepair","klara skill multipliers"],"claims":[{"field":"active_space","value":{"healing_pct_formation_INT_before_awakening_range":[378,900],"healing_pct_formation_INT_after_awakening_range":[411.6,980],"awakening_star_level":15},"verification":"community_unverified","sources":["klara"]},{"field":"space_passives","value":"Star 5 passive: Beam formation INT +6.2–12%; star 20 +12.2–18%. Star 10 passive: normal-attack damage reduction 10.5–25% for 2 seconds on cast; star 25 12.6–30%. Star 30 signature: incoming champion ability damage reduced 5%.","verification":"community_unverified","sources":["klara"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]},
+    {"id":"skill.phade","name":"Phade numerical space skills","aliases":["phade healing","phade skill multipliers","phade counterattack reduction"],"claims":[{"field":"active_space","value":{"healing_pct_formation_ATK_before_awakening_range":[378,900],"healing_pct_formation_ATK_after_awakening_range":[411.6,980],"awakening_star_level":15},"verification":"community_unverified","sources":["phade"]},{"field":"space_passives","value":"Star 5 passive: Ionic formation DEF +6.2–12%; star 20 +12.2–18%. Star 10 passive: counterattack damage reduction 8.4–20% for 2 seconds on cast; star 25 12.6–30%. Star 30 signature: incoming champion ability damage reduced 2.5%.","verification":"community_unverified","sources":["phade"]}],"server_verified":false,"missing_fields":["verified_current_skill_tooltips","base_character_stats","complete_level_by_level_skill_coefficients"]}
   ]
 }
