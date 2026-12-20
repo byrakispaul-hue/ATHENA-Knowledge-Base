@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.18.0",
+  "catalog_version": "0.19.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -3956,6 +3956,106 @@
           "all": [
             "amusement park|souvenir shop",
             "ticket|card|gold|reward|shop|castle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "port-events",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/port-events.json",
+      "topic": "Port Raid, Commerce Guild Assault, Port Commander armor break, Port Parade Race",
+      "entities": [
+        {
+          "id": "portevent.assault",
+          "terms": [
+            "port raid",
+            "port raid assault",
+            "commerce guild assault",
+            "guild assault window",
+            "port raid damage bonus",
+            "port commander"
+          ]
+        },
+        {
+          "id": "portevent.armor",
+          "terms": [
+            "port raid",
+            "port commander",
+            "port commander armor",
+            "port commander armour",
+            "port commander defense",
+            "port commander defence",
+            "port raid armor break",
+            "port raid armour break"
+          ]
+        },
+        {
+          "id": "portevent.squad",
+          "terms": [
+            "port raid team",
+            "port raid squad",
+            "port raid champions",
+            "port raid formation",
+            "port raid best team",
+            "port commander squad"
+          ]
+        },
+        {
+          "id": "portevent.notifications",
+          "terms": [
+            "port raid notifications",
+            "port raid messages",
+            "port raid chat",
+            "port raid spam",
+            "port commander defense is broken"
+          ]
+        },
+        {
+          "id": "portevent.parade",
+          "terms": [
+            "port parade race",
+            "port parade",
+            "parade race",
+            "port parade stops",
+            "port parade skip",
+            "skip port parade quests"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "portevent.assault",
+          "all": [
+            "port raid|port commander|guild assault",
+            "assault|duration|window|bonus|45 minutes"
+          ]
+        },
+        {
+          "id": "portevent.armor",
+          "all": [
+            "port raid|port commander",
+            "armor|armour|defense break|defence break|defense.*broken|defence.*broken|debuff"
+          ]
+        },
+        {
+          "id": "portevent.squad",
+          "all": [
+            "port raid|port commander",
+            "squad|team|champion|formation|strategy|vulnerability"
+          ]
+        },
+        {
+          "id": "portevent.notifications",
+          "all": [
+            "port raid|port commander",
+            "notification|chat|spam|message"
+          ]
+        },
+        {
+          "id": "portevent.parade",
+          "all": [
+            "port parade|parade race",
+            "skip|stop|quest|reward|blocked"
           ]
         }
       ]
