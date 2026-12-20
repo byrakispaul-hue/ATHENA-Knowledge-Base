@@ -194,3 +194,13 @@ https://fgfwiki.com/en/guides/fleet-power
 https://fgfwiki.com/en/guides/home-port-repair
 
 https://fgfwiki.com/en/guides/combat-math
+
+OFFICIAL FOURTH BATTLE QUEUE ADDENDUM (2026-12-20)
+
+Energy Core level 33 unlocks the fourth Battle Queue, allowing four
+fleets to operate simultaneously. Completing Fusion Power Systems
+raises the Energy Core cap to 35 and enables progression to level 33.
+This is documented by FunPlus, not a live check of Server #1130.
+
+Official source:
+https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue
