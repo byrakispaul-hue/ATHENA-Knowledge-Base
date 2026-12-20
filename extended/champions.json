@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "dataset_version": "0.2.0",
+  "dataset_version": "0.2.1",
   "dataset": "ATHENA Extended Knowledge — Champions",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -56,7 +56,7 @@
       "url": "https://steamcommunity.com/app/4223760/allnews/",
       "published_at": "2026-10-30",
       "checked_at": "2026-12-20",
-      "note": "Launch-period rewards are not guaranteed on every server or at later dates."
+      "note": "Launch-period rewards are not guaranteed on every server or at later dates. Lineup membership and skill synergy are documented, not a specific slot order."
     },
     "official_app_patch": {
       "kind": "developer_release_notes",
@@ -360,11 +360,8 @@
           ]
         },
         {
-          "field": "formation_example",
-          "value": [
-            "Eva von Trier",
-            "Cocoon"
-          ],
+          "field": "formation_members_unordered",
+          "value": "Official lineup example: Cocoon, Eva von Trier (Warden), Zora Dominii. This lists team members, not a left-to-right sequence. The Steam launch announcement does not specify slot order or an optimal formation.",
           "verification": "officially_documented",
           "sources": [
             "official_steam_launch"
@@ -526,11 +523,8 @@
           ]
         },
         {
-          "field": "formation_example",
-          "value": [
-            "Eva von Trier",
-            "Zora Dominii"
-          ],
+          "field": "formation_members_unordered",
+          "value": "Official lineup example: Cocoon, Eva von Trier (Warden), Zora Dominii. This lists team members, not a left-to-right sequence. The Steam launch announcement does not specify slot order or an optimal formation.",
           "verification": "officially_documented",
           "sources": [
             "official_steam_launch"
