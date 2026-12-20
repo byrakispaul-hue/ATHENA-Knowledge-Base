@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Early Seasonal Festivals",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Historical seasonal events and mechanics. Current dates, eligibility, rewards and conversions require current in-game confirmation.",
+  "verification_labels": {
+    "developer_attributed": "Developer material republished by another website; not live verified.",
+    "community_unverified": "Community example; not verified on Server #1130."
+  },
+  "sources": {
+    "rose_press": {
+      "kind": "developer_announcement",
+      "title": "FunPlus — Foundation: Galactic Frontier Valentine's Day Event, February 6, 2026",
+      "url": "https://funplus.com/foundation-galactic-frontier-valentines-day-event/",
+      "checked_at": "2026-12-20",
+      "note": "Publisher's February 9–15 event schedule and activity descriptions; no server-specific eligibility or numerical settlement rules."
+    },
+    "rose_notes": {
+      "kind": "developer_announcement",
+      "title": "Apple App Store — Foundation: Galactic Frontier version history, February 2026",
+      "url": "https://apps.apple.com/gb/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20",
+      "note": "Developer version-history text describes Starlit Rose collection/gifting and festival gift feature. Use publisher press release for exact event dates."
+    },
+    "emerald_patch": {
+      "kind": "developer_announcement_republished",
+      "title": "FoundationGF_EN — March 11, 2026 maintenance announcement (Instagram mirror)",
+      "url": "https://imginn.com/p/DVtOTsckr8A/",
+      "checked_at": "2026-12-20",
+      "note": "March 10 post announces Emerald Adventure as forthcoming; March 11 is maintenance, not a confirmed event start."
+    },
+    "emerald_video": {
+      "kind": "community_video",
+      "title": "Krypton — Foundation Galactic Frontier: Emerald Adventure, March 16, 2026",
+      "url": "https://www.youtube.com/watch?v=2mX1_dqHshs",
+      "checked_at": "2026-12-20",
+      "note": "Video description and visible YouTube transcript inspected; 0:28–2:14 crew/cosmetic details, 3:50–4:44 Bingo Bash, 6:13–7:02 draws, 8:10–8:49 activity requirements. Community account, automatic transcript can misrecognize names/numbers; not a current universal rule."
+    },
+    "emerald_store": {
+      "kind": "developer_announcement",
+      "title": "App Store — Foundation: Galactic Frontier version 1.0.101/1.1.0 history (March 2026)",
+      "url": "https://apps.apple.com/al/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20",
+      "note": "Developer describes Emerald Adventure availability and item collection, not exact event duration or reward table."
+    }
+  },
+  "records": [
+    {
+      "id": "festival.rosebound",
+      "kind": "limited_event_mechanic",
+      "name": "Rosebound Journey — Valentine's Day historical schedule and content",
+      "aliases": [
+        "rosebound journey",
+        "valentine s day",
+        "valentines day",
+        "romantic sign in",
+        "romantic sign-in",
+        "garden defense",
+        "rose commission",
+        "rose commissions",
+        "starlit rose",
+        "starlit roses",
+        "flower gifting",
+        "uncharted rose sea",
+        "warp speed date",
+        "vow balloons",
+        "stellar love song",
+        "tender whispers",
+        "devoted rose"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "rose_press",
+        "rose_notes"
+      ],
+      "detail": "FunPlus advertised Rosebound Journey for February 9–15, 2026. Romantic Sign-In gave daily login rewards. Garden Defense (Feb 9–12) involved cooperative defense from enemy waves; earned gold was spent at map nodes to pick one of three random options. Rose Commission & Flower Gifting (Feb 10–12): normal space Trader Commissions and special rose commissions awarded Starlit Roses; sending or receiving them scored toward leaderboard rewards, and gifting milestones qualified participants for chance-based Lucky Bag prizes. Ruin Events (Feb 13–15) increased the daily exploration attempt allowance and could uncover Uncharted Rose Sea. Advertised cosmetics: Warp-Speed Date, Vow Balloons, Stellar Love Song flagship skins, Tender Whispers chat bubble and Devoted Rose nametag. The publisher does not establish exact rose quantity, gift limits, points, unused-token conversion, exploration attempt increase, odds or the #1130 schedule. Festival gifting introduced in version notes is distinct from ordinary gift restrictions; check current recipient and item eligibility.",
+      "announced_schedule": {
+        "start": "2026-02-09",
+        "end": "2026-02-15",
+        "garden_defense": [
+          "2026-02-09",
+          "2026-02-12"
+        ],
+        "rose_commissions_and_gifting": [
+          "2026-02-10",
+          "2026-02-12"
+        ],
+        "ruin_events": [
+          "2026-02-13",
+          "2026-02-15"
+        ]
+      },
+      "missing_fields": [
+        "exact UTC times and server eligibility",
+        "rose settlement, point values, commission amounts and gifting limits",
+        "numerical excavation attempt allowance and prize odds"
+      ]
+    },
+    {
+      "id": "festival.emerald",
+      "kind": "limited_event_mechanic",
+      "name": "Emerald Adventure — historical Bingo Bash, Magic Tops and Lucky Coins",
+      "aliases": [
+        "emerald adventure",
+        "st patrick s day",
+        "st patricks day",
+        "emerald bingo bash",
+        "emerald rush",
+        "magic top",
+        "magic tops",
+        "lucky coin",
+        "lucky coins",
+        "lucky milestone",
+        "lucky loot pack"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "emerald_patch",
+        "emerald_store",
+        "emerald_video"
+      ],
+      "detail": "March 10 developer-attributed notice announced Emerald Adventure before the March 11, 2026 maintenance; the March 16 community video shows the event underway in one account. The maintenance date alone is not the event start. The creator describes a quest pass and Bingo Bash, with objectives open on the first day, prizes for a set of three completed row quests, column prizes, and a final grid chest; Magic Tops were prize-wheel spins and Lucky Coins exchange currency. Example full-board requirements described around 8:18–8:49: roughly 34 days' worth of speedups, 200 beacons and 100 Venturous Memories, plus a credit-consumption task (caption suggests 50,000 Credits but is ambiguous; check the task itself). A paid-task condition is unclear in the captions. Creator describes an Emerald Rush activity due later but doesn't establish its actual mechanics or reward table there. The exact schedule for #1130, spin odds, item conversions, shop quantities, full task list and guaranteed free unlock conditions are not documented. Other festivals' Bingo Bash rules should not be assumed identical.",
+      "reported_example_bingo_requirements": {
+        "speedup_days": 34,
+        "beacons": 200,
+        "venturous_memories": 100
+      },
+      "missing_fields": [
+        "full event dates and server eligibility",
+        "exact credit/spending objectives",
+        "spin probabilities, Lucky Coin exchange prices and unused-token conversions",
+        "Emerald Rush rules"
+      ]
+    },
+    {
+      "id": "festival.emerald_crew",
+      "kind": "limited_event_mechanic",
+      "name": "Emerald Adventure — Murphy Riley and Lucky Clover Chest",
+      "aliases": [
+        "murphy riley",
+        "lucky clover chest",
+        "lucky clover chests"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "emerald_video"
+      ],
+      "detail": "The March 16, 2026 community video at 0:28–1:35 reports Murphy Riley's Trader Network commission completion ability with a 5% chance of one Lucky Clover Chest, rising to two chests per successful trigger at three stars and three at six stars. This is a historical description of the crew skill, not proof of a set number of drops, guaranteed unlock or the precise probability at every star level. The creator claimed that event progress and draw luck could lead to recruitment without spending; they were near the target on day one, which is not a guarantee of success or an exact free-to-play unlock requirement. The specific chest contents, crew redemption price, trigger cap, assigned room requirements and current skill tooltip remain unverified. Do not equate this chest with a Guild Shop or other festival chest.",
+      "reported_base_trigger_percent": 5,
+      "reported_chests_per_trigger": {
+        "base": 1,
+        "stars_3": 2,
+        "stars_6": 3
+      },
+      "missing_fields": [
+        "exact equipped/assigned room and activation requirements",
+        "chest contents and trigger limits",
+        "current skill, crew cost and deterministic unlock path"
+      ]
+    }
+  ],
+  "missing": [
+    "Exact server #1130 schedules, prices and conversions not documented for these historical festivals."
+  ]
+}
