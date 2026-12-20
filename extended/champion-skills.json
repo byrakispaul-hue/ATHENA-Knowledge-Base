@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Champion Skill Measurements",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Four champions' selected space ability coefficients and two champion star progression examples, not current official tooltips.",
+  "scope": "Nine champions' selected space ability coefficients and three champion star progression examples, not current official tooltips.",
   "verification_labels": {
     "community_unverified": "Historical community reference; not officially confirmed or verified live on Server #1130."
   },
@@ -50,6 +50,41 @@
       "url": "https://foundationgalacticfrontierguides.wiki/champions/foundation-galactic-frontier-killer-bee",
       "checked_at": "2026-12-20",
       "note": "Earlier community guide; duration differs from the Donatmania reference."
+    },
+    "zora": {
+      "kind": "community_guide",
+      "title": "Donatmania — Zora Dominii skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/zora-domini",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "cocoon": {
+      "kind": "community_guide",
+      "title": "Donatmania — Cocoon skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/kokon",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "aliya": {
+      "kind": "community_guide",
+      "title": "Donatmania — Aliya skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/aliya",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "jodie": {
+      "kind": "community_guide",
+      "title": "Donatmania — Jodie Béart skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/dzhodi-bear",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
+    },
+    "kama": {
+      "kind": "community_guide",
+      "title": "Donatmania — Kama Moai skill reference (Russian)",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/heroes/kama-moai",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233; not official or live-verified on Server #1130."
     }
   },
   "records": [
@@ -252,13 +287,14 @@
         "champion awakening levels",
         "legendary star costs",
         "killer bee star costs",
-        "eva star costs"
+        "eva star costs",
+        "aliya star costs"
       ],
       "claims": [
         {
           "field": "star_cost_example",
           "value": {
-            "scope": "Matching community tables for Killer Bee and Eva von Trier only; do not assume all champions have identical costs. Not a recruitment cost.",
+            "scope": "Matching community tables for Killer Bee, Eva von Trier and Aliya only; do not assume all champions have identical costs. Not a recruitment cost.",
             "fragment_cost_for_each_destination_star": {
               "26": 60,
               "27": 70,
@@ -298,7 +334,236 @@
           "verification": "community_unverified",
           "sources": [
             "bee",
-            "eva"
+            "eva",
+            "aliya"
+          ]
+        }
+      ],
+      "server_verified": false,
+      "missing_fields": [
+        "verified_current_skill_tooltips",
+        "base_character_stats",
+        "complete_level_by_level_skill_coefficients"
+      ]
+    },
+    {
+      "id": "skill.zora",
+      "name": "Zora Dominii numerical space skills",
+      "aliases": [
+        "unyielding decree",
+        "zora skill values",
+        "zora skill multipliers",
+        "zora missiles"
+      ],
+      "claims": [
+        {
+          "field": "active_space",
+          "value": {
+            "skill": "Unyielding Decree",
+            "projectiles_before_awakening": 8,
+            "projectiles_after_awakening": 11,
+            "awakening_star_level": 15,
+            "damage_per_projectile_pct_formation_INT_range": [
+              126,
+              300
+            ],
+            "note": "Skill-level endpoints, not guaranteed final damage."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "zora"
+          ]
+        },
+        {
+          "field": "space_passives",
+          "value": "Star 5 passive: Kinetic formation INT +9.56–20%; awakened at star 20: +19.56–30%. Star 10 passive: active projectile damage +8.4–20%; awakened at star 25: +12.6–30%. Star 30 signature: +10% formation champion ability damage.",
+          "verification": "community_unverified",
+          "sources": [
+            "zora"
+          ]
+        }
+      ],
+      "server_verified": false,
+      "missing_fields": [
+        "verified_current_skill_tooltips",
+        "base_character_stats",
+        "complete_level_by_level_skill_coefficients"
+      ]
+    },
+    {
+      "id": "skill.cocoon",
+      "name": "Cocoon numerical space skills",
+      "aliases": [
+        "danger awareness",
+        "cocoon shield",
+        "cocoon skill values",
+        "cocoon skill multipliers"
+      ],
+      "claims": [
+        {
+          "field": "active_space",
+          "value": {
+            "skill": "Danger Awareness",
+            "shield_pct_formation_DEF_before_awakening_range": [
+              504,
+              1200
+            ],
+            "shield_pct_formation_DEF_after_awakening_range": [
+              630,
+              1500
+            ],
+            "awakening_star_level": 15,
+            "duration_seconds": 3,
+            "incoming_damage_reduction_pct": 10,
+            "note": "Percentages of formation DEF, not HP. Endpoints represent skill levels 1 and 30; star caps limit achievable skill level."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "cocoon"
+          ]
+        },
+        {
+          "field": "space_passives",
+          "value": "Star 5 passive: Kinetic formation DEF +9.56–20%; at star 20 awakening +19.56–30%. Star 10 passive: on active cast heal 75.6–180% of formation DEF; at star 25 awakening 100.8–240%. Star 30 signature: 10% less incoming champion ability damage.",
+          "verification": "community_unverified",
+          "sources": [
+            "cocoon"
+          ]
+        }
+      ],
+      "server_verified": false,
+      "missing_fields": [
+        "verified_current_skill_tooltips",
+        "base_character_stats",
+        "complete_level_by_level_skill_coefficients"
+      ]
+    },
+    {
+      "id": "skill.aliya",
+      "name": "Aliya numerical space skills",
+      "aliases": [
+        "beam sync",
+        "aliya healing",
+        "aliya skill values",
+        "aliya skill multipliers"
+      ],
+      "claims": [
+        {
+          "field": "active_space",
+          "value": {
+            "energy_cannons": 2,
+            "active_fire_duration_seconds": 1.5,
+            "damage_tick_interval_seconds": 0.3,
+            "damage_pct_formation_INT_per_tick_range": [
+              84,
+              200
+            ],
+            "awakened_beam_sync_duration_seconds": 5,
+            "awakening_star_level": 15,
+            "note": "Unawakened Beam Sync duration and bonus magnitude not established here; fire duration and buff duration differ. No inferred total damage."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "aliya"
+          ]
+        },
+        {
+          "field": "space_passives",
+          "value": "Star 5 passive: Beam formation INT +9.56–20%; awakened at star 20 +19.56–30%. Star 10 passive: on cast restore 50.4–120% formation INT as HP; awakened at star 25 75.6–180%. Star 30 signature: +5% champion ability damage and -5% incoming champion ability damage.",
+          "verification": "community_unverified",
+          "sources": [
+            "aliya"
+          ]
+        }
+      ],
+      "server_verified": false,
+      "missing_fields": [
+        "verified_current_skill_tooltips",
+        "base_character_stats",
+        "complete_level_by_level_skill_coefficients"
+      ]
+    },
+    {
+      "id": "skill.jodie",
+      "name": "Jodie Béart numerical space skills",
+      "aliases": [
+        "trace pursuit",
+        "ion resonance",
+        "ionic resonance",
+        "jodie skill values",
+        "jodie skill multipliers"
+      ],
+      "claims": [
+        {
+          "field": "active_space",
+          "value": {
+            "skill": "Trace Pursuit",
+            "arc_discharge_count": 4,
+            "damage_per_discharge_pct_formation_ATK_range": [
+              126,
+              300
+            ],
+            "awakened_ion_resonance_trigger_cap": 9,
+            "awakening_star_level": 15,
+            "note": "Unawakened resonance cap and per-trigger bonus not established. Four active discharges are distinct from the resonance trigger cap."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "jodie"
+          ]
+        },
+        {
+          "field": "space_passives",
+          "value": "Star 5 passive: Ionic formation ATK +9.56–20%; at star 20 +19.56–30%. Star 10 passive: discharge damage +6.3–15%; at star 25 +10.5–25%. Star 30 signature: +5% allied champion ability damage and -5% incoming champion ability damage.",
+          "verification": "community_unverified",
+          "sources": [
+            "jodie"
+          ]
+        }
+      ],
+      "server_verified": false,
+      "missing_fields": [
+        "verified_current_skill_tooltips",
+        "base_character_stats",
+        "complete_level_by_level_skill_coefficients"
+      ]
+    },
+    {
+      "id": "skill.kama",
+      "name": "Kama Moai numerical space skills",
+      "aliases": [
+        "kama moai skills",
+        "kama moai skill values",
+        "kama skill multipliers",
+        "kama ionic spheres"
+      ],
+      "claims": [
+        {
+          "field": "active_space",
+          "value": {
+            "ionic_spheres": 2,
+            "damage_per_sphere_pct_formation_INT_before_awakening_range": [
+              201.6,
+              480
+            ],
+            "damage_per_sphere_pct_formation_INT_after_awakening_range": [
+              243.6,
+              580
+            ],
+            "awakening_star_level": 15,
+            "note": "Awakening changes coefficient, not reported count."
+          },
+          "verification": "community_unverified",
+          "sources": [
+            "kama"
+          ]
+        },
+        {
+          "field": "space_passives",
+          "value": "Star 5 passive: Ionic formation INT +6.2–12%; at star 20 +12.2–18%. Star 10 passive: sphere damage +4.2–10%; at star 25 +6.3–15%. Star 30 signature: +5% formation champion ability damage.",
+          "verification": "community_unverified",
+          "sources": [
+            "kama"
           ]
         }
       ],
