@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "daily-economy",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Repeatable daily activities, free in-game Credit examples, Unity and Activity chests, Home Port and Guild income. Not a guaranteed income calculator.",
+  "verification_labels": {
+    "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
+    "developer_attributed": "Developer material reported by a third party, not live verified.",
+    "community_unverified": "Community guide or preview, not live verified."
+  },
+  "sources": {
+    "daily": {
+      "kind": "community_guide",
+      "title": "FGF fan wiki — Daily Tasks and What They Pay",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-daily-tasks",
+      "checked_at": "2026-12-20"
+    },
+    "video": {
+      "kind": "community_video_sponsored",
+      "title": "RTS Mobile — Daily resource income, June 18, 2026",
+      "url": "https://www.youtube.com/watch?v=_1QiafeiODI",
+      "checked_at": "2026-12-20"
+    },
+    "home": {
+      "kind": "developer_guide",
+      "title": "FunPlus — Official Home Port Guide",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "beginner": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Beginner Guide",
+      "url": "https://fgfdeck.com/guides/beginner-guide",
+      "checked_at": "2026-12-20"
+    },
+    "resources": {
+      "kind": "community_guide",
+      "title": "FGF Deck — Resource Guide",
+      "url": "https://fgfdeck.com/guides/resources",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "daily.activity",
+      "name": "Daily Activity chest thresholds",
+      "aliases": [
+        "daily activity points",
+        "daily activity chest",
+        "daily activity chests",
+        "active quest chests",
+        "daily quest chests",
+        "140 activity points"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "daily",
+        "beginner"
+      ],
+      "detail": "A pre-Season 2 player reported five daily Activity chests unlocked at 140 total activity points. Check the actual activity track and claim earned rewards.",
+      "example_points": 140,
+      "example_chests": 5,
+      "server_verified": false
+    },
+    {
+      "id": "daily.unity",
+      "name": "Unity Points and Unity Chests",
+      "aliases": [
+        "unity points",
+        "unity point",
+        "unity chest",
+        "unity chests",
+        "prince donation",
+        "donate unity"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "daily"
+      ],
+      "detail": "The player describes donating Unity Points to the current Prince for Unity Chests at a 1:1 ratio. Contents vary; reported drops include Champion Fragments, Prismatic Cores and Coin.",
+      "reported_chests_per_point": 1,
+      "server_verified": false
+    },
+    {
+      "id": "daily.tribute",
+      "name": "Daily maximum-reward Tribute Vessel rallies example",
+      "aliases": [
+        "daily tribute vessel rallies",
+        "tribute vessel daily rewards",
+        "tribute vessel daily limit",
+        "tribute vessel reward cap",
+        "daily tribute rallies",
+        "tribute vessel credits"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "daily",
+        "video"
+      ],
+      "detail": "The reported routine used ten maximum-reward rallies, with reduced rewards afterward. The ten-rally sample yielded around 1,000 Credits; this is not a verified daily cap or guaranteed payout.",
+      "example_max_reward_rallies": 10,
+      "example_credits": 1000,
+      "server_verified": false
+    },
+    {
+      "id": "daily.excavation",
+      "name": "Legendary excavation daily income example",
+      "aliases": [
+        "legendary excavation",
+        "legendary excavations",
+        "daily legendary excavations",
+        "excavation credits",
+        "daily excavation income"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "daily",
+        "video"
+      ],
+      "detail": "The player averaged about 500 Credits and at least 5.2 million combined Water and Metal (called iron in the guide) from five legendary excavations.",
+      "example_excavations": 5,
+      "example_credits": 500,
+      "example_water_metal_combined": 5200000,
+      "server_verified": false
+    },
+    {
+      "id": "daily.network",
+      "name": "Daily Trader Network quests and dividend",
+      "aliases": [
+        "trader network daily quests",
+        "daily trader network",
+        "home port dividend",
+        "trader network dividend",
+        "daily network quests"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "daily"
+      ],
+      "detail": "The example included roughly thirty commissions, ten of each of green, blue and legendary. It describes a dividend after unlocking all 25 network entries; commission and dividend availability vary.",
+      "server_verified": false
+    },
+    {
+      "id": "daily.port",
+      "name": "Claim Guild Port earnings and personal Home Port reward",
+      "aliases": [
+        "guild port income",
+        "guild port earnings",
+        "guild port claim",
+        "port resource earnings",
+        "home port daily reward",
+        "claim port income"
+      ],
+      "kind": "daily_economy",
+      "verification": "officially_documented",
+      "sources": [
+        "home"
+      ],
+      "detail": "Open Guild, then Ports, then Claim for eligible territorial resource income. Neutral Ports yield no guild resource earnings. The personal Home Port Daily Reward instead depends on completing Trade Network Events; its tier follows Home Port level.",
+      "server_verified": false
+    },
+    {
+      "id": "daily.total",
+      "name": "Illustrative daily reward totals",
+      "aliases": [
+        "daily income",
+        "daily rewards total",
+        "daily free credits",
+        "free credits per day",
+        "daily routine rewards",
+        "daily resource total",
+        "daily speedups"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "video",
+        "daily"
+      ],
+      "detail": "One sponsored June 2026 player video estimated approximately 1,500 Credits and 1,100 minutes of speedups per day, with over 11.6 million combined Water and Metal, over 1.6 million Food and 3.8 million Galactic Coin. Variable drops and account progression affect totals; sponsorship is not developer verification.",
+      "example_credits": 1500,
+      "example_speedup_minutes": 1100,
+      "server_verified": false
+    },
+    {
+      "id": "daily.routine",
+      "name": "Short daily progression checklist",
+      "aliases": [
+        "daily routine",
+        "daily checklist",
+        "daily tasks",
+        "daily missions",
+        "daily login routine",
+        "daily progression"
+      ],
+      "kind": "daily_economy",
+      "verification": "community_unverified",
+      "sources": [
+        "beginner",
+        "resources",
+        "home"
+      ],
+      "detail": "Collect earned rewards, choose commissions for scarce materials, maintain construction and research, and use AP only where the reward preview and difficulty suit your account. Coordinate speedup use with event scoring. Guild-controlled Planet Ports can provide additional income.",
+      "server_verified": false
+    }
+  ],
+  "missing": [
+    "Live daily chest thresholds, rally reward caps, exact credit payout and resets on Server #1130",
+    "Current Unity donation rules and limits",
+    "Exact dividend requirements"
+  ]
+}
