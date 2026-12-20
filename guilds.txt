@@ -302,3 +302,11 @@ https://fgfwiki.com/guides/port-occupation
 https://foundationgalacticfrontierguide.wiki/guides/guilds/
 
 https://fgfdeck.com/guides/resources
+
+PORT RAID — COMMERCE GUILD ASSAULT AND PORT COMMANDER
+
+Two community guides describe the Port Raid Commerce Guild Assault buff window as lasting 45 minutes. A Port Commander armor break reportedly applies a 3-minute defense debuff. These durations concern Port Raid ground combat, not territorial Port Occupation or the one-hour deadline to begin its assault after war declaration. Current operation on Server #1130 and exact damage modifiers are not verified.
+
+Sources:
+https://clashiverse.com/foundation-galactic-frontie-ground-attack/
+https://www.foundationgalactic-frontier.wiki/en/heroes/foundation-galactic-frontier-best-ground-team
