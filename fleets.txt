@@ -205,15 +205,74 @@ This is documented by FunPlus, not a live check of Server #1130.
 Official source:
 https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue
 
-COMBAT CRAFT T5 ADDENDUM (2026-12-20)
+COMBAT CRAFT PROGRESSION (2026-12-20)
 
-Community references identify Tier 5 Combat Craft as:
-Kinetic: Misfortune.
-Beam: Scarab.
-Ionic (Ion): Erebus 67.
-These are community-reported names, not live-verified on Server #1130.
+Combat Craft are manufactured at the shipyard corresponding to their style (Kinetic, Beam or Ionic). Hangar capacity and research are separate from craft production. The following roster, prices and reference figures are community-reported, not live verified for Server #1130.
 
-Sources:
-https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-misfortune/
-https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-scarab/
-https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-erebus-67/
+Tier | Kinetic | Beam | Ionic
+T1 | Maia | Spindle K93 | Double Edged Sword
+T2 | Beggar | Gazer G21 | Garrison
+T3 | Flagellant 56 | Solar Flare T32 | Raven
+T4 | Army Ant GI | Sunspot Zu | NYX 96
+T5 | Misfortune | Scarab | Erebus 67
+T6 | Fortune | Star Fountain | Judgment
+T7 | Боевая птица | Вершитель судеб | Отшельник
+
+T7 labels are from the Russian localization only; official English names are unverified. T6 names are from community references.
+
+NEW CRAFT PRODUCTION COSTS
+Community source DonatMania, game version 1.1.233. Costs are per new unit, the same for each style in the table; multiply by the quantity requested. A blank coin amount is not a verified zero. These costs do not cover research, shipyard upgrades, converting older craft or repairs.
+
+Tier | Metal | Water | Galactic Coin | Matching Shipyard level
+T1 | 7500 | 7500 | not listed | 1
+T2 | 78750 | 78750 | not listed | 10
+T3 | 165000 | 165000 | not listed | 15
+T4 | 450000 | 450000 | not listed | 20
+T5 | 780000 | 780000 | 182000 | 25
+T6 | 1350000 | 1350000 | 945000 | 30
+T7 | 2000000 | 2000000 | 1400000 | 30 + matching T7 research
+
+T7 also requires a separate level-1 unlock technology in Combat Craft Modification for its style, listed with Research Center 30 and matching shipyard 30. The full prerequisite chain and technology cost are not documented here. Shipyard 31 alone does not unlock T7. Do not confuse the T7 technology with the Epoch or mastery thresholds.
+
+REFERENCE STATS (not officially verified or necessarily unbuffed)
+Tier | Style | Craft | HP | ATK | DEF | INT | Load
+T1 | Kinetic | Maia | 16000 | 360 | 370 | 352 | 15
+T1 | Beam | Spindle K93 | 16000 | 370 | 349 | 352 | 15
+T1 | Ionic | Double Edged Sword | 16000 | 349 | 349 | 370 | 15
+T2 | Kinetic | Beggar | 40000 | 927 | 873 | 882 | 20
+T2 | Beam | Gazer G21 | 40000 | 900 | 927 | 882 | 20
+T2 | Ionic | Garrison | 40000 | 873 | 873 | 927 | 20
+T3 | Kinetic | Flagellant 56 | 80000 | 1854 | 1746 | 1764 | 25
+T3 | Beam | Solar Flare T32 | 80000 | 1800 | 1854 | 1764 | 25
+T3 | Ionic | Raven | 80000 | 1746 | 1746 | 1854 | 25
+T4 | Kinetic | Army Ant GI | 128100 | 2966 | 2793 | 2822 | 30
+T4 | Beam | Sunspot Zu | 128100 | 2880 | 2966 | 2822 | 30
+T4 | Ionic | NYX 96 | 128100 | 2793 | 2793 | 2966 | 30
+T5 | Kinetic | Misfortune | 185700 | 4295 | 4044 | 4086 | 35
+T5 | Beam | Scarab | 185700 | 4170 | 4295 | 4086 | 35
+T5 | Ionic | Erebus 67 | 185700 | 4044 | 4044 | 4295 | 35
+T6 | Beam | Star Fountain | 241400 | 5420 | 5582 | 5311 | 40
+
+Stats vary with account progression, research and other bonuses. T6 Star Fountain source heading identifies T6 but its table header says T5; treat values as provisional. No confirmed stats for T6 Kinetic/Ionic or T7. No per-craft production durations established; shipyard and research speed bonuses can change actual timing. Do not invent missing values. Use the actual game's current display for live Server #1130 information.
+
+SOURCES
+DonatMania — Combat Craft T1–T7 production costs: https://donatmania.com/wiki/foundation-galactic-frontier/fighters
+Hyp4r — T1 Maia: https://hyp4r.com/motorblog/foundation-galactic-frontier-t1-combat-craft-maia/
+Hyp4r — T1 Spindle K93: https://hyp4r.com/motorblog/foundation-galactic-frontier-t1-combat-craft-spindle-k93/
+Hyp4r — T1 Double Edged Sword: https://hyp4r.com/motorblog/foundation-galactic-frontier-t1-combat-craft-double-edged-sword/
+Hyp4r — T2 Beggar: https://hyp4r.com/motorblog/foundation-galactic-frontier-t2-combat-craft-beggar/
+Hyp4r — T2 Gazer G21: https://hyp4r.com/motorblog/foundation-galactic-frontier-t2-combat-craft-gazer-g21/
+Hyp4r — T2 Garrison: https://hyp4r.com/motorblog/foundation-galactic-frontier-t2-combat-craft-garrison/
+Hyp4r — T3 Flagellant 56: https://hyp4r.com/motorblog/foundation-galactic-frontier-t3-flagellant-56/
+Hyp4r — T3 Solar Flare T32: https://hyp4r.com/motorblog/foundation-galactic-frontier-t3-solar-flare-t32/
+Hyp4r — T3 Raven: https://hyp4r.com/motorblog/foundation-galactic-frontier-t3-combat-craft-raven/
+Hyp4r — T4 Army Ant GI: https://hyp4r.com/motorblog/foundation-galactic-frontier-t4-combat-craft-army-ant-gi/
+Hyp4r — T4 Sunspot Zu: https://hyp4r.com/motorblog/foundation-galactic-frontier-t4-combat-craft-sunspot-zu/
+Hyp4r — T4 NYX 96: https://hyp4r.com/motorblog/foundation-galactic-frontier-t4-combat-craft-nyx-96/
+Hyp4r — T5 Misfortune: https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-misfortune/
+Hyp4r — T5 Scarab: https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-scarab/
+Hyp4r — T5 Erebus 67: https://hyp4r.com/motorblog/foundation-galactic-frontier-t5-combat-craft-erebus-67/
+Top Game Strategies — Combat Craft progression: https://topgamestrategies.com/guide/foundation-galactic-frontier-troops-army-building-guide
+Hyp4r — T6 Star Fountain: https://hyp4r.com/motorblog/foundation-galactic-frontier-t6-combat-craft-star-fountain/
+DonatMania — Combat Craft Modification research: https://donatmania.com/wiki/foundation-galactic-frontier/research/fighter-mods
+DonatMania — economic research: https://donatmania.com/wiki/foundation-galactic-frontier/research
