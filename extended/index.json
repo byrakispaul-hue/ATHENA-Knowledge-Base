@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.33.0",
+  "catalog_version": "0.34.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1665,6 +1665,25 @@
           "terms": [
             "rue corintha",
             "corintha"
+          ]
+        },
+        {
+          "id": "crew.raych_fragments",
+          "terms": [
+            "raych",
+            "raych stellar fragment",
+            "stellar fragment chest",
+            "stellar fragments",
+            "stellar fragment"
+          ]
+        },
+        {
+          "id": "crew.chrono_map",
+          "terms": [
+            "chrono map",
+            "chrono map search",
+            "chronomap",
+            "raych chrono map"
           ]
         }
       ],
