@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "ATHENA Server Migration and Progression",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-20",
+  "status": "supplementary",
+  "scope": "Server transfers, character creation, regional mobility, seasonal restrictions and server-age progression.",
+  "verification_labels": {
+    "officially_documented": "Direct developer guide/release history; live implementation may differ.",
+    "developer_attributed": "Developer statement republished by another source; not independently verified in the client.",
+    "community_unverified": "Historical community or gameplay report; not official or server-verified."
+  },
+  "sources": {
+    "oct": {
+      "kind": "developer_announcement_republished",
+      "title": "Developer Feedback — October 30, 2026 (Klara archive)",
+      "url": "https://murpo.com/news/klara-dev-feedback-8712fdd3ee447f8f2a8c",
+      "checked_at": "2026-12-20"
+    },
+    "wave3": {
+      "kind": "community_guide",
+      "title": "FGF Wiki — Wave 3 Migration Guidelines, June 23, 2026",
+      "url": "https://fgfwiki.com/en/news/migration",
+      "checked_at": "2026-12-20"
+    },
+    "nov": {
+      "kind": "developer_announcement_republished",
+      "title": "Interstellar Migration — November 24, 2026 announcement",
+      "url": "https://murpo.com/news/klara-game-news-66191dc3bd6d9a73da6a",
+      "checked_at": "2026-12-20"
+    },
+    "aug": {
+      "kind": "developer_announcement_republished",
+      "title": "Developer Feedback — August 2026",
+      "url": "https://murpo.com/news/develop-feedback-august-2026",
+      "checked_at": "2026-12-20"
+    },
+    "s2": {
+      "kind": "developer_announcement_republished",
+      "title": "Official Season 2 FAQ — archived social post",
+      "url": "https://www6.twstalker.com/FoundationGF_EN",
+      "checked_at": "2026-12-20"
+    },
+    "s2follow": {
+      "kind": "developer_announcement_republished",
+      "title": "Season 2 Follow-Up FAQ, September 7, 2026",
+      "url": "https://imginn.com/p/Dc_K0vTDVnL/",
+      "checked_at": "2026-12-20"
+    },
+    "tips": {
+      "kind": "developer_guide",
+      "title": "Official guide — 10 Tips You Must Know",
+      "url": "https://www.foundation.game/en/news/official-guide-10-tips-you-must-know",
+      "checked_at": "2026-12-20"
+    },
+    "region": {
+      "kind": "community_guide",
+      "title": "FGF Guides — Change Server and Region Moves",
+      "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-change-server",
+      "checked_at": "2026-12-20"
+    },
+    "character": {
+      "kind": "community_gameplay",
+      "title": "V-Cast Galaxy Showdown gameplay and character creation instructions",
+      "url": "https://www.youtube.com/watch?v=kzG-Gw33VUM",
+      "checked_at": "2026-12-20"
+    },
+    "patch": {
+      "kind": "developer_release_notes",
+      "title": "FunPlus App Store release history",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "home": {
+      "kind": "developer_guide",
+      "title": "Official guide — Home Port",
+      "url": "https://www.foundation.game/en/news/official-guide-home-port",
+      "checked_at": "2026-12-20"
+    },
+    "fusion": {
+      "kind": "developer_guide",
+      "title": "Epoch of Fusion Seed — LV35 Buildings & 4th Battle Queue",
+      "url": "https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue",
+      "checked_at": "2026-12-20"
+    }
+  },
+  "records": [
+    {
+      "id": "migration.permits",
+      "kind": "migration_progression_mechanic",
+      "name": "Migration Permit requirement and acquisition",
+      "aliases": [
+        "migration permit",
+        "migration permits",
+        "migrationsgenehmigung",
+        "αδεια μεταναστευσης",
+        "αδειες μεταναστευσης"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "oct",
+        "wave3"
+      ],
+      "detail": "The October 30, 2026 developer-attributed feedback lists eight Migration Permits for one migration and says they can be obtained in advance from the Commerce Guild Shop. Wave 3's June 2026 community guide listed ten. Treat eight as the newer documented figure, not a confirmed live requirement for every event. Check the current event and shop before buying; the price and weekly purchase limit are not established.",
+      "server_verified": false,
+      "missing_fields": [
+        "current event permit count",
+        "shop price and weekly stock"
+      ],
+      "older_wave3_permits": 10,
+      "newer_announced_permits": 8
+    },
+    {
+      "id": "migration.eligibility",
+      "kind": "migration_progression_mechanic",
+      "name": "Historical character migration prerequisites",
+      "aliases": [
+        "migration eligibility",
+        "migration prerequisites",
+        "migration requirements",
+        "server transfer requirements",
+        "target server character"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "wave3"
+      ],
+      "detail": "Wave 3 guidance reports that the applicant must have no character already on the destination server, leave their current guild, put all flagships in the required idle/docked state, and resign any Trader Prince or comparable official title. Applications must be made before the transfer window; these requirements belong to the historical wave and need confirmation for the active event.",
+      "server_verified": false,
+      "missing_fields": [
+        "current personal eligibility",
+        "minimum core",
+        "resource restrictions"
+      ]
+    },
+    {
+      "id": "migration.effects",
+      "kind": "migration_progression_mechanic",
+      "name": "Migration data retention and resets",
+      "aliases": [
+        "migration data",
+        "migration reset",
+        "migration effects",
+        "migration mail",
+        "migration progress"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "wave3"
+      ],
+      "detail": "Wave 3's community summary reports a randomized starting-region Home Port at the destination, cleared server/Arena rankings and deleted game mail. Regular and Urgent Orders pause, while trade attempts remain; direct and group chat, completed exploration and standard resources are retained subject to applicable recovery warnings. Do not promise retention of unlisted items. Claim important mail and confirm the current transfer preview first.",
+      "server_verified": false,
+      "missing_fields": [
+        "current transfer data policy",
+        "exact resource recovery conditions",
+        "unlisted assets"
+      ]
+    },
+    {
+      "id": "migration.windows",
+      "kind": "migration_progression_mechanic",
+      "name": "Migration phases and active confirmation",
+      "aliases": [
+        "migration day",
+        "migration announcement period",
+        "migration application period",
+        "migration display period",
+        "migration stages"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "wave3",
+        "nov"
+      ],
+      "detail": "Organized migration uses announcement, application, execution and display phases. The June Wave 3 instructions required players to submit in the application period and actively confirm the move on migration day. A later announcement identifies the same four phases. Do not assume approval alone executes transfer; follow the current event instructions.",
+      "server_verified": false,
+      "missing_fields": [
+        "next live event dates",
+        "current approval requirements"
+      ]
+    },
+    {
+      "id": "migration.slots",
+      "kind": "migration_progression_mechanic",
+      "name": "Inbound migration quotas and power tiers",
+      "aliases": [
+        "migration power tier",
+        "migration power tiers",
+        "inbound slots",
+        "migration quotas",
+        "migration power rating"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "oct",
+        "wave3",
+        "nov"
+      ],
+      "detail": "October 30 developer-attributed feedback states the four incoming player tier allocations are fixed at 3/8/80/80, rather than varying with server strength as in Wave 3. Actual tier boundaries and server ratings are event-dependent and shown in the game. Do not reuse the older 43M/90M/110M threshold table for a current event.",
+      "server_verified": false,
+      "missing_fields": [
+        "current tier boundaries",
+        "current capacity remaining"
+      ],
+      "announced_slots_by_tier": [
+        3,
+        8,
+        80,
+        80
+      ]
+    },
+    {
+      "id": "migration.cadence",
+      "kind": "migration_progression_mechanic",
+      "name": "Migration event frequency and server grouping",
+      "aliases": [
+        "interstellar migration",
+        "server migration",
+        "change server",
+        "switch server",
+        "transfer server",
+        "server transfer",
+        "server wechseln",
+        "αλλαγη σερβερ",
+        "μεταφορα σερβερ"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "oct",
+        "aug",
+        "nov"
+      ],
+      "detail": "Interstellar Migration is a scheduled event with eligible server groups; it is not an unrestricted anytime transfer. Developer-attributed October information estimates intervals of about three to four months, with server progression and seasonal delays affecting timing. The August feedback describes server launch date, development stage and power distribution as factors in grouping. Only the current event lists eligible destinations; no current eligibility or next date for #1130 is confirmed.",
+      "server_verified": false,
+      "missing_fields": [
+        "next #1130 migration date",
+        "current eligible destinations"
+      ],
+      "estimated_interval_months": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "migration.nov_wave",
+      "kind": "migration_progression_mechanic",
+      "name": "Historical November–December 2026 migration round",
+      "aliases": [
+        "1193 1240",
+        "1193 1208",
+        "1209 1224",
+        "1225 1240",
+        "november migration",
+        "december migration"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "nov"
+      ],
+      "detail": "A November 24 developer announcement covered servers 1193–1240 in groups 1193–1208, 1209–1224 and 1225–1240. Announcement November 29–December 3; applications December 4–5; transfer December 6; results display December 7, 2026. This is a completed historical round, not a future event and not an announcement for #1130.",
+      "server_verified": false,
+      "missing_fields": [
+        "subsequent notices",
+        "next event"
+      ],
+      "round_year": 2026,
+      "server_groups": [
+        [
+          1193,
+          1208
+        ],
+        [
+          1209,
+          1224
+        ],
+        [
+          1225,
+          1240
+        ]
+      ]
+    },
+    {
+      "id": "migration.season_restriction",
+      "kind": "migration_progression_mechanic",
+      "name": "Season 2 server migration restrictions",
+      "aliases": [
+        "season 2 migration",
+        "s2 migration",
+        "season 1 to season 2",
+        "s1 to s2",
+        "migration between seasons"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "s2",
+        "aug"
+      ],
+      "detail": "The developer-attributed Season 2 FAQ describes a migration window before relevant servers enter S2; migration is suspended for participating servers during that season, and S1-to-S2 transfers are unsupported. August feedback also describes migration preceding S2. Check later announcements for post-season arrangements and actual server eligibility.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server season status",
+        "post-S2 rules"
+      ]
+    },
+    {
+      "id": "migration.s2_guild",
+      "kind": "migration_progression_mechanic",
+      "name": "Guild continuity and starting regions in Season 2",
+      "aliases": [
+        "season 2 guild reset",
+        "s2 guild reset",
+        "season 2 guild research",
+        "season 2 starting regions"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "s2follow"
+      ],
+      "detail": "The September 7 developer-attributed follow-up FAQ says guild membership, level and research carry into S2; each server receives its own Siwenna map. Starting regions are randomly assigned within that map. Players may regroup by travel or teleport to a Guild Hub established by their leader. This is not a transfer between four different servers.",
+      "server_verified": false,
+      "missing_fields": [
+        "current server season state"
+      ]
+    },
+    {
+      "id": "migration.new_character",
+      "kind": "migration_progression_mechanic",
+      "name": "New character server selection",
+      "aliases": [
+        "create new character",
+        "create a new character",
+        "new character",
+        "server selection",
+        "select server",
+        "server list",
+        "new player server",
+        "serverauswahl",
+        "επιλογη σερβερ"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "character",
+        "tips"
+      ],
+      "detail": "A gameplay event walkthrough reports Profile/icon → Settings → Account → Character → Create New Character → Select Server. This creates a fresh character and restarts the tutorial, not a transfer of an existing character's progress. The available destination list is authoritative; no published rule establishing access to every older server, or a method to bypass an omitted server, was found. If #1130 is not listed, confirm with in-game support rather than deleting or restarting the existing character.",
+      "server_verified": false,
+      "missing_fields": [
+        "server list cutoff",
+        "initial placement algorithm",
+        "current #1130 registration availability"
+      ]
+    },
+    {
+      "id": "migration.region_transfer",
+      "kind": "migration_progression_mechanic",
+      "name": "Hyperspace Teleport and regional eligibility",
+      "aliases": [
+        "hyperspace teleport",
+        "hyperspace warp",
+        "region transfer",
+        "change region",
+        "switch region",
+        "regional teleport"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "region",
+        "tips",
+        "home"
+      ],
+      "detail": "Hyperspace Teleport changes regional affiliation within a Province Server, not the server number. A gameplay guide shows three conditions: Energy Core at least 8, no Commerce Guild membership and every fleet on standby. Use Storage → Hyperspace Teleport → Use to inspect allowed regions. The official beginner guide warns that repeated regional moves cost more. Confirm destination and requirements before leaving a guild; Home Port settlement has separate rules.",
+      "server_verified": false,
+      "missing_fields": [
+        "live item price",
+        "current regional prerequisites"
+      ],
+      "historical_minimum_energy_core": 8
+    },
+    {
+      "id": "migration.trader_era",
+      "kind": "migration_progression_mechanic",
+      "name": "Province regions and Trader Era progression",
+      "aliases": [
+        "trader era",
+        "trade era",
+        "chronicles gallery",
+        "province server",
+        "abyss region"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "tips",
+        "region"
+      ],
+      "detail": "A Province Server contains map regions; the official guide describes four initial Border Regions and gradual system unlocks over the first weeks. A gameplay walkthrough describes two Core Regions and the central Abyss in the original map, with Trader Era server-wide stages and goals shown in Chronicles Gallery. Do not confuse region boundaries with separate numbered servers or apply original-map details to all seasons.",
+      "server_verified": false,
+      "missing_fields": [
+        "full phase timetable",
+        "current server milestones"
+      ]
+    },
+    {
+      "id": "migration.reviewer",
+      "kind": "migration_progression_mechanic",
+      "name": "Migration application reviewer information",
+      "aliases": [
+        "migration reviewer",
+        "migration reviewers",
+        "migration request approval"
+      ],
+      "verification": "officially_documented",
+      "sources": [
+        "patch"
+      ],
+      "detail": "The developer release history documents an enhancement allowing application reviewers to see a candidate's Commerce Guild and Power and initiate a chat from the Migration application list.",
+      "server_verified": false,
+      "missing_fields": [
+        "current reviewer permissions",
+        "selection procedure"
+      ]
+    },
+    {
+      "id": "migration.fourth_progression",
+      "kind": "migration_progression_mechanic",
+      "name": "Server age versus fourth flagship and fourth fleet",
+      "aliases": [
+        "fourth flagship",
+        "4th flagship",
+        "fourth fleet",
+        "fourth battle queue",
+        "4th battle queue"
+      ],
+      "verification": "developer_attributed",
+      "sources": [
+        "oct",
+        "fusion"
+      ],
+      "detail": "Developer-attributed October feedback gives the fourth Flagship availability and Energy Core levels 31–35 as Monday after the server reaches 27 weeks. The fourth fleet requires Energy Core 33 and a flagship to assign. The official Epoch guide also requires the final Fusion Power Systems technology for raising the Core cap to 35; do not imply server age alone grants those levels.",
+      "server_verified": false,
+      "missing_fields": [
+        "live server eligibility",
+        "individual flagship unlock cost"
+      ],
+      "server_age_weeks": 27,
+      "fourth_fleet_core_level": 33
+    }
+  ],
+  "missing": [
+    "Live migration availability, destination lists and next dates for Server #1130",
+    "Exact new character server-list eligibility and allocation rules",
+    "Current migration shop price, stock and event-specific prerequisites",
+    "Complete Trader Era stage schedules for each server"
+  ]
+}
