@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.5.0",
+  "catalog_version": "0.6.0",
   "updated_at": "2026-12-20",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -1136,6 +1136,246 @@
           "all": [
             "appearance|aussehen|cosmetic|skin",
             "token|passive|bonus|shop|εικον|μπον"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "season-2",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/season-2.json",
+      "topic": "Season 2 Siwenna, magnetic storms, season activities and settlement",
+      "entities": [
+        {
+          "id": "season.overview",
+          "terms": [
+            "season 2",
+            "season two",
+            "the usurper",
+            "usurper rebellion",
+            "saison 2",
+            "temporada 2",
+            "stagione 2",
+            "σεζον 2",
+            "δευτερη σεζον"
+          ]
+        },
+        {
+          "id": "season.map",
+          "terms": [
+            "siwenna",
+            "sivana",
+            "orun",
+            "ascendancy hall",
+            "border region",
+            "core region",
+            "ascendancy emperor",
+            "siwenna map",
+            "grenzregion",
+            "kernregion",
+            "χαρτης siwenna"
+          ]
+        },
+        {
+          "id": "season.storm",
+          "terms": [
+            "magnetic storm",
+            "magnetic storms",
+            "magnetic resistance",
+            "magnetic storm resistance",
+            "magnetsturm",
+            "magnetsturme",
+            "μαγνητικη αντισταση",
+            "μαγνητικες καταιγιδες"
+          ]
+        },
+        {
+          "id": "season.rally",
+          "terms": [
+            "rally resistance",
+            "rally leader resistance",
+            "solo resistance",
+            "magnetic resistance rally",
+            "sammel resistenz",
+            "sammel angriff",
+            "αντισταση rally"
+          ]
+        },
+        {
+          "id": "season.buildings",
+          "terms": [
+            "electromagnetic shield tower",
+            "shield tower",
+            "ore refinery",
+            "ore refineries",
+            "magnetic ore",
+            "magnetite ore",
+            "resistance crystal",
+            "resistance crystals",
+            "anti magnetic devices",
+            "anti magnetic device",
+            "abschirmturm",
+            "widerstandskristalle",
+            "μαγνητικο μεταλλευμα",
+            "κρυσταλλοι αντιστασης"
+          ]
+        },
+        {
+          "id": "season.aromabloom",
+          "terms": [
+            "aromabloom",
+            "aromabloom trade war",
+            "aromabloom event",
+            "aromabloom handelskrieg"
+          ]
+        },
+        {
+          "id": "season.occupation",
+          "terms": [
+            "occupation points",
+            "occupation point",
+            "season ranking",
+            "seasonal ranking",
+            "port occupation",
+            "besatzungspunkte",
+            "ποντοι κατοχης"
+          ]
+        },
+        {
+          "id": "season.settlement_buildings",
+          "terms": [
+            "season buildings removal",
+            "season building removal",
+            "seasonal buildings removal",
+            "season power loss",
+            "470000 power",
+            "470 000 power",
+            "seasonal power",
+            "settlement buildings"
+          ]
+        },
+        {
+          "id": "season.settlement_currency",
+          "terms": [
+            "siwenna medal",
+            "siwenna medals",
+            "trader medal",
+            "trader medals",
+            "season currency",
+            "seasonal currencies",
+            "season resources",
+            "seasonal resources",
+            "resistance crystals expire",
+            "magnetic ore expire",
+            "siwenna medaillen",
+            "handler medaillen",
+            "μεταλλια siwenna"
+          ]
+        },
+        {
+          "id": "season.settlement_map",
+          "terms": [
+            "season settlement",
+            "seasonal settlement",
+            "season end",
+            "season reset",
+            "season ends",
+            "season 2 end",
+            "season 2 ends",
+            "end of season 2",
+            "saisonende",
+            "saison 2 ende",
+            "τελος σεζον",
+            "ληξη σεζον"
+          ]
+        },
+        {
+          "id": "season.settlement_rewards",
+          "terms": [
+            "season objectives",
+            "seasonal objectives",
+            "personal objectives",
+            "guild objectives",
+            "season rewards",
+            "seasonal rewards",
+            "distribution stage",
+            "settlement rewards",
+            "saisonbelohnungen",
+            "εποχικες ανταμοιβες"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "season.rally",
+          "all": [
+            "rally|rallies|sammel|συγκεντρω",
+            "magnetic|resistance|storm|magnet|αντιστα|μαγνητικ|season 2|siwenna"
+          ]
+        },
+        {
+          "id": "season.rally",
+          "all": [
+            "solo",
+            "magnetic|resistance|storm"
+          ]
+        },
+        {
+          "id": "season.buildings",
+          "all": [
+            "magnetic|resistance|storm|magnet|αντιστα|μαγνητικ",
+            "increase|raise|boost|improve|upgrade|farm|get|obtain|erhoh|steiger|αυξη|ανεβα|αποκτ"
+          ]
+        },
+        {
+          "id": "season.settlement_map",
+          "all": [
+            "season 2|season two|saison 2|stagione 2|temporada 2|σεζον 2|siwenna|sivana|seasonal|season",
+            "settlement|\\bend\\b|\\bends\\b|finish|reset|clear|removed|expire|carry over|saisonende|ληξη|τελος|αφαιρ|μηδεν"
+          ]
+        },
+        {
+          "id": "season.settlement_buildings",
+          "all": [
+            "season 2|season two|saison 2|stagione 2|temporada 2|σεζον 2|siwenna|sivana|seasonal|season",
+            "settlement|\\bend\\b|\\bends\\b|finish|reset|clear|removed|expire|carry over|saisonende|ληξη|τελος|αφαιρ|μηδεν",
+            "building|power|shield tower|refiner|gebaude|κτιρ|ισχυ"
+          ]
+        },
+        {
+          "id": "season.settlement_currency",
+          "all": [
+            "season 2|season two|saison 2|stagione 2|temporada 2|σεζον 2|siwenna|sivana|seasonal|season",
+            "settlement|\\bend\\b|\\bends\\b|finish|reset|clear|removed|expire|carry over|saisonende|ληξη|τελος|αφαιρ|μηδεν",
+            "medal|currency|resource|crystal|ore|medaill|μεταλλι|πορ|κρυσταλλ"
+          ]
+        },
+        {
+          "id": "season.settlement_rewards",
+          "all": [
+            "season 2|season two|saison 2|stagione 2|temporada 2|σεζον 2|siwenna|sivana|seasonal|season",
+            "settlement|\\bend\\b|\\bends\\b|finish|reset|clear|removed|expire|carry over|saisonende|ληξη|τελος|αφαιρ|μηδεν",
+            "reward|objective|claim|guild|belohn|ανταμοιβ|στοχ"
+          ]
+        },
+        {
+          "id": "season.occupation",
+          "all": [
+            "occupation|occupy|port control|besatzung|κατοχ",
+            "season 2|season two|saison 2|stagione 2|temporada 2|σεζον 2|siwenna|sivana|seasonal|season"
+          ]
+        },
+        {
+          "id": "season.rally",
+          "all": [
+            "magnetic resistance|magnetic storm resistance|magnetsturm|μαγνητικη αντισταση",
+            "how does|how do|work|mechanic|funktionier|πως"
+          ]
+        },
+        {
+          "id": "season.buildings",
+          "all": [
+            "magnetic resistance|magnetic storm resistance|magnetsturm|μαγνητικη αντισταση",
+            "how does|how do|work|mechanic|funktionier|πως"
           ]
         }
       ]
