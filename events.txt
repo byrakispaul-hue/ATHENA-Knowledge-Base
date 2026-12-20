@@ -288,3 +288,12 @@ Source: https://www.foundationgalactic-frontier.wiki/en/events/foundation-galact
 Warzone Mobilization and preparation requirements
 [officially_documented] Developer notes announced an accompanying Warzone Mobilization event and reduced daily point thresholds in Dominion Warzone preparation. Exact thresholds, rewards and current availability are not documented in this entry.
 Source: https://apps.apple.com/st/app/foundation-galactic-frontier/id6737595599
+
+COMMERCE GUILD EVENT ELIGIBILITY — QUICK REFERENCE
+Historical community reports; current rules may differ on Server #1130.
+- Arms Race: minimum 20 guild members reported by [FR] Infinity. A separate player guide describes setting a Guild Commerce Hub on an eligible neutral or captured planet, distinct from an individual Home Port.
+Sources: https://friguides.com/arms-race.html ; https://foundationgalacticfrontierguides.wiki/events/foundation-galactic-frontier-arms-race
+- Aromabloom Trade War: minimum 20 members and one or more non-neutral planets, with one designated as Commerce Guild Hub; at least 100% Chest Analysis (from Trader Commissions); Hub not under war declaration. Administrator starts/schedules. One launch and reward claim per week; unused analysis carries over. Three-minute preparation and a maximum 30-minute defence. Reported remaining chest integrity ratings: C=0%, B=1–49%, A=50–79%, S=80–99%, SS=100% or above. Exact reward items/amounts and live schedule unverified.
+Source: https://murpo.com/news/aromabloom-trade-war-your-commerce-guild-s-new-weekly-defence-event-explained
+- Shadowfront: historical eligibility includes at least 20 guild members, 7-day guild age, Energy Core 15 for individuals and guild Power ranking qualification.
+Do not generalize any of these membership minimums to every event; inspect the current eligibility screens.
