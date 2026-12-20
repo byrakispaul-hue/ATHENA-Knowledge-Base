@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Social Features and Game Interface",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-20",
   "status": "supplementary",
-  "scope": "Friends, communication controls, reporting and player interface utilities.",
+  "scope": "Friends, communication controls, reporting, player interface utilities, in-game mail, notifications and event-specific reward collection.",
   "verification_labels": {
     "officially_documented": "Historical developer release notes, not live verified on Server #1130.",
     "developer_attributed": "Developer material reported by a third party, not live verified.",
@@ -29,6 +29,60 @@
       "kind": "developer_release_history",
       "title": "FunPlus — App Store release history (Mac)",
       "url": "https://apps.apple.com/ca/app/foundation-galactic-frontier/id6737595599?platform=mac",
+      "checked_at": "2026-12-20"
+    },
+    "anniversary": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — First-anniversary wishes campaign, September 10, 2026",
+      "url": "https://murpo.com/news/klara-community-news-629891cad3ce7c4503fc",
+      "checked_at": "2026-12-20"
+    },
+    "calendar": {
+      "kind": "developer_announcement_republished",
+      "title": "Frontier News — 2027 Community Calendar Contest updated schedule, December 15, 2026",
+      "url": "https://murpo.com/news/klara-community-news-2b0ad129e4b5e71941f0",
+      "checked_at": "2026-12-20"
+    },
+    "settlement": {
+      "kind": "developer_faq_republished",
+      "title": "Frontier News — Season 2 Settlement FAQ, November 30, 2026",
+      "url": "https://murpo.com/news/klara-dev-feedback-5fb93babd23e4afbbdf3",
+      "checked_at": "2026-12-20"
+    },
+    "navigation": {
+      "kind": "community_guide",
+      "title": "Frontier News — Navigation Day Beacon Fest event guide, August 19, 2026",
+      "url": "https://murpo.com/news/transmission-ff49b00f",
+      "checked_at": "2026-12-20"
+    },
+    "guild_duel_mail": {
+      "kind": "developer_release_notes_republished",
+      "title": "Frontier News — July 28, 2026 patch notes",
+      "url": "https://murpo.com/news/patch-notes-28-07-2026",
+      "checked_at": "2026-12-20"
+    },
+    "mail_release": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — Release history: Guild mass mail tags and manual Defend the Trade Route settlement chests",
+      "url": "https://apps.apple.com/mv/app/foundation-galactic-frontier/id6737595599?platform=ipad",
+      "checked_at": "2026-12-20"
+    },
+    "mail_rankings": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — Release history: ranking information in mail and red-dot notifications",
+      "url": "https://apps.apple.com/bz/app/foundation-galactic-frontier/id6737595599?platform=tv",
+      "checked_at": "2026-12-20"
+    },
+    "mail_notifications": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — Release history: Research and Shipbuilding queue prompts and Legendary Guild Gift notifications",
+      "url": "https://apps.apple.com/us/app/foundation-galactic-frontier/id6737595599?platform=watch",
+      "checked_at": "2026-12-20"
+    },
+    "loot_expiry": {
+      "kind": "developer_release_history",
+      "title": "FunPlus — Release history: v1.1.0 Guild loot chest validity",
+      "url": "https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599",
       "checked_at": "2026-12-20"
     }
   },
@@ -179,16 +233,59 @@
       "kind": "social_interface",
       "verification": "officially_documented",
       "sources": [
-        "mac"
+        "mac",
+        "mail_rankings",
+        "mail_notifications"
       ],
-      "detail": "Version 1.1.36 added a close control to scrolling notifications. It does not establish a permanent global notification-disable setting.",
+      "detail": "Version 1.1.36 added a close control to scrolling notifications. It does not establish a permanent global notification-disable setting. The release history also documents improved red-dot display, Research/Shipbuilding queue prompts, and Legendary Guild Gift notices in Guild Chat. These are UI changes, not proof of any notification switch or guaranteed push alerts.",
       "server_verified": false,
       "missing_fields": [
         "permanent notification disable setting"
       ]
+    },
+    {
+      "id": "social.mail",
+      "name": "In-game mail, notifications, and reward claims",
+      "aliases": [
+        "in-game mail",
+        "mail",
+        "inbox",
+        "reward claim",
+        "claim reward",
+        "unclaimed rewards",
+        "mail expiry",
+        "red dot",
+        "notifications",
+        "anniversary wishes",
+        "calendar contest"
+      ],
+      "kind": "social_interface",
+      "verification": "developer_attributed",
+      "sources": [
+        "anniversary",
+        "calendar",
+        "settlement",
+        "navigation",
+        "guild_duel_mail",
+        "mail_release",
+        "mail_rankings",
+        "mail_notifications",
+        "loot_expiry",
+        "mac"
+      ],
+      "detail": "Do not assume all rewards are mailed automatically or all mail uses one expiry period. Separate: (1) delivery window after announcement or settlement; (2) deadline to collect a reward from mail or an event page; (3) item expiry after receipt; (4) reward eligibility and unachieved milestones. Practical guidance: inspect the event page and mail attachments/timers promptly, confirm your UID/server when required, record an event name, deadline, UID and screenshots if a reward is missing, and contact official game support if the applicable delivery window passes. Do not delete reward-bearing messages until their attachments are collected; exact read/delete/claim-all controls, mail retention period, maximum inbox size, deleted-mail restoration, and universal push-notification toggles are not verified. Historical developer-attributed first-anniversary wishes campaign (September 10–21, 2026): results scheduled October 11; rewards expected via in-game mail within 7 BUSINESS days of the results announcement, sent using UID and server entered in the form. Winners had 6 DAYS following mail delivery to claim the reward; expiry could make it unavailable. This specific six-day claim deadline is not a universal mail expiry rule. December 15 developer-attributed 2027 Community Calendar Contest update: rewards sent via in-game mail within 72 hours after each monthly winner announcement; no claim window established by that update. November 30 Season 2 Settlement FAQ: personal and guild objective rewards must be manually claimed by their respective deadlines and are NOT automatically collected or sent by mail if missed. Separately, seasonal building removal settlement rewards are sent by mail; Commerce Guild seasonal rewards are allocated during the Distribution Stage by the chairman, unallocated rewards subsequently distributed automatically according to rules, and recipients collect by mail. July 28 patch notes say Commerce Guild Duel test-season rewards had been sent to all guild members by mail; not a standing guarantee for every event. Navigation Day Beacon Fest community guide: unlocked unclaimed Navigation Blessings and Navigation Plan rewards sent via mail when event ends; unused Navigation Compasses expire. Event-specific observation, not a universal pass rule. Developer release v1.0.45 states Defend the Trade Route can drop 0–3 settlement chests depending on progress near relevant recently passed planets and requires manual collection; not sent automatically by mail. Official v1.1.0 notes specify validity of Guild member-earned loot chests of 3 days versus paid-source loot chests of 7 days; these timers describe chests, not ordinary mail. Developer release v1.0.50 added special tags to mass mail from Commerce Guild admins; v1.1.77 improved visual ranking information in mail; v1.1.36 added the scrolling notification close control; v1.0.41 improved Research/Shipbuilding queue prompts during room upgrades; developer release notes also describe display improvements for red-dot notifications and Legendary Guild Gift notices shown in Guild Chat. Closing an on-screen notification does not establish a permanent notification disable setting. Check actual event rules, attachments and timers. No live Server #1130 verification.",
+      "server_verified": false,
+      "anniversary_delivery_business_days": 7,
+      "anniversary_claim_days_after_delivery": 6,
+      "calendar_delivery_hours_after_winner_announcement": 72,
+      "defend_trade_route_manual_settlement_chest_count_range": [
+        0,
+        3
+      ]
     }
   ],
   "missing": [
-    "No current Server #1130 screen verification. Direct-gift rules remain in guilds-alliances; no verified weekly gifts or friend maximum is asserted."
+    "No current Server #1130 screen verification. Direct-gift rules remain in guilds-alliances; no verified weekly gifts or friend maximum is asserted.",
+    "Universal mail validity, mailbox capacity, deleted-mail restoration, exact Claim All / Delete All controls and current notification preferences, and individual event claim deadlines not specifically documented."
   ]
 }
