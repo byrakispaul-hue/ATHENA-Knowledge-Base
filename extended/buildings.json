@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.1",
+  "dataset_version": "0.2.0",
   "dataset": "ATHENA Buildings and Mothership Development",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
@@ -45,6 +45,34 @@
       "url": "https://foundationgalacticfrontierguides.wiki/guide/foundation-galactic-frontier-core-upgrade-requirements",
       "checked_at": "2026-12-20",
       "note": "No validated complete per-level cost/prerequisite table."
+    },
+    "dm_core": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Energy Core level table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/energoyadro",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233. Not independent live verification; costs and displayed durations may differ with modifiers. Translated building names may differ."
+    },
+    "dm_hangar": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Hangar level table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/angar",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233. Not independent live verification; costs and displayed durations may differ with modifiers. Translated building names may differ."
+    },
+    "dm_engine": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Engine level table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/dvigatel",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233. Not independent live verification; costs and displayed durations may differ with modifiers. Translated building names may differ."
+    },
+    "dm_research": {
+      "kind": "community_game_data",
+      "title": "DonatMania — Research Center level table",
+      "url": "https://donatmania.com/wiki/foundation-galactic-frontier/ship/nauchnyy-centr",
+      "checked_at": "2026-12-20",
+      "note": "Community chart labeled game version 1.1.233. Not independent live verification; costs and displayed durations may differ with modifiers. Translated building names may differ."
     }
   },
   "records": [
@@ -67,7 +95,7 @@
         "epoch",
         "home"
       ],
-      "detail": "Supplies operational Power to rooms, consuming Water. Core upgrades raise maximum Power output; room upgrades raise consumption. Core level affects eligible Home Port tiers. With Fusion Power Systems complete, the cap reaches 35. Energy Core level 33 unlocks the fourth Battle Queue.",
+      "detail": "Supplies operational Power to rooms, consuming Water. Core upgrades raise maximum Power output; room upgrades raise consumption. Core level affects eligible Home Port tiers. With Fusion Power Systems complete, the cap reaches 35. Energy Core level 33 unlocks the fourth Battle Queue. Community cost and time chart for target levels 2–30 is stored as a separate record. The original advanced cap and fourth-queue guidance remain authoritative.",
       "server_verified": false,
       "power_system_version": "1.0.88",
       "advanced_core_levels": [
@@ -81,7 +109,8 @@
       "flagship_cap_increase_per_core_level": 1,
       "scope": "Cap increments explicitly documented for levels 31–35; operating Power is not fleet combat Power.",
       "missing_fields": [
-        "exact per-level costs, prerequisites, water consumption and Power output"
+        "official and live-verified per-level costs, prerequisites, water consumption and Power output",
+        "levels 31–35 stage costs"
       ],
       "fourth_battle_queue_core_level": 33
     },
@@ -172,14 +201,234 @@
       "verification": "community_unverified",
       "sources": [
         "priority",
-        "epoch"
+        "epoch",
+        "dm_research"
       ],
-      "detail": "Supports research progression. Official Epoch guide uses the name Research Center; do not assume every translated room name is precisely equivalent. Upgrade prerequisites may take precedence.",
+      "detail": "Supports research progression. Official Epoch guide uses the name Research Center; do not assume every translated room name is precisely equivalent. Upgrade prerequisites may take precedence. The community chart for the Research Center (translated room name) reports +0.2 percentage points of research speed per level, +6% at 30. Each row is the cost to reach the listed target level from the immediately preceding level, not cumulative. Time is base seconds converted from the published day/hour/minute/second display (no bonuses; minute-rounded where the source omits seconds). For an interval add only rows above the starting level through the target level. Do not extrapolate to levels 31–35 or assume prerequisites are captured. Check the current client.",
       "server_verified": false,
       "missing_fields": [
-        "research speed bonus by level",
-        "room name equivalence",
-        "costs"
+        "current room name equivalence",
+        "live modifiers and prerequisites",
+        "level 31–35 costs"
+      ],
+      "columns": [
+        "target_level",
+        "metal",
+        "water",
+        "base_time_seconds",
+        "reported_research_speed_percent"
+      ],
+      "rows": [
+        [
+          1,
+          200,
+          0,
+          2,
+          0.2
+        ],
+        [
+          2,
+          300,
+          0,
+          63,
+          0.4
+        ],
+        [
+          3,
+          600,
+          0,
+          65,
+          0.6
+        ],
+        [
+          4,
+          1100,
+          0,
+          75,
+          0.8
+        ],
+        [
+          5,
+          2100,
+          4900,
+          280,
+          1
+        ],
+        [
+          6,
+          3200,
+          7300,
+          540,
+          1.2
+        ],
+        [
+          7,
+          5700,
+          13200,
+          1080,
+          1.4
+        ],
+        [
+          8,
+          8700,
+          20300,
+          3360,
+          1.6
+        ],
+        [
+          9,
+          15800,
+          36900,
+          6060,
+          1.8
+        ],
+        [
+          10,
+          26200,
+          61100,
+          9060,
+          2
+        ],
+        [
+          11,
+          50700,
+          118200,
+          12540,
+          2.2
+        ],
+        [
+          12,
+          66100,
+          154100,
+          15840,
+          2.4
+        ],
+        [
+          13,
+          79900,
+          186400,
+          19920,
+          2.6
+        ],
+        [
+          14,
+          102000,
+          238000,
+          25140,
+          2.8
+        ],
+        [
+          15,
+          142600,
+          332700,
+          32700,
+          3
+        ],
+        [
+          16,
+          182200,
+          425000,
+          44820,
+          3.2
+        ],
+        [
+          17,
+          244100,
+          569500,
+          61440,
+          3.4
+        ],
+        [
+          18,
+          320100,
+          746800,
+          84180,
+          3.6
+        ],
+        [
+          19,
+          420900,
+          982000,
+          115380,
+          3.8
+        ],
+        [
+          20,
+          547100,
+          1276400,
+          162780,
+          4
+        ],
+        [
+          21,
+          713600,
+          1665000,
+          205200,
+          4.2
+        ],
+        [
+          22,
+          954800,
+          2227700,
+          258660,
+          4.4
+        ],
+        [
+          23,
+          1360700,
+          3175000,
+          326040,
+          4.6
+        ],
+        [
+          24,
+          1855200,
+          4328700,
+          410940,
+          4.8
+        ],
+        [
+          25,
+          2510900,
+          5858700,
+          534480,
+          5
+        ],
+        [
+          26,
+          3343000,
+          7800200,
+          614880,
+          5.2
+        ],
+        [
+          27,
+          4417400,
+          10307300,
+          707460,
+          5.4
+        ],
+        [
+          28,
+          5810900,
+          13558700,
+          813900,
+          5.6
+        ],
+        [
+          29,
+          7424700,
+          17324300,
+          936420,
+          5.8
+        ],
+        [
+          30,
+          9237900,
+          21555000,
+          1114800,
+          6
+        ]
       ]
     },
     {
@@ -193,14 +442,234 @@
       ],
       "verification": "community_unverified",
       "sources": [
-        "priority"
+        "priority",
+        "dm_hangar"
       ],
-      "detail": "A community planning guide suggests scheduling upgrades around Energy Core milestones 15, 20, 25 and 30, rather than upgrading every opportunity early.",
+      "detail": "A community planning guide suggests scheduling upgrades around Energy Core milestones 15, 20, 25 and 30, rather than upgrading every opportunity early. Each row is the cost to reach the listed target level from the immediately preceding level, not cumulative. Time is base seconds converted from the published day/hour/minute/second display (no bonuses; minute-rounded where the source omits seconds). For an interval add only rows above the starting level through the target level. Do not extrapolate to levels 31–35 or assume prerequisites are captured. Check the current client. The community chart reports a capacity indicator of 2 per level (60 at level 30) for Combat Craft; do not infer total fleet unit or reserve capacity beyond the chart wording.",
       "server_verified": false,
       "scope": "Advice, not an official unlock requirement.",
       "missing_fields": [
-        "exact level benefits",
-        "costs"
+        "live capacity interpretation and prerequisites",
+        "level 31–35 costs"
+      ],
+      "columns": [
+        "target_level",
+        "metal",
+        "water",
+        "base_time_seconds",
+        "reported_craft_capacity_indicator"
+      ],
+      "rows": [
+        [
+          1,
+          200,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          300,
+          0,
+          63,
+          4
+        ],
+        [
+          3,
+          600,
+          0,
+          65,
+          6
+        ],
+        [
+          4,
+          1100,
+          0,
+          75,
+          8
+        ],
+        [
+          5,
+          2100,
+          4900,
+          280,
+          10
+        ],
+        [
+          6,
+          3200,
+          7300,
+          540,
+          12
+        ],
+        [
+          7,
+          5700,
+          13200,
+          1080,
+          14
+        ],
+        [
+          8,
+          8700,
+          20300,
+          3360,
+          16
+        ],
+        [
+          9,
+          15800,
+          36900,
+          6060,
+          18
+        ],
+        [
+          10,
+          26200,
+          61100,
+          9060,
+          20
+        ],
+        [
+          11,
+          50700,
+          118200,
+          12540,
+          22
+        ],
+        [
+          12,
+          66100,
+          154100,
+          15840,
+          24
+        ],
+        [
+          13,
+          79900,
+          186400,
+          19920,
+          26
+        ],
+        [
+          14,
+          102000,
+          238000,
+          25140,
+          28
+        ],
+        [
+          15,
+          142600,
+          332700,
+          32700,
+          30
+        ],
+        [
+          16,
+          182200,
+          425000,
+          44820,
+          32
+        ],
+        [
+          17,
+          244100,
+          569500,
+          61440,
+          34
+        ],
+        [
+          18,
+          320100,
+          746800,
+          84180,
+          36
+        ],
+        [
+          19,
+          420900,
+          982000,
+          115380,
+          38
+        ],
+        [
+          20,
+          547100,
+          1276400,
+          162780,
+          40
+        ],
+        [
+          21,
+          713600,
+          1665000,
+          205200,
+          42
+        ],
+        [
+          22,
+          954800,
+          2227700,
+          258660,
+          44
+        ],
+        [
+          23,
+          1360700,
+          3175000,
+          326040,
+          46
+        ],
+        [
+          24,
+          1855200,
+          4328700,
+          410940,
+          48
+        ],
+        [
+          25,
+          2510900,
+          5858700,
+          534480,
+          50
+        ],
+        [
+          26,
+          3343000,
+          7800200,
+          614880,
+          52
+        ],
+        [
+          27,
+          4417400,
+          10307300,
+          707460,
+          54
+        ],
+        [
+          28,
+          5810900,
+          13558700,
+          813900,
+          56
+        ],
+        [
+          29,
+          7424700,
+          17324300,
+          936420,
+          58
+        ],
+        [
+          30,
+          9237900,
+          21555000,
+          1114800,
+          60
+        ]
       ]
     },
     {
@@ -379,12 +848,508 @@
       "detail": "Plan upgrades around actual Core prerequisites. If no required room is blocking progression, community advice favors Crew Cabins and Cargo Holds, then repair and research rooms. Advanced developer advice favors the level-33 Core milestone after establishing Fusion Seed production.",
       "server_verified": false,
       "scope": "Priority guidance, not an exact prerequisite list."
+    },
+    {
+      "id": "building.energy_core_costs",
+      "kind": "building_cost_table",
+      "name": "Energy Core upgrade costs and times, level 2–30",
+      "aliases": [
+        "energy core upgrade cost",
+        "energy core construction time",
+        "energy core level cost"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "dm_core"
+      ],
+      "detail": "Each row is the cost to reach the listed target level from the immediately preceding level, not cumulative. Time is base seconds converted from the published day/hour/minute/second display (no bonuses; minute-rounded where the source omits seconds). For an interval add only rows above the starting level through the target level. Do not extrapolate to levels 31–35 or assume prerequisites are captured. Check the current client. Level 1 build price and duration are not supplied. At every listed level, the champion cap is 5 times the Core level and flagship cap equals Core level. Example: target level 30 (29→30) 82,114,200 Metal and 82,114,200 Water; 41 days 6 hours 57 minutes before bonuses.",
+      "columns": [
+        "target_level",
+        "metal",
+        "water",
+        "base_time_seconds",
+        "champion_level_cap",
+        "flagship_level_cap"
+      ],
+      "rows": [
+        [
+          2,
+          3000,
+          0,
+          65,
+          10,
+          2
+        ],
+        [
+          3,
+          8700,
+          0,
+          70,
+          15,
+          3
+        ],
+        [
+          4,
+          17200,
+          0,
+          95,
+          20,
+          4
+        ],
+        [
+          5,
+          22800,
+          22800,
+          300,
+          25,
+          5
+        ],
+        [
+          6,
+          37800,
+          37800,
+          900,
+          30,
+          6
+        ],
+        [
+          7,
+          50000,
+          50000,
+          3600,
+          35,
+          7
+        ],
+        [
+          8,
+          77100,
+          77100,
+          10740,
+          40,
+          8
+        ],
+        [
+          9,
+          140400,
+          140400,
+          19380,
+          45,
+          9
+        ],
+        [
+          10,
+          232600,
+          232600,
+          29100,
+          50,
+          10
+        ],
+        [
+          11,
+          450300,
+          450300,
+          40200,
+          55,
+          11
+        ],
+        [
+          12,
+          586800,
+          586800,
+          50640,
+          60,
+          12
+        ],
+        [
+          13,
+          710000,
+          710000,
+          63840,
+          65,
+          13
+        ],
+        [
+          14,
+          906400,
+          906400,
+          80460,
+          70,
+          14
+        ],
+        [
+          15,
+          1267400,
+          1267400,
+          104700,
+          75,
+          15
+        ],
+        [
+          16,
+          1619000,
+          1619000,
+          143460,
+          80,
+          16
+        ],
+        [
+          17,
+          2169300,
+          2169300,
+          196620,
+          85,
+          17
+        ],
+        [
+          18,
+          2844800,
+          2844800,
+          269460,
+          90,
+          18
+        ],
+        [
+          19,
+          3740900,
+          3740900,
+          369300,
+          95,
+          19
+        ],
+        [
+          20,
+          4862300,
+          4862300,
+          520920,
+          100,
+          20
+        ],
+        [
+          21,
+          6342700,
+          6342700,
+          656640,
+          105,
+          21
+        ],
+        [
+          22,
+          8486300,
+          8486300,
+          827700,
+          110,
+          22
+        ],
+        [
+          23,
+          12094900,
+          12094900,
+          1043340,
+          115,
+          23
+        ],
+        [
+          24,
+          16490100,
+          16490100,
+          1315140,
+          120,
+          24
+        ],
+        [
+          25,
+          22318800,
+          22318800,
+          1710300,
+          125,
+          25
+        ],
+        [
+          26,
+          29715000,
+          29715000,
+          1967700,
+          130,
+          26
+        ],
+        [
+          27,
+          39265700,
+          39265700,
+          2263860,
+          135,
+          27
+        ],
+        [
+          28,
+          51652000,
+          51652000,
+          2604600,
+          140,
+          28
+        ],
+        [
+          29,
+          65997400,
+          65997400,
+          2996580,
+          145,
+          29
+        ],
+        [
+          30,
+          82114200,
+          82114200,
+          3567420,
+          150,
+          30
+        ]
+      ],
+      "server_verified": false
+    },
+    {
+      "id": "building.engine",
+      "kind": "building_cost_table",
+      "name": "Engine (Mothership room)",
+      "aliases": [
+        "mothership engine",
+        "flagship engine",
+        "engine upgrade",
+        "engine level",
+        "antrieb",
+        "motorraum"
+      ],
+      "verification": "community_unverified",
+      "sources": [
+        "dm_engine"
+      ],
+      "detail": "Each row is the cost to reach the listed target level from the immediately preceding level, not cumulative. Time is base seconds converted from the published day/hour/minute/second display (no bonuses; minute-rounded where the source omits seconds). For an interval add only rows above the starting level through the target level. Do not extrapolate to levels 31–35 or assume prerequisites are captured. Check the current client. The chart lists movement speed increase in m/s (game display units); at level 30 the listed increase is 48,000 m/s, not a confirmed total fleet speed.",
+      "columns": [
+        "target_level",
+        "metal",
+        "water",
+        "base_time_seconds",
+        "reported_movement_speed_increase_m_per_s"
+      ],
+      "rows": [
+        [
+          1,
+          1500,
+          0,
+          2,
+          20000
+        ],
+        [
+          2,
+          2300,
+          0,
+          63,
+          25000
+        ],
+        [
+          3,
+          2700,
+          0,
+          68,
+          30000
+        ],
+        [
+          4,
+          3000,
+          0,
+          75,
+          35000
+        ],
+        [
+          5,
+          4000,
+          4000,
+          220,
+          35500
+        ],
+        [
+          6,
+          5000,
+          5000,
+          420,
+          36000
+        ],
+        [
+          7,
+          6700,
+          6700,
+          480,
+          36500
+        ],
+        [
+          8,
+          10300,
+          10300,
+          1440,
+          37000
+        ],
+        [
+          9,
+          18800,
+          18800,
+          2580,
+          37500
+        ],
+        [
+          10,
+          31100,
+          31100,
+          3840,
+          38000
+        ],
+        [
+          11,
+          60100,
+          60100,
+          5340,
+          38500
+        ],
+        [
+          12,
+          78300,
+          78300,
+          6720,
+          39000
+        ],
+        [
+          13,
+          94700,
+          94700,
+          8520,
+          39500
+        ],
+        [
+          14,
+          120900,
+          120900,
+          10740,
+          40000
+        ],
+        [
+          15,
+          169000,
+          169000,
+          13920,
+          40500
+        ],
+        [
+          16,
+          215900,
+          215900,
+          19140,
+          41000
+        ],
+        [
+          17,
+          289300,
+          289300,
+          26220,
+          41500
+        ],
+        [
+          18,
+          379400,
+          379400,
+          35940,
+          42000
+        ],
+        [
+          19,
+          498800,
+          498800,
+          49200,
+          42500
+        ],
+        [
+          20,
+          648400,
+          648400,
+          69420,
+          43000
+        ],
+        [
+          21,
+          845700,
+          845700,
+          87540,
+          43500
+        ],
+        [
+          22,
+          1131500,
+          1131500,
+          110340,
+          44000
+        ],
+        [
+          23,
+          1612700,
+          1612700,
+          139080,
+          44500
+        ],
+        [
+          24,
+          2198700,
+          2198700,
+          175320,
+          45000
+        ],
+        [
+          25,
+          2975900,
+          2975900,
+          228000,
+          45500
+        ],
+        [
+          26,
+          3962000,
+          3962000,
+          262320,
+          46000
+        ],
+        [
+          27,
+          5235500,
+          5235500,
+          301860,
+          46500
+        ],
+        [
+          28,
+          6887000,
+          6887000,
+          347280,
+          47000
+        ],
+        [
+          29,
+          8799700,
+          8799700,
+          399540,
+          47500
+        ],
+        [
+          30,
+          10948600,
+          10948600,
+          475620,
+          48000
+        ]
+      ],
+      "server_verified": false
     }
   ],
   "missing": [
-    "Complete verified room roster",
+    "Complete room roster and tables for other rooms",
     "Computing Nexus adviser slots: reliable source unavailable",
-    "Complete per-level costs and timers for levels 1–35",
+    "Verified prerequisite trees and stage costs/timers for levels 31–35",
     "Server #1130 current game screens and active modifiers"
   ]
 }
