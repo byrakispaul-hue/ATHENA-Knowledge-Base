@@ -171,3 +171,38 @@ Weapon Pass rotation and limited packs
 [developer_attributed] October 20, 2026 update notes announced a Weapon Pass on a weekly rotation with other passes and announced weapon packs in Limited Time Value Packs. Prices, contents and current schedule are not established.
 Sources:
 https://murpo.com/news/klara-patch-notes-a0778b9b39ad78517841
+
+
+NUMERIC CHAMPION SKILLS — COMMUNITY EXAMPLES (2026-12-20)
+All figures below are unverified on Server #1130; check actual in-game tooltips. These supplement the official qualitative descriptions; do not infer missing multipliers.
+Killer Bee numerical space skills
+{"skill":"Corrosive Swarm","damage_pct_INT_per_trigger_at_skill_levels_1_and_30":[33.6,80],"healing_pct_INT_per_trigger_at_skill_levels_1_and_30":[16.8,40],"trigger_cap_before_awakening":25,"trigger_cap_after_awakening":30,"awakening_star_level":15,"duration_seconds_reported":4.5,"note":"A cap is not guaranteed actual triggers or actual final damage."}
+Another community guide reports 3 seconds, versus 4.5 seconds in Donatmania. Current duration requires in-game verification.
+Hive Will (unlocks star 5): Kinetic formation INT and DEF +5.88–14%; awakened at star 20: +7.56–18%. Third passive (star 10): swarm damage +37.8–90% and healing +18.9–45%; awakened at star 25: damage +42–100%, healing +21–50%. Star 30 signature: champion ability damage +5%, incoming champion ability damage -5%. Ranges are reported skill-level endpoints, not current values at every star.
+Sources:
+https://donatmania.com/wiki/foundation-galactic-frontier/heroes/pchela-ubiyca
+https://foundationgalacticfrontierguides.wiki/champions/foundation-galactic-frontier-killer-bee
+
+Evan Rogers numerical space skills
+Community chart reports 2 lasers, damage coefficient per tick 105–250% formation ATK, tick interval 0.2 seconds; duration per laser 2 seconds, rising to 3 seconds at star 15 awakening. Do not infer a total cast coefficient: the source's aggregate wording is ambiguous. This is separate from the official spotlight's six-second fleet attack damage effect; exact magnitude of that effect is not established.
+Star 5 passive: Beam (translated photon) flagship/craft ATK +10.45–23.5%, awakened at star 20: +22.45–35.5%. Star 10 passive: laser damage +8.4–20%, awakened at star 25: +12.6–30%. Star 30 signature reports +10% formation champion ability damage.
+Sources:
+https://donatmania.com/wiki/foundation-galactic-frontier/heroes/evan-rodzhers
+
+Eva von Trier numerical space skills
+{"skill":"Tough Love","rocket_count":6,"damage_per_rocket_pct_formation_INT_range":[88.2,210],"nominal_sum_pct_formation_INT_range":[529.2,1260],"kinetic_overload_awakened_trigger_cap":17,"awakening_star_level":15,"note":"Nominal coefficient is not actual final damage. Unawakened overload cap and exact bonus per trigger not established in this source."}
+Star 5 passive: Kinetic formation INT +9.56–20%, awakened at star 20: +19.56–30%. Star 10 passive: enemy champion ability damage reduction 8.4–20% for 1.5 seconds on active cast; awakened at star 25: 12.6–30%. Star 30 signature: champion ability damage +5%, incoming champion ability damage -5%.
+Sources:
+https://donatmania.com/wiki/foundation-galactic-frontier/heroes/eva-fon-trier
+
+Lily numerical space skills
+{"skill":"Rupture Effect","explosions_before_awakening":3,"explosions_after_awakening":5,"awakening_star_level":15,"damage_per_explosion_pct_formation_ATK_range":[285.6,680],"note":"Nominal coefficients exclude other bonuses; actual damage differs."}
+Star 5 passive: Ionic formation ATK +10.45–23.5%, awakened at star 20: +22.45–35.5%. Star 10 passive: explosion damage +8.4–20%, awakened at star 25: +12.6–30%. Star 30 signature reports +10% formation champion ability damage.
+Sources:
+https://donatmania.com/wiki/foundation-galactic-frontier/heroes/lili
+
+Example champion star promotion and skill caps
+{"scope":"Matching community tables for Killer Bee and Eva von Trier only; do not assume all champions have identical costs. Not a recruitment cost.","fragment_cost_for_each_destination_star":{"26":60,"27":70,"28":80,"29":90,"30":100,"6–10":20,"11–15":30,"16–20":40,"21–25":50},"calculated_fragment_totals":{"5_to_15":250,"15_to_20":200,"20_to_25":250,"25_to_30":400,"5_to_30":1100},"skill_level_caps_by_star":{"5":10,"10":14,"15":18,"20":22,"25":26,"30":30},"space_unlocks_and_awakenings":{"star_5":"second skill unlock","star_10":"third skill unlock","star_15":"active awakening","star_20":"second skill awakening","star_25":"third skill awakening","star_30":"signature unlock"},"note":"Star 5 to 30 excludes recruitment and skill manuals. Do not conflate champion level, star level and skill level."}
+Sources:
+https://donatmania.com/wiki/foundation-galactic-frontier/heroes/pchela-ubiyca
+https://donatmania.com/wiki/foundation-galactic-frontier/heroes/eva-fon-trier
