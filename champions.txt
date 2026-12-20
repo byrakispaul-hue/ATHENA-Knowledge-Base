@@ -296,3 +296,23 @@ Star promotion: destination stars 1–30 respectively cost 2, 3, 5, 10, 10, 20, 
 https://donatmania.com/wiki/foundation-galactic-frontier/heroes/stars
 Space skill manual cost: visible Legendary/default progression to level L costs L−1 manuals; levels 2–30. 1→30 costs 435 for ONE skill; 20→30 costs 245. Match manual rarity to champion; Epic numerical schedule not independently confirmed in visible data. Ground skill costs not established.
 https://donatmania.com/wiki/foundation-galactic-frontier/heroes/skills
+
+CREW AND ECHO HUB PROGRESSION (2026-12-20)
+Community guides report that the crew recruitment and Nexus unlock at Energy Core 20. The fleet crew serves Kinetic, Beam and Ion Echo Hubs, while construction/production crew can provide room-related bonuses. Reported examples include cargo capacity, research, training, production, Food/smelting output, and a Water Circulation worker increasing Water gathering; pilot crew examples include HP, damage, damage reduction and healing-related effects. Check the actual profession/character tooltip. The November 2025 guide does not establish a universal crew level or cost table.
+https://clashiverse.com/foundation-galactic-frontier-crew-system-guide/
+https://clashiverse.com/foundation-galactic-frontier-crew-hero-upgrade-guide/
+https://foundationgalacticfrontierguides.wiki/release/foundation-galactic-frontier-gameplay
+Crew slot expansion: initial single slot, community sources report a second at Nexus level 3, a third at tier 4 and fourth at tier 7, while a gameplay report calls the third-slot unlock Echo Hub Stage 3. Different numbering may apply; no verified full mapping. Costs reportedly rise beyond level 3. Lor (Sage) reported 2-star INT +9%, counterattack +8%; 3-star INT +12%, counterattack +12%. One Warrior and one Sage can be equipped together; same-role stacking not supported in the historical build guide.
+https://www.foundationgalactic-frontier.wiki/en/guide/foundation-galactic-frontier-building-guide
+https://www.foundationgalactic-frontier.wiki/en/ships/foundation-galactic-frontier-best-ship-build
+https://clashiverse.com/foundation-galactic-frontier-crew-system-guide/
+https://zolotube.com/watch?v=oqvlY56YQww
+Deep Space Beacon recruitment: 30-pull Hero Crew/Construction Crew guarantee reported, not a guaranteed Legendary or specific character. Echo Modules enhance individual nodes; Echoes of Deep Space are for Breakthrough. Recruitment may yield these materials. Observed weekly Guild Shop: 600 Guild Vouchers per Echo Module, 6,600 per discounted Beacon, 66,600 per Echo of Deep Space. Eleven Modules cost exactly one discounted Beacon (6,600 Vouchers); one Echo is slightly more than ten Beacons. Valor Shop half-price examples: Echo of Deep Space 100 Valor, Beacon 20 Valor (five Beacons for the same Valor). Check Guild → Shop → Weekly (purple Module tile, amber Echo tile), discount, unit price and Remaining; all prices are historical community examples and not verified on Server #1130.
+https://fgfdeck.com/guides/guild-shop
+https://fgfdeck.com/guides/valor-shop
+https://fgfdeck.com/where-to-get?item=echo-module
+The official v1.1.0 update (March 23, 2026) added the Network Telemetry Officer profession for the Traders Network room. Exact numerical bonuses, names and unlock conditions not stated.
+https://apps.apple.com/in/app/foundation-galactic-frontier/id6737595599
+Technology and Crew is a reported event scoring category, often day 3, in Top 100 Galactic Traders and Commerce Guild Duel. Check current Points before using Technology materials, Beacons or Echoes; score values and timing depend on the live stage.
+https://fgfdeck.com/guides/event-calendar
+Crew Nexus/Echo Hubs are distinct from Research Computing Nexus. No reliable current Research Computing Nexus adviser-slot table, unlock requirements, bonuses or costs have been established. Do not apply Echo Hub slot or material rules to Computing Nexus. No full crew star-upgrade cost table or roster verified on Server #1130.
