@@ -1,5 +1,5 @@
 {
-  "version": "0.12",
+  "version": "0.13",
   "language": "en",
   "files": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "file": "alliances.txt",
-      "topics": "Alliances, guild roles, Chairman, Viceroy, Warmonger, Diplomat, Recruiter, leadership, diplomacy, cooperation, mergers, member transfers, non-aggression agreements, war declarations, conflict resolution, guild rank permissions R4/R5, officer rally cancellation",
+      "topics": "Alliances, guild roles, Chairman, Viceroy, Warmonger, Diplomat, Recruiter, leadership, diplomacy, cooperation, mergers, member transfers, non-aggression agreements, war declarations, conflict resolution, guild rank permissions R4/R5, officer rally cancellation, server migration applications and recruitment",
       "status": "community_unverified"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "file": "strategy.txt",
-      "topics": "Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice",
+      "topics": "Strategy, progression, F2P, Free-to-Play, beginner guide, early game, mid game, late game, development priorities, daily activities, resource efficiency, migration, personalized strategic advice, Interstellar Migration, server transfer eligibility, Migration Permits, new character server selection, server groups, Trader Era, server progression and Hyperspace Teleport",
       "status": "community_unverified"
     },
     {
