@@ -1,4 +1,4 @@
-ATHENA Knowledge Base v0.2 | Research
+ATHENA Knowledge Base v0.3 | Research
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
@@ -222,3 +222,33 @@ Sources:
 https://donatmania.com/wiki/foundation-galactic-frontier/research
 https://donatmania.com/wiki/foundation-galactic-frontier/research/fleet
 https://donatmania.com/wiki/foundation-galactic-frontier/research/fighter-mods
+
+
+ADVANCED RESEARCH — HISTORICAL COST EXAMPLES (AUGUST 11, 2026)
+
+Unaffiliated Studocu upload claiming local configuration data from the early August test rollout, not developer-authenticated or current Server #1130 values. Costs are incremental for each target level, time is base seconds before speed modifiers. Sum rows above starting level and through target. Metal and Water EACH equal the listed quantity. Check live prerequisites, names and requirements. Do not extrapolate to other nodes. Some Fusion Seed columns in the preview are clipped; those missing values are deliberately omitted.
+
+Kinetic Mastery: Kinetic Attack I (50201) and Kinetic Intelligence I (50202) share the same reported table per individual node. Columns: target level / reported integer stat percent / Metal and Water EACH / Galactic Coin / base seconds / Computational Components.
+1/0/133600/118400/11919/170; 2/1/199200/176600/17778/240; 3/2/330600/293000/29495/310; 4/3/461900/409400/41213/410; 5/4/724500/642200/64647/510; 6/4/1118400/991400/99799/620; 7/5/1512400/1340600/134951/740; 8/6/2234600/1980900/199396/870; 9/7/3088200/2737500/275558/1020; 10/8/4007400/3552300/357579/1170
+From 0 to 10 for one node: 13,810,800 Metal, 13,810,800 Water, 12,242,300 Galactic Coin, 6,060 Computational Components, base time 14d 6h 18m 55s. Two node totals are not the same as one. Percentage display may be rounded.
+
+Kinetic and Beam Mastery: Attack II, Intelligence II and Defense II (Kinetic 50206–50208; Beam 50306–50308) share the following table for ONE node. Prerequisite IDs 50205 for Kinetic and 50305 for Beam. Exact prerequisite ranks unknown. Same columns:
+1/1/177800/157600/15865/230; 2/3/265200/235100/23663/310; 3/4/440000/390000/39259/420; 4/6/614800/544900/54854/540; 5/8/964300/854800/86046/680; 6/9/1488700/1319600/132834/820; 7/11/2013100/1784400/179621/980; 8/12/2974400/2636500/265399/1160; 9/14/4110500/3643600/366772/1350; 10/16/5334000/4728200/475943/1560
+From 0 to 10 for one node: 18,382,800 Metal, 18,382,800 Water, 16,294,700 Galactic Coin, 8,050 Computational Components, base time 18d 23h 37m 36s.
+
+Epoch Metal Production and Storage (50103) and Food Production and Storage (50104) share an individual node table (dependency 50101). Columns: target level / reported percent per production and storage stat / Metal and Water EACH / Galactic Coin / base seconds.
+1/5/59400/52600/2509; 2/10/88500/78500/3742; 3/15/146900/130200/6208; 4/20/205200/181900/8674; 5/25/321900/285400/13606; 6/30/497000/440500/21004; 7/35/672000/595700/28403; 8/40/992900/880200/41966; 9/45/1372200/1216400/57996; 10/50/1780700/1578500/75259
+From 0 to 10 for one node: 6,136,700 Metal, 6,136,700 Water, 5,439,900 Galactic Coin, base time 3d 0h 2m 47s. Separate from early Metalworking and Agrarian Genetics.
+
+Historical one-level milestones: Fusion Reactor Capacity I (50112) 6,908,000 Metal and Water EACH, 6,123,000 Coin, 3d 9h 5m 46s; Capacity II (50119) 8,634,000 Metal and Water EACH, 7,654,000 Coin, 4d 5h 22m 34s; Unlock Level 35 Progression (50120) 10,361,000 Metal and Water EACH, 9,185,000 Coin, 5d 1h 39m 22s. The last descriptive label likely refers to the official Fusion Power Systems final unlock, but the live name mapping and prices are unverified. These are individual milestone costs, not the whole prerequisite chain; check separate material requirements.
+Kinetic Combat Craft Resource Cost Reduction (50115) level 10 reports 10% reduction; level 9 to 10 costs 3,812,300 Metal and Water EACH, 3,379,400 Coin, base 1d 20h 45m 32s. Do not assume all production materials qualify or infer a stacking formula. Repair Speed and Repair Capacity (50113) level 10 reports 25% each; level 9 to 10 costs 3,858,900 Metal and Water EACH, 3,420,600 Coin, base 1d 21h 18m 22s.
+
+Official developer guide distinguishes the 80% Style Specialization gate from Epoch's updated 40% gate (as of version 1.1.154, September 24, 2026, following the original Week 27 condition). The August community reference reports 20 nodes per Mastery tree and 20 Epoch nodes; these are historical, not a confirmed current roster. Research Center construction is separate: community DonatMania reports 0.2 percentage points of research speed per building level up to 6% at 30. Computational Components can appear in Ruins Excavation and Tribute Vessel rewards; confirm live reward previews.
+
+Sources:
+https://www.studocu.com/row/document/indian-school-wadi-kabir-international/english/foundation-galactic-frontier-new-research-building-costs-2026/177073955
+https://www.foundation.game/en/news/epoch-of-fusion-seed-lv35-buildings-4th-battle-queue
+https://apps.apple.com/bb/app/foundation-galactic-frontier/id6737595599?platform=ipad
+https://donatmania.com/wiki/foundation-galactic-frontier/ship/nauchnyy-centr
+https://fgfdeck.com/guides/resources
+https://sonneark.eu/guide.php?lang=eu
