@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "server_id": 1130,
+  "updated_at": "2026-12-21",
+  "items": [
+    {
+      "id": "community-awards-2026-best-community-event",
+      "kind": "community",
+      "scope": "community",
+      "title": "Community Awards — Best Community Event",
+      "timing": "date_range",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-24",
+      "verification": "developer_attributed",
+      "source_date": "2026-12-11",
+      "source_url": "https://www.nyxguild.com/news/fgf-1580935518554955817",
+      "checked_at": "2026-12-20",
+      "note": "Community vote; check the current official Discord voting instructions. Exact opening/closing times were not announced."
+    },
+    {
+      "id": "community-awards-2026-best-festival-event",
+      "kind": "community",
+      "scope": "community",
+      "title": "Community Awards — Best In-Game Festival Event",
+      "timing": "date_range",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-31",
+      "verification": "developer_attributed",
+      "source_date": "2026-12-11",
+      "source_url": "https://www.nyxguild.com/news/fgf-1580935518554955817",
+      "checked_at": "2026-12-20",
+      "note": "Community vote; check official Discord instructions for this round. Exact times were not announced."
+    },
+    {
+      "id": "aurora-christmas-eve-2026-wave-1017-1328",
+      "kind": "in_game",
+      "scope": "range",
+      "server_min": 1017,
+      "server_max": 1328,
+      "title": "Aurora Christmas Eve",
+      "timing": "date_range",
+      "start_date": "2026-12-25",
+      "end_date": "2027-01-01",
+      "verification": "developer_attributed",
+      "source_date": "2026-12-20",
+      "source_url": "https://www.sotwe.com/FoundationGF_EN?lang=en",
+      "checked_at": "2026-12-20",
+      "note": "Includes #1130. Christmas activities and Starshine Shop; exact start/end times and token settlement not announced."
+    },
+    {
+      "id": "calendar-contest-2027-january-winner",
+      "kind": "community",
+      "scope": "community",
+      "title": "2027 Calendar Contest — January winner announcement",
+      "timing": "date",
+      "date": "2026-12-29",
+      "verification": "developer_attributed",
+      "source_date": "2026-12-15",
+      "source_url": "https://www.nyxguild.com/news/fgf-1582396642949337165",
+      "checked_at": "2026-12-20",
+      "note": "Scheduled winner announcement, not a submission window. Exact announcement time not specified."
+    },
+    {
+      "id": "calendar-contest-2027-february-deadline",
+      "kind": "community",
+      "scope": "community",
+      "title": "2027 Calendar Contest — February wallpaper deadline",
+      "timing": "deadline_utc",
+      "deadline_utc": "2027-01-18T13:00:00Z",
+      "verification": "developer_attributed",
+      "source_date": "2026-12-15",
+      "source_url": "https://www.nyxguild.com/news/fgf-1582396642949337165",
+      "checked_at": "2026-12-20",
+      "note": "Submission deadline for February artwork, per the updated monthly contest schedule."
+    }
+  ]
+}
