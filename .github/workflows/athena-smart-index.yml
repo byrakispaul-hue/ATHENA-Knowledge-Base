@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - 'extended/*.json'
-      - 'scripts/build-smart-index-v2.cjs'
+      - 'scripts/build-smart-index-v3.cjs'
       - '.github/workflows/athena-smart-index.yml'
   workflow_dispatch:
   schedule:
@@ -22,10 +22,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: node scripts/build-smart-index-v2.cjs
+      - run: node scripts/build-smart-index-v3.cjs
       - name: Publish only validated generated data
         run: |
-          git add extended/smart-index-v2/
+          git add extended/smart-index-v3/
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

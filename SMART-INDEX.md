@@ -1,10 +1,9 @@
-# Smart Index v2
+# Smart Index v3
 
-Generated from `extended/index.json`, its public dataset files and the reviewed multilingual `smart-index-v1.json`. Build with `node scripts/build-smart-index-v2.cjs`. The GitHub workflow rebuilds after published source changes and daily, only after the deterministic tests pass.
+Generated from `extended/index.json`, all public dataset files and the reviewed multilingual `smart-index-v1.json`. Build with `node scripts/build-smart-index-v3.cjs`. GitHub automatically rebuilds after source updates and daily, only if regression tests pass. V2 stays available as a rollback snapshot.
 
-- Verified reviewed translations remain valid only while their source blob SHA is unchanged.
-- All catalog record IDs are addressable with `record <id>`. Unique record names and aliases support exact lookup and English question prefixes (what is/are, explain, tell me about, information about, guide to, show me); ambiguity is rejected.
-- Reference responses reproduce source summaries/selected claims with caveats; long or complex records link to the full record instead of omitting qualifications. The English generated references are not seven-language translations.
-- Missing, stale, ambiguous or malformed queries/data fall back to ATHENA's existing AI route. No actual player data or questions are written to GitHub.
-- The 64 shards are bounded at 74,000 characters; the runtime only fetches a numeric shard, never the question. Versioned schema: athena-smart-index-2.
-- This is not a live Server #1130 lookup or a substitute for in-game verification.
+- All 423 current records have an exact record-ID lookup and a source-backed answer or explicitly marked bounded excerpt. Long records retain the full-reference link and verification scope; they are not represented as exhaustive translations.
+- Every record supports seven languages via `record <id> lang:en|el|de|it|es|pt|ru`; natural multilingual prefixes (e.g. `τι είναι Energy Core`, `was ist Energy Core`) and unique aliases are recognized. Ambiguous or unsupported questions fall back to the existing AI.
+- Reviewed translations are preserved without AI when their source blob SHA is unchanged. For new source-based answers, Kite requests a translation only on demand; validated source text and numerical tokens are preserved, public-only translations are cached per source version and language. Translation failures show the original source with a language notice. Translation is not human verification and is not precomputed for every record.
+- Each of 128 shards is bounded below 75,000 characters; GitHub receives a numeric shard identifier, not the question or user data.
+- The system has public game data only; it does not verify game activity or live server values on #1130.
