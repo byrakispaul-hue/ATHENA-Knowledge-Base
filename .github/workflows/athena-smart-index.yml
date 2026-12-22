@@ -1,0 +1,33 @@
+name: Rebuild ATHENA Smart Index
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'extended/*.json'
+      - 'scripts/build-smart-index-v2.cjs'
+      - '.github/workflows/athena-smart-index.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '15 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: athena-smart-index-main
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node scripts/build-smart-index-v2.cjs
+      - name: Publish only validated generated data
+        run: |
+          git add extended/smart-index-v2/
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild validated ATHENA Smart Index"
+          git push origin HEAD:main
