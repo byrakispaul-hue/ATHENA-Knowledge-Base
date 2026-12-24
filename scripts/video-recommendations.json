@@ -1,0 +1,414 @@
+{
+  "schema": "athena-video-recommendations-1",
+  "scope": "Manually matched archived video titles; no playback, transcript or availability validation. No video is a gameplay fact source.",
+  "groups": [
+    {
+      "topic": "Fusion Seeds and refinery",
+      "records": [
+        "fgfwiki.guide.fusion_seed_guide",
+        "building.fusion_refinery"
+      ],
+      "videos": [
+        "8eS0HCPVkN4",
+        "Sbi5GUrOmpE"
+      ]
+    },
+    {
+      "topic": "Energy Core level 35",
+      "records": [
+        "building.energy_slots"
+      ],
+      "videos": [
+        "V7I1ortMq-s",
+        "DH91vNfYbvg"
+      ]
+    },
+    {
+      "topic": "Gungnir",
+      "records": [
+        "flagship.gungnir",
+        "fgfwiki.flagship.gungnir",
+        "fgfwiki.guide.gungnir_guide"
+      ],
+      "videos": [
+        "WOzsQ8PGxqA",
+        "_EnohZ-4arc"
+      ]
+    },
+    {
+      "topic": "Prismatic Cores",
+      "records": [
+        "fgfwiki.guide.prismatic_cores",
+        "flagship.breakthrough",
+        "component.breakthrough"
+      ],
+      "videos": [
+        "9QKmAXK7JVQ",
+        "xxxDFqruIp8"
+      ]
+    },
+    {
+      "topic": "Empowerment",
+      "records": [
+        "component.potent_empowerment",
+        "component.empower_cost"
+      ],
+      "videos": [
+        "tEWP245Ua1Y",
+        "AmSjUqGhQMc"
+      ]
+    },
+    {
+      "topic": "Component acquisition",
+      "records": [
+        "component.drops",
+        "component.acquisition",
+        "flagship.component_sources"
+      ],
+      "videos": [
+        "BH-Mma-QvOY",
+        "PDuEkClCz6k"
+      ]
+    },
+    {
+      "topic": "Eva and Aliya exclusive weapons",
+      "records": [
+        "weapon.exclusive_unlock"
+      ],
+      "videos": [
+        "xDn5XlMYIIE"
+      ]
+    },
+    {
+      "topic": "Eva weapon",
+      "records": [
+        "weapon.stellar"
+      ],
+      "videos": [
+        "RU90DvavXDc"
+      ]
+    },
+    {
+      "topic": "Aliya weapon",
+      "records": [
+        "weapon.glimmer"
+      ],
+      "videos": [
+        "nbFTFon5Imo"
+      ]
+    },
+    {
+      "topic": "Weapon system",
+      "records": [
+        "progression.weapon_unlock",
+        "progression.weapon_compatibility"
+      ],
+      "videos": [
+        "fgqBddyBkNA"
+      ]
+    },
+    {
+      "topic": "Evan Rogers recruitment",
+      "records": [
+        "champion.evan_rogers",
+        "fgfwiki.champion.evan_rogers"
+      ],
+      "videos": [
+        "My9_9p513qI"
+      ]
+    },
+    {
+      "topic": "Killer Bee recruitment",
+      "records": [
+        "champion.killer_bee",
+        "fgfwiki.champion.killer_bee"
+      ],
+      "videos": [
+        "kUrg8DE37lc"
+      ]
+    },
+    {
+      "topic": "Starry Recruitment",
+      "records": [
+        "recruit.starry_pool",
+        "recruit.starry_milestones",
+        "fgfwiki.event.starry_recruitment"
+      ],
+      "videos": [
+        "kHaP_Gt3fg4"
+      ]
+    },
+    {
+      "topic": "Venturous Recruitment",
+      "records": [
+        "recruit.pool"
+      ],
+      "videos": [
+        "SNrgLjMPlvE"
+      ]
+    },
+    {
+      "topic": "Farming water and metal",
+      "records": [
+        "economy.farming",
+        "fgfwiki.guide.t7_economy",
+        "fgfwiki.guide.resource_priority"
+      ],
+      "videos": [
+        "UWC5U0NAOlY",
+        "IrzsEmpbyiA"
+      ]
+    },
+    {
+      "topic": "Renewal and recycling shops",
+      "records": [
+        "economy.renewal",
+        "fgfwiki.guide.economy_recycling_guide"
+      ],
+      "videos": [
+        "pxIBIjN0j70",
+        "u9Kr_Y8JogQ"
+      ]
+    },
+    {
+      "topic": "Defend the Trade Route",
+      "records": [
+        "event.trade_route",
+        "fgfwiki.event.trade_route_defense",
+        "fgfwiki.codex.alliance_trade_defense"
+      ],
+      "videos": [
+        "kBZzOEAYggU",
+        "7qKgneMCpzY"
+      ]
+    },
+    {
+      "topic": "Guild Duel League",
+      "records": [
+        "event.duel",
+        "duel.league_access",
+        "fgfwiki.event.commerce_guild_duel_league"
+      ],
+      "videos": [
+        "6-tXs-AsGDw"
+      ]
+    },
+    {
+      "topic": "Stand Down",
+      "records": [
+        "event.duel_stand"
+      ],
+      "videos": [
+        "6hSjhAM5HOE"
+      ]
+    },
+    {
+      "topic": "Guild versus Guild",
+      "records": [
+        "fgfwiki.event.gvg"
+      ],
+      "videos": [
+        "KGKdwH-XWBY",
+        "kfk6T4faQS4"
+      ]
+    },
+    {
+      "topic": "Shadowfront",
+      "records": [
+        "event.shadow_battle",
+        "fgfwiki.event.shadowfront"
+      ],
+      "videos": [
+        "COszeOuZfTE",
+        "wpi6JoJQBi4"
+      ]
+    },
+    {
+      "topic": "Calamity Befalls",
+      "records": [
+        "event.calamity",
+        "fgfwiki.event.calamity"
+      ],
+      "videos": [
+        "2uWkd7AN59o"
+      ]
+    },
+    {
+      "topic": "Kaboom Robots",
+      "records": [
+        "event.kaboom",
+        "fgfwiki.event.kaboom"
+      ],
+      "videos": [
+        "OHvTdxsuyso"
+      ]
+    },
+    {
+      "topic": "Arms Race",
+      "records": [
+        "event.arms",
+        "fgfwiki.event.arms_race"
+      ],
+      "videos": [
+        "gR-jg7u0u-g"
+      ]
+    },
+    {
+      "topic": "Guild Mobilization",
+      "records": [
+        "event.mobilization"
+      ],
+      "videos": [
+        "RsYlDSQgR9U"
+      ]
+    },
+    {
+      "topic": "Dominion Warzone",
+      "records": [
+        "event.dominion",
+        "fgfwiki.event.dominion_war_zone"
+      ],
+      "videos": [
+        "ypdd50qh2OM"
+      ]
+    },
+    {
+      "topic": "Combat Lab",
+      "records": [
+        "ground.lab_overview",
+        "ground.lab_buffs"
+      ],
+      "videos": [
+        "oHXRzK5nstk"
+      ]
+    },
+    {
+      "topic": "Amusement Park Defense",
+      "records": [
+        "ground.park_buffs",
+        "limited.park"
+      ],
+      "videos": [
+        "PjdH-ugf668"
+      ]
+    },
+    {
+      "topic": "Strikeback missions",
+      "records": [
+        "ground.strikeback"
+      ],
+      "videos": [
+        "urqqpulXkw4",
+        "1Dj58GcJthQ"
+      ]
+    },
+    {
+      "topic": "Ruins Raiders",
+      "records": [
+        "explore.ruins_raiders"
+      ],
+      "videos": [
+        "AIFC7_MsdcM"
+      ]
+    },
+    {
+      "topic": "Rallies",
+      "records": [
+        "combat.rally",
+        "fgfwiki.codex.battle_rallies_deployment"
+      ],
+      "videos": [
+        "oLDIuCn0drE"
+      ]
+    },
+    {
+      "topic": "Traders Network",
+      "records": [
+        "daily.network"
+      ],
+      "videos": [
+        "K5nUFF1Ajd8",
+        "al54SPaAkVc"
+      ]
+    },
+    {
+      "topic": "Port occupation",
+      "records": [
+        "fgfwiki.guide.port_occupation",
+        "territory.battle"
+      ],
+      "videos": [
+        "VUnFF5YY-3A"
+      ]
+    },
+    {
+      "topic": "Port Raid",
+      "records": [
+        "portevent.assault"
+      ],
+      "videos": [
+        "fGmVg76W6tM"
+      ]
+    },
+    {
+      "topic": "Season 2",
+      "records": [
+        "season.overview",
+        "fgfwiki.guide.season2_siwenna_guide"
+      ],
+      "videos": [
+        "SRI8QoCQ-i0",
+        "AlKeWYgcQ2g"
+      ]
+    },
+    {
+      "topic": "Magnetic Resistance",
+      "records": [
+        "research.magnetic",
+        "season.buildings"
+      ],
+      "videos": [
+        "L2XS1FsXBWM"
+      ]
+    },
+    {
+      "topic": "Migration",
+      "records": [
+        "migration.eligibility"
+      ],
+      "videos": [
+        "Zzzry4NnWcc",
+        "Ne5G7Uthfc4"
+      ]
+    },
+    {
+      "topic": "Valor Arena",
+      "records": [
+        "arena.valor_cycle"
+      ],
+      "videos": [
+        "uZhH9gen3QE",
+        "Kw_hfZPD5GQ"
+      ]
+    },
+    {
+      "topic": "Astral Alignment",
+      "records": [
+        "limited.astral_alignment"
+      ],
+      "videos": [
+        "uvTKUhhXnnY",
+        "wi08K_nza2E"
+      ]
+    },
+    {
+      "topic": "Shared Moonlight",
+      "records": [
+        "limited.shared_moonlight"
+      ],
+      "videos": [
+        "CyPwEx22SJI"
+      ]
+    }
+  ]
+}
