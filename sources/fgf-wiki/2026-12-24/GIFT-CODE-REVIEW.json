@@ -1,0 +1,684 @@
+{
+  "source": "FGF Wiki EN snapshot",
+  "scope": "Staging only; do not activate or notify; existing records unchanged.",
+  "total": 75,
+  "existing_matches": 33,
+  "new_candidates": 42,
+  "codes": [
+    {
+      "code": "S2SupplyDrop",
+      "wiki_status": "verified",
+      "athena_existing_status": "expired",
+      "athena_existing_expiry": "2026-09-30T23:59:00Z",
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "GALAXYWITHYOU",
+      "wiki_status": "verified",
+      "athena_existing_status": "expired",
+      "athena_existing_expiry": "2026-07-31",
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "niu0716",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "mizuyuno",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "pudding1223",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "sixwong",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "thegoldman",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "screencrush",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "PLAYONPC2026",
+      "wiki_status": "verified",
+      "athena_existing_status": "conflicting",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "HMT888",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "heavyspoilers",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "cinepals",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "Cartoonz",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "CHILDRENSDAY26",
+      "wiki_status": "verified",
+      "athena_existing_status": "expired",
+      "athena_existing_expiry": "2026-06-26",
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "vinegar2026",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "YObonus",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "HIT114",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "HERO777",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "Misoshirudayo",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "hawkeyegamegift",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "nemaru",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "MOTHERDAY26",
+      "wiki_status": "verified",
+      "athena_existing_status": "expired",
+      "athena_existing_expiry": "2026-06-07",
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "ggya0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "ugeple007",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "ranchannelgift",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "TONBOKIRI",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "yamamidoriirogift",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "fujinattugift",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "NATV0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "JiForceV",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "yuyu",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "SSAMDOL0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "NARI0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "KOOGNUJ0",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "LEVELMAP0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "AKTUBE0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "YUNSEO0327",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "GAMEMA27",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "GALAXYTHANKS",
+      "wiki_status": "verified",
+      "athena_existing_status": "expired",
+      "athena_existing_expiry": "2026-10-25T23:59:00Z",
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "NEWFRONTIER",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "FOUNDATION",
+      "wiki_status": "verified",
+      "athena_existing_status": "conflicting",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "FURTHERFUTURE",
+      "wiki_status": "verified",
+      "athena_existing_status": "conflicting",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "CHAMPIONSPIRIT",
+      "wiki_status": "verified",
+      "athena_existing_status": "conflicting",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "VETERANSGIFT",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "WIZARDS",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "WANKIL",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "Bitt3rSteel",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "Sinkiller",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "Nooch2Gud",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "MrSneakyy",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "catzilla",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "ACTMAN",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "gametheory",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "TANKFISH",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "FLEET777",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "badstory",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "oddcomet",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "520pupupipi",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "CHING",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "tesscube",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "CMED",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "SCPLAY",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "alansmart123",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "drumstick",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "yuniko",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "yuyu31555",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "888nicemonster",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "mrbay888",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "JAPHK",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "HKICE",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "bahagamecrazy",
+      "wiki_status": "verified",
+      "athena_existing_status": null,
+      "athena_existing_expiry": null,
+      "candidate_status": "unverified_candidate",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "ayi0303",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "FantasyLibrary",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "Bdwayne",
+      "wiki_status": "verified",
+      "athena_existing_status": "candidate",
+      "athena_existing_expiry": null,
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    },
+    {
+      "code": "HERPOWER",
+      "wiki_status": "verified",
+      "athena_existing_status": "expired",
+      "athena_existing_expiry": "2026-04-08",
+      "candidate_status": "preserve_existing_status",
+      "notify": false,
+      "server_verified": false
+    }
+  ]
+}

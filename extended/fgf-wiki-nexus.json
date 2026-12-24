@@ -1,0 +1,2773 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-nexus",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical public FGF Wiki source references. No live verification or AOTA/SOL governance.",
+  "verification_labels": {
+    "community_unverified": "Community archive evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_1",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 1",
+      "aliases": [
+        "wiki Kinetic nexus 1",
+        "wiki Kinetic nexus stage 1"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 1: 3 listed nodes, 135 Comp Mods and 4 Echoes total. Milestone: Unlocks 2nd Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 1,
+        "nodes": [
+          {
+            "id": "S1-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 1
+          },
+          {
+            "id": "S1-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 1
+          },
+          {
+            "id": "S1-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 2
+          }
+        ],
+        "milestone": "Unlocks 2nd Echo Slot",
+        "totalCompMods": 135,
+        "totalEchoes": 4
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 2",
+      "aliases": [
+        "wiki Kinetic nexus 2",
+        "wiki Kinetic nexus stage 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 2: 4 listed nodes, 320 Comp Mods and 6 Echoes total. Milestone: Reduce Counter Attack Dmg Taken 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 2,
+        "nodes": [
+          {
+            "id": "S2-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 20,
+            "totalCompMods": 80,
+            "echoes": 1
+          },
+          {
+            "id": "S2-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 20,
+            "totalCompMods": 80,
+            "echoes": 1
+          },
+          {
+            "id": "S2-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 20,
+            "totalCompMods": 80,
+            "echoes": 1
+          },
+          {
+            "id": "S2-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 20,
+            "totalCompMods": 80,
+            "echoes": 3
+          }
+        ],
+        "milestone": "Reduce Counter Attack Dmg Taken 15%",
+        "totalCompMods": 320,
+        "totalEchoes": 6
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 3",
+      "aliases": [
+        "wiki Kinetic nexus 3",
+        "wiki Kinetic nexus stage 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 3: 5 listed nodes, 750 Comp Mods and 12 Echoes total. Milestone: Unlocks 3rd Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 3,
+        "nodes": [
+          {
+            "id": "S3-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 30,
+            "totalCompMods": 150,
+            "echoes": 1
+          },
+          {
+            "id": "S3-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 30,
+            "totalCompMods": 150,
+            "echoes": 1
+          },
+          {
+            "id": "S3-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 30,
+            "totalCompMods": 150,
+            "echoes": 1
+          },
+          {
+            "id": "S3-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 30,
+            "totalCompMods": 150,
+            "echoes": 1
+          },
+          {
+            "id": "S3-N5",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 30,
+            "totalCompMods": 150,
+            "echoes": 8
+          }
+        ],
+        "milestone": "Unlocks 3rd Echo Slot",
+        "totalCompMods": 750,
+        "totalEchoes": 12
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 4",
+      "aliases": [
+        "wiki Kinetic nexus 4",
+        "wiki Kinetic nexus stage 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 4: 6 listed nodes, 1,500 Comp Mods and 25 Echoes total. Milestone: Reduce Normal Attack Dmg Taken 15% · Unlock Beam. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 4,
+        "nodes": [
+          {
+            "id": "S4-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 50,
+            "totalCompMods": 250,
+            "echoes": 2
+          },
+          {
+            "id": "S4-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 50,
+            "totalCompMods": 250,
+            "echoes": 2
+          },
+          {
+            "id": "S4-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 50,
+            "totalCompMods": 250,
+            "echoes": 2
+          },
+          {
+            "id": "S4-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 50,
+            "totalCompMods": 250,
+            "echoes": 2
+          },
+          {
+            "id": "S4-N5",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 50,
+            "totalCompMods": 250,
+            "echoes": 2
+          },
+          {
+            "id": "S4-N6",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 50,
+            "totalCompMods": 250,
+            "echoes": 15
+          }
+        ],
+        "milestone": "Reduce Normal Attack Dmg Taken 15% · Unlock Beam",
+        "totalCompMods": 1500,
+        "totalEchoes": 25
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 5",
+      "aliases": [
+        "wiki Kinetic nexus 5",
+        "wiki Kinetic nexus stage 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 5: 7 listed nodes, 3,430 Comp Mods and 48 Echoes total. Milestone: Increase Normal Attack Dmg Given 15% · Unlock Ion. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 5,
+        "nodes": [
+          {
+            "id": "S5-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 3
+          },
+          {
+            "id": "S5-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 3
+          },
+          {
+            "id": "S5-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 3
+          },
+          {
+            "id": "S5-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 3
+          },
+          {
+            "id": "S5-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 3
+          },
+          {
+            "id": "S5-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 3
+          },
+          {
+            "id": "S5-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 70,
+            "totalCompMods": 490,
+            "echoes": 30
+          }
+        ],
+        "milestone": "Increase Normal Attack Dmg Given 15% · Unlock Ion",
+        "totalCompMods": 3430,
+        "totalEchoes": 48
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 6",
+      "aliases": [
+        "wiki Kinetic nexus 6",
+        "wiki Kinetic nexus stage 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 6: 8 listed nodes, 5,760 Comp Mods and 61 Echoes total. Milestone: Unlocks 4th Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 6,
+        "nodes": [
+          {
+            "id": "S6-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 3
+          },
+          {
+            "id": "S6-N8",
+            "stat": "1.5% HP",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 90,
+            "totalCompMods": 720,
+            "echoes": 40
+          }
+        ],
+        "milestone": "Unlocks 4th Echo Slot",
+        "totalCompMods": 5760,
+        "totalEchoes": 61
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_7",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 7",
+      "aliases": [
+        "wiki Kinetic nexus 7",
+        "wiki Kinetic nexus stage 7"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 7: 9 listed nodes, 9,000 Comp Mods and 100 Echoes total. Milestone: Increase Normal Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 7,
+        "nodes": [
+          {
+            "id": "S7-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N8",
+            "stat": "1.5% HP",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 5
+          },
+          {
+            "id": "S7-N9",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 100,
+            "totalCompMods": 1000,
+            "echoes": 60
+          }
+        ],
+        "milestone": "Increase Normal Attack Dmg Given 15%",
+        "totalCompMods": 9000,
+        "totalEchoes": 100
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_8",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 8",
+      "aliases": [
+        "wiki Kinetic nexus 8",
+        "wiki Kinetic nexus stage 8"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 8: 10 listed nodes, 18,000 Comp Mods and 152 Echoes total. Milestone: Increase Counter Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 8,
+        "nodes": [
+          {
+            "id": "S8-N1",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N2",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N3",
+            "stat": "2% INT",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N4",
+            "stat": "2% HP",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N5",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N6",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N7",
+            "stat": "2% INT",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N8",
+            "stat": "2% HP",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N9",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 8
+          },
+          {
+            "id": "S8-N10",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1800,
+            "echoes": 80
+          }
+        ],
+        "milestone": "Increase Counter Attack Dmg Given 15%",
+        "totalCompMods": 18000,
+        "totalEchoes": 152
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_9",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 9",
+      "aliases": [
+        "wiki Kinetic nexus 9",
+        "wiki Kinetic nexus stage 9"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 9: 10 listed nodes, 30,000 Comp Mods and 258 Echoes total. Milestone: Increase Counter Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 9,
+        "nodes": [
+          {
+            "id": "S9-N1",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N2",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N3",
+            "stat": "2% INT",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N4",
+            "stat": "2% HP",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N5",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N6",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N7",
+            "stat": "2% INT",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N8",
+            "stat": "2% HP",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N9",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 12
+          },
+          {
+            "id": "S9-N10",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 200,
+            "totalCompMods": 3000,
+            "echoes": 150
+          }
+        ],
+        "milestone": "Increase Counter Attack Dmg Given 15%",
+        "totalCompMods": 30000,
+        "totalEchoes": 258
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.kinetic.stage_10",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Kinetic Nexus stage 10",
+      "aliases": [
+        "wiki Kinetic nexus 10",
+        "wiki Kinetic nexus stage 10"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Kinetic Nexus stage 10: 10 listed nodes, 60,000 Comp Mods and 0 Echoes total. Milestone: Command Points +10. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/kinetic/stages/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 10,
+        "nodes": [
+          {
+            "id": "S10-N1",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N2",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N3",
+            "stat": "2.5% INT",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N4",
+            "stat": "2.5% HP",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N5",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N6",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N7",
+            "stat": "2.5% INT",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N8",
+            "stat": "2.5% HP",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N9",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          },
+          {
+            "id": "S10-N10",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 300,
+            "totalCompMods": 6000,
+            "echoes": 0
+          }
+        ],
+        "milestone": "Command Points +10",
+        "totalCompMods": 60000,
+        "totalEchoes": 0
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_1",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 1",
+      "aliases": [
+        "wiki Beam nexus 1",
+        "wiki Beam nexus stage 1"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 1: 3 listed nodes, 135 Comp Mods and 5 Echoes total. Milestone: Unlocks 2nd Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 1,
+        "nodes": [
+          {
+            "id": "S1-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 1
+          },
+          {
+            "id": "S1-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 1
+          },
+          {
+            "id": "S1-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 3
+          }
+        ],
+        "milestone": "Unlocks 2nd Echo Slot",
+        "totalCompMods": 135,
+        "totalEchoes": 5
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 2",
+      "aliases": [
+        "wiki Beam nexus 2",
+        "wiki Beam nexus stage 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 2: 4 listed nodes, 480 Comp Mods and 12 Echoes total. Milestone: Reduce Counter Attack Dmg Taken 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 2,
+        "nodes": [
+          {
+            "id": "S2-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 2
+          },
+          {
+            "id": "S2-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 2
+          },
+          {
+            "id": "S2-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 2
+          },
+          {
+            "id": "S2-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 6
+          }
+        ],
+        "milestone": "Reduce Counter Attack Dmg Taken 15%",
+        "totalCompMods": 480,
+        "totalEchoes": 12
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 3",
+      "aliases": [
+        "wiki Beam nexus 3",
+        "wiki Beam nexus stage 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 3: 5 listed nodes, 1,125 Comp Mods and 22 Echoes total. Milestone: Unlocks 3rd Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 3,
+        "nodes": [
+          {
+            "id": "S3-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 3
+          },
+          {
+            "id": "S3-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 3
+          },
+          {
+            "id": "S3-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 3
+          },
+          {
+            "id": "S3-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 3
+          },
+          {
+            "id": "S3-N5",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 10
+          }
+        ],
+        "milestone": "Unlocks 3rd Echo Slot",
+        "totalCompMods": 1125,
+        "totalEchoes": 22
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 4",
+      "aliases": [
+        "wiki Beam nexus 4",
+        "wiki Beam nexus stage 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 4: 6 listed nodes, 2,250 Comp Mods and 45 Echoes total. Milestone: Reduce Normal Attack Dmg Taken 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 4,
+        "nodes": [
+          {
+            "id": "S4-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N5",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N6",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 30
+          }
+        ],
+        "milestone": "Reduce Normal Attack Dmg Taken 15%",
+        "totalCompMods": 2250,
+        "totalEchoes": 45
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 5",
+      "aliases": [
+        "wiki Beam nexus 5",
+        "wiki Beam nexus stage 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 5: 7 listed nodes, 5,145 Comp Mods and 64 Echoes total. Milestone: Increase Normal Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 5,
+        "nodes": [
+          {
+            "id": "S5-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 40
+          }
+        ],
+        "milestone": "Increase Normal Attack Dmg Given 15%",
+        "totalCompMods": 5145,
+        "totalEchoes": 64
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 6",
+      "aliases": [
+        "wiki Beam nexus 6",
+        "wiki Beam nexus stage 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 6: 8 listed nodes, 8,640 Comp Mods and 92 Echoes total. Milestone: Unlocks 4th Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 6,
+        "nodes": [
+          {
+            "id": "S6-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N8",
+            "stat": "1.5% HP",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 50
+          }
+        ],
+        "milestone": "Unlocks 4th Echo Slot",
+        "totalCompMods": 8640,
+        "totalEchoes": 92
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_7",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 7",
+      "aliases": [
+        "wiki Beam nexus 7",
+        "wiki Beam nexus stage 7"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 7: 9 listed nodes, 13,500 Comp Mods and 164 Echoes total. Milestone: Increase Normal Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 7,
+        "nodes": [
+          {
+            "id": "S7-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N8",
+            "stat": "1.5% HP",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N9",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 100
+          }
+        ],
+        "milestone": "Increase Normal Attack Dmg Given 15%",
+        "totalCompMods": 13500,
+        "totalEchoes": 164
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_8",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 8",
+      "aliases": [
+        "wiki Beam nexus 8",
+        "wiki Beam nexus stage 8"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 8: 10 listed nodes, 21,600 Comp Mods and 258 Echoes total. Milestone: Increase Counter Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 8,
+        "nodes": [
+          {
+            "id": "S8-N1",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N2",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N3",
+            "stat": "2% INT",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N4",
+            "stat": "2% HP",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N5",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N6",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N7",
+            "stat": "2% INT",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N8",
+            "stat": "2% HP",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N9",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N10",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 150
+          }
+        ],
+        "milestone": "Increase Counter Attack Dmg Given 15%",
+        "totalCompMods": 21600,
+        "totalEchoes": 258
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_9",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 9",
+      "aliases": [
+        "wiki Beam nexus 9",
+        "wiki Beam nexus stage 9"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 9: 10 listed nodes, 45,000 Comp Mods and 448 Echoes total. Milestone: Increase Counter Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 9,
+        "nodes": [
+          {
+            "id": "S9-N1",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N2",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N3",
+            "stat": "2% INT",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N4",
+            "stat": "2% HP",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N5",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N6",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N7",
+            "stat": "2% INT",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N8",
+            "stat": "2% HP",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N9",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N10",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 250
+          }
+        ],
+        "milestone": "Increase Counter Attack Dmg Given 15%",
+        "totalCompMods": 45000,
+        "totalEchoes": 448
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.beam.stage_10",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Beam Nexus stage 10",
+      "aliases": [
+        "wiki Beam nexus 10",
+        "wiki Beam nexus stage 10"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Beam Nexus stage 10: 10 listed nodes, 90,000 Comp Mods and 360 Echoes total. Milestone: Command Points +10. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/beam/stages/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 10,
+        "nodes": [
+          {
+            "id": "S10-N1",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N2",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N3",
+            "stat": "2.5% INT",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N4",
+            "stat": "2.5% HP",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N5",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N6",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N7",
+            "stat": "2.5% INT",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N8",
+            "stat": "2.5% HP",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N9",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N10",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 0
+          }
+        ],
+        "milestone": "Command Points +10",
+        "totalCompMods": 90000,
+        "totalEchoes": 360
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_1",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 1",
+      "aliases": [
+        "wiki Ion nexus 1",
+        "wiki Ion nexus stage 1"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 1: 3 listed nodes, 135 Comp Mods and 5 Echoes total. Milestone: Unlocks 2nd Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 1,
+        "nodes": [
+          {
+            "id": "S1-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 1
+          },
+          {
+            "id": "S1-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 1
+          },
+          {
+            "id": "S1-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 3,
+            "compModsPerLevel": 15,
+            "totalCompMods": 45,
+            "echoes": 3
+          }
+        ],
+        "milestone": "Unlocks 2nd Echo Slot",
+        "totalCompMods": 135,
+        "totalEchoes": 5
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 2",
+      "aliases": [
+        "wiki Ion nexus 2",
+        "wiki Ion nexus stage 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 2: 4 listed nodes, 480 Comp Mods and 12 Echoes total. Milestone: Reduce Counter Attack Dmg Taken 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 2,
+        "nodes": [
+          {
+            "id": "S2-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 2
+          },
+          {
+            "id": "S2-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 2
+          },
+          {
+            "id": "S2-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 2
+          },
+          {
+            "id": "S2-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 4,
+            "compModsPerLevel": 30,
+            "totalCompMods": 120,
+            "echoes": 6
+          }
+        ],
+        "milestone": "Reduce Counter Attack Dmg Taken 15%",
+        "totalCompMods": 480,
+        "totalEchoes": 12
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 3",
+      "aliases": [
+        "wiki Ion nexus 3",
+        "wiki Ion nexus stage 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 3: 5 listed nodes, 1,125 Comp Mods and 23 Echoes total. Milestone: Unlocks 3rd Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 3,
+        "nodes": [
+          {
+            "id": "S3-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 2
+          },
+          {
+            "id": "S3-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 2
+          },
+          {
+            "id": "S3-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 2
+          },
+          {
+            "id": "S3-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 2
+          },
+          {
+            "id": "S3-N5",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 45,
+            "totalCompMods": 225,
+            "echoes": 15
+          }
+        ],
+        "milestone": "Unlocks 3rd Echo Slot",
+        "totalCompMods": 1125,
+        "totalEchoes": 23
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 4",
+      "aliases": [
+        "wiki Ion nexus 4",
+        "wiki Ion nexus stage 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 4: 6 listed nodes, 2,250 Comp Mods and 35 Echoes total. Milestone: Reduce Normal Attack Dmg Taken 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 4,
+        "nodes": [
+          {
+            "id": "S4-N1",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N2",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N3",
+            "stat": "1% INT",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N4",
+            "stat": "1% HP",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N5",
+            "stat": "1% ATK",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 3
+          },
+          {
+            "id": "S4-N6",
+            "stat": "1% DEF",
+            "levelsPerNode": 5,
+            "compModsPerLevel": 75,
+            "totalCompMods": 375,
+            "echoes": 20
+          }
+        ],
+        "milestone": "Reduce Normal Attack Dmg Taken 15%",
+        "totalCompMods": 2250,
+        "totalEchoes": 35
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 5",
+      "aliases": [
+        "wiki Ion nexus 5",
+        "wiki Ion nexus stage 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 5: 7 listed nodes, 5,145 Comp Mods and 64 Echoes total. Milestone: Increase Normal Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 5,
+        "nodes": [
+          {
+            "id": "S5-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 4
+          },
+          {
+            "id": "S5-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 7,
+            "compModsPerLevel": 105,
+            "totalCompMods": 735,
+            "echoes": 40
+          }
+        ],
+        "milestone": "Increase Normal Attack Dmg Given 15%",
+        "totalCompMods": 5145,
+        "totalEchoes": 64
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 6",
+      "aliases": [
+        "wiki Ion nexus 6",
+        "wiki Ion nexus stage 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 6: 8 listed nodes, 8,640 Comp Mods and 92 Echoes total. Milestone: Unlocks 4th Echo Slot. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 6,
+        "nodes": [
+          {
+            "id": "S6-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 6
+          },
+          {
+            "id": "S6-N8",
+            "stat": "1.5% HP",
+            "levelsPerNode": 8,
+            "compModsPerLevel": 135,
+            "totalCompMods": 1080,
+            "echoes": 50
+          }
+        ],
+        "milestone": "Unlocks 4th Echo Slot",
+        "totalCompMods": 8640,
+        "totalEchoes": 92
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_7",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 7",
+      "aliases": [
+        "wiki Ion nexus 7",
+        "wiki Ion nexus stage 7"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 7: 9 listed nodes, 13,500 Comp Mods and 164 Echoes total. Milestone: Increase Normal Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 7,
+        "nodes": [
+          {
+            "id": "S7-N1",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N2",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N3",
+            "stat": "1.5% INT",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N4",
+            "stat": "1.5% HP",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N5",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N6",
+            "stat": "1.5% DEF",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N7",
+            "stat": "1.5% INT",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N8",
+            "stat": "1.5% HP",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 8
+          },
+          {
+            "id": "S7-N9",
+            "stat": "1.5% ATK",
+            "levelsPerNode": 10,
+            "compModsPerLevel": 150,
+            "totalCompMods": 1500,
+            "echoes": 100
+          }
+        ],
+        "milestone": "Increase Normal Attack Dmg Given 15%",
+        "totalCompMods": 13500,
+        "totalEchoes": 164
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_8",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 8",
+      "aliases": [
+        "wiki Ion nexus 8",
+        "wiki Ion nexus stage 8"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 8: 10 listed nodes, 21,600 Comp Mods and 258 Echoes total. Milestone: Increase Counter Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 8,
+        "nodes": [
+          {
+            "id": "S8-N1",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N2",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N3",
+            "stat": "2% INT",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N4",
+            "stat": "2% HP",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N5",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N6",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N7",
+            "stat": "2% INT",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N8",
+            "stat": "2% HP",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N9",
+            "stat": "2% ATK",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 12
+          },
+          {
+            "id": "S8-N10",
+            "stat": "2% DEF",
+            "levelsPerNode": 12,
+            "compModsPerLevel": 180,
+            "totalCompMods": 2160,
+            "echoes": 150
+          }
+        ],
+        "milestone": "Increase Counter Attack Dmg Given 15%",
+        "totalCompMods": 21600,
+        "totalEchoes": 258
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_9",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 9",
+      "aliases": [
+        "wiki Ion nexus 9",
+        "wiki Ion nexus stage 9"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 9: 10 listed nodes, 45,000 Comp Mods and 448 Echoes total. Milestone: Increase Counter Attack Dmg Given 15%. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 9,
+        "nodes": [
+          {
+            "id": "S9-N1",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N2",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N3",
+            "stat": "2% INT",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N4",
+            "stat": "2% HP",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N5",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N6",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N7",
+            "stat": "2% INT",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N8",
+            "stat": "2% HP",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N9",
+            "stat": "2% ATK",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 22
+          },
+          {
+            "id": "S9-N10",
+            "stat": "2% DEF",
+            "levelsPerNode": 15,
+            "compModsPerLevel": 300,
+            "totalCompMods": 4500,
+            "echoes": 250
+          }
+        ],
+        "milestone": "Increase Counter Attack Dmg Given 15%",
+        "totalCompMods": 45000,
+        "totalEchoes": 448
+      }
+    },
+    {
+      "id": "fgfwiki.nexus.ion.stage_10",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki Ion Nexus stage 10",
+      "aliases": [
+        "wiki Ion nexus 10",
+        "wiki Ion nexus stage 10"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Wiki Ion Nexus stage 10: 10 listed nodes, 90,000 Comp Mods and 360 Echoes total. Milestone: Command Points +10. Arithmetic checks passed within the source table. The source's material names and stage terminology are retained. Do not equate Comp Mods to Cosmic or Computational Components or assume this is the Research Computing Nexus; current system identity and prerequisites need verification.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/nexus.json",
+        "record_path": "/ion/stages/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "stage": 10,
+        "nodes": [
+          {
+            "id": "S10-N1",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N2",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N3",
+            "stat": "2.5% INT",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N4",
+            "stat": "2.5% HP",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N5",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N6",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N7",
+            "stat": "2.5% INT",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N8",
+            "stat": "2.5% HP",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N9",
+            "stat": "2.5% ATK",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 40
+          },
+          {
+            "id": "S10-N10",
+            "stat": "2.5% DEF",
+            "levelsPerNode": 20,
+            "compModsPerLevel": 450,
+            "totalCompMods": 9000,
+            "echoes": 0
+          }
+        ],
+        "milestone": "Command Points +10",
+        "totalCompMods": 90000,
+        "totalEchoes": 360
+      }
+    }
+  ]
+}

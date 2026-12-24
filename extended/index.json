@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.37.0",
-  "updated_at": "2026-12-20",
+  "catalog_version": "0.38.0",
+  "updated_at": "2026-12-24",
   "max_datasets": 3,
   "max_context_chars": 10000,
   "datasets": [
@@ -5671,6 +5671,48 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fgf-wiki-crew",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-crew.json",
+      "topic": "FGF Wiki staged public reference: crew",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-research",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-research.json",
+      "topic": "FGF Wiki staged public reference: research",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-costs",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-costs.json",
+      "topic": "FGF Wiki staged public reference: costs",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-nexus",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-nexus.json",
+      "topic": "FGF Wiki staged public reference: nexus",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-building-times",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-building-times.json",
+      "topic": "FGF Wiki staged public reference: building-times",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-mechanics",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-mechanics.json",
+      "topic": "FGF Wiki staged public reference: mechanics",
+      "entities": [],
+      "rules": []
     }
   ]
 }
