@@ -28,7 +28,19 @@ const hash=v=>{let h=2166136261;for(let i=0;i<v.length;i++){h^=v.charCodeAt(i);h
  if(detail&&r.scope&&!detail.includes(clean(r.scope)))detail+="\nScope: "+clean(r.scope);
  if(!detail)throw Error("No usable direct summary "+r.id);
  const urls=[...keys].map(s=>data.sources?.[s]?.url).filter(urlOK);const unique=[...new Set(urls)].slice(0,2);
- const footer="\n\nEvidence: "+status.replace(/_/g," ")+". Not live-verified on Server #1130.\nFull record: "+url+(unique.length?"\nSources: "+unique[0]:"");
+ let footer="\n\nEvidence: "+status.replace(/_/g," ")+". Not live-verified on Server #1130.\nFull record: "+url+(unique.length?"\nSources: "+unique[0]:"");
+ // Direct public video links only for the dedicated archive dataset. Keep titles
+ // and commands in the untranslated URL tail; do not weaken Kite's repo redactor.
+ if(d.id==="fgf-wiki-videos"&&r.video_metadata?.public_links){
+   const links=r.video_metadata.public_links, commands=r.video_metadata.public_commands||[];
+   if(!Array.isArray(links)||links.length<1||links.length>5||!Array.isArray(commands)||commands.length>11)throw Error("Invalid video page "+r.id);
+   const lines=links.map(v=>{
+     if(!/^[A-Za-z0-9_-]{11}$/.test(v.id)||v.url!=="https://www.youtube.com/watch?v="+v.id||!safe(v.title)||v.title.length>150||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(v.published))throw Error("Invalid archived video "+r.id);
+     return "- ["+v.title.replace(/([\\[\]])/g,"\\$1")+"]("+v.url+") — "+v.published.slice(0,10);
+   });
+   if(commands.some(v=>!/^wiki videos(?: [a-z0-9 ]{1,80})?$/.test(v)))throw Error("Invalid video commands "+r.id);
+   footer="\n\nEvidence: "+status.replace(/_/g," ")+". Not live-verified on Server #1130.\nFull record: "+url+"\nSources:\n"+lines.join("\n")+(commands.length?"\n\nSearch commands:\n"+commands.map(v=>"- `"+v+"`").join("\n"):"");
+ }
  const budget=Math.min(1050,1750-name.length-footer.length-100);if(budget<250)throw Error("Insufficient answer space "+r.id);
  if(detail.length>budget){const ends=[...detail.matchAll(/[.!?](?=\s|$)/g)].map(m=>m.index+1).filter(i=>i<=budget&&i>=100);let cut=ends.length?ends[ends.length-1]:detail.lastIndexOf("; ",budget);if(cut<80)cut=detail.lastIndexOf(" ",budget);if(cut<50)throw Error("No bounded excerpt "+r.id);detail="Selected excerpt only: "+detail.slice(0,cut).trim()+"\nAdditional figures, conditions and qualifications: see the full record.";linksOnly.add(d.id+"|"+r.id)}else ready.add(d.id+"|"+r.id);
  const answer=name+"\n"+detail+footer;
