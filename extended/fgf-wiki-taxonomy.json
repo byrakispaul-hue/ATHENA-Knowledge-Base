@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-taxonomy",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical source dictionary, not live mechanics or calculation inputs. Do not equate archived codes with in-game numerical values.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.taxonomy.qualitytype",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Quality categories",
+      "aliases": [
+        "wiki taxonomy quality",
+        "wiki taxonomy qualityType"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived quality/color identifiers and integer codes. These are category IDs, not proof of rarity names, upgrade levels, drop rates or strength. Source dictionary qualityType: NONE = 0 (none); WHITE = 1 (white); GREEN = 2 (green); BLUE = 3 (blue); PURPLE = 4 (purple); ORANGE = 5 (orange); RED = 6 (red). Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "qualityType",
+        "entries": {
+          "NONE": {
+            "value": 0,
+            "color": "none"
+          },
+          "WHITE": {
+            "value": 1,
+            "color": "white"
+          },
+          "GREEN": {
+            "value": 2,
+            "color": "green"
+          },
+          "BLUE": {
+            "value": 3,
+            "color": "blue"
+          },
+          "PURPLE": {
+            "value": 4,
+            "color": "purple"
+          },
+          "ORANGE": {
+            "value": 5,
+            "color": "orange"
+          },
+          "RED": {
+            "value": 6,
+            "color": "red"
+          }
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/qualityType"
+      }
+    },
+    {
+      "id": "fgfwiki.taxonomy.flagshipgenres",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Flagship genres",
+      "aliases": [
+        "wiki taxonomy flagship genres",
+        "wiki taxonomy flagshipGenres"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived flagship genre identifiers. ENERGY is the literal source identifier; the dictionary alone does not establish a mapping to Kinetic or any current fleet matchup rule. Source dictionary flagshipGenres: ENERGY = 1; ION = 2; BEAM = 3. Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "flagshipGenres",
+        "entries": {
+          "ENERGY": 1,
+          "ION": 2,
+          "BEAM": 3
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/flagshipGenres"
+      }
+    },
+    {
+      "id": "fgfwiki.taxonomy.starcolortype",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Star categories",
+      "aliases": [
+        "wiki taxonomy star colors",
+        "wiki taxonomy starColorType"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived star category identifiers. These are data labels, not verified system locations, resource bonuses or star map conditions. Source dictionary starColorType: LAVA = 1; GAS = 2; DESERT = 3; STAR_WHITE = 4; NATURAL = 5; SPECIAL = 6. Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "starColorType",
+        "entries": {
+          "LAVA": 1,
+          "GAS": 2,
+          "DESERT": 3,
+          "STAR_WHITE": 4,
+          "NATURAL": 5,
+          "SPECIAL": 6
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/starColorType"
+      }
+    },
+    {
+      "id": "fgfwiki.taxonomy.skillslottype",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Skill slots",
+      "aliases": [
+        "wiki taxonomy skill slots",
+        "wiki taxonomy skillSlotType"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived skill-slot identifiers. The integer codes are internal enum values, not skill damage, cooldowns or slot unlock requirements. Source dictionary skillSlotType: MOVE_JOYSTICK = 1; NORMAL_ATK = 2; NORMAL_SKILL = 4; DASH = 8; ULTIMATE = 16; CANCEL = 1024; FLAGSHIP_ACTIVE_1 = 2048; FLAGSHIP_ACTIVE_2 = 4096; FLAGSHIP_PASSIVE_1 = 8192; FLAGSHIP_PASSIVE_2 = 16384; FLAGSHIP_PASSIVE_3 = 32768; FLAGSHIP_FIGHT_BACK = 65536. Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "skillSlotType",
+        "entries": {
+          "MOVE_JOYSTICK": 1,
+          "NORMAL_ATK": 2,
+          "NORMAL_SKILL": 4,
+          "DASH": 8,
+          "ULTIMATE": 16,
+          "CANCEL": 1024,
+          "FLAGSHIP_ACTIVE_1": 2048,
+          "FLAGSHIP_ACTIVE_2": 4096,
+          "FLAGSHIP_PASSIVE_1": 8192,
+          "FLAGSHIP_PASSIVE_2": 16384,
+          "FLAGSHIP_PASSIVE_3": 32768,
+          "FLAGSHIP_FIGHT_BACK": 65536
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/skillSlotType"
+      }
+    },
+    {
+      "id": "fgfwiki.taxonomy.skillindicatortype",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Skill indicator shapes",
+      "aliases": [
+        "wiki taxonomy skill indicators",
+        "wiki taxonomy skillIndicatorType"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived indicator shape categories. The codes do not describe the actual areas, dimensions or behavior of individual skills. Source dictionary skillIndicatorType: CIRCLE = 1; SECTOR = 2; RECTANGLE = 3. Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "skillIndicatorType",
+        "entries": {
+          "CIRCLE": 1,
+          "SECTOR": 2,
+          "RECTANGLE": 3
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/skillIndicatorType"
+      }
+    },
+    {
+      "id": "fgfwiki.taxonomy.weapondatatype",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Weapon data types",
+      "aliases": [
+        "wiki taxonomy weapon data types",
+        "wiki taxonomy weaponDataType"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived weapon-data identifiers. The integer codes are not weapon statistics or projectile counts. Source dictionary weaponDataType: Scatter = 1; CurBullet = 2; MaxBullet = 3; Config = 4; ProjectileId = 5; Muzzle = 6. Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "weaponDataType",
+        "entries": {
+          "Scatter": 1,
+          "CurBullet": 2,
+          "MaxBullet": 3,
+          "Config": 4,
+          "ProjectileId": 5,
+          "Muzzle": 6
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/weaponDataType"
+      }
+    },
+    {
+      "id": "fgfwiki.taxonomy.skilldatatype",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki taxonomy — Skill data types",
+      "aliases": [
+        "wiki taxonomy skill data types",
+        "wiki taxonomy skillDataType"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived skill-data identifiers. The codes are not numerical cooldowns, charges, durations or skill levels. Source dictionary skillDataType: Config = 1; CD = 2; ChargeStage = 3; Duration = 4; ComboStageIndex = 5; IndicatorPosition = 6; SkillLv = 7. Preserve the original identifiers and numeric codes. Historical reference; current game version may differ. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "taxonomy": {
+        "dictionary": "skillDataType",
+        "entries": {
+          "Config": 1,
+          "CD": 2,
+          "ChargeStage": 3,
+          "Duration": 4,
+          "ComboStageIndex": 5,
+          "IndicatorPosition": 6,
+          "SkillLv": 7
+        },
+        "meaning": "archived_enum_identifiers_not_game_stats",
+        "current_status": "not_verified"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/taxonomy.json",
+        "record_path": "/skillDataType"
+      }
+    }
+  ]
+}
