@@ -1,0 +1,1189 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-combat-ships",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical public FGF Wiki roster identities. No live verification or AOTA/SOL governance. Descriptive promotional claims are retained only in original source records.",
+  "verification_labels": {
+    "community_unverified": "Community archive evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.combat_ship.beam_t1_spindle_k93",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Spindle K93",
+      "aliases": [
+        "combat craft Spindle K93",
+        "Spindle K93 combat craft",
+        "T1 BEAM combat craft",
+        "BEAM T1 combat craft",
+        "σκάφος Spindle K93",
+        "Kampfschiff Spindle K93",
+        "nave Spindle K93",
+        "nave de combate Spindle K93",
+        "корабль Spindle K93",
+        "Spindle K93"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Spindle K93. Style: BEAM. Tier: T1. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T1 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/0",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t1-spindle-k93",
+        "name": "Spindle K93",
+        "internalName": "Spindle K93",
+        "style": "BEAM",
+        "tier": "T1",
+        "isVariant": false,
+        "role": "T1 Standard Beam Craft",
+        "description": "T1 standard beam escort craft providing stable and agile energy fire."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.beam_t2_gazer_g21",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Gazer G21",
+      "aliases": [
+        "combat craft Gazer G21",
+        "Gazer G21 combat craft",
+        "T2 BEAM combat craft",
+        "BEAM T2 combat craft",
+        "σκάφος Gazer G21",
+        "Kampfschiff Gazer G21",
+        "nave Gazer G21",
+        "nave de combate Gazer G21",
+        "корабль Gazer G21",
+        "Gazer G21"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Gazer G21. Style: BEAM. Tier: T2. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T2 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/1",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t2-gazer-g21",
+        "name": "Gazer G21",
+        "internalName": "Gazer G21",
+        "style": "BEAM",
+        "tier": "T2",
+        "isVariant": false,
+        "role": "T2 Reinforced Beam Cruiser",
+        "description": "T2 upgraded beam cruiser engineered with precision laser targeting."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.beam_t3_solar_flare_t32",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Solar Flare T32",
+      "aliases": [
+        "combat craft Solar Flare T32",
+        "Solar Flare T32 combat craft",
+        "T3 BEAM combat craft",
+        "BEAM T3 combat craft",
+        "σκάφος Solar Flare T32",
+        "Kampfschiff Solar Flare T32",
+        "nave Solar Flare T32",
+        "nave de combate Solar Flare T32",
+        "корабль Solar Flare T32",
+        "Solar Flare T32"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Solar Flare T32. Style: BEAM. Tier: T3. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T3 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/2",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t3-solar-flare-t32",
+        "name": "Solar Flare T32",
+        "internalName": "Solar Flare T32",
+        "style": "BEAM",
+        "tier": "T3",
+        "isVariant": false,
+        "role": "T3 Focused Laser Platform",
+        "description": "T3 advanced beam platform capable of continuous thermal energy projection."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.beam_t4_sunspot_zu",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Sunspot ZU",
+      "aliases": [
+        "combat craft Sunspot ZU",
+        "Sunspot ZU combat craft",
+        "T4 BEAM combat craft",
+        "BEAM T4 combat craft",
+        "σκάφος Sunspot ZU",
+        "Kampfschiff Sunspot ZU",
+        "nave Sunspot ZU",
+        "nave de combate Sunspot ZU",
+        "корабль Sunspot ZU",
+        "Sunspot ZU"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Sunspot ZU. Style: BEAM. Tier: T4. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T4 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/3",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t4-sunspot-zu",
+        "name": "Sunspot ZU",
+        "internalName": "Sunspot ZU",
+        "style": "BEAM",
+        "tier": "T4",
+        "isVariant": false,
+        "role": "T4 Heavy Solar Destroyer",
+        "description": "T4 heavy solar beam escort designed to melt reinforced hull structures."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.beam_t5_scarab",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Scarab",
+      "aliases": [
+        "combat craft Scarab",
+        "Scarab combat craft",
+        "T5 BEAM combat craft",
+        "BEAM T5 combat craft",
+        "σκάφος Scarab",
+        "Kampfschiff Scarab",
+        "nave Scarab",
+        "nave de combate Scarab",
+        "корабль Scarab"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Scarab. Style: BEAM. Tier: T5. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T5 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/4",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t5-scarab",
+        "name": "Scarab",
+        "internalName": "Scarab",
+        "style": "BEAM",
+        "tier": "T5",
+        "isVariant": false,
+        "role": "T5 Armored Beam Battleship",
+        "description": "T5 armored beam battleship providing superior laser bombardment and shield suppression."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.beam_t6_star_fountain",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Star Fountain",
+      "aliases": [
+        "combat craft Star Fountain",
+        "Star Fountain combat craft",
+        "T6 BEAM combat craft",
+        "BEAM T6 combat craft",
+        "σκάφος Star Fountain",
+        "Kampfschiff Star Fountain",
+        "nave Star Fountain",
+        "nave de combate Star Fountain",
+        "корабль Star Fountain",
+        "Star Fountain"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Star Fountain. Style: BEAM. Tier: T6. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T6 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/5",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t6-star-fountain",
+        "name": "Star Fountain",
+        "internalName": "Star Fountain",
+        "style": "BEAM",
+        "tier": "T6",
+        "isVariant": false,
+        "role": "T6 Radiant Star Dreadnought",
+        "description": "T6 cutting-edge radiant beam dreadnought delivering immense concentrated energy barrages."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.beam_t7_justicar",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Justicar",
+      "aliases": [
+        "combat craft Justicar",
+        "Justicar combat craft",
+        "T7 BEAM combat craft",
+        "BEAM T7 combat craft",
+        "σκάφος Justicar",
+        "Kampfschiff Justicar",
+        "nave Justicar",
+        "nave de combate Justicar",
+        "корабль Justicar"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Justicar. Style: BEAM. Tier: T7. Standard variant: yes. The FGF Wiki roster lists this as the BEAM T7 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/6",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "beam-t7-justicar",
+        "name": "Justicar",
+        "internalName": "Justicar",
+        "style": "BEAM",
+        "tier": "T7",
+        "isVariant": false,
+        "role": "T7 Supreme Beam Justicar",
+        "description": "T7 supreme flagship-escort beam titan capable of obliterating entire opposing fleets."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t1_double_edged_sword",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Double-edged Sword",
+      "aliases": [
+        "combat craft Double-edged Sword",
+        "Double-edged Sword combat craft",
+        "T1 ION combat craft",
+        "ION T1 combat craft",
+        "σκάφος Double-edged Sword",
+        "Kampfschiff Double-edged Sword",
+        "nave Double-edged Sword",
+        "nave de combate Double-edged Sword",
+        "корабль Double-edged Sword"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Double-edged Sword. Style: ION. Tier: T1. Standard variant: yes. The FGF Wiki roster lists this as the ION T1 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/7",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t1-double-edged-sword",
+        "name": "Double-edged Sword",
+        "internalName": "Double-edged Sword",
+        "style": "ION",
+        "tier": "T1",
+        "isVariant": false,
+        "role": "T1 Light Ion Interceptor",
+        "description": "T1 agile ion interceptor specialized in rapid particle disruption."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t2_garrison",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Garrison",
+      "aliases": [
+        "combat craft Garrison",
+        "Garrison combat craft",
+        "T2 ION combat craft",
+        "ION T2 combat craft",
+        "σκάφος Garrison",
+        "Kampfschiff Garrison",
+        "nave Garrison",
+        "nave de combate Garrison",
+        "корабль Garrison"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Garrison. Style: ION. Tier: T2. Standard variant: yes. The FGF Wiki roster lists this as the ION T2 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/8",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t2-garrison",
+        "name": "Garrison",
+        "internalName": "Garrison",
+        "style": "ION",
+        "tier": "T2",
+        "isVariant": false,
+        "role": "T2 Defensive Ion Frigate",
+        "description": "T2 reinforced ion frigate offering steadfast fleet defense and electronic dampening."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t3_raven",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Raven",
+      "aliases": [
+        "combat craft Raven",
+        "Raven combat craft",
+        "T3 ION combat craft",
+        "ION T3 combat craft",
+        "σκάφος Raven",
+        "Kampfschiff Raven",
+        "nave Raven",
+        "nave de combate Raven",
+        "корабль Raven"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Raven. Style: ION. Tier: T3. Standard variant: yes. The FGF Wiki roster lists this as the ION T3 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/9",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t3-raven",
+        "name": "Raven",
+        "internalName": "Raven",
+        "style": "ION",
+        "tier": "T3",
+        "isVariant": false,
+        "role": "T3 Pulse Disruptor Vessel",
+        "description": "T3 swift ion attack craft engineered for fast shield-breaking passes."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t4_nyx_96",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Nyx 96",
+      "aliases": [
+        "combat craft Nyx 96",
+        "Nyx 96 combat craft",
+        "T4 ION combat craft",
+        "ION T4 combat craft",
+        "σκάφος Nyx 96",
+        "Kampfschiff Nyx 96",
+        "nave Nyx 96",
+        "nave de combate Nyx 96",
+        "корабль Nyx 96",
+        "Nyx 96"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Nyx 96. Style: ION. Tier: T4. Standard variant: yes. The FGF Wiki roster lists this as the ION T4 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/10",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/10",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t4-nyx-96",
+        "name": "Nyx 96",
+        "internalName": "Nyx 96",
+        "style": "ION",
+        "tier": "T4",
+        "isVariant": false,
+        "role": "T4 Shadow Particle Cruiser",
+        "description": "T4 heavy stealth ion cruiser designed for high-density particle warfare."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t5_erebus_67",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Erebus 67",
+      "aliases": [
+        "combat craft Erebus 67",
+        "Erebus 67 combat craft",
+        "T5 ION combat craft",
+        "ION T5 combat craft",
+        "σκάφος Erebus 67",
+        "Kampfschiff Erebus 67",
+        "nave Erebus 67",
+        "nave de combate Erebus 67",
+        "корабль Erebus 67",
+        "Erebus 67"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Erebus 67. Style: ION. Tier: T5. Standard variant: yes. The FGF Wiki roster lists this as the ION T5 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/11",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/11",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t5-erebus-67",
+        "name": "Erebus 67",
+        "internalName": "Erebus 67",
+        "style": "ION",
+        "tier": "T5",
+        "isVariant": false,
+        "role": "T5 Heavy Void Battleship",
+        "description": "T5 deep-void ion battleship producing devastating electromagnetic disruption waves."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t6_judgment",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Judgment",
+      "aliases": [
+        "combat craft Judgment",
+        "Judgment combat craft",
+        "T6 ION combat craft",
+        "ION T6 combat craft",
+        "σκάφος Judgment",
+        "Kampfschiff Judgment",
+        "nave Judgment",
+        "nave de combate Judgment",
+        "корабль Judgment"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Judgment. Style: ION. Tier: T6. Standard variant: yes. The FGF Wiki roster lists this as the ION T6 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/12",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/12",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t6-judgment",
+        "name": "Judgment",
+        "internalName": "Judgment",
+        "style": "ION",
+        "tier": "T6",
+        "isVariant": false,
+        "role": "T6 Advanced EMP Flag-Escort",
+        "description": "T6 advanced ion command escort delivering supreme neutralization of enemy systems."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.ion_t7_hermit",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Hermit",
+      "aliases": [
+        "combat craft Hermit",
+        "Hermit combat craft",
+        "T7 ION combat craft",
+        "ION T7 combat craft",
+        "σκάφος Hermit",
+        "Kampfschiff Hermit",
+        "nave Hermit",
+        "nave de combate Hermit",
+        "корабль Hermit"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Hermit. Style: ION. Tier: T7. Standard variant: yes. The FGF Wiki roster lists this as the ION T7 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/13",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/13",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "ion-t7-hermit",
+        "name": "Hermit",
+        "internalName": "Hermit",
+        "style": "ION",
+        "tier": "T7",
+        "isVariant": false,
+        "role": "T7 Supreme Ion Hermit",
+        "description": "T7 supreme ion dreadnought capable of total shield collapse and electronic dominion."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t1_maia",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Maia",
+      "aliases": [
+        "combat craft Maia",
+        "Maia combat craft",
+        "T1 KINETIC combat craft",
+        "KINETIC T1 combat craft",
+        "σκάφος Maia",
+        "Kampfschiff Maia",
+        "nave Maia",
+        "nave de combate Maia",
+        "корабль Maia"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Maia. Style: KINETIC. Tier: T1. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T1 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/14",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/14",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t1-maia",
+        "name": "Maia",
+        "internalName": "Maia",
+        "style": "KINETIC",
+        "tier": "T1",
+        "isVariant": false,
+        "role": "T1 Ballistic Raider",
+        "description": "T1 baseline kinetic escort armed with rapid-fire ballistic cannons."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t2_beggar",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Beggar",
+      "aliases": [
+        "combat craft Beggar",
+        "Beggar combat craft",
+        "T2 KINETIC combat craft",
+        "KINETIC T2 combat craft",
+        "σκάφος Beggar",
+        "Kampfschiff Beggar",
+        "nave Beggar",
+        "nave de combate Beggar",
+        "корабль Beggar"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Beggar. Style: KINETIC. Tier: T2. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T2 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/15",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/15",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t2-beggar",
+        "name": "Beggar",
+        "internalName": "Beggar",
+        "style": "KINETIC",
+        "tier": "T2",
+        "isVariant": false,
+        "role": "T2 Heavy Armor Cruiser",
+        "description": "T2 heavy kinetic cruiser built with thick alloy plating and high-impact shells."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t3_flagellant_56",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Flagellant 56",
+      "aliases": [
+        "combat craft Flagellant 56",
+        "Flagellant 56 combat craft",
+        "T3 KINETIC combat craft",
+        "KINETIC T3 combat craft",
+        "σκάφος Flagellant 56",
+        "Kampfschiff Flagellant 56",
+        "nave Flagellant 56",
+        "nave de combate Flagellant 56",
+        "корабль Flagellant 56",
+        "Flagellant 56"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Flagellant 56. Style: KINETIC. Tier: T3. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T3 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/16",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/16",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t3-flagellant-56",
+        "name": "Flagellant 56",
+        "internalName": "Flagellant 56",
+        "style": "KINETIC",
+        "tier": "T3",
+        "isVariant": false,
+        "role": "T3 Accelerated Railgun Platform",
+        "description": "T3 high-velocity railgun craft delivering relentless kinetic strikes."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t4_army_ant_gi",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Army Ant GI",
+      "aliases": [
+        "combat craft Army Ant GI",
+        "Army Ant GI combat craft",
+        "T4 KINETIC combat craft",
+        "KINETIC T4 combat craft",
+        "σκάφος Army Ant GI",
+        "Kampfschiff Army Ant GI",
+        "nave Army Ant GI",
+        "nave de combate Army Ant GI",
+        "корабль Army Ant GI",
+        "Army Ant GI"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Army Ant GI. Style: KINETIC. Tier: T4. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T4 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/17",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/17",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t4-army-ant-gi",
+        "name": "Army Ant GI",
+        "internalName": "Army Ant GI",
+        "style": "KINETIC",
+        "tier": "T4",
+        "isVariant": false,
+        "role": "T4 Swarm Assault Destroyer",
+        "description": "T4 swarm-assault kinetic destroyer engineered for overwhelming suppression fire."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t5_misfortune",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Misfortune",
+      "aliases": [
+        "combat craft Misfortune",
+        "Misfortune combat craft",
+        "T5 KINETIC combat craft",
+        "KINETIC T5 combat craft",
+        "σκάφος Misfortune",
+        "Kampfschiff Misfortune",
+        "nave Misfortune",
+        "nave de combate Misfortune",
+        "корабль Misfortune"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Misfortune. Style: KINETIC. Tier: T5. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T5 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/18",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/18",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t5-misfortune",
+        "name": "Misfortune",
+        "internalName": "Misfortune",
+        "style": "KINETIC",
+        "tier": "T5",
+        "isVariant": false,
+        "role": "T5 Siege Caliber Battleship",
+        "description": "T5 heavy siege kinetic battleship firing armor-piercing hyper-velocity rounds."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t6_fortune",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Fortune",
+      "aliases": [
+        "combat craft Fortune",
+        "Fortune combat craft",
+        "T6 KINETIC combat craft",
+        "KINETIC T6 combat craft",
+        "σκάφος Fortune",
+        "Kampfschiff Fortune",
+        "nave Fortune",
+        "nave de combate Fortune",
+        "корабль Fortune"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Fortune. Style: KINETIC. Tier: T6. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T6 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/19",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/19",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t6-fortune",
+        "name": "Fortune",
+        "internalName": "Fortune",
+        "style": "KINETIC",
+        "tier": "T6",
+        "isVariant": false,
+        "role": "T6 High-Yield Dynamic Flag-Escort",
+        "description": "T6 advanced kinetic escort ship providing massive destructive orbital salvos."
+      }
+    },
+    {
+      "id": "fgfwiki.combat_ship.kinetic_t7_warframe",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki combat craft — Warframe",
+      "aliases": [
+        "combat craft Warframe",
+        "Warframe combat craft",
+        "T7 KINETIC combat craft",
+        "KINETIC T7 combat craft",
+        "σκάφος Warframe",
+        "Kampfschiff Warframe",
+        "nave Warframe",
+        "nave de combate Warframe",
+        "корабль Warframe"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Combat craft: Warframe. Style: KINETIC. Tier: T7. Standard variant: yes. The FGF Wiki roster lists this as the KINETIC T7 standard combat craft. The archive does not establish current combat statistics, live availability, production cost or unlock prerequisites. Any separate research-node cost is not the cost of producing one craft. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/combatShips.json",
+        "record_path": "/ships/20",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "crosscheck": {
+          "archive_file": "fgf-wiki-data/fr/domains/combatShips.json",
+          "record_path": "/ships/20",
+          "matched_fields": [
+            "id",
+            "name",
+            "internalName",
+            "style",
+            "tier",
+            "isVariant"
+          ]
+        }
+      },
+      "source_record": {
+        "id": "kinetic-t7-warframe",
+        "name": "Warframe",
+        "internalName": "Warframe",
+        "style": "KINETIC",
+        "tier": "T7",
+        "isVariant": false,
+        "role": "T7 Supreme Kinetic Warframe",
+        "description": "T7 supreme kinetic war machine designed for absolute frontline battlefield dominance."
+      }
+    }
+  ]
+}
