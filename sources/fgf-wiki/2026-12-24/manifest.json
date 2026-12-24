@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-24T17:58:39.655Z",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "domains": [
+    "guides",
+    "news",
+    "events",
+    "champions",
+    "flagships",
+    "combatShips",
+    "crew",
+    "research",
+    "codex",
+    "officialMechanics",
+    "buildings",
+    "nexus",
+    "calculators",
+    "weapons",
+    "taxonomy",
+    "giftCodes",
+    "videos"
+  ],
+  "counts": {
+    "en": {
+      "guides": 19,
+      "news": 12,
+      "events": 18,
+      "champions": 19,
+      "groundTeams": 3,
+      "flagships": 4,
+      "shipDecks": 3,
+      "combatShips": 21,
+      "crew": 51,
+      "personalResearch": 17,
+      "allianceResearch": 25,
+      "codexTopics": 45,
+      "officialChapters": 8,
+      "officialRules": 148,
+      "buildings": 19,
+      "nexusStyles": 3,
+      "gvgTrees": 15,
+      "combatCraftTrees": 25,
+      "weaponSeries": 3,
+      "giftCodes": 75,
+      "videos": 747
+    },
+    "fr": {
+      "guides": 19,
+      "news": 12,
+      "events": 18,
+      "champions": 19,
+      "groundTeams": 3,
+      "flagships": 4,
+      "shipDecks": 3,
+      "combatShips": 21,
+      "crew": 51,
+      "personalResearch": 17,
+      "allianceResearch": 25,
+      "codexTopics": 45,
+      "officialChapters": 8,
+      "officialRules": 148,
+      "buildings": 19,
+      "nexusStyles": 3,
+      "gvgTrees": 15,
+      "combatCraftTrees": 25,
+      "weaponSeries": 3,
+      "giftCodes": 75,
+      "videos": 747
+    }
+  },
+  "ragChunkCounts": {
+    "en": 537,
+    "fr": 537
+  },
+  "totalFiles": 39,
+  "totalBytes": 4356552,
+  "files": [
+    {
+      "path": "en/all.json",
+      "bytes": 848429,
+      "sha256": "bb2387c30c8fe673bbfec1a382efce7cbe79a8ecc3eab0a53df7bcbac214e81e"
+    },
+    {
+      "path": "en/domains/buildings.json",
+      "bytes": 18427,
+      "sha256": "5d31ea5009a4655d73263fee26a5c7ee6b16df70bea7d775d4a4afab8313093b"
+    },
+    {
+      "path": "en/domains/calculators.json",
+      "bytes": 80520,
+      "sha256": "dcfd21c6a2482731287f9cb498f261005e8e0989e86be33b7578a8e19940fb92"
+    },
+    {
+      "path": "en/domains/champions.json",
+      "bytes": 17706,
+      "sha256": "71157cccd8b19e1279fe92d09865de516b6b022cfaf0d99e609bfba76c42cb4f"
+    },
+    {
+      "path": "en/domains/codex.json",
+      "bytes": 32216,
+      "sha256": "d9dea29345a59e789bf5b54bc95eac0384c19bf2027088e6f44582b2003e5178"
+    },
+    {
+      "path": "en/domains/combatShips.json",
+      "bytes": 8112,
+      "sha256": "1005a656cbe4a24b321edebfce0b442e9211f481b759cbdac785cc2a9339769a"
+    },
+    {
+      "path": "en/domains/crew.json",
+      "bytes": 18247,
+      "sha256": "4d4e4aa84f1765727064c5c043896d70685b8d7743e075d92c5567ef14037e3f"
+    },
+    {
+      "path": "en/domains/events.json",
+      "bytes": 58486,
+      "sha256": "b89014f3181509b0d0d6905d34174e6f1b53cda1dcda1ba3ac1069369250ceef"
+    },
+    {
+      "path": "en/domains/flagships.json",
+      "bytes": 8890,
+      "sha256": "a90464302d6d41e82839eff3acb638808a99a4aa23012426602b225324aada43"
+    },
+    {
+      "path": "en/domains/giftCodes.json",
+      "bytes": 6666,
+      "sha256": "39184b83a7442e11627dbc263c5e33b72874c67577e1412d27acb740fbeaac94"
+    },
+    {
+      "path": "en/domains/guides.json",
+      "bytes": 67249,
+      "sha256": "bbd2a0c2f7a2126e1649b7d799dc6df246c2ef57f28c7dfbe6521bf3c2afa319"
+    },
+    {
+      "path": "en/domains/news.json",
+      "bytes": 54305,
+      "sha256": "62ee8461bd3f7bc852a12fbd0955cab7c233027ca85eeafb310bdaed639a5264"
+    },
+    {
+      "path": "en/domains/nexus.json",
+      "bytes": 51337,
+      "sha256": "3039b416eeb8a70f3bdbbdc626a0bcf04940c9d31de21cef126dbf4bb2f164c0"
+    },
+    {
+      "path": "en/domains/officialMechanics.json",
+      "bytes": 178127,
+      "sha256": "bc7a73a03e8654c87311570f7ca573eb8fa1d9f67a3f91c71689edda93ea9acc"
+    },
+    {
+      "path": "en/domains/research.json",
+      "bytes": 12046,
+      "sha256": "2087556d3081f8c52ddb642c4738ebbc01a07821b0bbd2ccd79000fa83a711ac"
+    },
+    {
+      "path": "en/domains/taxonomy.json",
+      "bytes": 1398,
+      "sha256": "411d5bc14d08226b55ca98910969bb0abef628d98ff758799a4575b409dee23e"
+    },
+    {
+      "path": "en/domains/videos.json",
+      "bytes": 153105,
+      "sha256": "d499a137b7e8e93e6adc77bf72e7b794b6b0d464b34f0e385becb88f31d9c434"
+    },
+    {
+      "path": "en/domains/weapons.json",
+      "bytes": 2934,
+      "sha256": "9035d8d8ebf3b7c92092afe368b92ec0f4fd9dd83ab9b034a5f63abc84751470"
+    },
+    {
+      "path": "en/rag-chunks.jsonl",
+      "bytes": 308946,
+      "sha256": "f4db9d2ad1fcab4d4611c9c0e209104d00fbe80a1ce5291713b44dd48692fca9"
+    },
+    {
+      "path": "fr/all.json",
+      "bytes": 1080893,
+      "sha256": "de4a0c55bcb15b7cadae431298409e6c8c51dbe5994412e2cb8cd64d2e282c31"
+    },
+    {
+      "path": "fr/domains/buildings.json",
+      "bytes": 18613,
+      "sha256": "f14552157b2376f11f7c3e17de47d535e3a81e5d9878e040830fdcadde127006"
+    },
+    {
+      "path": "fr/domains/calculators.json",
+      "bytes": 81103,
+      "sha256": "63f08252c159ee2f759b1465740b6ca4e3176945ff5b35daa523e3313e251007"
+    },
+    {
+      "path": "fr/domains/champions.json",
+      "bytes": 18461,
+      "sha256": "78e253fa1b4c073cc995decd4d002c9518cb07bc115372713b2f50f5da2b85a9"
+    },
+    {
+      "path": "fr/domains/codex.json",
+      "bytes": 33272,
+      "sha256": "9402706cb5a9a6b57e7a63457952ed2aae3de607ff839bd8987f1d9ddcff763c"
+    },
+    {
+      "path": "fr/domains/combatShips.json",
+      "bytes": 8745,
+      "sha256": "79026d4487765365703475d9107ec253b5fe65e3cda5822b81d009e894cf3ac9"
+    },
+    {
+      "path": "fr/domains/crew.json",
+      "bytes": 18296,
+      "sha256": "15761d82f1c3bc3efd3b8a5c2f9e699c3ddfe923722d621eaaa83fec884e88ba"
+    },
+    {
+      "path": "fr/domains/events.json",
+      "bytes": 66801,
+      "sha256": "109045ccfa37d91374000a129844336a0368c9e33bfcc70c37e406df260302c0"
+    },
+    {
+      "path": "fr/domains/flagships.json",
+      "bytes": 10035,
+      "sha256": "a61f48192513dce1550e074176b9bda6744b914bd8004cb6ecd2cfa3fd8f5ddb"
+    },
+    {
+      "path": "fr/domains/giftCodes.json",
+      "bytes": 6666,
+      "sha256": "39184b83a7442e11627dbc263c5e33b72874c67577e1412d27acb740fbeaac94"
+    },
+    {
+      "path": "fr/domains/guides.json",
+      "bytes": 76022,
+      "sha256": "1f01ded4aba6cceb2e43d5a1e2cf5d82fb617bfcf6ab905a4be943c557e69e64"
+    },
+    {
+      "path": "fr/domains/news.json",
+      "bytes": 60431,
+      "sha256": "2523ae43138de91b68e270200e7f47f279059562e05ac82f5841f8ec0698340a"
+    },
+    {
+      "path": "fr/domains/nexus.json",
+      "bytes": 51337,
+      "sha256": "3039b416eeb8a70f3bdbbdc626a0bcf04940c9d31de21cef126dbf4bb2f164c0"
+    },
+    {
+      "path": "fr/domains/officialMechanics.json",
+      "bytes": 378978,
+      "sha256": "81a650b08b8707c2af0d2d5026382130a2352ae934a6bbb70cca3fd9f7f07290"
+    },
+    {
+      "path": "fr/domains/research.json",
+      "bytes": 12046,
+      "sha256": "2087556d3081f8c52ddb642c4738ebbc01a07821b0bbd2ccd79000fa83a711ac"
+    },
+    {
+      "path": "fr/domains/taxonomy.json",
+      "bytes": 1398,
+      "sha256": "411d5bc14d08226b55ca98910969bb0abef628d98ff758799a4575b409dee23e"
+    },
+    {
+      "path": "fr/domains/videos.json",
+      "bytes": 153105,
+      "sha256": "d499a137b7e8e93e6adc77bf72e7b794b6b0d464b34f0e385becb88f31d9c434"
+    },
+    {
+      "path": "fr/domains/weapons.json",
+      "bytes": 2934,
+      "sha256": "9035d8d8ebf3b7c92092afe368b92ec0f4fd9dd83ab9b034a5f63abc84751470"
+    },
+    {
+      "path": "fr/rag-chunks.jsonl",
+      "bytes": 346725,
+      "sha256": "5379e53e1514f0cbe1618a2eaee154e877dcac5925e7a24d0e8908c4620573f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3545,
+      "sha256": "d45d045e692302c9659848abbff386c2961017b39dec4c2e41594ebc5d2e32d2"
+    }
+  ]
+}
