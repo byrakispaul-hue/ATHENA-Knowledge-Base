@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.39.0",
+  "catalog_version": "0.40.0",
   "updated_at": "2026-12-24",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -5718,6 +5718,13 @@
       "id": "fgf-wiki-combat-ships",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-combat-ships.json",
       "topic": "FGF Wiki public reference: standard combat craft identities",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-flagships",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-flagships.json",
+      "topic": "FGF Wiki historical flagship and component comparisons",
       "entities": [],
       "rules": []
     }
