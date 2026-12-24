@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-news",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical archival reference only. Never feed into calendar, live status or announcements; editorials are opinions, previews are not confirmed releases.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.news.editorial_the_great_recycling",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — The Great Recycling — editorial",
+      "aliases": [
+        "wiki news great recycling editorial"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "HawkEye’s September 2026 opinion article criticizes repetitive event structures, monetization, delay of features and server activity. These are the author’s historical assessments, not independently established claims, official announcements or current server statistics. Historical reference only; not a current event or announcement. Published 2026-09-04. Source: FGF Wiki (HawkEye and the original community contributors); - HawkEye, Founder of FGF WIKI. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); - HawkEye, Founder of FGF WIKI",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/0",
+        "original_title": "Editorial: The great recycling, or how FunPlus is killing Foundation: Galactic Frontier",
+        "published_at": "2026-09-04T11:00:00Z",
+        "compared_existing_records": [
+          "event.dominion",
+          "event.duel",
+          "event.frontline"
+        ]
+      },
+      "archive_metadata": {
+        "type": "editorial_opinion",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.creator_program_departure",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — FGF Wiki creator program departure",
+      "aliases": [
+        "wiki news creator program departure"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "August 21, 2026 first-person statement by HawkEye explaining the decision to end the content creator agreement with FunPlus and discussing needs of community creators. It is an attributed historical statement, not an announcement on behalf of the publisher or proof of a current program status. Historical reference only; not a current event or announcement. Published 2026-08-21. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/1",
+        "original_title": "Why FGF WIKI is leaving the official creator program, and what content creators really need",
+        "published_at": "2026-08-21T00:00:00Z",
+        "compared_existing_records": []
+      },
+      "archive_metadata": {
+        "type": "author_statement",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.stella_exclusive_leaks",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — July/August preview and leaks",
+      "aliases": [
+        "wiki news july august leaks"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "July 12, 2026 article attributed to Stella reports expected exclusive weapons, level-35 expansion and Guild Ruins timing. These were preliminary claims and dates may have changed. Prefer later developer-documented releases for current mechanics. No prediction of upcoming features from this archive. Historical reference only; not a current event or announcement. Published 2026-07-12. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/2",
+        "original_title": "Exclusive leaks for July and August",
+        "published_at": "2026-07-12T22:45:00Z",
+        "compared_existing_records": [
+          "building.energy_core",
+          "building.fourth_queue",
+          "weapon.exclusive_unlock"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_preview",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.season2_complete_map_reveal",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Season 2 full star map reveal",
+      "aliases": [
+        "wiki news season 2 complete map reveal"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "July 11, 2026 historical preview of Siwenna star map and seasonal defense buildings, Shield Tower and Ore Refinery. Later season records describe actual rollout and settlement; verify current #1130 phase rather than relying on early previews. Historical reference only; not a current event or announcement. Published 2026-07-11. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/3",
+        "original_title": "SEASON 2: FULL STAR MAP REVEAL & DEFENSES",
+        "published_at": "2026-07-11T23:18:15Z",
+        "compared_existing_records": [
+          "season.map",
+          "season.buildings",
+          "season.rollout",
+          "season.settlement_map"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_preview",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.season2_new_map",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Season 2 new map preview",
+      "aliases": [
+        "wiki news season 2 map sneak peek"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "June 28, 2026 preview of Border/Core regions, Magnetic Storms, defense infrastructure and occupation points. It was preliminary; later documentation may amend unlocks, progression and settlement. Historical reference only; not a current event or announcement. Published 2026-06-28. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/4",
+        "original_title": "SEASON 2 : NEW MAP SNEAK PEEK",
+        "published_at": "2026-06-28T08:40:00Z",
+        "compared_existing_records": [
+          "season.map",
+          "season.storm",
+          "season.occupation",
+          "season.rollout"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_preview",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.magnetic_resistance",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Magnetic Storm Resistance preview",
+      "aliases": [
+        "wiki news magnetic storm resistance"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "June 21, 2026 preview of fleet Resistance, seasonal buildings and solo/rally comparisons. Existing season documentation also includes later balance changes and settlement removal of Resistance. Check the live season and do not infer universal damage percentages. Historical reference only; not a current event or announcement. Published 2026-06-21. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/5",
+        "original_title": "SEASON 2 : MAGNETIC STORM RESISTANCE",
+        "published_at": "2026-06-21T18:48:00Z",
+        "compared_existing_records": [
+          "season.storm",
+          "season.rally",
+          "season.buildings",
+          "season.settlement_map"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_preview",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.star_of_the_guild",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Star of the Guild preview",
+      "aliases": [
+        "wiki news star of the guild"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "June 21, 2026 article describes a planned June 28 launch for servers 1–16 and proposed guild qualification, activity rewards and Honorable Trader appointment. It does not confirm availability or weekly qualification on #1130. Historical reference only; not a current event or announcement. Published 2026-06-21. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/6",
+        "original_title": "Upcoming Feature: Star of the Guild",
+        "published_at": "2026-06-21T18:58:00Z",
+        "compared_existing_records": [
+          "guild.rankings",
+          "guild.recruitment"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_preview",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.migration",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Server Migration Wave 3",
+      "aliases": [
+        "wiki news migration wave 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "June 23, 2026 article describes the historical June 30–July 6 wave for servers 1049–1088. This does not include #1130 and cannot establish eligibility today. Use current migration stage, capacity, season restrictions and official announcements. Historical reference only; not a current event or announcement. Published 2026-06-23. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/7",
+        "original_title": "Upcoming Server Migration: Wave 3 Timeline and Guidelines",
+        "published_at": "2026-06-23T08:00:00Z",
+        "compared_existing_records": [
+          "migration.windows",
+          "migration.eligibility",
+          "migration.season_restriction",
+          "migration.nov_wave"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_announcement",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.dev_roadmap_mid_2026",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Developer Roadmap — Mid 2026",
+      "aliases": [
+        "wiki news mid 2026 roadmap"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "July 7, 2026 roadmap summary described projected season and feature development, explicitly subject to change. Its expected times were not confirmed release dates. Prefer subsequent documented rollout dates and current announcements. Historical reference only; not a current event or announcement. Published 2026-07-07. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/8",
+        "original_title": "Foundation Dev Roadmap: Mid 2026",
+        "published_at": "2026-07-07T00:50:00Z",
+        "compared_existing_records": [
+          "season.rollout",
+          "season.overview"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_preview",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.celestial_transmission_july_14_2026",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Celestial Transmission — July 14, 2026",
+      "aliases": [
+        "wiki news celestial transmission july 14"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "July 13, 2026 article described next-day maintenance, Heroic crew Rue Corintha and previews of Eva’s Stellar Edict and Aliya’s Glimmer Oathkeeper. The maintenance date and planned availability are historical; check actual current weapon and crew records, not an upcoming downtime. Historical reference only; not a current event or announcement. Published 2026-07-13. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/9",
+        "original_title": "Celestial Transmission: The Oathkeeper and the Stellar Edict",
+        "published_at": "2026-07-13T18:30:00Z",
+        "compared_existing_records": [
+          "crew.rue",
+          "weapon.stellar",
+          "weapon.glimmer",
+          "weapon.exclusive_unlock"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_announcement",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.recruitment_creators_september_2026",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — FGF Wiki creator recruitment — September 2026",
+      "aliases": [
+        "wiki news creator recruitment september 2026"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "September 5, 2026 historical announcement by HawkEye inviting creator applications with a stated September 30 deadline. It is not a current recruitment invitation. Historic site traffic claims are self-reported and do not establish current metrics. No current contacts or applications inferred. Historical reference only; not a current event or announcement. Published 2026-09-05. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/10",
+        "original_title": "FGF WIKI is Expanding: Join the Team as a Content Creator",
+        "published_at": "2026-09-05T20:00:00Z",
+        "compared_existing_records": []
+      },
+      "archive_metadata": {
+        "type": "historical_announcement",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.news.valor_arena_math_trap",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki news — Valor Arena scoring — editorial",
+      "aliases": [
+        "wiki news valor arena scoring editorial"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "September 23, 2026 opinion and sample analysis questions Arena scoring asymmetry, ticket prices and guild leaderboard incentives. The examples and proposed alternatives are the author’s historic observations, not universal scoring formulas or current verified prices. Check current match logs and Valor rules. Historical reference only; not a current event or announcement. Published 2026-09-23. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/news.json",
+        "record_path": "/11",
+        "original_title": "The Mathematical Trap: How Foundation Galactic Frontier Weaponizes Guild Pressure and Broken Arena Math",
+        "published_at": "2026-09-23T18:00:00Z",
+        "compared_existing_records": [
+          "arena.valor_match",
+          "arena.valor_cycle",
+          "arena.settlement"
+        ]
+      },
+      "archive_metadata": {
+        "type": "editorial_opinion",
+        "reported_cycle": null,
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    }
+  ]
+}
