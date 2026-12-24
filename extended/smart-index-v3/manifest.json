@@ -1,14 +1,14 @@
 {
   "stale_reviewed_records": 0,
   "schema": "athena-smart-index-3",
-  "dataset_count": 39,
-  "record_count": 781,
-  "answer_records": 781,
-  "complete_short_summaries": 740,
+  "dataset_count": 40,
+  "record_count": 799,
+  "answer_records": 799,
+  "complete_short_summaries": 758,
   "excerpt_summaries": 41,
   "reference_only_records": 0,
   "reviewed_records": 33,
   "ambiguous_aliases": 58,
   "shards": 128,
-  "exact_keys": 4390
+  "exact_keys": 4444
 }

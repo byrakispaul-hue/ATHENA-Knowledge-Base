@@ -1,0 +1,1116 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-champions",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical source-specific roster comparisons; original ordinary champion and calculator routes remain unchanged. No live verification, fixed build rankings or AOTA/SOL governance.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.champion.zora_dominii",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Zora Dominii",
+      "aliases": [
+        "wiki champion Zora Dominii"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Zora Dominii. Energy style: KINETIC (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Vortex of Order; ultimate — Bombardment; passive — Power Up; dash — Blink Leap. Wiki space (SLG) labels: Unyielding Decree; Mighty Grip; Vengeful Gaze; Bitter Revenge; Helicon Arbiter. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.zora_dominii",
+          "skill.zora"
+        ]
+      },
+      "source_record": {
+        "id": "zora-domini",
+        "name": "Zora Dominii",
+        "code": "10008",
+        "style": "KINETIC",
+        "tier": "S+",
+        "keyStat": "INT",
+        "role": "DPS/Finisher",
+        "heroType": "Kinetic",
+        "heroTier": "S",
+        "unreleased": false,
+        "description": "Best Kinetic finisher. Deals massive burst damage (200% ATK).",
+        "notes": "Best Kinetic finisher. Deals massive burst damage (200% ATK).",
+        "tps": {
+          "skill": "Vortex of Order",
+          "ultimate": "Bombardment",
+          "passive": "Power Up",
+          "dash": "Blink Leap"
+        },
+        "slg": [
+          "Unyielding Decree",
+          "Mighty Grip",
+          "Vengeful Gaze",
+          "Bitter Revenge",
+          "Helicon Arbiter"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.killer_bee",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Killer Bee",
+      "aliases": [
+        "wiki champion Killer Bee"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Killer Bee. Energy style: KINETIC (agrees with existing ATHENA roster). The Wiki repeats Lani Verita’s entire TPS and SLG list under Killer Bee. Those labels are not reliable for Killer Bee. Existing ATHENA references identify Corrosive Swarm as his space skill; use the existing numerical skill record and current game tooltips rather than the duplicate list. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.killer_bee",
+          "skill.bee"
+        ]
+      },
+      "source_record": {
+        "id": "killer-bee",
+        "name": "Killer Bee",
+        "code": "10001-kb",
+        "style": "KINETIC",
+        "tier": "S+",
+        "keyStat": "ATK",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Elite Kinetic Attacker. Focuses on high physical damage.",
+        "notes": null,
+        "tps": {
+          "skill": "Deadly Blast",
+          "ultimate": "Finishing Strike",
+          "passive": "Death Mark",
+          "dash": "Stealthy Steps"
+        },
+        "slg": [
+          "Hot Pursuit",
+          "Behavior Oversight",
+          "Imperial Edict",
+          "Endorsed Authority"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.eva_von_trier",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Eva von Trier",
+      "aliases": [
+        "wiki champion Eva von Trier"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Eva von Trier. Energy style: KINETIC (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Manipulation; ultimate — Flagellation; passive — Nutrients from Pain; dash — Evasive Propulsion. Wiki space (SLG) labels: Tough Love; Focus!; Drenched in the Moment; Care Package; Whispers of the Dominator. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.eva_von_trier",
+          "skill.eva"
+        ]
+      },
+      "source_record": {
+        "id": "eva-von-trier",
+        "name": "Eva von Trier",
+        "code": "10011",
+        "style": "KINETIC",
+        "tier": "S",
+        "keyStat": "INT",
+        "role": "Debuff/Support",
+        "heroType": "Kinetic",
+        "heroTier": "S",
+        "unreleased": false,
+        "description": "Core for Kinetic teams. Lowers enemy DEF by 20% to set up finishers.",
+        "notes": "Core for Kinetic teams. Lowers enemy DEF by 20% to set up finishers.",
+        "tps": {
+          "skill": "Manipulation",
+          "ultimate": "Flagellation",
+          "passive": "Nutrients from Pain",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Tough Love",
+          "Focus!",
+          "Drenched in the Moment",
+          "Care Package",
+          "Whispers of the Dominator"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.cocoon",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Cocoon",
+      "aliases": [
+        "wiki champion Cocoon"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Cocoon. Energy style: KINETIC (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Combat Tactical Ability; ultimate — Imperial Guard; passive — Never Retreat; dash — Evasive Propulsion. Wiki space (SLG) labels: Danger Awareness; Training Result; Sincerity; Guardian Shield; Helping Hand. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.cocoon",
+          "skill.cocoon"
+        ]
+      },
+      "source_record": {
+        "id": "cocoon",
+        "name": "Cocoon",
+        "code": "10012",
+        "style": "KINETIC",
+        "tier": "A",
+        "keyStat": "DEF",
+        "role": "Tank/Support",
+        "heroType": "Ion",
+        "heroTier": "A",
+        "unreleased": false,
+        "description": "Incredible shields (20% Max HP) and durability. Top tier tank.",
+        "notes": "Incredible shields (20% Max HP) and durability. Top tier tank.",
+        "tps": {
+          "skill": "Combat Tactical Ability",
+          "ultimate": "Imperial Guard",
+          "passive": "Never Retreat",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Danger Awareness",
+          "Training Result",
+          "Sincerity",
+          "Guardian Shield",
+          "Helping Hand"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.riian_dessos",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Riian Dessos",
+      "aliases": [
+        "wiki champion Riian Dessos"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Riian Dessos. Energy style: KINETIC (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Quickdraw; ultimate — Rain of Destruction; passive — Swift Pace; dash — Sprint Slide. Wiki space (SLG) labels: Blazing Ammunition; Galactic Village; Lucky Ammo; Blessing of Sanctuary. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.riian_dessos",
+          "skill.riian"
+        ]
+      },
+      "source_record": {
+        "id": "riian-dessos",
+        "name": "Riian Dessos",
+        "code": "10004",
+        "style": "KINETIC",
+        "tier": "A",
+        "keyStat": "INT / ATK",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Solid early game Kinetic attacker. Good single target damage.",
+        "notes": null,
+        "tps": {
+          "skill": "Quickdraw",
+          "ultimate": "Rain of Destruction",
+          "passive": "Swift Pace",
+          "dash": "Sprint Slide"
+        },
+        "slg": [
+          "Blazing Ammunition",
+          "Galactic Village",
+          "Lucky Ammo",
+          "Blessing of Sanctuary"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.lani_verita",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Lani Verita",
+      "aliases": [
+        "wiki champion Lani Verita"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Lani Verita. Energy style: KINETIC (agrees with existing ATHENA roster). The Wiki duplicates this full TPS and SLG list under Killer Bee. Existing ATHENA references independently identify Hot Pursuit as Lani’s active space ability. The remaining duplicate labels are not independently validated; use current tooltips. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.lani_verita",
+          "skill.lani"
+        ]
+      },
+      "source_record": {
+        "id": "lani-verita",
+        "name": "Lani Verita",
+        "code": "10001",
+        "style": "KINETIC",
+        "tier": "B+",
+        "keyStat": "ATK",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Reliable Kinetic damage dealer. Easy to upgrade.",
+        "notes": null,
+        "tps": {
+          "skill": "Deadly Blast",
+          "ultimate": "Finishing Strike",
+          "passive": "Death Mark",
+          "dash": "Stealthy Steps"
+        },
+        "slg": [
+          "Hot Pursuit",
+          "Behavior Oversight",
+          "Imperial Edict",
+          "Endorsed Authority"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.evan_rogers",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Evan Rogers",
+      "aliases": [
+        "wiki champion Evan Rogers"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Evan Rogers. Energy style: BEAM (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Urge to Kill; ultimate — Killing Machine; passive — Glacial Hunt; dash — Evasive Propulsion. Wiki space (SLG) labels: Hunting Time; Expert Proficiency; Scheming Attack; Desire to Kill; Merciless. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.evan_rogers",
+          "skill.evan"
+        ]
+      },
+      "source_record": {
+        "id": "evan-rogers",
+        "name": "Evan Rogers",
+        "code": "10019",
+        "style": "BEAM",
+        "tier": "S+",
+        "keyStat": "ATK",
+        "role": "DPS",
+        "heroType": "Beam",
+        "heroTier": "S",
+        "unreleased": false,
+        "description": "Beam powerhouse. Piercing damage that scales to 150% ATK.",
+        "notes": "Beam powerhouse. Piercing damage that scales to 150% ATK.",
+        "tps": {
+          "skill": "Urge to Kill",
+          "ultimate": "Killing Machine",
+          "passive": "Glacial Hunt",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Hunting Time",
+          "Expert Proficiency",
+          "Scheming Attack",
+          "Desire to Kill",
+          "Merciless"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.aliya",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Aliya",
+      "aliases": [
+        "wiki champion Aliya"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Aliya. Energy style: BEAM (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Combat Tactical Ability; ultimate — Infusing Conviction; passive — Strong Reinforcement; dash — Evasive Propulsion. Wiki space (SLG) labels: Guiding Principles; Wise Bestowal; Luminisms Care; Battleground Epiphany; Raging Hatred. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.aliya",
+          "skill.aliya"
+        ]
+      },
+      "source_record": {
+        "id": "aliya",
+        "name": "Aliya",
+        "code": "10010",
+        "style": "BEAM",
+        "tier": "A+",
+        "keyStat": "INT",
+        "role": "Buffer",
+        "heroType": "Beam",
+        "heroTier": "A",
+        "unreleased": false,
+        "description": "Beam Sync skill boosts ATK by 15%. Great opener for Beam teams.",
+        "notes": "Beam Sync skill boosts ATK by 15%. Great opener for Beam teams.",
+        "tps": {
+          "skill": "Combat Tactical Ability",
+          "ultimate": "Infusing Conviction",
+          "passive": "Strong Reinforcement",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Guiding Principles",
+          "Wise Bestowal",
+          "Luminisms Care",
+          "Battleground Epiphany",
+          "Raging Hatred"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.doug_rockwell",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Doug Rockwell",
+      "aliases": [
+        "wiki champion Doug Rockwell"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Doug Rockwell. Energy style: BEAM (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Converging Bomb; ultimate — Die Hard; passive — Experienced; dash — Evasive Propulsion. Wiki space (SLG) labels: Crisis Response; Veterans Rally; Masterful Defense; Survival Master. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.doug_rockwell",
+          "skill.doug"
+        ]
+      },
+      "source_record": {
+        "id": "doug-rockwell",
+        "name": "Doug Rockwell",
+        "code": "10023",
+        "style": "BEAM",
+        "tier": "A",
+        "keyStat": "DEF",
+        "role": "Healer",
+        "heroType": "Beam",
+        "heroTier": "A",
+        "unreleased": false,
+        "description": "Consistent HOT (Heal Over Time) for Beam sustain.",
+        "notes": "Consistent HOT (Heal Over Time) for Beam sustain.",
+        "tps": {
+          "skill": "Converging Bomb",
+          "ultimate": "Die Hard",
+          "passive": "Experienced",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Crisis Response",
+          "Veterans Rally",
+          "Masterful Defense",
+          "Survival Master"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.klara",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Klara",
+      "aliases": [
+        "wiki champion Klara"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Klara. Energy style: BEAM (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Coordinated Supply; ultimate — Beam Matrix; passive — Emergency Healing; dash — Jump Energy. Wiki space (SLG) labels: Nano Repair; Quantum Sync; Power Surge; Weakness Analysis. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.klara",
+          "skill.klara"
+        ]
+      },
+      "source_record": {
+        "id": "klara",
+        "name": "Klara",
+        "code": "10006",
+        "style": "BEAM",
+        "tier": "A",
+        "keyStat": "INT",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Basic Beam healer. Good early sustain but falls off later.",
+        "notes": null,
+        "tps": {
+          "skill": "Coordinated Supply",
+          "ultimate": "Beam Matrix",
+          "passive": "Emergency Healing",
+          "dash": "Jump Energy"
+        },
+        "slg": [
+          "Nano Repair",
+          "Quantum Sync",
+          "Power Surge",
+          "Weakness Analysis"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.lucius_pullo",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Lucius Pullo",
+      "aliases": [
+        "wiki champion Lucius Pullo"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Lucius Pullo. Energy style: BEAM (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Loyal Protection; ultimate — Domain of Warfare; passive — High Alert; dash — Dashing Resistance. Wiki space (SLG) labels: Focused Firepower; Master at Arms; Power Overwhelming; Tactical Sync. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/10",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.lucius_pullo",
+          "skill.lucius"
+        ]
+      },
+      "source_record": {
+        "id": "lucius-pullo",
+        "name": "Lucius Pullo",
+        "code": "10005",
+        "style": "BEAM",
+        "tier": "B+",
+        "keyStat": "DEF",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Strong Beam attacker. Prioritize if you lack Evan.",
+        "notes": null,
+        "tps": {
+          "skill": "Loyal Protection",
+          "ultimate": "Domain of Warfare",
+          "passive": "High Alert",
+          "dash": "Dashing Resistance"
+        },
+        "slg": [
+          "Focused Firepower",
+          "Master at Arms",
+          "Power Overwhelming",
+          "Tactical Sync"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.ajita",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Ajita",
+      "aliases": [
+        "wiki champion Ajita"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Ajita. Energy style: ION (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Higher, Faster, Stronger!; ultimate — Surge!; passive — Deadly Tap!; dash — Evasive Propulsion. Wiki space (SLG) labels: Warm Up!; One After Another; Party Time!; Flow State. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/13",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.ajita",
+          "skill.ajita"
+        ]
+      },
+      "source_record": {
+        "id": "ajita",
+        "name": "Ajita",
+        "code": "10016",
+        "style": "ION",
+        "tier": "S+",
+        "keyStat": "ATK",
+        "role": "Support/Healer",
+        "heroType": "Ion",
+        "heroTier": "S",
+        "unreleased": false,
+        "description": "Essential for Ion rotations. Huge healing & team-wide INT buffs.",
+        "notes": "Essential for Ion rotations. Huge healing & team-wide INT buffs.",
+        "tps": {
+          "skill": "Higher, Faster, Stronger!",
+          "ultimate": "Surge!",
+          "passive": "Deadly Tap!",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Warm Up!",
+          "One After Another",
+          "Party Time!",
+          "Flow State"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.lily",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Lily",
+      "aliases": [
+        "wiki champion Lily"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Lily. Energy style: ION (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Strike!; ultimate — Supernova!; passive — Creation Maniac; dash — Evasive Propulsion. Wiki space (SLG) labels: Rupture Effect; Blast Master; Chain Reaction; Surprise Trick Shot. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/14",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.lily",
+          "skill.lily"
+        ]
+      },
+      "source_record": {
+        "id": "lily",
+        "name": "Lily",
+        "code": "10022",
+        "style": "ION",
+        "tier": "S",
+        "keyStat": "ATK",
+        "role": "Crowd Control",
+        "heroType": "Ion",
+        "heroTier": "S",
+        "unreleased": false,
+        "description": "F2P friendly but S-Tier power. Great AOE and ability slowdowns.",
+        "notes": "F2P friendly but S-Tier power. Great AOE and ability slowdowns.",
+        "tps": {
+          "skill": "Strike!",
+          "ultimate": "Supernova!",
+          "passive": "Creation Maniac",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Rupture Effect",
+          "Blast Master",
+          "Chain Reaction",
+          "Surprise Trick Shot"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.jodie_beart",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Jodie Beart",
+      "aliases": [
+        "wiki champion Jodie Beart"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Jodie Beart. Energy style: ION (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Ball Lightning; ultimate — Holographic Storm; passive — Debuild Analysis; dash — Holographic Dash. Wiki space (SLG) labels: Trace Pursuit; Battleground Beacon; Piercing Insight; Above Suspicion; Swiftness. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/15",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.jodie_beart",
+          "skill.jodie"
+        ]
+      },
+      "source_record": {
+        "id": "jodie-beart",
+        "name": "Jodie Beart",
+        "code": "10007",
+        "style": "ION",
+        "tier": "A+",
+        "keyStat": "INT",
+        "role": "Buffer",
+        "heroType": "Ion",
+        "heroTier": "A",
+        "unreleased": false,
+        "description": "Ramps team damage by 10% per skill use. Strong anchor for long fights.",
+        "notes": "Ramps team damage by 10% per skill use. Strong anchor for long fights.",
+        "tps": {
+          "skill": "Ball Lightning",
+          "ultimate": "Holographic Storm",
+          "passive": "Debuild Analysis",
+          "dash": "Holographic Dash"
+        },
+        "slg": [
+          "Trace Pursuit",
+          "Battleground Beacon",
+          "Piercing Insight",
+          "Above Suspicion",
+          "Swiftness"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.kama_moai",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Kama Moai",
+      "aliases": [
+        "wiki champion Kama Moai"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Kama Moai. Energy style: ION (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Triple Barrage; ultimate — Roaring Thunder; passive — Hunters Focus; dash — Air-Ground Integration. Wiki space (SLG) labels: Precise Strikes; Space Wisdom; Beasts Intuition; Survival Instincts. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/16",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.kama_moai",
+          "skill.kama"
+        ]
+      },
+      "source_record": {
+        "id": "kama-moai",
+        "name": "Kama Moai",
+        "code": "10003",
+        "style": "ION",
+        "tier": "A",
+        "keyStat": "DEF / ATK",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Decent Ion attacker can stun enemies.",
+        "notes": null,
+        "tps": {
+          "skill": "Triple Barrage",
+          "ultimate": "Roaring Thunder",
+          "passive": "Hunters Focus",
+          "dash": "Air-Ground Integration"
+        },
+        "slg": [
+          "Precise Strikes",
+          "Space Wisdom",
+          "Beasts Intuition",
+          "Survival Instincts"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.phade",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Phade",
+      "aliases": [
+        "wiki champion Phade"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Champion: Phade. Energy style: ION (agrees with existing ATHENA roster). Wiki ground (TPS) skill labels: skill — Pulse Block; ultimate — Fighting Spirit; passive — Duty Calls; dash — Speedy Evasion. Wiki space (SLG) labels: Backline Command; Shield Me!; Aggressive Stance; Bravado. These are historical source labels; effects, coefficients, unlock ranks and completeness are not established by this roster. The Wiki’s tier rankings and stat recommendations are not verified; consult the existing champion/skill records and current client for effects and availability. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/17",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.phade",
+          "skill.phade"
+        ]
+      },
+      "source_record": {
+        "id": "phade",
+        "name": "Phade",
+        "code": "10009",
+        "style": "ION",
+        "tier": "B",
+        "keyStat": "DEF",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": false,
+        "description": "Basic Ion healer. Useful for early Ion teams.",
+        "notes": null,
+        "tps": {
+          "skill": "Pulse Block",
+          "ultimate": "Fighting Spirit",
+          "passive": "Duty Calls",
+          "dash": "Speedy Evasion"
+        },
+        "slg": [
+          "Backline Command",
+          "Shield Me!",
+          "Aggressive Stance",
+          "Bravado"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.ramos_moai_conflict",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Ramos Moai source discrepancy",
+      "aliases": [
+        "wiki champion Ramos Moai"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Ramos Moai: the archived FGF Wiki roster marks him unreleased and labels him ION. Existing ATHENA records instead describe Beam, Legendary and a Season 2 release context with server-dependent availability. The source conflict is unresolved. The Wiki has placeholder skills; do not use them, infer current recruitment availability, or change his existing Beam record on this basis. Verify the current in-game profile. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/roster/18",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "champion.ramos_moai"
+        ]
+      },
+      "source_record": {
+        "id": "ramos-moai",
+        "name": "Ramos Moai",
+        "code": "10025",
+        "style": "ION",
+        "tier": "B",
+        "keyStat": "DEF",
+        "role": null,
+        "heroType": null,
+        "heroTier": null,
+        "unreleased": true,
+        "description": null,
+        "notes": null,
+        "tps": {
+          "skill": "Combat Tactical Ability",
+          "ultimate": "Ultimate Awakening",
+          "passive": "Passive Synergy",
+          "dash": "Evasive Propulsion"
+        },
+        "slg": [
+          "Fleet Command Protocol",
+          "Tactical Synchronization"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.champion.upgrade_cost_review",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki champion — Upgrade cost table limitation",
+      "aliases": [
+        "wiki champion upgrade costs"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The archive includes an upgrade-cost table extending to level 200. It does not establish a reliable resource unit or whether rows represent destination-level costs. It must not be used as a Food, fragment or Training Manual calculator. Existing ATHENA records separately document Food costs from level 1 to 150, fragment star promotions and space skill Training Manuals, each with its own scope and caveats. Use those tables for their supported intervals and verify upgrades beyond the documented range in the game client. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/champions.json",
+        "record_path": "/upgradeCosts",
+        "scope": "Public historical game reference; not live-verified on Server #1130.",
+        "compared_existing_records": [
+          "progression.food_costs",
+          "progression.star_costs",
+          "progression.manual_costs",
+          "progression.level_cap"
+        ]
+      },
+      "source_record": {
+        "maxLevel": 200,
+        "milestones": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160,
+          180,
+          200
+        ],
+        "costTable": [
+          {
+            "from": 1,
+            "to": 9,
+            "cost": 10
+          },
+          {
+            "from": 10,
+            "to": 19,
+            "cost": 12
+          },
+          {
+            "from": 20,
+            "to": 29,
+            "cost": 14
+          },
+          {
+            "from": 30,
+            "to": 39,
+            "cost": 16
+          },
+          {
+            "from": 40,
+            "to": 49,
+            "cost": 18
+          },
+          {
+            "from": 50,
+            "to": 59,
+            "cost": 20
+          },
+          {
+            "from": 60,
+            "to": 69,
+            "cost": 22
+          },
+          {
+            "from": 70,
+            "to": 79,
+            "cost": 24
+          },
+          {
+            "from": 80,
+            "to": 89,
+            "cost": 26
+          },
+          {
+            "from": 90,
+            "to": 99,
+            "cost": 32
+          },
+          {
+            "from": 100,
+            "to": 109,
+            "cost": 36
+          },
+          {
+            "from": 110,
+            "to": 119,
+            "cost": 40
+          },
+          {
+            "from": 120,
+            "to": 129,
+            "cost": 45
+          },
+          {
+            "from": 130,
+            "to": 139,
+            "cost": 50
+          },
+          {
+            "from": 140,
+            "to": 149,
+            "cost": 55
+          },
+          {
+            "from": 150,
+            "to": 159,
+            "cost": 60
+          },
+          {
+            "from": 160,
+            "to": 169,
+            "cost": 70
+          },
+          {
+            "from": 170,
+            "to": 179,
+            "cost": 80
+          },
+          {
+            "from": 180,
+            "to": 189,
+            "cost": 90
+          },
+          {
+            "from": 190,
+            "to": 199,
+            "cost": 100
+          },
+          {
+            "from": 200,
+            "to": 200,
+            "cost": 100
+          }
+        ]
+      }
+    }
+  ]
+}
