@@ -1,0 +1,716 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-events",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical archival reference only. Never feed into calendar, live status or announcements; editorials are opinions, previews are not confirmed releases.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.event.operation_blackout",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Operation Blackout",
+      "aliases": [
+        "wiki event operation blackout"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The archived event describes Tithe Collector NPC fleets, Collector Orders and United Tithe Fleets. Duration, spawn requirements, ranking and rewards depend on the actual event. The commentary on currencies is a historical player observation, not a universal economy rule. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/0",
+        "original_title": "Operation Blackout",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.blackout",
+          "event.blackout_loot"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration: ~2 days",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.kaboom",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — KABOOM, ROBOTS",
+      "aliases": [
+        "wiki event kaboom robots"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical ground combat event: waves of robots and area-of-effect skills. The archived 100-kill goal, 48-hour duration and team recommendations are not verified for the current cycle. Inspect objectives and actual roster skills. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/1",
+        "original_title": "KABOOM, ROBOTS!",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.kaboom",
+          "ground.waves",
+          "ground.squad"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 48h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.arms_race",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Arms Race",
+      "aliases": [
+        "wiki event arms race"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical guild challenge against Drill Cruisers with up to five waves in the archive. Check current scoring, eligibility, timing and Guild Voucher rewards before participating. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/2",
+        "original_title": "Arms Race",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.arms",
+          "guild.vouchers"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 48h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.battle_trial",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Battle Trial",
+      "aliases": [
+        "wiki event battle trial"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical individual challenge with combat stages and rewards. The archive describes a 48-hour event, not guaranteed current. Check the actual stage, attempt conditions, reward tiers and champion progression requirements. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/3",
+        "original_title": "Battle Trial",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.trial",
+          "progression.battle_trial_rewards"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 48h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.calamity",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Calamity Befalls",
+      "aliases": [
+        "wiki event calamity befalls"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical server-wide damage challenge with repeated rounds and potential Cocoon fragments and Component Modules. Archived round counts and reset-relative intervals are not a current timetable; reward tables can vary. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/4",
+        "original_title": "Calamity Befalls",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.calamity"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 48h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.crime_hunt",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Crime Hunt",
+      "aliases": [
+        "wiki event crime hunt"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical individual tasks and Jodie Beart fragment/speedup rewards. The source daily reward estimate, duration and task limits are not verified current. Consult live event conditions. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/5",
+        "original_title": "Crime Hunt",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.crime"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 48h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.starry_recruitment",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Starry Recruitment",
+      "aliases": [
+        "wiki event starry recruitment"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical recruitment promotion with possible Evan Rogers and Killer Bee fragments and a reported free daily option. Check the current pool, milestones, eligibility and limits; no guaranteed availability or purchase advice. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/6",
+        "original_title": "Starry Recruitment",
+        "published_at": null,
+        "compared_existing_records": [
+          "recruit.starry_pool",
+          "recruit.starry_milestones",
+          "recruit.pity"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 48h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.shadowfront",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Shadowfront",
+      "aliases": [
+        "wiki event shadowfront"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical cross-server guild and individual event focused on Vault occupation. Existing rules distinguish guild/player eligibility, battlefield capacity, non-destruction mechanics and version-specific updates. Do not infer current schedule, point tables or repair rules from the archive alone. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/7",
+        "original_title": "Shadowfront",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.shadow_eligibility",
+          "event.shadow_battle",
+          "event.shadow_patch"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 5 days",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.gvg",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Guild vs Guild",
+      "aliases": [
+        "wiki event guild versus guild"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical Guild Duel/territory-event overview and scoring advice. The source mixes duel and invasion terminology; current Commerce Guild Duel scoring, eligibility and phases should be checked separately. Do not reuse archived battle hours or reward thresholds. AOTA and Server #1130 prohibit attacks on player trade deliveries, Trader Guild Hubs and near Ascendancy Shrines. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/8",
+        "original_title": "Guild vs Guild",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.duel",
+          "event.duel_stand",
+          "duel.league_tasks"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 6 days",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.top100_traders",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Top 100 Galactic Traders",
+      "aliases": [
+        "wiki event top 100 galactic traders"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical seven-day development/showdown format and Gram blueprint rewards. Other records describe Dominion Warzone and Season 2 event changes. Do not claim this format is active, universally replaced, or has fixed future schedules or reward quantities. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/9",
+        "original_title": "Top 100 Galactic Traders",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.top100",
+          "event.top100_s2",
+          "event.dominion"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 7 days",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.dominance",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Paths to Dominance",
+      "aliases": [
+        "wiki event paths to dominance"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical fortress-conquest event involving Xarnas in the archived scenario. Different season maps, progression and regional rules may change eligibility, fortress location and schedule. Follow the actual event and alliance authorization. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/10",
+        "original_title": "Paths to Dominance",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.dominance",
+          "season.map"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration : 24h",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.dominion_war_zone",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Dominion Warzone",
+      "aliases": [
+        "wiki event dominion warzone"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical server-versus-server event: preparation, battle and results phases. Existing records distinguish Season 1 and Season 2, cross-server entry, stronghold effects and loss compensation. Archived weekly progression, entry thresholds, compensation rates and schedules do not establish current #1130 availability. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/11",
+        "original_title": "Dominion Warzone",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.dominion",
+          "event.dominion_s2",
+          "event.dominion_compensation",
+          "warzone.battle_entry"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "7-day total event (6 active + 1 results)",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.united_frontline",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — United Frontline",
+      "aliases": [
+        "wiki event united frontline"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The archive marks the cross-server cooperative Immortal Ascendancy Shrine event as suspended and describes earlier test schedules and requirements. This is a historical status, not proof it remains suspended today. Do not announce a recurrence or active event without current evidence. Historical reference only; not a current event or announcement. Published 2026-04-13. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/12",
+        "original_title": "United Frontline",
+        "published_at": "2026-04-13T00:01:00+02:00",
+        "compared_existing_records": [
+          "event.frontline",
+          "event.frontline_tests"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration: 48h (Thu & Fri)",
+        "reported_status": "suspended",
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.mothers_day",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Tender Letters — Mother’s Day",
+      "aliases": [
+        "wiki event tender letters mothers day"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived limited event for May 6–14, 2026; quests, Fragrance Points, flowers and cosmetic rewards are described. That window is historical, not a future calendar entry. Check actual availability and settlement before using event currencies. Historical reference only; not a current event or announcement. Published 2026-05-03. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/13",
+        "original_title": "Tender Letters: Mother's Day",
+        "published_at": "2026-05-03T00:01:00+02:00",
+        "compared_existing_records": [
+          "limited.tender_letters",
+          "limited.tender_conversion"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "May 6 to May 14, 2026",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.childrens_day",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Children’s Day — Interstellar Fairytale",
+      "aliases": [
+        "wiki event interstellar fairytale childrens day"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archived limited event for May 26–June 8, 2026; park activities, mini-games and cosmetic token exchanges are described. These dates and reward/settlement rules do not establish a current event. Historical reference only; not a current event or announcement. Published 2026-05-25. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/14",
+        "original_title": "Children's Day: Interstellar Fairytale",
+        "published_at": "2026-05-25T08:00:00Z",
+        "compared_existing_records": [
+          "limited.interstellar_fairytale",
+          "limited.fairytale_tokens"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "May 26 to June 8, 2026",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.trade_route_defense",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Trade Route Defense",
+      "aliases": [
+        "wiki event trade route defense"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical cooperative defense event with successive NPC waves and possible Opportunity blueprints. Check current event phases and rewards; the archived five-day cadence is not a verified upcoming schedule. Local rules protecting regular player trade deliveries and hubs still apply. Historical reference only; not a current event or announcement. Publication date not supplied. Source: FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).. Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors); Strategy compiled by Snakebite (Server #1003).",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/15",
+        "original_title": "Trade Route Defense",
+        "published_at": null,
+        "compared_existing_records": [
+          "event.trade_route",
+          "event.trade_chests"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Frequency: Every 5 days",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.commerce_guild_duel_league",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Commerce Guild Duel League",
+      "aliases": [
+        "wiki event commerce guild duel league"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Archive describes a July 6, 2026 start of one-month testing on qualifying servers, with league ranks and performance rewards. Existing records document later league access and tasks. Do not reuse initial test dates, thresholds or reward cutoffs as current conditions. Historical reference only; not a current event or announcement. Published 2026-07-04. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/16",
+        "original_title": "Commerce Guild Duel League",
+        "published_at": "2026-07-04T15:00:00Z",
+        "compared_existing_records": [
+          "duel.league_access",
+          "duel.league_tasks",
+          "duel.league_rewards"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Duration: 1 month (Testing)",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    },
+    {
+      "id": "fgfwiki.event.galaxy_cup_carnival",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki event — Galaxy Cup Carnival",
+      "aliases": [
+        "wiki event galaxy cup carnival"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical July 2026 festival with Galaxy Cup Sprint, Golden Ball Coins and limited rewards. The archived event status, shop exchanges and token expiry do not establish a current or future event. Historical reference only; not a current event or announcement. Published 2026-07-07. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_file": "fgf-wiki-data/en/domains/events.json",
+        "record_path": "/17",
+        "original_title": "Galaxy Cup Carnival",
+        "published_at": "2026-07-07T17:39:58+02:00",
+        "compared_existing_records": [
+          "limited.galaxy_cup",
+          "limited.galaxy_cup_sprint",
+          "limited.galaxy_cup_shop"
+        ]
+      },
+      "archive_metadata": {
+        "type": "historical_event",
+        "reported_cycle": "Interstellar Event",
+        "reported_status": null,
+        "current_status": "not_verified",
+        "calendar_publish": false,
+        "feed_publish": false
+      }
+    }
+  ]
+}
