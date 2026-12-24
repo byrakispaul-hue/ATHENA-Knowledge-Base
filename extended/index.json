@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.47.0",
+  "catalog_version": "0.48.0",
   "updated_at": "2026-12-24",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -5781,6 +5781,13 @@
       "id": "fgf-wiki-videos",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-videos.json",
       "topic": "FGF Wiki historical video directory",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-gift-archive",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-gift-archive.json",
+      "topic": "FGF Wiki historical gift code reference, not active code service",
       "entities": [],
       "rules": []
     }
