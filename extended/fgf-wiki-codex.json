@@ -1,0 +1,2093 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-codex",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "45 source-qualified historical Codex topics in six categories; discrepancies may reflect version changes. Existing data and local rules preserved.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.codex.battle_command_points",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Command Points & Tactical Advantage",
+      "aliases": [
+        "wiki codex command points"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes relative Command Points as a combat advantage and lists champion, flagship, research and crew upgrades. Do not equate Command Points with craft capacity or infer a universal damage-per-point formula; prior combat estimates are version- and scenario-specific. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/0",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.cp",
+          "research.command_strength",
+          "flagship.craft_capacity"
+        ]
+      },
+      "source_record": {
+        "id": "battle-command-points",
+        "category": "COMBAT",
+        "title": "Command Points & Tactical Advantage",
+        "summary": "Command points determine fleet capacity and grant a progressive damage bonus when exceeding the enemy.",
+        "details": "In space battles, the side with higher Command Points holds tactical dominance and deals extra damage to the opponent.\n\nKey ways to increase Command Points:\n1. Upgrade Champions\n2. Upgrade Flagships\n3. Flagship special abilities\n4. Technology tree research\n5. Crew training and room stationing",
+        "badge": "SLG Multiplier",
+        "tags": [
+          "command",
+          "damage",
+          "points",
+          "advantage",
+          "flotte",
+          "slg"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "fleet-builder",
+          "label": "Open Fleet Builder"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_light_vs_heavy_hurt",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Minor vs Major Damage & Ship Recovery",
+      "aliases": [
+        "wiki codex ship damage recovery"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki distinguishes minor, major and destroyed ships. Recovery depends on the applicable repair mechanism and location. Instant repair, replacement, timers and module effects are not guaranteed. Consult current home-port recovery and War Frenzy conditions. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/1",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.repair",
+          "combat.home_logistics",
+          "combat.frenzy"
+        ]
+      },
+      "source_record": {
+        "id": "battle-light-vs-heavy-hurt",
+        "category": "COMBAT",
+        "title": "Minor vs Major Damage & Ship Recovery",
+        "summary": "Minor damage auto-recovers after combat, while major damage requires Repair Modules and ship loss requires rebuilding.",
+        "details": "Space combat inflicts three categories of fleet damage:\n\n• Minor Damage (Light): Ships remain operational and auto-repair instantly once out of combat.\n• Major Damage (Heavy): Damaged vessels enter the Repair Bay and must be repaired using Repair Modules.\n• Ship Loss: Destroyed craft cannot be salvaged and must be reconstructed in the Shipyards.",
+        "badge": "Crucial",
+        "tags": [
+          "damage",
+          "repairs",
+          "modules",
+          "recovery",
+          "dégâts"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "combat-craft",
+          "label": "Open Combat Craft Tool"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_reborn_truce",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Home Port Respawn & Interstellar Refuge",
+      "aliases": [
+        "wiki codex respawn protection"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes home-port respawn and historical temporary protection. The claimed two-minute duration and universal protection from attacks or plunder are not verified. Check current status and restrictions before relying on protection. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/2",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "territory.home_recall",
+          "combat.home_logistics"
+        ]
+      },
+      "source_record": {
+        "id": "battle-reborn-truce",
+        "category": "COMBAT",
+        "title": "Home Port Respawn & Interstellar Refuge",
+        "summary": "Destroyed mother ships respawn at the Home Port with a 2-minute safety truce and protection against resource looting.",
+        "details": "When a Mother Ship is completely defeated:\n1. It is automatically recalled and respawns safely at your Home Port.\n2. A 2-minute Interstellar Refuge truce is granted, providing full immunity from hostile attacks.\n3. The truce immediately breaks if you launch any offensive fleet action.",
+        "badge": "Survival",
+        "tags": [
+          "home port",
+          "respawn",
+          "immunity",
+          "interstellar refuge",
+          "survie"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_counter_attacks",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Counter-Attacks & Focus Fire",
+      "aliases": [
+        "wiki codex counter attacks"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes defensive retaliation and focus fire. Its claimed defense-stat scaling is not confirmed as a general damage formula. Check current combat effects and the distinction between arena and fleet combat. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/3",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.stats",
+          "arena.counterattack"
+        ]
+      },
+      "source_record": {
+        "id": "battle-counter-attacks",
+        "category": "COMBAT",
+        "title": "Counter-Attacks & Focus Fire",
+        "summary": "Under attack, fleets automatically retaliate with counter-attack damage shown beneath normal attack numbers.",
+        "details": "When any fleet receives enemy fire, it triggers an immediate defensive counter-attack.\nCounter-attack damage scales with your fleet Defense and key champion attributes, punishing aggressive attackers attempting to surround your formation.",
+        "badge": "Combat",
+        "tags": [
+          "counter",
+          "energy",
+          "slg",
+          "contre-attaque",
+          "pvp"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_styles_triangle",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Combat Style Advantage Triangle (+5%)",
+      "aliases": [
+        "wiki codex style advantage"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki and existing combat reference describe Kinetic over Ion, Ion over Beam, Beam over Kinetic, with a favorable 5% damage modifier. Style is distinct from hull type. This is not a complete total-damage formula; check current client rules. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/4",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.counter"
+        ]
+      },
+      "source_record": {
+        "id": "battle-styles-triangle",
+        "category": "COMBAT",
+        "title": "Combat Style Advantage Triangle (+5%)",
+        "summary": "Kinetic deals +5% to Ion, Ion deals +5% to Beam, and Beam deals +5% to Kinetic.",
+        "details": "The core tactical triangle grants a 5% bonus damage advantage:\n\n• Kinetic ➜ counters Ion (+5% DMG)\n• Ion ➜ counters Beam (+5% DMG)\n• Beam ➜ counters Kinetic (+5% DMG)\n\nAligning your flagship weapon, champion style, and combat escorts amplifies synergy and dominates opposing counters.",
+        "badge": "+5% Advantage",
+        "tags": [
+          "kinetic",
+          "beam",
+          "ion",
+          "counters",
+          "triangle"
+        ],
+        "deepLink": {
+          "path": "/flagships",
+          "tab": "hangar",
+          "label": "View Ship Hangar"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_fleet_speed",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Fleet March Speed & Warp Mechanics",
+      "aliases": [
+        "wiki codex fleet speed"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes navigation, engines and research affecting travel. A universal slowest-escort rule and exact warp-speed formula are not established. Trade speed and combat movement can use different mechanics. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/5",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "building.engine",
+          "research.trade_engine",
+          "combat.frenzy"
+        ]
+      },
+      "source_record": {
+        "id": "battle-fleet-speed",
+        "category": "COMBAT",
+        "title": "Fleet March Speed & Warp Mechanics",
+        "summary": "Fleet movement speed depends on flagship engine level, hull types, and navigation research buffs.",
+        "details": "Fleet flight speeds on the galaxy map are determined by the slowest escort vessel in the formation.\nUpgrading Flagship Navigation components, investing in Personal Tech and utilizing Prince title assistance significantly accelerates transit and march response times.",
+        "badge": "Mobility",
+        "tags": [
+          "speed",
+          "warp",
+          "march",
+          "travel",
+          "vitesse"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_targeting_rules",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Target Priority & In-Flight Interception",
+      "aliases": [
+        "wiki codex targeting"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes fleet targeting and redirection during travel. Default nearest-target priority and current interception behavior are not established. Always follow applicable AOTA and Server #1130 rules. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/6",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.automation",
+          "combat.pvp_strategy"
+        ]
+      },
+      "source_record": {
+        "id": "battle-targeting-rules",
+        "category": "COMBAT",
+        "title": "Target Priority & In-Flight Interception",
+        "summary": "Fleets engage nearest threats by default but can dynamically intercept moving convoys and enemy marches.",
+        "details": "When marching across sectors, fleets can be redirected in real-time to intercept enemy targets or change flight trajectories before entering direct weapons engagement range.",
+        "badge": "Tactics",
+        "tags": [
+          "targeting",
+          "focus",
+          "priority",
+          "intercept",
+          "ciblage"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_rallies_deployment",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Military Rallies & Squadron Formations",
+      "aliases": [
+        "wiki codex rallies"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes coordinated fleet deployment through rallies. Participation, cancellation, capacity and combat bonuses depend on the mode. Do not assume all participating fleets inherit every host statistic. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/7",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.rally",
+          "guild.cancel_rally",
+          "season.rally"
+        ]
+      },
+      "source_record": {
+        "id": "battle-rallies-deployment",
+        "category": "COMBAT",
+        "title": "Military Rallies & Squadron Formations",
+        "summary": "Alliance rallies assemble multiple player fleets under a rally leader to assault massive starports and fortresses.",
+        "details": "A military rally combines participant troop capacities into a single devastating armada. The rally leader's stats, flagship skills, and tactical command points apply to the entire aggregated battle group.",
+        "badge": "Warfare",
+        "tags": [
+          "rallies",
+          "squadron",
+          "war",
+          "co-op",
+          "gvg"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "gvg",
+          "label": "Open GvG Warfare Tool"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_strategic_retreat",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Strategic Retreat & Emergency Recall",
+      "aliases": [
+        "wiki codex retreat"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes fleet retreat and recall in certain contexts. War Frenzy and other restrictions may block recall. Retreat does not guarantee avoidance of damage or losses. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/8",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.home_logistics",
+          "combat.frenzy"
+        ]
+      },
+      "source_record": {
+        "id": "battle-strategic-retreat",
+        "category": "COMBAT",
+        "title": "Strategic Retreat & Emergency Recall",
+        "summary": "Disengage from hazardous encounters early to avoid catastrophic hull loss and save fleet repair costs.",
+        "details": "Issuing a retreat command allows your surviving fleet to break weapons lock and return to your Mother Ship. While minor damages will occur during retreat, you prevent total destruction of capital escorts.",
+        "badge": "Safety",
+        "tags": [
+          "retreat",
+          "cancel march",
+          "save fleet",
+          "fuite"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.battle_fog_radar",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Fog of War & Mother Ship Scanning Radar",
+      "aliases": [
+        "wiki codex radar"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes scouting, visibility and scanning radar. Exact range, unlock, fog-clearing effects and detection rules are not verified. Check current exploration and travel mechanics. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/9",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "explore.exploration_progress",
+          "explore.travel"
+        ]
+      },
+      "source_record": {
+        "id": "battle-fog-radar",
+        "category": "COMBAT",
+        "title": "Fog of War & Mother Ship Scanning Radar",
+        "summary": "Reconnaissance radar lifts sector fog, revealing hidden resource nodes, hostile convoys, and enemy bases.",
+        "details": "Unexplored galaxy zones remain shrouded in the Fog of War. Upgrading your Mother Ship Radar and deploying scout craft expands your situational awareness and detects inbound hostile attacks before they reach weapons range.",
+        "badge": "Recon",
+        "tags": [
+          "radar",
+          "scout",
+          "fog of war",
+          "vision",
+          "reconnaissance"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_founding_entry",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Founding, Applying & Joining an Alliance",
+      "aliases": [
+        "wiki codex alliance founding"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes founding, applying and joining, including historical founding requirements. The quoted Energy Core level and currency fee are not guaranteed current. In-game membership differs from AOTA Discord verification. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/10",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "guild.joining",
+          "guild.recruitment"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-founding-entry",
+        "category": "ALLIANCE",
+        "title": "Founding, Applying & Joining an Alliance",
+        "summary": "Requires Energy Core Level 8 and 2,000 Credits to found. Joining provides protection, daily gifts, and territory buffs.",
+        "details": "To create a Commerce Guild, your Mother Ship Energy Core must reach Level 8 and you must spend 2,000 Credits.\nPlayers can also browse the guild registry, filter by language or recruitment criteria, and cancel pending applications at any time.",
+        "badge": "Core Lvl 8",
+        "tags": [
+          "guild",
+          "create",
+          "credits",
+          "president",
+          "join"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_assists_vouchers",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Guild Help, Speedups & Daily Vouchers",
+      "aliases": [
+        "wiki codex guild help"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes member help reducing timers and earning vouchers. Its percentage, minimum timer reduction and Liaison-linked cap are not confirmed as universal current values. Check the actual assistance and reward conditions. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/11",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "economy.guild_earn",
+          "economy.guild_speed",
+          "guild.vouchers"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-assists-vouchers",
+        "category": "ALLIANCE",
+        "title": "Guild Help, Speedups & Daily Vouchers",
+        "summary": "Help guild members reduce construction and research times while earning Guild Vouchers up to the daily cap.",
+        "details": "Each guild help tap reduces remaining build or research duration by 1% (minimum 1 minute). Assisting guild mates rewards you with Guild Vouchers to spend in the Guild Shop, capped daily based on your Liaison Office level.",
+        "badge": "Daily Vouchers",
+        "tags": [
+          "help",
+          "speedup",
+          "vouchers",
+          "liaison office",
+          "entraide"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_roles_hierarchy",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — President & Officers Leadership Powers",
+      "aliases": [
+        "wiki codex alliance officers"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes in-game officer permissions, not AOTA governance. Current port-war declaration permissions are documented separately for Chairman and Executive Manager. AOTA elects its own leader separately from game roles. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/12",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "guild.recruitment",
+          "territory.declaration",
+          "guild.polls"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-roles-hierarchy",
+        "category": "ALLIANCE",
+        "title": "President & Officers Leadership Powers",
+        "summary": "Presidents and appointed officers manage war declarations, place map markers, adjust recruitment, and broadcast orders.",
+        "details": "The guild founder holds the President rank with supreme authority to appoint officers, initiate starport wars, coordinate Ascendancy ruin attacks, set diplomatic stances, and send guild-wide priority mail broadcasts.",
+        "badge": "Management",
+        "tags": [
+          "president",
+          "officer",
+          "permissions",
+          "kick",
+          "promote"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_tactical_markers",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Tactical Map Markers & Alliance Broadcasts",
+      "aliases": [
+        "wiki codex map markers"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes shared tactical markers and broadcasts. Exact placement permissions, visibility and interface controls may have changed. Check current guild logs and messages. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/13",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "guild.logs",
+          "social.mail"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-tactical-markers",
+        "category": "ALLIANCE",
+        "title": "Tactical Map Markers & Alliance Broadcasts",
+        "summary": "Guild leaders place color-coded map markers to guide members toward shared rally points and defense targets.",
+        "details": "Map markers allow instant navigation to strategic choke points, enemy starports, or resource veins. Members can tap on markers in the guild log to immediately focus their view on target coordinates.",
+        "badge": "Coordination",
+        "tags": [
+          "markers",
+          "map",
+          "broadcasts",
+          "tactics",
+          "coordination"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_shop_trading",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Alliance Shop Resource & Hero Exchange",
+      "aliases": [
+        "wiki codex alliance shop"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes exchanging alliance vouchers for resources and hero-related items. Available stock, limits, currency and price depend on the actual shop; the archive does not guarantee current offers. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/14",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "economy.guild_speed",
+          "economy.guild_crew",
+          "progression.guild_fragment_offer"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-shop-trading",
+        "category": "ALLIANCE",
+        "title": "Alliance Shop Resource & Hero Exchange",
+        "summary": "Spend earned Guild Vouchers on Champion fragments, speedups, and crew training manuals in the internal guild bazaar.",
+        "details": "The Guild Shop inventory refreshes periodically and allows players to convert active alliance participation vouchers into high-value progression items without spending premium credits.",
+        "badge": "Shop",
+        "tags": [
+          "shop",
+          "vouchers",
+          "champion fragments",
+          "manuals",
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_territory_ports",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Alliance Territory, Starports & Expansion",
+      "aliases": [
+        "wiki codex territory"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes territory, ports and expansion benefits. Benefits depend on ownership and port type; do not assume every territory grants universal combat-stat bonuses. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/15",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "territory.planet_benefits",
+          "territory.star_trade",
+          "territory.capacity"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-territory-ports",
+        "category": "ALLIANCE",
+        "title": "Alliance Territory, Starports & Expansion",
+        "summary": "Occupying starports expands the guild territory border, boosting combat attributes and merchant rewards within.",
+        "details": "Allied fleets stationed within the blue guild territory perimeter receive increased combat attack and defense attributes, and merchant trade expeditions passing through yield higher cargo profit dividends.",
+        "badge": "Territory",
+        "tags": [
+          "starport",
+          "fortress",
+          "territory",
+          "buffs",
+          "expansion"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_starport_siege",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Starport Sieges & War Declarations",
+      "aliases": [
+        "wiki codex port war"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes port wars and protected windows. Existing documentation distinguishes declaration authority and prerequisite Planet Port in the target system, with separate first-level Planet Port conditions. Observe local diplomatic rules. Check actual event and protection status. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/16",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "territory.declaration",
+          "territory.battle",
+          "territory.protection"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-starport-siege",
+        "category": "ALLIANCE",
+        "title": "Starport Sieges & War Declarations",
+        "summary": "Guilds must declare war and destroy defender garrisons to capture neutral and enemy-held starports.",
+        "details": "Declaring war on a starport initiates a countdown timer allowing alliance members to prepare rally strikes. Once the war window opens, coordinated attacks must break the port's defensive shield before capture.",
+        "badge": "Warfare",
+        "tags": [
+          "declare war",
+          "starport",
+          "siege",
+          "gvg",
+          "conquest"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "gvg",
+          "label": "Open GvG Warfare Tool"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_fortresses_garrisons",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Alliance Fortresses & Strategic Garrisons",
+      "aliases": [
+        "wiki codex garrisons"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes strategic defense and garrisons. Automatic reinforcement of all nearby allied bases is not established; garrison eligibility, leadership and defense effects depend on the mode. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/17",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "territory.garrison",
+          "warzone.garrison_leader",
+          "warzone.defensive"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-fortresses-garrisons",
+        "category": "ALLIANCE",
+        "title": "Alliance Fortresses & Strategic Garrisons",
+        "summary": "Construct fortress hubs to anchor borders, station defensive fleets, and project influence across dangerous sectors.",
+        "details": "Guild fortresses serve as defensive strongpoints. Members can garrison their strongest fleets inside to automatically reinforce adjacent allied bases under enemy siege.",
+        "badge": "Defense",
+        "tags": [
+          "fortress",
+          "garrison",
+          "defense",
+          "influence",
+          "forteresse"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_trade_defense",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Defending the Trade Route Guild Event",
+      "aliases": [
+        "wiki codex trade route event"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes team participation and cargo defense in trade-route events. Exact eligibility, reward tables and schedules must be checked in the current event. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/18",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "event.trade_route",
+          "event.trade_chests"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-trade-defense",
+        "category": "ALLIANCE",
+        "title": "Defending the Trade Route Guild Event",
+        "summary": "Co-op guild defense event: intercept incoming pirate waves to protect cargo ships and earn rare group loot.",
+        "details": "During the Defend the Trade Route event, pirate fleets attempt to raid guild merchant convoys. Alliance members must form interception patrols along the designated path to safeguard cargo delivery.",
+        "badge": "Event",
+        "tags": [
+          "alliance boss",
+          "trade route",
+          "rewards",
+          "co-op"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.alliance_technologies_tree",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Alliance Research: Development vs Military",
+      "aliases": [
+        "wiki codex alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes development and military research. Its 25 archived alliance research topics are not asserted to be the entire current tree. Check prerequisites, current costs and the applicable research branch. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/19",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "research.guild_duel",
+          "research.overview"
+        ]
+      },
+      "source_record": {
+        "id": "alliance-technologies-tree",
+        "category": "ALLIANCE",
+        "title": "Alliance Research: Development vs Military",
+        "summary": "Donate resources to collectively research 25 guild technologies across Development and Military branches.",
+        "details": "Alliance technologies unlock powerful collective bonuses: increasing max starport occupancy, expanding maximum rally fleet sizes, and boosting all members' hull and weapon attributes.",
+        "badge": "25 Techs",
+        "tags": [
+          "alliance research",
+          "tech tree",
+          "donations",
+          "buffs"
+        ],
+        "deepLink": {
+          "path": "/guides",
+          "tab": "technologies",
+          "label": "View Technology Trees"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_cargo_expeditions",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Merchant Expeditions & Cargo Capacity",
+      "aliases": [
+        "wiki codex cargo expeditions"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes merchant expeditions and cargo capacity. Compare actual payout, travel duration and attempts; longer distance does not establish a universal reward formula. Respect local trade protection rules. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/20",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "trading.shipping",
+          "trading.route_plan",
+          "trading.cargo"
+        ]
+      },
+      "source_record": {
+        "id": "trade-cargo-expeditions",
+        "category": "COMMERCE",
+        "title": "Merchant Expeditions & Cargo Capacity",
+        "summary": "Deploy cargo fleets to deliver trade shipments, earning Credits, Metals, and Water based on travel distance.",
+        "details": "Merchant expeditions are daily trade routes. Choosing longer routes or high-risk sectors increases profit yields but elevates the threat of hostile pirate interception.",
+        "badge": "Expeditions",
+        "tags": [
+          "cargo",
+          "distance",
+          "urgent orders",
+          "payload",
+          "fret"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_routes_security",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Trade Routes, Safety Zones & Smuggling",
+      "aliases": [
+        "wiki codex trade route safety"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical claims of complete safety or triple rewards are not guaranteed. Check actual route conditions. AOTA and Server #1130 prohibit attacks on trade deliveries, in Trader Guild Hubs and near Ascendancy Shrines. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/21",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "trading.route_plan",
+          "territory.star_trade"
+        ]
+      },
+      "source_record": {
+        "id": "trade-routes-security",
+        "category": "COMMERCE",
+        "title": "Trade Routes, Safety Zones & Smuggling",
+        "summary": "Safe sectors provide complete piracy immunity, whereas lawless outer rim systems offer triple rewards at high risk.",
+        "details": "Secured trade routes within alliance territory guarantee 100% safe deliveries. Venturing into outer rim trade corridors allows smuggling missions that multiply profits but expose convoys to real-time player ambushes.",
+        "badge": "Security",
+        "tags": [
+          "safety zones",
+          "routes",
+          "smuggling",
+          "escort",
+          "sécurité"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_piracy_vs_investment",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Allied Investment vs Hostile Interstellar Piracy",
+      "aliases": [
+        "wiki codex trade investment"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical commerce options. No fixed dividend or loot percentage is verified. AOTA and Server #1130 prohibit attacks on trade deliveries, in Trader Guild Hubs and near Ascendancy Shrines. Game mechanics do not override these rules. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/22",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "trading.shipping",
+          "trading.route_plan",
+          "territory.star_trade"
+        ]
+      },
+      "source_record": {
+        "id": "trade-piracy-vs-investment",
+        "category": "COMMERCE",
+        "title": "Allied Investment vs Hostile Interstellar Piracy",
+        "summary": "Invest in allied convoys to earn passive dividend cuts, or raid enemy merchant freighters for instant plunder.",
+        "details": "Players can choose between two commercial strategies:\n• Invest: Provide financial backing to allied convoys, receiving a safe percentage dividend upon delivery.\n• Piracy: Intercept and attack enemy convoys to loot up to 50% of their cargo value.",
+        "badge": "PVP & Co-op",
+        "tags": [
+          "pirate",
+          "steal",
+          "invest",
+          "dividends",
+          "allies"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_reputation_tiers",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — 5 Stages of Galactic Trade Reputation & Perks",
+      "aliases": [
+        "wiki codex trade reputation"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes five historical trade-reputation stages. Exact current labels, thresholds and rewards are not established. Reputation objectives and trader commissions are distinct. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/23",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "trading.reputation",
+          "account.missions"
+        ]
+      },
+      "source_record": {
+        "id": "trade-reputation-tiers",
+        "category": "COMMERCE",
+        "title": "5 Stages of Galactic Trade Reputation & Perks",
+        "summary": "Progress from Local Merchant to Galactic Legend to unlock elite trade ships, lower market taxes, and prestige perks.",
+        "details": "Completing merchant orders awards Trade Reputation points across 5 distinct tiers. Higher reputation unlocks special trade contracts, reduces transaction fees, and grants exclusive decorative fleet cosmetics.",
+        "badge": "5 Ranks",
+        "tags": [
+          "reputation",
+          "perks",
+          "trading rank",
+          "discounts"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_convoy_interception",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Intercepting Merchant Convoys & Plunder Rules",
+      "aliases": [
+        "wiki codex convoy rules"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki discusses historical convoy mechanics; current conditions and loot quantities are not established. AOTA and Server #1130 prohibit attacks on trade deliveries, in Trader Guild Hubs and near Ascendancy Shrines. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/24",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "combat.frenzy",
+          "trading.route_plan"
+        ]
+      },
+      "source_record": {
+        "id": "trade-convoy-interception",
+        "category": "COMMERCE",
+        "title": "Intercepting Merchant Convoys & Plunder Rules",
+        "summary": "Time your intercept vector to ambush cargo freighters in neutral space before they reach planetary safe harbors.",
+        "details": "Merchant ships have reduced hull defenses but travel along fixed lanes. Intercepting them requires precision navigation to strike before escort fleets or guild reinforcements can arrive on scene.",
+        "badge": "Plunder",
+        "tags": [
+          "interception",
+          "plunder",
+          "loot",
+          "bounty",
+          "butin"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_guild_tariffs",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Commercial Tariffs & Guild Dividend Redistribution",
+      "aliases": [
+        "wiki codex trade tariffs"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical commercial taxes and guild dividends. A universal automatic tax on all transactions, a specific rate or distribution formula is not confirmed. Distinguish current port income from historical tariff claims. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/25",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "territory.star_trade",
+          "daily.port"
+        ]
+      },
+      "source_record": {
+        "id": "trade-guild-tariffs",
+        "category": "COMMERCE",
+        "title": "Commercial Tariffs & Guild Dividend Redistribution",
+        "summary": "Guilds controlling trade starports collect automated tax tariffs on all transactions conducted within their space.",
+        "details": "A portion of all market trades and expedition profits completed inside a guild's territory is deposited into the guild treasury as tariff revenue, funding alliance technology research and war supplies.",
+        "badge": "Tax Revenue",
+        "tags": [
+          "tax",
+          "tariffs",
+          "dividends",
+          "alliance income",
+          "taxes"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_transport_optimization",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Freighter Speed & Trade Logistics Optimization",
+      "aliases": [
+        "wiki codex freighter logistics"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Cargo-capacity and travel-speed upgrades are distinct. Compare actual capacity, route duration and reward; no universal linear relation to profit or time is verified. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/26",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "trading.cargo",
+          "research.trade_engine",
+          "research.cargo_stabilization"
+        ]
+      },
+      "source_record": {
+        "id": "trade-transport-optimization",
+        "category": "COMMERCE",
+        "title": "Freighter Speed & Trade Logistics Optimization",
+        "summary": "Equip upgraded cargo thrusters and research logistics tech to complete multiple expedition runs per day.",
+        "details": "Upgrading freighter hulls increases carrying capacity per run while reducing flight duration, maximizing your daily passive credit and material income.",
+        "badge": "Logistics",
+        "tags": [
+          "transport",
+          "capacity",
+          "freighter",
+          "speed",
+          "logistique"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.trade_wandering_merchants",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Wandering Merchants & Black Market Deals",
+      "aliases": [
+        "wiki codex wandering merchants"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical merchant offers. Merchant arrival, stock, price and refresh conditions are not guaranteed. Check the current shop and actual exchange requirements. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/27",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "economy.supply",
+          "trading.refresh"
+        ]
+      },
+      "source_record": {
+        "id": "trade-wandering-merchants",
+        "category": "COMMERCE",
+        "title": "Wandering Merchants & Black Market Deals",
+        "summary": "Ephemeral traders occasionally dock at your Mother Ship, offering discounted speedups and rare components.",
+        "details": "Wandering merchant visits are time-limited opportunities to barter surplus base resources for high-tier acceleration boosts, champion combat manuals, and rare starship blueprints.",
+        "badge": "Black Market",
+        "tags": [
+          "black market",
+          "special deals",
+          "rare items",
+          "négociations"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_pioneer_vs_heroic",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Crew System: Pioneers (Economy) vs Heroics (Combat)",
+      "aliases": [
+        "wiki codex crew roles"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki distinguishes Pioneers and Heroics, with roles for economy and combat. Its 51-member archived roster is not a current maximum. Check individual skills, assignment slots and scope. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/28",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "crew.types",
+          "crew.assignment",
+          "crew.slots"
+        ]
+      },
+      "source_record": {
+        "id": "crew-pioneer-vs-heroic",
+        "category": "CREW_NEXUS",
+        "title": "Crew System: Pioneers (Economy) vs Heroics (Combat)",
+        "summary": "Pioneers station in rooms to boost resource production; Heroics equip in the Computing Nexus to amplify fleet combat.",
+        "details": "Your 51 Mother Ship crew members are split into two essential categories:\n\n• Pioneers: Stationed in production facilities (Smelting, Hydroponics, Water Treatment, Engineering) to boost output and speed.\n• Heroics: Assigned as advisers in the Computing Nexus to enhance flagship weapon damage, armor, and combat survivability.",
+        "badge": "51 Members",
+        "tags": [
+          "pioneers",
+          "heroics",
+          "production",
+          "nexus",
+          "équipage"
+        ],
+        "deepLink": {
+          "path": "/champions",
+          "tab": "crew",
+          "label": "Open Crew Directory"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_production_facilities",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Mother Ship Facilities: Food, Metal, Water & Energy",
+      "aliases": [
+        "wiki codex crew production"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes production facilities and Pioneer assignment. Benefits depend on room, role and individual skills. No universal production multiplier or exponential growth formula is established. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/29",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "economy.farming",
+          "crew.assignment",
+          "building.energy_core"
+        ]
+      },
+      "source_record": {
+        "id": "crew-production-facilities",
+        "category": "CREW_NEXUS",
+        "title": "Mother Ship Facilities: Food, Metal, Water & Energy",
+        "summary": "Upgrade mother ship rooms and station optimal pioneer officers to accelerate base resource generation.",
+        "details": "Each facility on your Mother Ship features dedicated pioneer officer slots. Matching an officer's specialization (e.g. Metallurgy, Agri-Tech, Hydrology) unlocks exponential production output multipliers.",
+        "badge": "Economy",
+        "tags": [
+          "smelting",
+          "food",
+          "water",
+          "energy",
+          "installations"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_computing_nexus_stages",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Computing Nexus Stages & Calculation Power",
+      "aliases": [
+        "wiki codex nexus stages"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The source provides ten archived stages per combat style elsewhere in its Nexus data. These are historical tables, not a confirmed current maximum or exact adviser-slot unlock formula. Check current prerequisites and modules. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/30",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "crew.slots",
+          "crew.modules"
+        ]
+      },
+      "source_record": {
+        "id": "crew-computing-nexus-stages",
+        "category": "CREW_NEXUS",
+        "title": "Computing Nexus Stages & Calculation Power",
+        "summary": "Advance through 10 Nexus stages using Calculation Modules to unlock new hero slots and tactical computing power.",
+        "details": "The Computing Nexus operates as the tactical brain of your fleet. Upgrading Nexus stages expands your total Calculation Power limit, allowing higher-tier Heroic advisers to be stationed simultaneously.",
+        "badge": "10 Stages",
+        "tags": [
+          "nexus",
+          "echoes",
+          "comp mods",
+          "advisers",
+          "puissance"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "nexus",
+          "label": "Open Nexus Calculator"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_heroic_adviser_slots",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Heroic Advisers Allocation & Combat Passives",
+      "aliases": [
+        "wiki codex adviser slots"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes assigning Heroic advisers to combat-related positions. Effects are specific to skills and assignment scope; do not assume every adviser affects every fleet. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/31",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "crew.slots",
+          "crew.assignment"
+        ]
+      },
+      "source_record": {
+        "id": "crew-heroic-adviser-slots",
+        "category": "CREW_NEXUS",
+        "title": "Heroic Advisers Allocation & Combat Passives",
+        "summary": "Station heroic officers in Nexus slots to activate fleet-wide attack, defense, and specialized weapon buffs.",
+        "details": "Heroic officers provide passive tactical bonuses that affect all deployed combat ships. Combining compatible adviser talents creates powerful combat synergies for Kinetic, Beam, or Ion setups.",
+        "badge": "Combat Buffs",
+        "tags": [
+          "advisers",
+          "nexus slots",
+          "tactical buffs",
+          "conseillers"
+        ],
+        "deepLink": {
+          "path": "/champions",
+          "tab": "crew",
+          "label": "Open Crew Directory"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_training_manuals",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Training Manuals & Crew Star Promotions",
+      "aliases": [
+        "wiki codex crew promotion"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical manuals and duplicate-based promotion. Exact crew promotion ingredients, quantities and present availability are not verified. Do not equate crew materials with Champion Training Manuals. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/32",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "crew.modules",
+          "crew.recruit"
+        ]
+      },
+      "source_record": {
+        "id": "crew-training-manuals",
+        "category": "CREW_NEXUS",
+        "title": "Training Manuals & Crew Star Promotions",
+        "summary": "Use training manuals and duplicates to promote crew star levels, drastically increasing their passive efficiency.",
+        "details": "Promoting a crew member's star rating enhances both their primary stationing talent and their overall contribution score, raising your Mother Ship efficiency across all sectors.",
+        "badge": "XP & Stars",
+        "tags": [
+          "training",
+          "manuals",
+          "level up",
+          "star promotion",
+          "entraînement"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_passive_talents_synergy",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Facility Passive Resonance & Overclocking",
+      "aliases": [
+        "wiki codex crew talents"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical facility talent combinations. Individual skill scope, stacking and activation conditions require confirmation; no universal synergy or overclock multiplier is established. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/33",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "crew.assignment",
+          "crew.types"
+        ]
+      },
+      "source_record": {
+        "id": "crew-passive-talents-synergy",
+        "category": "CREW_NEXUS",
+        "title": "Facility Passive Resonance & Overclocking",
+        "summary": "Synergize unique officer passives (Hyperforge, Primordial Bloom, Overclock) to trigger massive speed boosts.",
+        "details": "Unique officer talents trigger special secondary effects: instant building speed boosts, bonus metal output during refining, and reduced training module costs for combat escorts.",
+        "badge": "Overclock",
+        "tags": [
+          "passives",
+          "hyperforge",
+          "overclock",
+          "resonance",
+          "talents"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.crew_cabin_capacity",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Crew Cabin Capacity & Mother Ship Habitability",
+      "aliases": [
+        "wiki codex crew cabin"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki claims capacity-related effects, but existing Crew Cabin documentation describes a construction-time reduction in seconds. Crew adviser slots are a separate mechanic. Do not infer a cabin capacity formula or 51-slot maximum. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/34",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "building.crew_cabins",
+          "crew.slots"
+        ]
+      },
+      "source_record": {
+        "id": "crew-cabin-capacity",
+        "category": "CREW_NEXUS",
+        "title": "Crew Cabin Capacity & Mother Ship Habitability",
+        "summary": "Upgrade crew cabins to expand maximum active crew capacity and support high-level facility operations.",
+        "details": "Each crew member requires dedicated cabin space. Upgrading your Crew Quarters is a prerequisite to stationing all 51 members and unlocking your base's full economic and military potential.",
+        "badge": "Cabins",
+        "tags": [
+          "cabins",
+          "capacity",
+          "housing",
+          "lodging",
+          "cabines"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "build-time",
+          "label": "Open Build Time Calculator"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.base_energy_core_priority",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Energy Core Upgrades & Facility Unlock Gates",
+      "aliases": [
+        "wiki codex energy core"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes Energy Core facility gates. Historical founding requirements are not verified; existing documentation describes later progression with Fusion and a fourth queue at level 33. Check the current level cap and facility prerequisites. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/35",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "building.energy_core",
+          "building.fourth_queue",
+          "progression.level_cap"
+        ]
+      },
+      "source_record": {
+        "id": "base-energy-core-priority",
+        "category": "BASE_DEVELOPMENT",
+        "title": "Energy Core Upgrades & Facility Unlock Gates",
+        "summary": "The Energy Core is the master facility governing your maximum building levels, fleet slots, and tech access.",
+        "details": "Upgrading the Energy Core unlocks higher facility tiers, expands deployable fleet queues, and enables guild creation at Level 8. It should always remain your primary base development priority.",
+        "badge": "Core Priority",
+        "tags": [
+          "core",
+          "reactor",
+          "cap",
+          "formations",
+          "cœur"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "build-time",
+          "label": "Open Build Time Calculator"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.base_construction_speedups",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Construction Speed Formulas & Speedup Buffs",
+      "aliases": [
+        "wiki codex construction speed"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes a historical reciprocal speed formula. Its exact formula and temporary buff values are not verified. Distinguish speed bonuses, percentage time reductions and the flat seconds deducted by Crew Cabins. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/36",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "research.speed",
+          "building.crew_cabins"
+        ]
+      },
+      "source_record": {
+        "id": "base-construction-speedups",
+        "category": "BASE_DEVELOPMENT",
+        "title": "Construction Speed Formulas & Speedup Buffs",
+        "summary": "Stack percentage build buffs (Liaison Office, Prince Title, Guild Help) to drastically shorten upgrade durations.",
+        "details": "Construction duration follows the formula: Effective Time = Base Time / (1 + Sum of Speed Bonuses%). Activating the Prince Assistance buff (+10% for 24h) before starting major upgrades yields massive time savings.",
+        "badge": "Formulas",
+        "tags": [
+          "build speed",
+          "formulas",
+          "prince title",
+          "speedup",
+          "vitesse"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "build-time",
+          "label": "Open Build Time Calculator"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.base_shipyards_production",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Shipyards & Combat Craft Production Lines",
+      "aliases": [
+        "wiki codex shipyard production"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki Codex describes T1 to T3, an incomplete historical overview. Existing and other export records include higher tiers through T7. Unlock research, shipyard capacity and per-craft production costs are distinct. Check current prerequisites. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/37",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "research.shipyard_tech",
+          "research.t7"
+        ]
+      },
+      "source_record": {
+        "id": "base-shipyards-production",
+        "category": "BASE_DEVELOPMENT",
+        "title": "Shipyards & Combat Craft Production Lines",
+        "summary": "Build and modify T1, T2, and T3 combat craft across Kinetic, Beam, and Ion variants to reinforce capital fleets.",
+        "details": "Shipyards construct your escort combat craft. Upgrading shipyards unlocks higher ship tiers (T2, T3) and specialized variant chassis offering distinct tactical range and evasion bonuses.",
+        "badge": "Hangar Craft",
+        "tags": [
+          "shipyards",
+          "production",
+          "craft",
+          "t1 t2 t3",
+          "chantiers"
+        ],
+        "deepLink": {
+          "path": "/tools",
+          "tab": "combat-craft",
+          "label": "Open Combat Craft Tool"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.base_warehouse_protection",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Warehouse Safe Capacity & Plunder Immunity",
+      "aliases": [
+        "wiki codex warehouse safety"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical protected storage. Universal plunder immunity is not established; production-room storage capacity differs from protected inventory. Check actual client protection conditions. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/38",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "economy.farming",
+          "economy.inventory"
+        ]
+      },
+      "source_record": {
+        "id": "base-warehouse-protection",
+        "category": "BASE_DEVELOPMENT",
+        "title": "Warehouse Safe Capacity & Plunder Immunity",
+        "summary": "Upgraded warehouses protect stored Metal, Food, and Water from being stolen during enemy siege attacks.",
+        "details": "Resources below your Warehouse Safe Capacity threshold are 100% immune to enemy looting. Maintain your warehouse level on par with your Energy Core to avoid losing valuable stockpiles upon defeat.",
+        "badge": "Vault Safety",
+        "tags": [
+          "warehouse",
+          "vault",
+          "plunder protection",
+          "entrepôt"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.base_research_laboratory",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Research Lab & Personal Tech Priorities",
+      "aliases": [
+        "wiki codex research laboratory"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The export lists 17 personal research topics, not a complete current tree. Existing research documentation includes a substantially larger tree and further branches. No single research priority is optimal for every player or game version. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/39",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "research.overview"
+        ]
+      },
+      "source_record": {
+        "id": "base-research-laboratory",
+        "category": "BASE_DEVELOPMENT",
+        "title": "Research Lab & Personal Tech Priorities",
+        "summary": "Progress through 17 personal battle technologies across 6 tiers to scale fleet strength and command power.",
+        "details": "The Research Lab unlocks permanent personal attribute upgrades. Prioritize Fleet Capacity and Shipyard Speed in early progression, before focusing on specialized Kinetic, Beam, and Ion branch masteries.",
+        "badge": "Tech Lab",
+        "tags": [
+          "lab",
+          "research",
+          "personal tech",
+          "priorities",
+          "laboratoire"
+        ],
+        "deepLink": {
+          "path": "/guides",
+          "tab": "technologies",
+          "label": "View Technology Trees"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.prog_ascendancy_shrines",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Ascendancy Shrines, Relics & Galactic Ruin Raids",
+      "aliases": [
+        "wiki codex ascendancy shrines"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes shrine exploration and rewards. Blueprint or item rewards can vary; no guaranteed drop is established. AOTA and Server #1130 prohibit attacks near Ascendancy Shrines. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/40",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "explore.shrine_loot",
+          "explore.shrine_modules"
+        ]
+      },
+      "source_record": {
+        "id": "prog-ascendancy-shrines",
+        "category": "PROGRESSION",
+        "title": "Ascendancy Shrines, Relics & Galactic Ruin Raids",
+        "summary": "Raid ancient Ascendancy shrines across the star map to recover rare blueprints and primal technology relics.",
+        "details": "Ascendancy Shrines are protected by elite robotic defenders and primary radiation shields. Defeating guardian fleets awards high-tier flagship blueprints and calculation module upgrades.",
+        "badge": "Ruins & Shrines",
+        "tags": [
+          "ascendancy",
+          "shrines",
+          "relics",
+          "pve raids",
+          "sanctuaires"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.prog_resource_gathering",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Resource Nodes, Depletion Rates & Surveying",
+      "aliases": [
+        "wiki codex resource gathering"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes historical mining and surveying. Exact depletion, respawn or completion-bonus formulas are not verified; planetary survey achievements and mining are different activities. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/41",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "economy.farming",
+          "explore.planet_survey"
+        ]
+      },
+      "source_record": {
+        "id": "prog-resource-gathering",
+        "category": "PROGRESSION",
+        "title": "Resource Nodes, Depletion Rates & Surveying",
+        "summary": "Deploy gathering fleets to planetary resource nodes; higher-tier nodes harvest faster and hold richer stockpiles.",
+        "details": "Gathering speed scales with your Pioneer crew bonuses and personal logistics research. Fully depleting a resource node grants a completion bonus and allows a fresh node to spawn in the system.",
+        "badge": "Mining & Survey",
+        "tags": [
+          "mining",
+          "nodes",
+          "depletion",
+          "surveying",
+          "récolte"
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.codex.prog_seasonal_events",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Seasonal Event Cycles & Milestone Tier Rewards",
+      "aliases": [
+        "wiki codex seasonal events"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes seasonal events and milestones. Historical event names, cycles and rewards do not establish future schedules or current eligibility. Consult current announcements and event calendar. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/42",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "event.blackout",
+          "event.kaboom",
+          "event.arms"
+        ]
+      },
+      "source_record": {
+        "id": "prog-seasonal-events",
+        "category": "PROGRESSION",
+        "title": "Seasonal Event Cycles & Milestone Tier Rewards",
+        "summary": "Participate in rotating events (Operation Blackout, Kaboom, Arms Race) to earn exclusive champions and skins.",
+        "details": "Galactic events run on predictable calendar cycles. Completing milestone missions in coordinated guild windows maximizes reward yields including Legendary hero shards and exclusive flagship blueprints.",
+        "badge": "Event Cycles",
+        "tags": [
+          "events",
+          "blackout",
+          "kaboom",
+          "milestones",
+          "événements"
+        ],
+        "deepLink": {
+          "path": "/events",
+          "label": "View Event Guides"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.prog_daily_weekly_rhythm",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Daily Checklist, Maintenance Cycles & Progression",
+      "aliases": [
+        "wiki codex daily checklist"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki recommends collecting earned rewards, trade, research, construction and AP use. Its fixed daily guild-help target is not guaranteed. Adapt the checklist to actual event windows and current limits. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/43",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "daily.routine",
+          "economy.guild_earn"
+        ]
+      },
+      "source_record": {
+        "id": "prog-daily-weekly-rhythm",
+        "category": "PROGRESSION",
+        "title": "Daily Checklist, Maintenance Cycles & Progression",
+        "summary": "Optimize your daily routine: claim trade dividends, max guild help vouchers, clear daily tasks, and reset expeditions.",
+        "details": "Consistent progression relies on completing daily checklists: collecting free daily shop crates, capping 20 guild help assists, running merchant shipments, and utilizing free stamina on resource sweeps.",
+        "badge": "Checklist",
+        "tags": [
+          "daily tasks",
+          "weekly",
+          "resets",
+          "rhythm",
+          "quotidien"
+        ],
+        "deepLink": {
+          "path": "/daily-tasks",
+          "label": "View Daily Tasks"
+        }
+      }
+    },
+    {
+      "id": "fgfwiki.codex.prog_cross_server_war",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki codex — Inter-Server Warfare, Migration & Realm Laws",
+      "aliases": [
+        "wiki codex cross server migration"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "The Wiki describes inter-server progression and migration. Existing records document eligibility, event windows and historical season restrictions; unrestricted migration or transfers from Season 1 to Season 2 are not established. Check current event rules. Historical reference, possibly from an earlier game version. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/codex.json",
+        "record_path": "/topics/44",
+        "scope": "Historical source; not live-verified on Server #1130; does not supersede existing verified records or local rules.",
+        "compared_existing_records": [
+          "migration.eligibility",
+          "migration.season_restriction",
+          "event.dominion_s2"
+        ]
+      },
+      "source_record": {
+        "id": "prog-cross-server-war",
+        "category": "PROGRESSION",
+        "title": "Inter-Server Warfare, Migration & Realm Laws",
+        "summary": "Compete in cross-server Dominion Warzones and migrate your Mother Ship to new servers between competitive seasons.",
+        "details": "Seasonal kingdom migration allows players and guilds to relocate to new realms. Safe resource caps and level conditions apply, ensuring competitive balance across galaxy server clusters.",
+        "badge": "Migration & War",
+        "tags": [
+          "cross server",
+          "migration",
+          "season war",
+          "realm laws",
+          "guerre"
+        ]
+      }
+    }
+  ]
+}
