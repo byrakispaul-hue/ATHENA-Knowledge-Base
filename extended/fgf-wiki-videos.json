@@ -1,0 +1,709 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-videos",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical video metadata directory; no content or link availability validation. No video content used as gameplay evidence.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "directory": {
+      "title": "Mirandus Plays — archived FGF video directory",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/README.md"
+    },
+    "fgf_wiki": {
+      "title": "FGF Wiki — HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "events": {
+      "title": "Events and challenges — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/events.md"
+    },
+    "guild-war": {
+      "title": "Guild and server-versus-server battles — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/guild-war.md"
+    },
+    "arena": {
+      "title": "Valor Arena and PvP — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/arena.md"
+    },
+    "territory": {
+      "title": "Territory, planets and exploration — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/territory.md"
+    },
+    "champions": {
+      "title": "Champions, crew and recruitment — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/champions.md"
+    },
+    "equipment": {
+      "title": "Components, weapons and flagships — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/equipment.md"
+    },
+    "development": {
+      "title": "Building, resources and progression — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/development.md"
+    },
+    "season": {
+      "title": "Season 2 and migration — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/season.md"
+    },
+    "gameplay": {
+      "title": "Gameplay, missions and tips — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/gameplay.md"
+    },
+    "updates": {
+      "title": "Updates, previews and community — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/updates.md"
+    },
+    "general": {
+      "title": "Other FGF-era community videos — Mirandus Plays video list",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/videos/general.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.videos.directory",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Mirandus Plays directory",
+      "aliases": [
+        "wiki videos",
+        "wiki video directory",
+        "wiki videos catalog"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "directory",
+        "fgf_wiki"
+      ],
+      "detail": "Archived catalog contains 747 creator video entries, of which 206 are candidate FGF videos by title and archive context. Topics: events, guild/server wars, arena/PvP, territory, champions, equipment, development, season/migration, gameplay, updates and general community videos. Use Sources to open the organized lists with original dates and YouTube links. Other games, ambiguous titles and 38 entries marked deleted are excluded from FGF recommendations. Historical metadata only; availability and contents are not verified. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "total_entries": 747,
+        "fgf_candidates": 206,
+        "excluded": {
+          "deleted_as_archived": 38,
+          "other_or_unconfirmed_game": 501,
+          "ambiguous_fgf_era_title": 2
+        },
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.events",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Events and challenges",
+      "aliases": [
+        "wiki videos events",
+        "wiki video events",
+        "wiki videos shadowfront",
+        "wiki videos trade route defense",
+        "wiki videos calamity",
+        "wiki videos kaboom"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "events",
+        "fgf_wiki"
+      ],
+      "detail": "27 candidate videos selected by title and archive context. Examples: YOU WON'T BELIEVE A MAXIMUM-LEVEL DEFEND THE TRADE ROUTE EVENT! LEVEL 30! (2026-12-13); FOUNDATION GALACTIC FRONTIER SHADOWFRONT VERSUS 2 GUILDS FROM THE SAME SERVER! IS THIS FAIR? (2026-12-12). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 27,
+        "ids": [
+          "kBZzOEAYggU",
+          "zVRgrfReHG8",
+          "uvTKUhhXnnY",
+          "wi08K_nza2E",
+          "PjdH-ugf668",
+          "CyPwEx22SJI",
+          "7gtK0SEl9O8",
+          "HEmj_8Cjz_Q",
+          "5j3mVC9OB3M",
+          "WOzsQ8PGxqA",
+          "2uWkd7AN59o",
+          "OHvTdxsuyso",
+          "0q1R66N6DLQ",
+          "4_ASsnJYZe8",
+          "WFbhJfBkOAI",
+          "WAlW0Wci3So",
+          "aB-09Wl4RFk",
+          "COszeOuZfTE",
+          "sjZapUdcI5w",
+          "TwDNyeYOIPY",
+          "2524N4mQeJw",
+          "wpi6JoJQBi4",
+          "gR-jg7u0u-g",
+          "7qKgneMCpzY",
+          "RsYlDSQgR9U",
+          "8vYtf5OFE0E",
+          "AIFC7_MsdcM"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles",
+      "aliases": [
+        "wiki videos guild war",
+        "wiki video guild war",
+        "wiki videos gvg",
+        "wiki videos svs",
+        "wiki videos guild duel",
+        "wiki videos dominion warzone"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos selected by title and archive context. Examples: FOUNDATION GALACTIC FRONTIER PVP VERSUS SERVER 1050 GRIM! (2026-12-12); SERVER VERSUS SERVER WAR! 1026 VRS 1025! (2026-10-24). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 33,
+        "ids": [
+          "t3lrRjL8QHk",
+          "hylyIax7wWk",
+          "UQWX3_kigO4",
+          "_sihQ_GX-a4",
+          "E2lQb8ZBbG4",
+          "8MjrJC3K1uU",
+          "2WLXc2vFmtM",
+          "x_f1TfhSra4",
+          "6-tXs-AsGDw",
+          "dHTTWLlCeGw",
+          "oVtOm6ISp3U",
+          "0-agNUg7QR4",
+          "Z3oV5Cf7RrM",
+          "osYdUtgiFHY",
+          "5MflTOIJc50",
+          "6YnmEtj7nSA",
+          "PyPBexDODNg",
+          "oLo8BIzbpoM",
+          "S3AKkex_kEM",
+          "3E5ojaMuLRM",
+          "ypdd50qh2OM",
+          "q0xo-IoI88s",
+          "4cbyD1D1oF8",
+          "0ljjvmtF8Zs",
+          "0Qw_BJCZ55E",
+          "JSm5fRykswQ",
+          "DBD_kE4hZo4",
+          "KGKdwH-XWBY",
+          "YBSXs27QdMw",
+          "Awpn7rZSQKQ",
+          "6eSCOVwtGWc",
+          "zns3cs-EW-A",
+          "kfk6T4faQS4"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.arena",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Valor Arena and PvP",
+      "aliases": [
+        "wiki videos arena",
+        "wiki video arena",
+        "wiki videos valor arena",
+        "wiki videos pvp"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "arena",
+        "fgf_wiki"
+      ],
+      "detail": "23 candidate videos selected by title and archive context. Examples: FOUNDATION GALACTIC FRONTIER PVP VERSUS SERVER 1050 GRIM! (2026-12-12); FIRST PVP OF SEASON 2! FOUNDATION GALACTIC FRONTIER (2026-11-28). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 23,
+        "ids": [
+          "t3lrRjL8QHk",
+          "3hB9D72nuMM",
+          "Kw_hfZPD5GQ",
+          "uZhH9gen3QE",
+          "2WLXc2vFmtM",
+          "x_f1TfhSra4",
+          "vNLoKSlMm2M",
+          "Z3oV5Cf7RrM",
+          "osYdUtgiFHY",
+          "wh1FHtiRmGE",
+          "6YnmEtj7nSA",
+          "z3edFe1JBTc",
+          "q0xo-IoI88s",
+          "4cbyD1D1oF8",
+          "dRMIWaL0hdA",
+          "OIgmYYQt76E",
+          "yPGcFiSGwY8",
+          "DBD_kE4hZo4",
+          "F9oTxnKjTgI",
+          "DK393vrVXsw",
+          "YBSXs27QdMw",
+          "W-eeKOpXN_c",
+          "A32Ta5fwgRU"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.territory",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Territory, planets and exploration",
+      "aliases": [
+        "wiki videos territory",
+        "wiki video territory",
+        "wiki videos planet capture",
+        "wiki videos star capture",
+        "wiki videos exploration"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "territory",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos selected by title and archive context. Examples: AMAZING DOUBLE PLANET CAPTURE! FOUNDATION GALACTIC FRONTIER! (2026-11-16); YOU WONT BELIEVE THE REWARDS YOU GET FOR EXPLORING A LEVEL 8 AND 9 SYSTEM! (2026-11-11). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 20,
+        "ids": [
+          "VUnFF5YY-3A",
+          "BpnvmLrbA-Y",
+          "6KtEHXPiTHo",
+          "_SJfWcChSHg",
+          "HOkoDNk1d-U",
+          "9kIIKcyzGyw",
+          "nPP5RNPN1Ps",
+          "hwve6I8AHUA",
+          "DK393vrVXsw",
+          "lcBvnbqJYzQ",
+          "od1yVbRTfL8",
+          "C3hwLGofnG8",
+          "eFTWusD5NHY",
+          "tvJtPh4Vf-U",
+          "mZcgK8pwxtM",
+          "mJy5Cd_aheQ",
+          "EcGOwOjrjCQ",
+          "yQdN9HjkdwE",
+          "gAQ81GVDOTc",
+          "YPA2MlFRwtY"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.champions",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Champions, crew and recruitment",
+      "aliases": [
+        "wiki videos champions",
+        "wiki video champions",
+        "wiki videos crew",
+        "wiki videos recruitment",
+        "wiki videos heroes"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "champions",
+        "fgf_wiki"
+      ],
+      "detail": "17 candidate videos selected by title and archive context. Examples: HUGE 450 SHARD STARRY RECRUITMENT! LET'S PULL ALL THREE HEROES! (2026-11-14); Foundation Galactic Frontier TWO NEW HEROES! (2026-11-09). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 17,
+        "ids": [
+          "kHaP_Gt3fg4",
+          "gmjH_vd4i60",
+          "My9_9p513qI",
+          "KCvt-h99uv4",
+          "kUrg8DE37lc",
+          "wUubUJ4XwlU",
+          "e9ugU1xBcFU",
+          "33ibrQY4DeE",
+          "0djeuV32xMw",
+          "HTEv9-_QICU",
+          "JqOL0NoJ7WI",
+          "-PaWmyJJtMU",
+          "zxVvET61Qk8",
+          "7h4J5jL7Dso",
+          "_bVyMB1NTIM",
+          "SNrgLjMPlvE",
+          "nOvPuTDuduA"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.equipment",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Components, weapons and flagships",
+      "aliases": [
+        "wiki videos equipment",
+        "wiki video equipment",
+        "wiki videos flagships",
+        "wiki videos weapons",
+        "wiki videos components"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "equipment",
+        "fgf_wiki"
+      ],
+      "detail": "22 candidate videos selected by title and archive context. Examples: HOW TO GET A LOT OF PRISMATIC CORES! (2026-08-15); LET'S USE A RESONANT CATALYST DEVICE! (2026-08-12). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 22,
+        "ids": [
+          "9QKmAXK7JVQ",
+          "jr-A04DOVDA",
+          "RU90DvavXDc",
+          "tEWP245Ua1Y",
+          "rJnZzQJ9ukk",
+          "AmSjUqGhQMc",
+          "HVuvqDpk16Y",
+          "nbFTFon5Imo",
+          "xDn5XlMYIIE",
+          "929B3xCakP4",
+          "WOzsQ8PGxqA",
+          "_EnohZ-4arc",
+          "Mv4lbXNO8TU",
+          "fgqBddyBkNA",
+          "VDYedF86Nlc",
+          "HHJC7E3C8wE",
+          "xxxDFqruIp8",
+          "ZVacKLv93Lk",
+          "BH-Mma-QvOY",
+          "x88_VuSu7aU",
+          "PDuEkClCz6k",
+          "kO40kD2AKeo"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.development",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Building, resources and progression",
+      "aliases": [
+        "wiki videos development",
+        "wiki video development",
+        "wiki videos fusion seeds",
+        "wiki videos resources",
+        "wiki videos buildings"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "development",
+        "fgf_wiki"
+      ],
+      "detail": "18 candidate videos selected by title and archive context. Examples: THE ULTIMATE GUIDE TO GETTING FUSION SEEDS! (2026-08-29); LET’S BUILD THE FUSION SEED REFINERY! FOUNDATION GALACTIC FRONTIER! #mobilegaming #IOS #android (2026-08-25). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 18,
+        "ids": [
+          "8eS0HCPVkN4",
+          "Sbi5GUrOmpE",
+          "pxIBIjN0j70",
+          "V7I1ortMq-s",
+          "DH91vNfYbvg",
+          "bZQnOhtluMU",
+          "u9Kr_Y8JogQ",
+          "YTkLDNAoBMU",
+          "rqsCs9FEPtg",
+          "dHTTWLlCeGw",
+          "t4_1j8xlgwY",
+          "WAXYFJaH1Uw",
+          "zrzqUNuQNFk",
+          "15KTHLSzl5Y",
+          "UWC5U0NAOlY",
+          "IrzsEmpbyiA",
+          "eaydY7HqHJI",
+          "KxAC12id-64"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.season",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Season 2 and migration",
+      "aliases": [
+        "wiki videos season",
+        "wiki video season",
+        "wiki videos season 2",
+        "wiki videos migration"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "season",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos selected by title and archive context. Examples: SEASON 2 DROP ANNOUNCEMENT! DONT MISS OUT! (2026-12-20); FIRST TRADER PRINCE OF SEASON 2! HAS ANYTHING CHANGED? (2026-12-05). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 20,
+        "ids": [
+          "SRI8QoCQ-i0",
+          "0YF_vfWXzNQ",
+          "3hB9D72nuMM",
+          "L2XS1FsXBWM",
+          "6KtEHXPiTHo",
+          "CJXYwK7MTwg",
+          "W02kP7UYtH0",
+          "-9uSg9ClXS4",
+          "pkJGbmqqsQA",
+          "AlKeWYgcQ2g",
+          "Cw5Zfwnd-6g",
+          "XUtKdziLWOA",
+          "QTcIBc1gWTs",
+          "NVa4HhmZmaQ",
+          "Quv1r6ykebw",
+          "lUgZ8Cc4YSY",
+          "neHlpfqXP10",
+          "Zzzry4NnWcc",
+          "Ne5G7Uthfc4",
+          "ejvr_id1zRA"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips",
+      "aliases": [
+        "wiki videos gameplay",
+        "wiki video gameplay",
+        "wiki videos tips",
+        "wiki videos strikeback missions",
+        "wiki videos rallies"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos selected by title and archive context. Examples: FIRST TRADER PRINCE OF SEASON 2! HAS ANYTHING CHANGED? (2026-12-05); LETS PLAY STRIKEBACK MISSIONS! BORDER SAFE ROUTE 1 (2026-11-09). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 35,
+        "ids": [
+          "0YF_vfWXzNQ",
+          "urqqpulXkw4",
+          "-9uSg9ClXS4",
+          "6hSjhAM5HOE",
+          "oHXRzK5nstk",
+          "8eS0HCPVkN4",
+          "9QKmAXK7JVQ",
+          "tEWP245Ua1Y",
+          "dHTTWLlCeGw",
+          "2uWkd7AN59o",
+          "OHvTdxsuyso",
+          "Y8SsE7JzWQE",
+          "GF592yIu27w",
+          "kqHex2HpQqo",
+          "ZVacKLv93Lk",
+          "gR-jg7u0u-g",
+          "oLDIuCn0drE",
+          "BH-Mma-QvOY",
+          "gfaN3UsKBQ8",
+          "R30ec545pFA",
+          "UWC5U0NAOlY",
+          "K5nUFF1Ajd8",
+          "shgndQv-JwY",
+          "1Dj58GcJthQ",
+          "PDuEkClCz6k",
+          "8QeZln6Zkro",
+          "kO40kD2AKeo",
+          "nOvPuTDuduA",
+          "-oq7tjenBSA",
+          "gP3Mlv2FHWw",
+          "al54SPaAkVc",
+          "fGmVg76W6tM",
+          "ejvr_id1zRA",
+          "U5l1YxvTB-0",
+          "rtvpCBagDR0"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community",
+      "aliases": [
+        "wiki videos updates",
+        "wiki video updates",
+        "wiki videos roadmap",
+        "wiki videos patch notes"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos selected by title and archive context. Examples: Foundation Galactic Frontier CONTEST WINNERS ANNOUNCED! (2026-11-16); FOUNDATION GALACTIC FRONTIER CONTEST! ENTER TO WIN! (2026-11-07). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 43,
+        "ids": [
+          "om5ZD80s-1c",
+          "ouvBCOhU4xM",
+          "wi08K_nza2E",
+          "RG-dhI4rn64",
+          "jgoKIimShpQ",
+          "mvajvAQpHms",
+          "hEixo0zvXLM",
+          "3DA7NCO-G8o",
+          "AlKeWYgcQ2g",
+          "o65Njj5kqms",
+          "XUtKdziLWOA",
+          "QTcIBc1gWTs",
+          "yDh2xCpeuJs",
+          "DH91vNfYbvg",
+          "bZQnOhtluMU",
+          "Kw_hfZPD5GQ",
+          "rJnZzQJ9ukk",
+          "HVuvqDpk16Y",
+          "nbFTFon5Imo",
+          "929B3xCakP4",
+          "lUgZ8Cc4YSY",
+          "Bal5DMFhKKA",
+          "HEmj_8Cjz_Q",
+          "neHlpfqXP10",
+          "GWSIyWN1zms",
+          "KRiqdrRLGg8",
+          "_EnohZ-4arc",
+          "Mv4lbXNO8TU",
+          "QLhQ8ZTVagI",
+          "0q1R66N6DLQ",
+          "4_ASsnJYZe8",
+          "DTEXy6Hsi3I",
+          "ypdd50qh2OM",
+          "M_nlEDaC-_E",
+          "WFbhJfBkOAI",
+          "EJSEfs0mBIA",
+          "t4_1j8xlgwY",
+          "bAJfEW8eB6s",
+          "JzCIeZtBsqg",
+          "mp1YUuChWU8",
+          "wpi6JoJQBi4",
+          "oPU33B1mexM",
+          "KkZ5_tNAqzE"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.general",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Other FGF-era community videos",
+      "aliases": [
+        "wiki videos general",
+        "wiki video general"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "general",
+        "fgf_wiki"
+      ],
+      "detail": "1 candidate videos selected by title and archive context. Examples: Foundation Galactic Frontier Is The Black Card Membership Worth it? (2025-10-26). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 1,
+        "ids": [
+          "wROTSA1mB5g"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked"
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    }
+  ]
+}
