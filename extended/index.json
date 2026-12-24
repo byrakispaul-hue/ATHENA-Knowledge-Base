@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.43.0",
+  "catalog_version": "0.44.0",
   "updated_at": "2026-12-24",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -5746,6 +5746,13 @@
       "id": "fgf-wiki-codex",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-codex.json",
       "topic": "FGF Wiki historical Galactic Codex topics",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-guides",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-guides.json",
+      "topic": "FGF Wiki historical strategy guides",
       "entities": [],
       "rules": []
     }
