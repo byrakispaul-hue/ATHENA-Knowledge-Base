@@ -60,9 +60,10 @@ const hash=v=>{let h=2166136261;for(let i=0;i<v.length;i++){h^=v.charCodeAt(i);h
  const map=names.get(q)||new Map();map.set(d.id+"|"+r.id,e);names.set(q,map);}
  }}
  for(const [k,v] of names){if(v.size===1)add(mask(k),{...v.values().next().value,alias:k,canonical:k});}
+ const recommendations=require('./add-video-recommendations.cjs')(shards,sources);
  const meta={stale_reviewed_records:curated.records.length-reviewed.size,schema:"athena-smart-index-3",dataset_count:manifest.datasets.length,record_count:ids.size,answer_records:ready.size+linksOnly.size,complete_short_summaries:ready.size,excerpt_summaries:linksOnly.size,reference_only_records:0,reviewed_records:reviewed.size,ambiguous_aliases:[...names.values()].filter(v=>v.size>1).length,shards:N,exact_keys:shards.reduce((a,s)=>a+Object.keys(s.items).length,0)};
  for(const s of shards){const str=JSON.stringify(s);if(str.length>74000)throw Error("Shard too large "+s.shard+" "+str.length);}
- return {shards,meta};
+ return {shards,meta,recommendations};
 }
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p)),parse=p=>JSON.parse(read(p));
 const manifest=parse('extended/index.json'),curated=parse('extended/smart-index-v1.json'),sources={},shas={};
@@ -79,4 +80,4 @@ for(const q of ['zzzz unknown random question 9273','record not.a.real.id','what
 const dir=path.join(root,'extended/smart-index-v3');fs.mkdirSync(dir,{recursive:true});
 for(let i=0;i<out.shards.length;i++)fs.writeFileSync(path.join(dir,(i+1)+'.json'),JSON.stringify(out.shards[i])+'\n');
 fs.writeFileSync(path.join(dir,'manifest.json'),JSON.stringify(out.meta,null,2)+'\n');
-console.log(JSON.stringify({checks,transportChecks,...out.meta},null,2));
+console.log(JSON.stringify({checks,transportChecks,...out.meta,recommendations:out.recommendations},null,2));
