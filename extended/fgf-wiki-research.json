@@ -1,0 +1,1470 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-research",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical public FGF Wiki source references. No live verification or AOTA/SOL governance.",
+  "verification_labels": {
+    "community_unverified": "Community archive evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.research.personal.pr_hull",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Hull Modification",
+      "aliases": [
+        "personal research Hull Modification",
+        "Hull Modification personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Hull Modification. Effect: Max HP of all ships. Increases Max HP of all combat vessels in your fleet. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-hull",
+        "num": 1,
+        "category": "GENERAL",
+        "name": "Hull Modification",
+        "effect": "Max HP of all ships",
+        "description": "Increases Max HP of all combat vessels in your fleet.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_firepower",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Firepower Boost",
+      "aliases": [
+        "personal research Firepower Boost",
+        "Firepower Boost personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Firepower Boost. Effect: Attack of all ships. Increases Attack firepower of all ships in your fleet. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-firepower",
+        "num": 2,
+        "category": "GENERAL",
+        "name": "Firepower Boost",
+        "effect": "Attack of all ships",
+        "description": "Increases Attack firepower of all ships in your fleet.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_armor",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Armor Reinforcement",
+      "aliases": [
+        "personal research Armor Reinforcement",
+        "Armor Reinforcement personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Armor Reinforcement. Effect: Defense of all ships. Increases Defense of all ships in your fleet. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-armor",
+        "num": 3,
+        "category": "GENERAL",
+        "name": "Armor Reinforcement",
+        "effect": "Defense of all ships",
+        "description": "Increases Defense of all ships in your fleet.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_intelligence",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Intelligence Upgrade",
+      "aliases": [
+        "personal research Intelligence Upgrade",
+        "Intelligence Upgrade personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Intelligence Upgrade. Effect: Intelligence of all ships. Increases Intelligence attribute of all ships in your fleet. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-intelligence",
+        "num": 4,
+        "category": "GENERAL",
+        "name": "Intelligence Upgrade",
+        "effect": "Intelligence of all ships",
+        "description": "Increases Intelligence attribute of all ships in your fleet.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_kinetic_power",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Kinetic Power",
+      "aliases": [
+        "personal research Kinetic Power",
+        "Kinetic Power personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Kinetic Power. Effect: Kinetic Ships Attack. Increases Attack of all Kinetic combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-kinetic-power",
+        "num": 5,
+        "category": "KINETIC",
+        "name": "Kinetic Power",
+        "effect": "Kinetic Ships Attack",
+        "description": "Increases Attack of all Kinetic combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_kinetic_armor",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Kinetic Armor",
+      "aliases": [
+        "personal research Kinetic Armor",
+        "Kinetic Armor personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Kinetic Armor. Effect: Kinetic Ships Defense. Increases Defense of all Kinetic combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-kinetic-armor",
+        "num": 6,
+        "category": "KINETIC",
+        "name": "Kinetic Armor",
+        "effect": "Kinetic Ships Defense",
+        "description": "Increases Defense of all Kinetic combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_kinetic_int",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Kinetic Intelligence",
+      "aliases": [
+        "personal research Kinetic Intelligence",
+        "Kinetic Intelligence personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Kinetic Intelligence. Effect: Kinetic Ships Intelligence. Increases Intelligence of all Kinetic combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-kinetic-int",
+        "num": 7,
+        "category": "KINETIC",
+        "name": "Kinetic Intelligence",
+        "effect": "Kinetic Ships Intelligence",
+        "description": "Increases Intelligence of all Kinetic combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_beam_power",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Beam Power",
+      "aliases": [
+        "personal research Beam Power",
+        "Beam Power personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Beam Power. Effect: Beam Ships Attack. Increases Attack of all Beam combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-beam-power",
+        "num": 8,
+        "category": "BEAM",
+        "name": "Beam Power",
+        "effect": "Beam Ships Attack",
+        "description": "Increases Attack of all Beam combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_beam_armor",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Beam Armor",
+      "aliases": [
+        "personal research Beam Armor",
+        "Beam Armor personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Beam Armor. Effect: Beam Ships Defense. Increases Defense of all Beam combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-beam-armor",
+        "num": 9,
+        "category": "BEAM",
+        "name": "Beam Armor",
+        "effect": "Beam Ships Defense",
+        "description": "Increases Defense of all Beam combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_beam_int",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Beam Intelligence",
+      "aliases": [
+        "personal research Beam Intelligence",
+        "Beam Intelligence personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Beam Intelligence. Effect: Beam Ships Intelligence. Increases Intelligence of all Beam combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-beam-int",
+        "num": 10,
+        "category": "BEAM",
+        "name": "Beam Intelligence",
+        "effect": "Beam Ships Intelligence",
+        "description": "Increases Intelligence of all Beam combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_ion_power",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Ion Power",
+      "aliases": [
+        "personal research Ion Power",
+        "Ion Power personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Ion Power. Effect: Ion Ships Attack. Increases Attack of all Ion combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/10",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-ion-power",
+        "num": 11,
+        "category": "ION",
+        "name": "Ion Power",
+        "effect": "Ion Ships Attack",
+        "description": "Increases Attack of all Ion combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_ion_armor",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Ion Armor",
+      "aliases": [
+        "personal research Ion Armor",
+        "Ion Armor personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Ion Armor. Effect: Ion Ships Defense. Increases Defense of all Ion combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/11",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-ion-armor",
+        "num": 12,
+        "category": "ION",
+        "name": "Ion Armor",
+        "effect": "Ion Ships Defense",
+        "description": "Increases Defense of all Ion combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_ion_int",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Ion Intelligence",
+      "aliases": [
+        "personal research Ion Intelligence",
+        "Ion Intelligence personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Ion Intelligence. Effect: Ion Ships Intelligence. Increases Intelligence of all Ion combat vessels. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/12",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-ion-int",
+        "num": 13,
+        "category": "ION",
+        "name": "Ion Intelligence",
+        "effect": "Ion Ships Intelligence",
+        "description": "Increases Intelligence of all Ion combat vessels.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_sy_kinetic",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Kinetic Shipyard Modification",
+      "aliases": [
+        "personal research Kinetic Shipyard Modification",
+        "Kinetic Shipyard Modification personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Kinetic Shipyard Modification. Effect: Kinetic Craft Manufacturing Speed. Increases manufacturing speed of Kinetic combat craft in shipyards. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/13",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-sy-kinetic",
+        "num": 14,
+        "category": "SHIPYARD",
+        "name": "Kinetic Shipyard Modification",
+        "effect": "Kinetic Craft Manufacturing Speed",
+        "description": "Increases manufacturing speed of Kinetic combat craft in shipyards.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_sy_beam",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Beam Shipyard Modification",
+      "aliases": [
+        "personal research Beam Shipyard Modification",
+        "Beam Shipyard Modification personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Beam Shipyard Modification. Effect: Beam Craft Manufacturing Speed. Increases manufacturing speed of Beam combat craft in shipyards. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/14",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-sy-beam",
+        "num": 15,
+        "category": "SHIPYARD",
+        "name": "Beam Shipyard Modification",
+        "effect": "Beam Craft Manufacturing Speed",
+        "description": "Increases manufacturing speed of Beam combat craft in shipyards.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_sy_ion",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Ion Shipyard Modification",
+      "aliases": [
+        "personal research Ion Shipyard Modification",
+        "Ion Shipyard Modification personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Ion Shipyard Modification. Effect: Ion Craft Manufacturing Speed. Increases manufacturing speed of Ion combat craft in shipyards. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/15",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-sy-ion",
+        "num": 16,
+        "category": "SHIPYARD",
+        "name": "Ion Shipyard Modification",
+        "effect": "Ion Craft Manufacturing Speed",
+        "description": "Increases manufacturing speed of Ion combat craft in shipyards.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.personal.pr_command",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki personal research — Command Strength",
+      "aliases": [
+        "personal research Command Strength",
+        "Command Strength personal research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Personal research: Command Strength. Effect: Command Points Boost. Boosts total Command Points to command larger fleets and gain strategic battle bonuses. Listed tiers: 6. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/personal/16",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "pr-command",
+        "num": 17,
+        "category": "COMMAND",
+        "name": "Command Strength",
+        "effect": "Command Points Boost",
+        "description": "Boosts total Command Points to command larger fleets and gain strategic battle bonuses.",
+        "tiers": 6
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_call_to_action",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Call to Action",
+      "aliases": [
+        "alliance research Call to Action",
+        "Call to Action alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Call to Action. Effect: Rallied Team Size. Increases Commerce Guild members rallied team size limit. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-call-to-action",
+        "num": 1,
+        "category": "GENERAL",
+        "name": "Call to Action",
+        "effect": "Rallied Team Size",
+        "description": "Increases Commerce Guild members rallied team size limit."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_lightning_offense",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Lightning Offense",
+      "aliases": [
+        "alliance research Lightning Offense",
+        "Lightning Offense alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Lightning Offense. Effect: Formation Move Speed. Increases map movement speed of all guild members fleets. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-lightning-offense",
+        "num": 2,
+        "category": "GENERAL",
+        "name": "Lightning Offense",
+        "effect": "Formation Move Speed",
+        "description": "Increases map movement speed of all guild members fleets."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mil_science_101",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Military Science 101",
+      "aliases": [
+        "alliance research Military Science 101",
+        "Military Science 101 alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Military Science 101. Effect: All Ships Attack. Increases Attack of all guild members ships. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mil-science-101",
+        "num": 3,
+        "category": "GENERAL",
+        "name": "Military Science 101",
+        "effect": "All Ships Attack",
+        "description": "Increases Attack of all guild members ships."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mat_science_101",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Materials Science 101",
+      "aliases": [
+        "alliance research Materials Science 101",
+        "Materials Science 101 alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Materials Science 101. Effect: All Ships Defense. Increases Defense of all guild members ships. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mat-science-101",
+        "num": 4,
+        "category": "GENERAL",
+        "name": "Materials Science 101",
+        "effect": "All Ships Defense",
+        "description": "Increases Defense of all guild members ships."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_sys_science_101",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Systems Science 101",
+      "aliases": [
+        "alliance research Systems Science 101",
+        "Systems Science 101 alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Systems Science 101. Effect: All Ships Intelligence. Increases Intelligence of all guild members ships. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-sys-science-101",
+        "num": 5,
+        "category": "GENERAL",
+        "name": "Systems Science 101",
+        "effect": "All Ships Intelligence",
+        "description": "Increases Intelligence of all guild members ships."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mil_kinetic",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Military Science - Kinetic",
+      "aliases": [
+        "alliance research Military Science - Kinetic",
+        "Military Science - Kinetic alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Military Science - Kinetic. Effect: Kinetic Ship Attack. Increases Attack of Kinetic ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mil-kinetic",
+        "num": 6,
+        "category": "KINETIC",
+        "name": "Military Science - Kinetic",
+        "effect": "Kinetic Ship Attack",
+        "description": "Increases Attack of Kinetic ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mat_kinetic",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Material Science - Kinetic",
+      "aliases": [
+        "alliance research Material Science - Kinetic",
+        "Material Science - Kinetic alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Material Science - Kinetic. Effect: Kinetic Ship Defense. Increases Defense of Kinetic ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mat-kinetic",
+        "num": 7,
+        "category": "KINETIC",
+        "name": "Material Science - Kinetic",
+        "effect": "Kinetic Ship Defense",
+        "description": "Increases Defense of Kinetic ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_sys_kinetic",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — System Science - Kinetic",
+      "aliases": [
+        "alliance research System Science - Kinetic",
+        "System Science - Kinetic alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: System Science - Kinetic. Effect: Kinetic Ship Intelligence. Increases Intelligence of Kinetic ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-sys-kinetic",
+        "num": 8,
+        "category": "KINETIC",
+        "name": "System Science - Kinetic",
+        "effect": "Kinetic Ship Intelligence",
+        "description": "Increases Intelligence of Kinetic ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mil_beam",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Military Science - Beam",
+      "aliases": [
+        "alliance research Military Science - Beam",
+        "Military Science - Beam alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Military Science - Beam. Effect: Beam Ship Attack. Increases Attack of Beam ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mil-beam",
+        "num": 9,
+        "category": "BEAM",
+        "name": "Military Science - Beam",
+        "effect": "Beam Ship Attack",
+        "description": "Increases Attack of Beam ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mat_beam",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Material Science - Beam",
+      "aliases": [
+        "alliance research Material Science - Beam",
+        "Material Science - Beam alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Material Science - Beam. Effect: Beam Ship Defense. Increases Defense of Beam ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mat-beam",
+        "num": 10,
+        "category": "BEAM",
+        "name": "Material Science - Beam",
+        "effect": "Beam Ship Defense",
+        "description": "Increases Defense of Beam ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_sys_beam",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — System Science - Beam",
+      "aliases": [
+        "alliance research System Science - Beam",
+        "System Science - Beam alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: System Science - Beam. Effect: Beam Ship Intelligence. Increases Intelligence of Beam ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/10",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-sys-beam",
+        "num": 11,
+        "category": "BEAM",
+        "name": "System Science - Beam",
+        "effect": "Beam Ship Intelligence",
+        "description": "Increases Intelligence of Beam ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mil_ion",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Military Science - Ion",
+      "aliases": [
+        "alliance research Military Science - Ion",
+        "Military Science - Ion alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Military Science - Ion. Effect: Ion Ship Attack. Increases Attack of Ion ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/11",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mil-ion",
+        "num": 12,
+        "category": "ION",
+        "name": "Military Science - Ion",
+        "effect": "Ion Ship Attack",
+        "description": "Increases Attack of Ion ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mat_ion",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Material Science - Ion",
+      "aliases": [
+        "alliance research Material Science - Ion",
+        "Material Science - Ion alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Material Science - Ion. Effect: Ion Ship Defense. Increases Defense of Ion ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/12",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mat-ion",
+        "num": 13,
+        "category": "ION",
+        "name": "Material Science - Ion",
+        "effect": "Ion Ship Defense",
+        "description": "Increases Defense of Ion ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_sys_ion",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — System Science - Ion",
+      "aliases": [
+        "alliance research System Science - Ion",
+        "System Science - Ion alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: System Science - Ion. Effect: Ion Ship Intelligence. Increases Intelligence of Ion ships for all guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/13",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-sys-ion",
+        "num": 14,
+        "category": "ION",
+        "name": "System Science - Ion",
+        "effect": "Ion Ship Intelligence",
+        "description": "Increases Intelligence of Ion ships for all guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_collab_combat",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Collaborative Combat",
+      "aliases": [
+        "alliance research Collaborative Combat",
+        "Collaborative Combat alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Collaborative Combat. Effect: Rallied Team Attack. Increases the Attack of guild members rallied teams. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/14",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-collab-combat",
+        "num": 15,
+        "category": "RAID",
+        "name": "Collaborative Combat",
+        "effect": "Rallied Team Attack",
+        "description": "Increases the Attack of guild members rallied teams."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_defense_matrix",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Defense Matrix",
+      "aliases": [
+        "alliance research Defense Matrix",
+        "Defense Matrix alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Defense Matrix. Effect: Rallied Team Defense. Increases the Defense of guild members rallied teams. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/15",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-defense-matrix",
+        "num": 16,
+        "category": "RAID",
+        "name": "Defense Matrix",
+        "effect": "Rallied Team Defense",
+        "description": "Increases the Defense of guild members rallied teams."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_intel_link",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Intelligence Link",
+      "aliases": [
+        "alliance research Intelligence Link",
+        "Intelligence Link alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Intelligence Link. Effect: Rallied Team INT. Increases the INT of guild members rallied teams. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/16",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-intel-link",
+        "num": 17,
+        "category": "RAID",
+        "name": "Intelligence Link",
+        "effect": "Rallied Team INT",
+        "description": "Increases the INT of guild members rallied teams."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_quant_shield",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Universal Quantum Shield",
+      "aliases": [
+        "alliance research Universal Quantum Shield",
+        "Universal Quantum Shield alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Universal Quantum Shield. Effect: Fortress Index of Ports. Increases the Fortress Index (durability) of occupied Star Ports. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/17",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-quant-shield",
+        "num": 18,
+        "category": "PORT",
+        "name": "Universal Quantum Shield",
+        "effect": "Fortress Index of Ports",
+        "description": "Increases the Fortress Index (durability) of occupied Star Ports."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_quant_projectile",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Quantum Drilling Projectile",
+      "aliases": [
+        "alliance research Quantum Drilling Projectile",
+        "Quantum Drilling Projectile alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Quantum Drilling Projectile. Effect: Damage to Fortress Index. Increases damage dealt to enemy Ports by guild members. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/18",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-quant-projectile",
+        "num": 19,
+        "category": "PORT",
+        "name": "Quantum Drilling Projectile",
+        "effect": "Damage to Fortress Index",
+        "description": "Increases damage dealt to enemy Ports by guild members."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_mobilization_power",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Mobilization Power",
+      "aliases": [
+        "alliance research Mobilization Power",
+        "Mobilization Power alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Mobilization Power. Effect: War Declaration Limit. Increases the maximum War Declaration capacity of the Commerce Guild. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/19",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-mobilization-power",
+        "num": 20,
+        "category": "WAR",
+        "name": "Mobilization Power",
+        "effect": "War Declaration Limit",
+        "description": "Increases the maximum War Declaration capacity of the Commerce Guild."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_war_readiness",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — War Readiness",
+      "aliases": [
+        "alliance research War Readiness",
+        "War Readiness alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: War Readiness. Effect: War Declaration Recovery Speed. Accelerates the recovery speed of War Declaration points. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/20",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-war-readiness",
+        "num": 21,
+        "category": "WAR",
+        "name": "War Readiness",
+        "effect": "War Declaration Recovery Speed",
+        "description": "Accelerates the recovery speed of War Declaration points."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_united_fleet",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — United Fleet",
+      "aliases": [
+        "alliance research United Fleet",
+        "United Fleet alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: United Fleet. Effect: Simultaneous Port Rallies. Allows the guild to launch more simultaneous rallies against Ports. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/21",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-united-fleet",
+        "num": 22,
+        "category": "WAR",
+        "name": "United Fleet",
+        "effect": "Simultaneous Port Rallies",
+        "description": "Allows the guild to launch more simultaneous rallies against Ports."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_defensive_counter",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Defensive Counter",
+      "aliases": [
+        "alliance research Defensive Counter",
+        "Defensive Counter alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Defensive Counter. Effect: Port Garrison Attack. Increases Attack of fleets garrisoning an occupied Port. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/22",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-defensive-counter",
+        "num": 23,
+        "category": "PORT",
+        "name": "Defensive Counter",
+        "effect": "Port Garrison Attack",
+        "description": "Increases Attack of fleets garrisoning an occupied Port."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_fortified_def",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Fortified Defense",
+      "aliases": [
+        "alliance research Fortified Defense",
+        "Fortified Defense alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Fortified Defense. Effect: Port Garrison Defense. Increases Defense of fleets garrisoning an occupied Port. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/23",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-fortified-def",
+        "num": 24,
+        "category": "PORT",
+        "name": "Fortified Defense",
+        "effect": "Port Garrison Defense",
+        "description": "Increases Defense of fleets garrisoning an occupied Port."
+      }
+    },
+    {
+      "id": "fgfwiki.research.alliance.ar_intelligent_coord",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki alliance research — Intelligent Coordination",
+      "aliases": [
+        "alliance research Intelligent Coordination",
+        "Intelligent Coordination alliance research"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Alliance research: Intelligent Coordination. Effect: Port Garrison INT. Increases INT of fleets garrisoning an occupied Port. This is a research description; it is not a per-level cost or live prerequisite table.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/research.json",
+        "record_path": "/alliance/24",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "ar-intelligent-coord",
+        "num": 25,
+        "category": "PORT",
+        "name": "Intelligent Coordination",
+        "effect": "Port Garrison INT",
+        "description": "Increases INT of fleets garrisoning an occupied Port."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1912 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-crew",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical public FGF Wiki source references. No live verification or AOTA/SOL governance.",
+  "verification_labels": {
+    "community_unverified": "Community archive evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.crew.elite_lowre",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Lowre",
+      "aliases": [
+        "crew Lowre",
+        "Lowre crew",
+        "Lowre"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Lowre: ELITE; type HEROIC; role ADVISER. Skill: Tactical Precision. Increases fleet normal attack damage, stacking continuously as combat progresses. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-lowre",
+        "name": "Lowre",
+        "shortName": null,
+        "rarity": "ELITE",
+        "type": "HEROIC",
+        "role": "ADVISER",
+        "skillName": "Tactical Precision",
+        "skillDescription": "Increases fleet normal attack damage, stacking continuously as combat progresses."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_nathan",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Nathan Core",
+      "aliases": [
+        "crew Nathan Core",
+        "Nathan Core crew",
+        "Nathan Core"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Nathan Core: ELITE; type PIONEER; role BUILD. Skill: Overclock Protocol. Accelerates Mother Ship facility construction and upgrade speed. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-nathan",
+        "name": "Nathan Core",
+        "shortName": "Nathan",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "BUILD",
+        "skillName": "Overclock Protocol",
+        "skillDescription": "Accelerates Mother Ship facility construction and upgrade speed."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_isabel",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Isabel Tide",
+      "aliases": [
+        "crew Isabel Tide",
+        "Isabel Tide crew",
+        "Isabel Tide"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Isabel Tide: ELITE; type PIONEER; role BUILD. Skill: Overclock Protocol. Accelerates Mother Ship facility construction and upgrade speed. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-isabel",
+        "name": "Isabel Tide",
+        "shortName": "Isabel",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "BUILD",
+        "skillName": "Overclock Protocol",
+        "skillDescription": "Accelerates Mother Ship facility construction and upgrade speed."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_zahra",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Zahra Timbuktu",
+      "aliases": [
+        "crew Zahra Timbuktu",
+        "Zahra Timbuktu crew",
+        "Zahra Timbuktu"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Zahra Timbuktu: ELITE; type PIONEER; role FIX. Skill: Martial Rebirth. Optimizes repair cabin workflows, decreasing fleet repair times. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-zahra",
+        "name": "Zahra Timbuktu",
+        "shortName": "Zahra",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "FIX",
+        "skillName": "Martial Rebirth",
+        "skillDescription": "Optimizes repair cabin workflows, decreasing fleet repair times."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_rael",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Rael Avalon",
+      "aliases": [
+        "crew Rael Avalon",
+        "Rael Avalon crew",
+        "Rael Avalon"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Rael Avalon: ELITE; type PIONEER; role FOOD. Skill: Primordial Bloom. Grants a chance to obtain bonus food when gathering and boosts food processing output. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-rael",
+        "name": "Rael Avalon",
+        "shortName": "Rael",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "FOOD",
+        "skillName": "Primordial Bloom",
+        "skillDescription": "Grants a chance to obtain bonus food when gathering and boosts food processing output."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_shae",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Shae Un Shae",
+      "aliases": [
+        "crew Shae Un Shae",
+        "Shae Un Shae crew",
+        "Shae Un Shae"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Shae Un Shae: ELITE; type HEROIC; role GUARD. Skill: Protective Matrix. Reduces incoming damage from normal enemy attacks and counter-attacks. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-shae",
+        "name": "Shae Un Shae",
+        "shortName": "Shae",
+        "rarity": "ELITE",
+        "type": "HEROIC",
+        "role": "GUARD",
+        "skillName": "Protective Matrix",
+        "skillDescription": "Reduces incoming damage from normal enemy attacks and counter-attacks."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_ethan",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Ethan Barkk",
+      "aliases": [
+        "crew Ethan Barkk",
+        "Ethan Barkk crew",
+        "Ethan Barkk"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Ethan Barkk: ELITE; type PIONEER; role METAL. Skill: Hyperforge. Grants a chance to obtain bonus metal when gathering and enhances smelting room efficiency. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-ethan",
+        "name": "Ethan Barkk",
+        "shortName": "Ethan",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "METAL",
+        "skillName": "Hyperforge",
+        "skillDescription": "Grants a chance to obtain bonus metal when gathering and enhances smelting room efficiency."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_grace",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Grace Nova",
+      "aliases": [
+        "crew Grace Nova",
+        "Grace Nova crew",
+        "Grace Nova"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Grace Nova: ELITE; type PIONEER; role RESEARCH. Skill: Mind Leap. Boosts research center throughput and technology upgrade speeds. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-grace",
+        "name": "Grace Nova",
+        "shortName": "Grace",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "RESEARCH",
+        "skillName": "Mind Leap",
+        "skillDescription": "Boosts research center throughput and technology upgrade speeds."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_oberon",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Oberon Quark",
+      "aliases": [
+        "crew Oberon Quark",
+        "Oberon Quark crew",
+        "Oberon Quark"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Oberon Quark: ELITE; type PIONEER; role TRADE. Skill: Armored Cargo. Increases cargo capacity and protective armor for commercial trade expeditions. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-oberon",
+        "name": "Oberon Quark",
+        "shortName": "Oberon",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "TRADE",
+        "skillName": "Armored Cargo",
+        "skillDescription": "Increases cargo capacity and protective armor for commercial trade expeditions."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_oliver",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Oliver Flux",
+      "aliases": [
+        "crew Oliver Flux",
+        "Oliver Flux crew",
+        "Oliver Flux"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Oliver Flux: ELITE; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-oliver",
+        "name": "Oliver Flux",
+        "shortName": "Oliver",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_amina",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Amina Sky",
+      "aliases": [
+        "crew Amina Sky",
+        "Amina Sky crew",
+        "Amina Sky"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Amina Sky: ELITE; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/10",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-amina",
+        "name": "Amina Sky",
+        "shortName": "Amina",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_chayton",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Chayton Ridge",
+      "aliases": [
+        "crew Chayton Ridge",
+        "Chayton Ridge crew",
+        "Chayton Ridge"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Chayton Ridge: ELITE; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/11",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-chayton",
+        "name": "Chayton Ridge",
+        "shortName": "Chayton",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_xandem",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Xandem",
+      "aliases": [
+        "crew Xandem",
+        "Xandem crew",
+        "Xandem"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Xandem: ELITE; type HEROIC; role WARRIOR. Skill: Wrath of War. Increases normal attack damage and raises critical strike chance. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/12",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-xandem",
+        "name": "Xandem",
+        "shortName": "Xandem",
+        "rarity": "ELITE",
+        "type": "HEROIC",
+        "role": "WARRIOR",
+        "skillName": "Wrath of War",
+        "skillDescription": "Increases normal attack damage and raises critical strike chance."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_emily",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Emily Sol",
+      "aliases": [
+        "crew Emily Sol",
+        "Emily Sol crew",
+        "Emily Sol"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Emily Sol: ELITE; type PIONEER; role WATER. Skill: Cosmic Condensation. Grants a chance to obtain bonus water when gathering and enhances water circulation output. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/13",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-emily",
+        "name": "Emily Sol",
+        "shortName": "Emily",
+        "rarity": "ELITE",
+        "type": "PIONEER",
+        "role": "WATER",
+        "skillName": "Cosmic Condensation",
+        "skillDescription": "Grants a chance to obtain bonus water when gathering and enhances water circulation output."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.elite_azura",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Azura Odili",
+      "aliases": [
+        "crew Azura Odili",
+        "Azura Odili crew",
+        "Azura Odili"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Azura Odili: ELITE; type HEROIC; role WISDOM. Skill: Retaliation Pulse. Increases fleet counterattack damage while mitigating counterattack damage taken. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/14",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "elite-azura",
+        "name": "Azura Odili",
+        "shortName": "Azura",
+        "rarity": "ELITE",
+        "type": "HEROIC",
+        "role": "WISDOM",
+        "skillName": "Retaliation Pulse",
+        "skillDescription": "Increases fleet counterattack damage while mitigating counterattack damage taken."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_rittah",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Mother Rittah",
+      "aliases": [
+        "crew Mother Rittah",
+        "Mother Rittah crew",
+        "Mother Rittah"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Mother Rittah: EPIC; type HEROIC; role ADVISER. Skill: Tactical Precision. Increases fleet normal attack damage, stacking continuously as combat progresses. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/15",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-rittah",
+        "name": "Mother Rittah",
+        "shortName": "Rittah",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "ADVISER",
+        "skillName": "Tactical Precision",
+        "skillDescription": "Increases fleet normal attack damage, stacking continuously as combat progresses."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_priest",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — High Priest",
+      "aliases": [
+        "crew High Priest",
+        "High Priest crew",
+        "High Priest"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "High Priest: EPIC; type HEROIC; role ADVISER. Skill: Tactical Precision. Increases fleet normal attack damage, stacking continuously as combat progresses. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/16",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-priest",
+        "name": "High Priest",
+        "shortName": "Priest",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "ADVISER",
+        "skillName": "Tactical Precision",
+        "skillDescription": "Increases fleet normal attack damage, stacking continuously as combat progresses."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_malik",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Malik Star",
+      "aliases": [
+        "crew Malik Star",
+        "Malik Star crew",
+        "Malik Star"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Malik Star: EPIC; type PIONEER; role BUILD. Skill: Overclock Protocol. Accelerates Mother Ship facility construction and upgrade speed. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/17",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-malik",
+        "name": "Malik Star",
+        "shortName": "Malik",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "BUILD",
+        "skillName": "Overclock Protocol",
+        "skillDescription": "Accelerates Mother Ship facility construction and upgrade speed."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_lyra",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Lyra Torrent",
+      "aliases": [
+        "crew Lyra Torrent",
+        "Lyra Torrent crew",
+        "Lyra Torrent"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Lyra Torrent: EPIC; type PIONEER; role BUILD. Skill: Overclock Protocol. Accelerates Mother Ship facility construction and upgrade speed. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/18",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-lyra",
+        "name": "Lyra Torrent",
+        "shortName": "Lyra",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "BUILD",
+        "skillName": "Overclock Protocol",
+        "skillDescription": "Accelerates Mother Ship facility construction and upgrade speed."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_morgana",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Morgana Tensor",
+      "aliases": [
+        "crew Morgana Tensor",
+        "Morgana Tensor crew",
+        "Morgana Tensor"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Morgana Tensor: EPIC; type PIONEER; role FIX. Skill: Martial Rebirth. Optimizes repair cabin workflows, decreasing fleet repair times. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/19",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-morgana",
+        "name": "Morgana Tensor",
+        "shortName": "Morgana",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "FIX",
+        "skillName": "Martial Rebirth",
+        "skillDescription": "Optimizes repair cabin workflows, decreasing fleet repair times."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_hiro",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Hiro Nova",
+      "aliases": [
+        "crew Hiro Nova",
+        "Hiro Nova crew",
+        "Hiro Nova"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Hiro Nova: EPIC; type PIONEER; role FOOD. Skill: Primordial Bloom. Grants a chance to obtain bonus food when gathering and boosts food processing output. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/20",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-hiro",
+        "name": "Hiro Nova",
+        "shortName": "Hiro",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "FOOD",
+        "skillName": "Primordial Bloom",
+        "skillDescription": "Grants a chance to obtain bonus food when gathering and boosts food processing output."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_jaegger",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Jaegger",
+      "aliases": [
+        "crew Jaegger",
+        "Jaegger crew",
+        "Jaegger"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Jaegger: EPIC; type HEROIC; role GUARD. Skill: Protective Matrix. Reduces incoming damage from normal enemy attacks and counter-attacks. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/21",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-jaegger",
+        "name": "Jaegger",
+        "shortName": "Jaegger",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "GUARD",
+        "skillName": "Protective Matrix",
+        "skillDescription": "Reduces incoming damage from normal enemy attacks and counter-attacks."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_kray",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Kray Dorwin",
+      "aliases": [
+        "crew Kray Dorwin",
+        "Kray Dorwin crew",
+        "Kray Dorwin"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Kray Dorwin: EPIC; type HEROIC; role GUARD. Skill: Protective Matrix. Reduces incoming damage from normal enemy attacks and counter-attacks. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/22",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-kray",
+        "name": "Kray Dorwin",
+        "shortName": "Kray",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "GUARD",
+        "skillName": "Protective Matrix",
+        "skillDescription": "Reduces incoming damage from normal enemy attacks and counter-attacks."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_kiona",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Kiona Valron",
+      "aliases": [
+        "crew Kiona Valron",
+        "Kiona Valron crew",
+        "Kiona Valron"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Kiona Valron: EPIC; type PIONEER; role METAL. Skill: Hyperforge. Grants a chance to obtain bonus metal when gathering and enhances smelting room efficiency. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/23",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-kiona",
+        "name": "Kiona Valron",
+        "shortName": "Kiona",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "METAL",
+        "skillName": "Hyperforge",
+        "skillDescription": "Grants a chance to obtain bonus metal when gathering and enhances smelting room efficiency."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_tariq",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Tariq Pulse",
+      "aliases": [
+        "crew Tariq Pulse",
+        "Tariq Pulse crew",
+        "Tariq Pulse"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Tariq Pulse: EPIC; type PIONEER; role RESEARCH. Skill: Mind Leap. Boosts research center throughput and technology upgrade speeds. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/24",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-tariq",
+        "name": "Tariq Pulse",
+        "shortName": "Tariq",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "RESEARCH",
+        "skillName": "Mind Leap",
+        "skillDescription": "Boosts research center throughput and technology upgrade speeds."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_yon",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Yon Kaelnth",
+      "aliases": [
+        "crew Yon Kaelnth",
+        "Yon Kaelnth crew",
+        "Yon Kaelnth"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Yon Kaelnth: EPIC; type PIONEER; role TRADE. Skill: Armored Cargo. Increases cargo capacity and protective armor for commercial trade expeditions. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/25",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-yon",
+        "name": "Yon Kaelnth",
+        "shortName": "Yon",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "TRADE",
+        "skillName": "Armored Cargo",
+        "skillDescription": "Increases cargo capacity and protective armor for commercial trade expeditions."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_ravi",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Ravi Chan",
+      "aliases": [
+        "crew Ravi Chan",
+        "Ravi Chan crew",
+        "Ravi Chan"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Ravi Chan: EPIC; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/26",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-ravi",
+        "name": "Ravi Chan",
+        "shortName": "Ravi",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_saundra",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Saundra Vaux",
+      "aliases": [
+        "crew Saundra Vaux",
+        "Saundra Vaux crew",
+        "Saundra Vaux"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Saundra Vaux: EPIC; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/27",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-saundra",
+        "name": "Saundra Vaux",
+        "shortName": "Saundra",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_adam",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Adam Syza",
+      "aliases": [
+        "crew Adam Syza",
+        "Adam Syza crew",
+        "Adam Syza"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Adam Syza: EPIC; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/28",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-adam",
+        "name": "Adam Syza",
+        "shortName": "Adam",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_ducem",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Ducem Barr",
+      "aliases": [
+        "crew Ducem Barr",
+        "Ducem Barr crew",
+        "Ducem Barr"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Ducem Barr: EPIC; type HEROIC; role WARRIOR. Skill: Wrath of War. Increases normal attack damage and raises critical strike chance. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/29",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-ducem",
+        "name": "Ducem Barr",
+        "shortName": "Ducem",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "WARRIOR",
+        "skillName": "Wrath of War",
+        "skillDescription": "Increases normal attack damage and raises critical strike chance."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_sef",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Sef Sermak",
+      "aliases": [
+        "crew Sef Sermak",
+        "Sef Sermak crew",
+        "Sef Sermak"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Sef Sermak: EPIC; type HEROIC; role WARRIOR. Skill: Wrath of War. Increases normal attack damage and raises critical strike chance. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/30",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-sef",
+        "name": "Sef Sermak",
+        "shortName": "Sef",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "WARRIOR",
+        "skillName": "Wrath of War",
+        "skillDescription": "Increases normal attack damage and raises critical strike chance."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_sakura",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Sakura Hoshi",
+      "aliases": [
+        "crew Sakura Hoshi",
+        "Sakura Hoshi crew",
+        "Sakura Hoshi"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Sakura Hoshi: EPIC; type PIONEER; role WATER. Skill: Cosmic Condensation. Grants a chance to obtain bonus water when gathering and enhances water circulation output. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/31",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-sakura",
+        "name": "Sakura Hoshi",
+        "shortName": "Sakura",
+        "rarity": "EPIC",
+        "type": "PIONEER",
+        "role": "WATER",
+        "skillName": "Cosmic Condensation",
+        "skillDescription": "Grants a chance to obtain bonus water when gathering and enhances water circulation output."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_lors",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Lors Avakim",
+      "aliases": [
+        "crew Lors Avakim",
+        "Lors Avakim crew",
+        "Lors Avakim"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Lors Avakim: EPIC; type HEROIC; role WISDOM. Skill: Retaliation Pulse. Increases fleet counterattack damage while mitigating counterattack damage taken. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/32",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-lors",
+        "name": "Lors Avakim",
+        "shortName": "Lors",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "WISDOM",
+        "skillName": "Retaliation Pulse",
+        "skillDescription": "Increases fleet counterattack damage while mitigating counterattack damage taken."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.epic_jiam",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Jiam Quarver",
+      "aliases": [
+        "crew Jiam Quarver",
+        "Jiam Quarver crew",
+        "Jiam Quarver"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Jiam Quarver: EPIC; type HEROIC; role WISDOM. Skill: Retaliation Pulse. Increases fleet counterattack damage while mitigating counterattack damage taken. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/33",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "epic-jiam",
+        "name": "Jiam Quarver",
+        "shortName": "Jiam",
+        "rarity": "EPIC",
+        "type": "HEROIC",
+        "role": "WISDOM",
+        "skillName": "Retaliation Pulse",
+        "skillDescription": "Increases fleet counterattack damage while mitigating counterattack damage taken."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_poly",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Poly Verisof",
+      "aliases": [
+        "crew Poly Verisof",
+        "Poly Verisof crew",
+        "Poly Verisof"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Poly Verisof: LEGENDARY; type HEROIC; role ADVISER. Skill: Tactical Precision. Increases fleet normal attack damage, stacking continuously as combat progresses. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/34",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-poly",
+        "name": "Poly Verisof",
+        "shortName": "Poly",
+        "rarity": "LEGENDARY",
+        "type": "HEROIC",
+        "role": "ADVISER",
+        "skillName": "Tactical Precision",
+        "skillDescription": "Increases fleet normal attack damage, stacking continuously as combat progresses."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_cassian",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Cassian Vector",
+      "aliases": [
+        "crew Cassian Vector",
+        "Cassian Vector crew",
+        "Cassian Vector"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Cassian Vector: LEGENDARY; type PIONEER; role BUILD. Skill: Overclock Protocol. Accelerates Mother Ship facility construction and upgrade speed. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/35",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-cassian",
+        "name": "Cassian Vector",
+        "shortName": "Cassian",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "BUILD",
+        "skillName": "Overclock Protocol",
+        "skillDescription": "Accelerates Mother Ship facility construction and upgrade speed."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_nia",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Nia Dawn",
+      "aliases": [
+        "crew Nia Dawn",
+        "Nia Dawn crew",
+        "Nia Dawn"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Nia Dawn: LEGENDARY; type PIONEER; role BUILD. Skill: Overclock Protocol. Accelerates Mother Ship facility construction and upgrade speed. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/36",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-nia",
+        "name": "Nia Dawn",
+        "shortName": "Nia",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "BUILD",
+        "skillName": "Overclock Protocol",
+        "skillDescription": "Accelerates Mother Ship facility construction and upgrade speed."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_seraphina",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Seraphina Quanta",
+      "aliases": [
+        "crew Seraphina Quanta",
+        "Seraphina Quanta crew",
+        "Seraphina Quanta"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Seraphina Quanta: LEGENDARY; type PIONEER; role FIX. Skill: Martial Rebirth. Optimizes repair cabin workflows, decreasing fleet repair times. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/37",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-seraphina",
+        "name": "Seraphina Quanta",
+        "shortName": "Seraphina",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "FIX",
+        "skillName": "Martial Rebirth",
+        "skillDescription": "Optimizes repair cabin workflows, decreasing fleet repair times."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_kofi",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Kofi Anansi",
+      "aliases": [
+        "crew Kofi Anansi",
+        "Kofi Anansi crew",
+        "Kofi Anansi"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Kofi Anansi: LEGENDARY; type PIONEER; role FOOD. Skill: Primordial Bloom. Grants a chance to obtain bonus food when gathering and boosts food processing output. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/38",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-kofi",
+        "name": "Kofi Anansi",
+        "shortName": "Kofi",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "FOOD",
+        "skillName": "Primordial Bloom",
+        "skillDescription": "Grants a chance to obtain bonus food when gathering and boosts food processing output."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_zephyr",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Zephyr Halima",
+      "aliases": [
+        "crew Zephyr Halima",
+        "Zephyr Halima crew",
+        "Zephyr Halima"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Zephyr Halima: LEGENDARY; type HEROIC; role GUARD. Skill: Protective Matrix. Reduces incoming damage from normal enemy attacks and counter-attacks. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/39",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-zephyr",
+        "name": "Zephyr Halima",
+        "shortName": "Zephyr",
+        "rarity": "LEGENDARY",
+        "type": "HEROIC",
+        "role": "GUARD",
+        "skillName": "Protective Matrix",
+        "skillDescription": "Reduces incoming damage from normal enemy attacks and counter-attacks."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_sulitan",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Sulitan",
+      "aliases": [
+        "crew Sulitan",
+        "Sulitan crew",
+        "Sulitan"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Sulitan: LEGENDARY; type PIONEER; role METAL. Skill: Hyperforge. Grants a chance to obtain bonus metal when gathering and enhances smelting room efficiency. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/40",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-sulitan",
+        "name": "Sulitan",
+        "shortName": "Sulitan",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "METAL",
+        "skillName": "Hyperforge",
+        "skillDescription": "Grants a chance to obtain bonus metal when gathering and enhances smelting room efficiency."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_mei",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Mei Vega",
+      "aliases": [
+        "crew Mei Vega",
+        "Mei Vega crew",
+        "Mei Vega"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Mei Vega: LEGENDARY; type PIONEER; role RESEARCH. Skill: Mind Leap. Boosts research center throughput and technology upgrade speeds. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/41",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-mei",
+        "name": "Mei Vega",
+        "shortName": "Mei",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "RESEARCH",
+        "skillName": "Mind Leap",
+        "skillDescription": "Boosts research center throughput and technology upgrade speeds."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_enzo",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Enzo Nebula",
+      "aliases": [
+        "crew Enzo Nebula",
+        "Enzo Nebula crew",
+        "Enzo Nebula"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Enzo Nebula: LEGENDARY; type PIONEER; role TRADE. Skill: Armored Cargo. Increases cargo capacity and protective armor for commercial trade expeditions. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/42",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-enzo",
+        "name": "Enzo Nebula",
+        "shortName": "Enzo",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "TRADE",
+        "skillName": "Armored Cargo",
+        "skillDescription": "Increases cargo capacity and protective armor for commercial trade expeditions."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_robb",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Robb Arkyn",
+      "aliases": [
+        "crew Robb Arkyn",
+        "Robb Arkyn crew",
+        "Robb Arkyn"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Robb Arkyn: LEGENDARY; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/43",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-robb",
+        "name": "Robb Arkyn",
+        "shortName": "Robb",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_taesha",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Taesha Atria",
+      "aliases": [
+        "crew Taesha Atria",
+        "Taesha Atria crew",
+        "Taesha Atria"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Taesha Atria: LEGENDARY; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/44",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-taesha",
+        "name": "Taesha Atria",
+        "shortName": "Taesha",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_zayah",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Zayah",
+      "aliases": [
+        "crew Zayah",
+        "Zayah crew",
+        "Zayah"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Zayah: LEGENDARY; type PIONEER; role TRAIN. Skill: Assembly Reboot. Significantly accelerates combat craft manufacturing in shipyards. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/45",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-zayah",
+        "name": "Zayah",
+        "shortName": "Zayah",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "TRAIN",
+        "skillName": "Assembly Reboot",
+        "skillDescription": "Significantly accelerates combat craft manufacturing in shipyards."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_phara",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Phara Keaen",
+      "aliases": [
+        "crew Phara Keaen",
+        "Phara Keaen crew",
+        "Phara Keaen"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Phara Keaen: LEGENDARY; type HEROIC; role WARRIOR. Skill: Wrath of War. Increases normal attack damage and raises critical strike chance. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/46",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-phara",
+        "name": "Phara Keaen",
+        "shortName": "Phara",
+        "rarity": "LEGENDARY",
+        "type": "HEROIC",
+        "role": "WARRIOR",
+        "skillName": "Wrath of War",
+        "skillDescription": "Increases normal attack damage and raises critical strike chance."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_elena",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Elena Cruz",
+      "aliases": [
+        "crew Elena Cruz",
+        "Elena Cruz crew",
+        "Elena Cruz"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Elena Cruz: LEGENDARY; type PIONEER; role WATER. Skill: Cosmic Condensation. Grants a chance to obtain bonus water when gathering and enhances water circulation output. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/47",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-elena",
+        "name": "Elena Cruz",
+        "shortName": "Elena",
+        "rarity": "LEGENDARY",
+        "type": "PIONEER",
+        "role": "WATER",
+        "skillName": "Cosmic Condensation",
+        "skillDescription": "Grants a chance to obtain bonus water when gathering and enhances water circulation output."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.leg_linge",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Linge Chen",
+      "aliases": [
+        "crew Linge Chen",
+        "Linge Chen crew",
+        "Linge Chen"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Linge Chen: LEGENDARY; type HEROIC; role WISDOM. Skill: Retaliation Pulse. Increases fleet counterattack damage while mitigating counterattack damage taken. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/48",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "leg-linge",
+        "name": "Linge Chen",
+        "shortName": "Linge",
+        "rarity": "LEGENDARY",
+        "type": "HEROIC",
+        "role": "WISDOM",
+        "skillName": "Retaliation Pulse",
+        "skillDescription": "Increases fleet counterattack damage while mitigating counterattack damage taken."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.mythic_raych",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Raych Seldon",
+      "aliases": [
+        "crew Raych Seldon",
+        "Raych Seldon crew",
+        "Raych Seldon"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Raych Seldon: MYTHIC; type HEROIC; role SPECIAL. Skill: Psychohistory Matrix. Legendary strategic foresight providing massive fleet command point boosts and attribute mastery. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/49",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "mythic-raych",
+        "name": "Raych Seldon",
+        "shortName": "Raych",
+        "rarity": "MYTHIC",
+        "type": "HEROIC",
+        "role": "SPECIAL",
+        "skillName": "Psychohistory Matrix",
+        "skillDescription": "Legendary strategic foresight providing massive fleet command point boosts and attribute mastery."
+      }
+    },
+    {
+      "id": "fgfwiki.crew.mythic_salvor",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki crew — Salvor Hardin",
+      "aliases": [
+        "crew Salvor Hardin",
+        "Salvor Hardin crew",
+        "Salvor Hardin"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Salvor Hardin: MYTHIC; type HEROIC; role SPECIAL. Skill: Terminus Resolve. Supreme leadership power that reinforces all allied defenses and dominates galactic engagements. Roster and skill description reported by the Wiki; numerical coefficients and current availability are not established by this record.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/crew.json",
+        "record_path": "/members/50",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "mythic-salvor",
+        "name": "Salvor Hardin",
+        "shortName": "Salvor",
+        "rarity": "MYTHIC",
+        "type": "HEROIC",
+        "role": "SPECIAL",
+        "skillName": "Terminus Resolve",
+        "skillDescription": "Supreme leadership power that reinforces all allied defenses and dominates galactic engagements."
+      }
+    }
+  ]
+}

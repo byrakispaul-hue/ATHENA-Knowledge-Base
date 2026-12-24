@@ -1,0 +1,1309 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-building-times",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical public FGF Wiki source references. No live verification or AOTA/SOL governance.",
+  "verification_labels": {
+    "community_unverified": "Community archive evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.building.kinetic_shipyard",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Kinetic Shipyard",
+      "aliases": [
+        "wiki Kinetic Shipyard build time",
+        "wiki Kinetic Shipyard construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Kinetic Shipyard: 29 listed base construction-time entries, source keys 1–29. Key 29 is 642,140 seconds. Estimated source keys: 11, 12, 13, 14, 15, 16. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/0",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Kinetic Shipyard",
+        "label": "Kinetic Shipyard",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 20,
+          "4": 60,
+          "5": 170,
+          "6": 650,
+          "7": 1950,
+          "8": 3500,
+          "9": 5250,
+          "10": 7240,
+          "11": 9107,
+          "12": 11491,
+          "13": 14479,
+          "14": 18817,
+          "15": 25770,
+          "16": 35307,
+          "17": 48510,
+          "18": 66490,
+          "19": 93780,
+          "20": 118200,
+          "21": 148990,
+          "22": 187810,
+          "23": 236730,
+          "24": 307860,
+          "25": 354200,
+          "26": 407500,
+          "27": 468830,
+          "28": 539390,
+          "29": 642140
+        },
+        "estimatedLevels": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.beam_shipyard",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Beam Shipyard",
+      "aliases": [
+        "wiki Beam Shipyard build time",
+        "wiki Beam Shipyard construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Beam Shipyard: 29 listed base construction-time entries, source keys 1–29. Key 29 is 642,140 seconds. Estimated source keys: 11, 12, 13, 14, 15, 16. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/1",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Beam Shipyard",
+        "label": "Beam Shipyard",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 20,
+          "4": 60,
+          "5": 170,
+          "6": 650,
+          "7": 1950,
+          "8": 3500,
+          "9": 5250,
+          "10": 7240,
+          "11": 9107,
+          "12": 11491,
+          "13": 14479,
+          "14": 18817,
+          "15": 25770,
+          "16": 35307,
+          "17": 48510,
+          "18": 66490,
+          "19": 93780,
+          "20": 118200,
+          "21": 148990,
+          "22": 187810,
+          "23": 236730,
+          "24": 307860,
+          "25": 354200,
+          "26": 407500,
+          "27": 468830,
+          "28": 539390,
+          "29": 642140
+        },
+        "estimatedLevels": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.ion_shipyard",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Ion Shipyard",
+      "aliases": [
+        "wiki Ion Shipyard build time",
+        "wiki Ion Shipyard construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Ion Shipyard: 29 listed base construction-time entries, source keys 1–29. Key 29 is 642,140 seconds. Estimated source keys: 11, 12, 13, 14, 15, 16. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/2",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Ion Shipyard",
+        "label": "Ion Shipyard",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 20,
+          "4": 60,
+          "5": 170,
+          "6": 650,
+          "7": 1950,
+          "8": 3500,
+          "9": 5250,
+          "10": 7240,
+          "11": 9107,
+          "12": 11491,
+          "13": 14479,
+          "14": 18817,
+          "15": 25770,
+          "16": 35307,
+          "17": 48510,
+          "18": 66490,
+          "19": 93780,
+          "20": 118200,
+          "21": 148990,
+          "22": 187810,
+          "23": 236730,
+          "24": 307860,
+          "25": 354200,
+          "26": 407500,
+          "27": 468830,
+          "28": 539390,
+          "29": 642140
+        },
+        "estimatedLevels": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.water_circulation_system",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Water Circulation System",
+      "aliases": [
+        "wiki Water Circulation System build time",
+        "wiki Water Circulation System construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Water Circulation System: 24 listed base construction-time entries, source keys 1–29. Key 29 is 148,650 seconds. Estimated source keys: 7, 8, 11, 12, 13, 14, 15. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/3",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Water Circulation System",
+        "label": "Water Circulation System",
+        "buildTimesSeconds": {
+          "1": 2,
+          "7": 452,
+          "8": 813,
+          "9": 1220,
+          "10": 1680,
+          "11": 2113,
+          "12": 2666,
+          "13": 3359,
+          "14": 4365,
+          "15": 5978,
+          "16": 8200,
+          "17": 11230,
+          "18": 15390,
+          "19": 21710,
+          "20": 27370,
+          "21": 34490,
+          "22": 43480,
+          "23": 54800,
+          "24": 71270,
+          "25": 81990,
+          "26": 94330,
+          "27": 108530,
+          "28": 124860,
+          "29": 148650
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.smelting_room",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Smelting Room",
+      "aliases": [
+        "wiki Smelting Room build time",
+        "wiki Smelting Room construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Smelting Room: 24 listed base construction-time entries, source keys 1–29. Key 29 is 148,650 seconds. Estimated source keys: 7, 8, 11, 12, 13, 14, 15. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/4",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Smelting Room",
+        "label": "Smelting Room",
+        "buildTimesSeconds": {
+          "1": 2,
+          "7": 452,
+          "8": 813,
+          "9": 1220,
+          "10": 1680,
+          "11": 2113,
+          "12": 2666,
+          "13": 3359,
+          "14": 4365,
+          "15": 5978,
+          "16": 8200,
+          "17": 11230,
+          "18": 15390,
+          "19": 21710,
+          "20": 27370,
+          "21": 34490,
+          "22": 43480,
+          "23": 54800,
+          "24": 71270,
+          "25": 81990,
+          "26": 94330,
+          "27": 108530,
+          "28": 124860,
+          "29": 148650
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.food_processing_room",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Food Processing Room",
+      "aliases": [
+        "wiki Food Processing Room build time",
+        "wiki Food Processing Room construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Food Processing Room: 24 listed base construction-time entries, source keys 1–29. Key 29 is 148,650 seconds. Estimated source keys: 7, 8, 11, 12, 13, 14, 15. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/5",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Food Processing Room",
+        "label": "Food Processing Room",
+        "buildTimesSeconds": {
+          "1": 4,
+          "7": 452,
+          "8": 813,
+          "9": 1220,
+          "10": 1680,
+          "11": 2113,
+          "12": 2666,
+          "13": 3359,
+          "14": 4365,
+          "15": 5978,
+          "16": 8200,
+          "17": 11230,
+          "18": 15390,
+          "19": 21710,
+          "20": 27370,
+          "21": 34490,
+          "22": 43480,
+          "23": 54800,
+          "24": 71270,
+          "25": 81990,
+          "26": 94330,
+          "27": 108530,
+          "28": 124860,
+          "29": 148650
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.crew_cabin_1_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Crew Cabin 1 & 2",
+      "aliases": [
+        "wiki Crew Cabin 1 & 2 build time",
+        "wiki Crew Cabin 1 & 2 construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Crew Cabin 1 & 2: 24 listed base construction-time entries, source keys 1–29. Key 29 is 148,650 seconds. Estimated source keys: 1, 7, 8, 11, 12, 13, 14, 15. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/6",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Crew Cabin 1 & 2",
+        "label": "Crew Cabin 1 & 2",
+        "buildTimesSeconds": {
+          "1": 2,
+          "7": 452,
+          "8": 813,
+          "9": 1220,
+          "10": 1680,
+          "11": 2113,
+          "12": 2666,
+          "13": 3359,
+          "14": 4365,
+          "15": 5978,
+          "16": 8200,
+          "17": 11230,
+          "18": 15390,
+          "19": 21710,
+          "20": 27370,
+          "21": 34490,
+          "22": 43480,
+          "23": 54800,
+          "24": 71270,
+          "25": 81990,
+          "26": 94330,
+          "27": 108530,
+          "28": 124860,
+          "29": 148650
+        },
+        "estimatedLevels": [
+          1,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.recruitment_hall",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Recruitment Hall",
+      "aliases": [
+        "wiki Recruitment Hall build time",
+        "wiki Recruitment Hall construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Recruitment Hall: 23 listed base construction-time entries, source keys 7–29. Key 29 is 222,970 seconds. Estimated source keys: 7, 8. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/7",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Recruitment Hall",
+        "label": "Recruitment Hall",
+        "buildTimesSeconds": {
+          "7": 678,
+          "8": 1220,
+          "9": 1830,
+          "10": 2520,
+          "11": 3170,
+          "12": 4000,
+          "13": 5040,
+          "14": 6550,
+          "15": 8970,
+          "16": 12290,
+          "17": 16850,
+          "18": 23090,
+          "19": 32560,
+          "20": 41050,
+          "21": 51740,
+          "22": 65210,
+          "23": 82200,
+          "24": 106900,
+          "25": 122990,
+          "26": 141500,
+          "27": 162790,
+          "28": 187290,
+          "29": 222970
+        },
+        "estimatedLevels": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.repair_cabin",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Repair Cabin",
+      "aliases": [
+        "wiki Repair Cabin build time",
+        "wiki Repair Cabin construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Repair Cabin: 25 listed base construction-time entries, source keys 2–29. Key 29 is 428,104 seconds (estimated). Estimated source keys: 7, 8, 10, 11, 12, 13, 14, 15, 29. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/8",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Repair Cabin",
+        "label": "Repair Cabin",
+        "buildTimesSeconds": {
+          "2": 5,
+          "3": 10,
+          "7": 1296,
+          "8": 2333,
+          "9": 3500,
+          "10": 4820,
+          "11": 6063,
+          "12": 7650,
+          "13": 9639,
+          "14": 12527,
+          "15": 17156,
+          "16": 23600,
+          "17": 32340,
+          "18": 44330,
+          "19": 62520,
+          "20": 78800,
+          "21": 99330,
+          "22": 125210,
+          "23": 157820,
+          "24": 205240,
+          "25": 236130,
+          "26": 271670,
+          "27": 312560,
+          "28": 359600,
+          "29": 428104
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          29
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.gray_s_quarters",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Gray's Quarters",
+      "aliases": [
+        "wiki Gray's Quarters build time",
+        "wiki Gray's Quarters construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Gray's Quarters: 24 listed base construction-time entries, source keys 1–29. Key 29 is 267,560 seconds. Estimated source keys: 1, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/9",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Gray's Quarters",
+        "label": "Gray's Quarters",
+        "buildTimesSeconds": {
+          "1": 2,
+          "7": 811,
+          "8": 1460,
+          "9": 2190,
+          "10": 3016,
+          "11": 3794,
+          "12": 4787,
+          "13": 6032,
+          "14": 7839,
+          "15": 10736,
+          "16": 14750,
+          "17": 20220,
+          "18": 27707,
+          "19": 39080,
+          "20": 49250,
+          "21": 62080,
+          "22": 78260,
+          "23": 98640,
+          "24": 128280,
+          "25": 147590,
+          "26": 169800,
+          "27": 195350,
+          "28": 224750,
+          "29": 267560
+        },
+        "estimatedLevels": [
+          1,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.main_cannon",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Main Cannon",
+      "aliases": [
+        "wiki Main Cannon build time",
+        "wiki Main Cannon construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Main Cannon: 29 listed base construction-time entries, source keys 1–29. Key 29 is 1,189,150 seconds. Estimated source keys: 10, 11, 12, 13, 14, 15, 16, 17. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/10",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Main Cannon",
+        "label": "Main Cannon",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 30,
+          "4": 100,
+          "5": 300,
+          "6": 1200,
+          "7": 3600,
+          "8": 6480,
+          "9": 9710,
+          "10": 13371,
+          "11": 16819,
+          "12": 21222,
+          "13": 26740,
+          "14": 34751,
+          "15": 47591,
+          "16": 65204,
+          "17": 89362,
+          "18": 123120,
+          "19": 224400,
+          "20": 218890,
+          "21": 275910,
+          "22": 477000,
+          "23": 438390,
+          "24": 570120,
+          "25": 655920,
+          "26": 754630,
+          "27": 868200,
+          "28": 998870,
+          "29": 1189150
+        },
+        "estimatedLevels": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.self_defense_artillery",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Self-Defense Artillery",
+      "aliases": [
+        "wiki Self-Defense Artillery build time",
+        "wiki Self-Defense Artillery construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Self-Defense Artillery: 24 listed base construction-time entries, source keys 1–29. Key 29 is 267,560 seconds. Estimated source keys: 7, 8, 9, 10, 11, 12, 13, 14, 15, 18. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/11",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Self-Defense Artillery",
+        "label": "Self-Defense Artillery",
+        "buildTimesSeconds": {
+          "1": 2,
+          "7": 811,
+          "8": 1460,
+          "9": 2190,
+          "10": 3016,
+          "11": 3794,
+          "12": 4787,
+          "13": 6032,
+          "14": 7839,
+          "15": 10736,
+          "16": 14750,
+          "17": 20220,
+          "18": 27707,
+          "19": 39080,
+          "20": 49250,
+          "21": 62080,
+          "22": 78260,
+          "23": 98640,
+          "24": 128280,
+          "25": 147590,
+          "26": 169800,
+          "27": 195350,
+          "28": 224750,
+          "29": 267560
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.hangar",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Hangar",
+      "aliases": [
+        "wiki Hangar build time",
+        "wiki Hangar construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Hangar: 23 listed base construction-time entries, source keys 7–29. Key 29 is 1,114,830 seconds. Estimated source keys: 7, 8, 9, 10, 11, 12, 13, 14, 15, 19. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/12",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Hangar",
+        "label": "Hangar",
+        "buildTimesSeconds": {
+          "7": 3389,
+          "8": 6100,
+          "9": 9150,
+          "10": 12600,
+          "11": 15850,
+          "12": 20000,
+          "13": 25200,
+          "14": 32750,
+          "15": 44851,
+          "16": 61450,
+          "17": 84220,
+          "18": 115420,
+          "19": 162754,
+          "20": 205210,
+          "21": 258670,
+          "22": 326050,
+          "23": 410980,
+          "24": 534480,
+          "25": 614920,
+          "26": 707470,
+          "27": 813940,
+          "28": 936440,
+          "29": 1114830
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          19
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.energy_core",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Energy Core",
+      "aliases": [
+        "wiki Energy Core build time",
+        "wiki Energy Core construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Energy Core: 29 listed base construction-time entries, source keys 1–29. Key 29 is 3,567,440 seconds. Estimated source keys: 12, 13, 14, 15, 16, 17, 19. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/13",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Energy Core",
+        "label": "Energy Core",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 95,
+          "4": 300,
+          "5": 900,
+          "6": 3600,
+          "7": 10790,
+          "8": 19420,
+          "9": 29130,
+          "10": 40200,
+          "11": 50670,
+          "12": 63935,
+          "13": 80558,
+          "14": 104693,
+          "15": 143377,
+          "16": 196441,
+          "17": 269222,
+          "18": 369340,
+          "19": 520806,
+          "20": 656670,
+          "21": 827730,
+          "22": 1043350,
+          "23": 1315140,
+          "24": 1710340,
+          "25": 1967740,
+          "26": 2263890,
+          "27": 2604600,
+          "28": 2996590,
+          "29": 3567440
+        },
+        "estimatedLevels": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.engine",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Engine",
+      "aliases": [
+        "wiki Engine build time",
+        "wiki Engine construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Engine: 29 listed base construction-time entries, source keys 1–29. Key 29 is 475,664 seconds (estimated). Estimated source keys: 7, 8, 10, 11, 12, 13, 14, 15, 16, 29. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/14",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Engine",
+        "label": "Engine",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 10,
+          "4": 40,
+          "5": 120,
+          "6": 480,
+          "7": 1441,
+          "8": 2593,
+          "9": 3890,
+          "10": 5357,
+          "11": 6739,
+          "12": 8503,
+          "13": 10714,
+          "14": 13924,
+          "15": 19069,
+          "16": 26126,
+          "17": 35940,
+          "18": 49250,
+          "19": 69470,
+          "20": 156000,
+          "21": 110370,
+          "22": 139120,
+          "23": 175360,
+          "24": 228050,
+          "25": 262370,
+          "26": 301860,
+          "27": 347280,
+          "28": 399550,
+          "29": 475664
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          29
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.research_center",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Research Center",
+      "aliases": [
+        "wiki Research Center build time",
+        "wiki Research Center construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Research Center: 23 listed base construction-time entries, source keys 7–29. Key 29 is 1,114,830 seconds. Estimated source keys: 7, 8, 9, 10, 11, 12, 13, 14, 15, 19. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/15",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Research Center",
+        "label": "Research Center",
+        "buildTimesSeconds": {
+          "7": 3389,
+          "8": 6100,
+          "9": 9150,
+          "10": 12600,
+          "11": 15850,
+          "12": 20000,
+          "13": 25200,
+          "14": 32750,
+          "15": 44851,
+          "16": 61450,
+          "17": 84220,
+          "18": 115420,
+          "19": 162754,
+          "20": 205210,
+          "21": 258670,
+          "22": 326050,
+          "23": 410980,
+          "24": 534480,
+          "25": 614920,
+          "26": 707470,
+          "27": 813940,
+          "28": 936440,
+          "29": 1114830
+        },
+        "estimatedLevels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          19
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.cargo_hold",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Cargo Hold",
+      "aliases": [
+        "wiki Cargo Hold build time",
+        "wiki Cargo Hold construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Cargo Hold: 23 listed base construction-time entries, source keys 7–29. Key 29 is 222,970 seconds. Estimated source keys: 7, 8. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/16",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Cargo Hold",
+        "label": "Cargo Hold",
+        "buildTimesSeconds": {
+          "7": 678,
+          "8": 1220,
+          "9": 1830,
+          "10": 2520,
+          "11": 3170,
+          "12": 4000,
+          "13": 5040,
+          "14": 6550,
+          "15": 8970,
+          "16": 12290,
+          "17": 16850,
+          "18": 23090,
+          "19": 32560,
+          "20": 41050,
+          "21": 51740,
+          "22": 65210,
+          "23": 82200,
+          "24": 106900,
+          "25": 122990,
+          "26": 141500,
+          "27": 162780,
+          "28": 187290,
+          "29": 222970
+        },
+        "estimatedLevels": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.guild_liason_office",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Guild Liason Office",
+      "aliases": [
+        "wiki Guild Liason Office build time",
+        "wiki Guild Liason Office construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Guild Liason Office: 29 listed base construction-time entries, source keys 1–29. Key 29 is 668,900 seconds. Estimated source keys: 11, 12, 13, 14, 15, 16, 21. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/17",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Guild Liason Office",
+        "label": "Guild Liason Office",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 20,
+          "4": 60,
+          "5": 170,
+          "6": 680,
+          "7": 2030,
+          "8": 3650,
+          "9": 5470,
+          "10": 7540,
+          "11": 9485,
+          "12": 11968,
+          "13": 15080,
+          "14": 19598,
+          "15": 26839,
+          "16": 36772,
+          "17": 50530,
+          "18": 69260,
+          "19": 97680,
+          "20": 123130,
+          "21": 155193,
+          "22": 195630,
+          "23": 246590,
+          "24": 320690,
+          "25": 368960,
+          "26": 424480,
+          "27": 488370,
+          "28": 561870,
+          "29": 668900
+        },
+        "estimatedLevels": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          21
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.building.trader_s_network",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki building time — Trader's Network",
+      "aliases": [
+        "wiki Trader's Network build time",
+        "wiki Trader's Network construction time"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Trader's Network: 29 listed base construction-time entries, source keys 1–29. Key 29 is 668,900 seconds. Estimated source keys: 11, 12, 13, 14, 15, 16, 21. Key direction (current versus destination level) has not been validated; not a current-cost, resource or adjusted-time calculator. Existing ATHENA building cost tables remain authoritative within their own evidence scope.\nSource: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/buildings.json",
+        "record_path": "/buildings/18",
+        "scope": "Public historical game reference; not live-verified on Server #1130."
+      },
+      "source_record": {
+        "id": "Trader's Network",
+        "label": "Trader's Network",
+        "buildTimesSeconds": {
+          "1": 3,
+          "2": 5,
+          "3": 20,
+          "4": 60,
+          "5": 170,
+          "6": 680,
+          "7": 2030,
+          "8": 3650,
+          "9": 5470,
+          "10": 7540,
+          "11": 9485,
+          "12": 11968,
+          "13": 15080,
+          "14": 19598,
+          "15": 26839,
+          "16": 36772,
+          "17": 50530,
+          "18": 69260,
+          "19": 97680,
+          "20": 123130,
+          "21": 155193,
+          "22": 195630,
+          "23": 246590,
+          "24": 320690,
+          "25": 368960,
+          "26": 424480,
+          "27": 488370,
+          "28": 561870,
+          "29": 668900
+        },
+        "estimatedLevels": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          21
+        ]
+      }
+    }
+  ]
+}
