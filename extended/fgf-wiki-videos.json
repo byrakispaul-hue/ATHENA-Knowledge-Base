@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "dataset": "fgf-wiki-videos",
   "game": "Foundation: Galactic Frontier",
   "language": "en",
   "updated_at": "2026-12-24",
   "status": "staging_supplement",
-  "scope": "Historical video metadata directory; no content or link availability validation. No video content used as gameplay evidence.",
+  "scope": "Historical video metadata directory; source catalog retained and direct YouTube pages provided. No content or link availability validation. No video content used as gameplay evidence.",
   "verification_labels": {
     "community_unverified": "Community source evidence; not verified on current Server #1130."
   },
@@ -80,7 +80,7 @@
         "directory",
         "fgf_wiki"
       ],
-      "detail": "Archived catalog contains 747 creator video entries, of which 206 are candidate FGF videos by title and archive context. Topics: events, guild/server wars, arena/PvP, territory, champions, equipment, development, season/migration, gameplay, updates and general community videos. Use Sources to open the organized lists with original dates and YouTube links. Other games, ambiguous titles and 38 entries marked deleted are excluded from FGF recommendations. Historical metadata only; availability and contents are not verified. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "Archived catalog: 747 creator video entries, 206 FGF candidates by title and archive context. Other games, ambiguous titles and 38 entries marked deleted are excluded from FGF recommendations. The links below open YouTube directly. Select a topic using its search command to see all candidate videos in pages. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
         "total_entries": 747,
         "fgf_candidates": 206,
@@ -89,7 +89,34 @@
           "other_or_unconfirmed_game": 501,
           "ambiguous_fgf_era_title": 2
         },
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "public_links": [
+          {
+            "id": "SRI8QoCQ-i0",
+            "title": "SEASON 2 DROP ANNOUNCEMENT! DONT MISS OUT!",
+            "published": "2026-12-20T19:00:11Z",
+            "url": "https://www.youtube.com/watch?v=SRI8QoCQ-i0"
+          },
+          {
+            "id": "kBZzOEAYggU",
+            "title": "YOU WON'T BELIEVE A MAXIMUM-LEVEL DEFEND THE TRADE ROUTE EVENT! LEVEL 30!",
+            "published": "2026-12-13T14:30:13Z",
+            "url": "https://www.youtube.com/watch?v=kBZzOEAYggU"
+          }
+        ],
+        "public_commands": [
+          "wiki videos events",
+          "wiki videos guild war",
+          "wiki videos arena",
+          "wiki videos territory",
+          "wiki videos champions",
+          "wiki videos equipment",
+          "wiki videos development",
+          "wiki videos season",
+          "wiki videos gameplay",
+          "wiki videos updates",
+          "wiki videos general"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -108,7 +135,8 @@
         "wiki videos shadowfront",
         "wiki videos trade route defense",
         "wiki videos calamity",
-        "wiki videos kaboom"
+        "wiki videos kaboom",
+        "wiki videos events page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -116,40 +144,401 @@
         "events",
         "fgf_wiki"
       ],
-      "detail": "27 candidate videos selected by title and archive context. Examples: YOU WON'T BELIEVE A MAXIMUM-LEVEL DEFEND THE TRADE ROUTE EVENT! LEVEL 30! (2026-12-13); FOUNDATION GALACTIC FRONTIER SHADOWFRONT VERSUS 2 GUILDS FROM THE SAME SERVER! IS THIS FAIR? (2026-12-12). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "27 candidate videos based on titles and archive context. Page 1 of 6, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 27,
+        "candidate_count": 5,
         "ids": [
           "kBZzOEAYggU",
           "zVRgrfReHG8",
           "uvTKUhhXnnY",
           "wi08K_nza2E",
-          "PjdH-ugf668",
+          "PjdH-ugf668"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 27,
+        "page": 1,
+        "page_count": 6,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "kBZzOEAYggU",
+            "title": "YOU WON'T BELIEVE A MAXIMUM-LEVEL DEFEND THE TRADE ROUTE EVENT! LEVEL 30!",
+            "published": "2026-12-13T14:30:13Z",
+            "url": "https://www.youtube.com/watch?v=kBZzOEAYggU"
+          },
+          {
+            "id": "zVRgrfReHG8",
+            "title": "FOUNDATION GALACTIC FRONTIER SHADOWFRONT VERSUS 2 GUILDS FROM THE SAME SERVER! IS THIS FAIR?",
+            "published": "2026-12-12T17:45:01Z",
+            "url": "https://www.youtube.com/watch?v=zVRgrfReHG8"
+          },
+          {
+            "id": "uvTKUhhXnnY",
+            "title": "ASTRAL ALIGNMENT BINGO BOARD VIDEO!",
+            "published": "2026-10-25T00:25:20Z",
+            "url": "https://www.youtube.com/watch?v=uvTKUhhXnnY"
+          },
+          {
+            "id": "wi08K_nza2E",
+            "title": "ASTRAL ALIGNMENT PARTY 1 YEAR ANNIVERSARY EVENT!",
+            "published": "2026-10-19T19:30:15Z",
+            "url": "https://www.youtube.com/watch?v=wi08K_nza2E"
+          },
+          {
+            "id": "PjdH-ugf668",
+            "title": "New Gameplay Mode! Tower Defense AMUSEMENT PARK DEFENSE!",
+            "published": "2026-10-18T18:15:28Z",
+            "url": "https://www.youtube.com/watch?v=PjdH-ugf668"
+          }
+        ],
+        "public_commands": [
+          "wiki videos events page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.events.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Events and challenges — page 2",
+      "aliases": [
+        "wiki videos events page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "events",
+        "fgf_wiki"
+      ],
+      "detail": "27 candidate videos based on titles and archive context. Page 2 of 6, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "CyPwEx22SJI",
           "7gtK0SEl9O8",
           "HEmj_8Cjz_Q",
           "5j3mVC9OB3M",
-          "WOzsQ8PGxqA",
+          "WOzsQ8PGxqA"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 27,
+        "page": 2,
+        "page_count": 6,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "CyPwEx22SJI",
+            "title": "SHARED MOONLIGHT EVENT BINGO BREAKDOWN!",
+            "published": "2026-09-19T17:00:09Z",
+            "url": "https://www.youtube.com/watch?v=CyPwEx22SJI"
+          },
+          {
+            "id": "7gtK0SEl9O8",
+            "title": "Foundation Galactic Frontier Shadowfront Dissapointment!",
+            "published": "2026-09-04T20:00:18Z",
+            "url": "https://www.youtube.com/watch?v=7gtK0SEl9O8"
+          },
+          {
+            "id": "HEmj_8Cjz_Q",
+            "title": "FIRST LOOK AT THE STAR OF THE GUILD REWARDS! Foundation Galactic Frontier!",
+            "published": "2026-06-28T15:00:15Z",
+            "url": "https://www.youtube.com/watch?v=HEmj_8Cjz_Q"
+          },
+          {
+            "id": "5j3mVC9OB3M",
+            "title": "Star of The Guild EVENT Coming Soon! Foundation Galactic Frontier",
+            "published": "2026-06-21T15:00:18Z",
+            "url": "https://www.youtube.com/watch?v=5j3mVC9OB3M"
+          },
+          {
+            "id": "WOzsQ8PGxqA",
+            "title": "Let's Talk About The NEW FLAGSHIP GUNGNIR and The BINGO BOARD!",
+            "published": "2026-05-17T12:00:47Z",
+            "url": "https://www.youtube.com/watch?v=WOzsQ8PGxqA"
+          }
+        ],
+        "public_commands": [
+          "wiki videos events page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.events.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Events and challenges — page 3",
+      "aliases": [
+        "wiki videos events page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "events",
+        "fgf_wiki"
+      ],
+      "detail": "27 candidate videos based on titles and archive context. Page 3 of 6, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "2uWkd7AN59o",
           "OHvTdxsuyso",
           "0q1R66N6DLQ",
           "4_ASsnJYZe8",
-          "WFbhJfBkOAI",
+          "WFbhJfBkOAI"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 27,
+        "page": 3,
+        "page_count": 6,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "2uWkd7AN59o",
+            "title": "The ULTIMATE Guide To Getting Your BEST Scores In CALAMITY Event!",
+            "published": "2026-05-07T00:30:05Z",
+            "url": "https://www.youtube.com/watch?v=2uWkd7AN59o"
+          },
+          {
+            "id": "OHvTdxsuyso",
+            "title": "The Ultimate Guide To The Best Scores in KABOOM ROBOTS!",
+            "published": "2026-04-26T17:00:26Z",
+            "url": "https://www.youtube.com/watch?v=OHvTdxsuyso"
+          },
+          {
+            "id": "0q1R66N6DLQ",
+            "title": "IMMORTAL ASCENDANCY SHRINES! FIRST LOOK! NEW LOOT!",
+            "published": "2026-04-13T11:00:02Z",
+            "url": "https://www.youtube.com/watch?v=0q1R66N6DLQ"
+          },
+          {
+            "id": "4_ASsnJYZe8",
+            "title": "First Look at the SPRING WONDERLAND EVENT!",
+            "published": "2026-04-03T13:15:01Z",
+            "url": "https://www.youtube.com/watch?v=4_ASsnJYZe8"
+          },
+          {
+            "id": "WFbhJfBkOAI",
+            "title": "EMERALD ADVENTURES EVENT FIRST LOOK!",
+            "published": "2026-03-15T20:00:31Z",
+            "url": "https://www.youtube.com/watch?v=WFbhJfBkOAI"
+          }
+        ],
+        "public_commands": [
+          "wiki videos events page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.events.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Events and challenges — page 4",
+      "aliases": [
+        "wiki videos events page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "events",
+        "fgf_wiki"
+      ],
+      "detail": "27 candidate videos based on titles and archive context. Page 4 of 6, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "WAlW0Wci3So",
           "aB-09Wl4RFk",
           "COszeOuZfTE",
           "sjZapUdcI5w",
-          "TwDNyeYOIPY",
+          "TwDNyeYOIPY"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 27,
+        "page": 4,
+        "page_count": 6,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "WAlW0Wci3So",
+            "title": "Rosebud Journey Event!",
+            "published": "2026-02-09T18:15:04Z",
+            "url": "https://www.youtube.com/watch?v=WAlW0Wci3So"
+          },
+          {
+            "id": "aB-09Wl4RFk",
+            "title": "FOUNDATION WINTER OLYMPICS EVENT!",
+            "published": "2026-01-31T14:15:01Z",
+            "url": "https://www.youtube.com/watch?v=aB-09Wl4RFk"
+          },
+          {
+            "id": "COszeOuZfTE",
+            "title": "SHADOWFRONT EVENT GAMEPLAY!",
+            "published": "2026-01-23T20:00:11Z",
+            "url": "https://www.youtube.com/watch?v=COszeOuZfTE"
+          },
+          {
+            "id": "sjZapUdcI5w",
+            "title": "WORLD PREMIER OF THE SHADOWFRONT EVENT!",
+            "published": "2026-01-10T02:01:08Z",
+            "url": "https://www.youtube.com/watch?v=sjZapUdcI5w"
+          },
+          {
+            "id": "TwDNyeYOIPY",
+            "title": "Christmas Event Breakdown!",
+            "published": "2025-12-25T00:00:37Z",
+            "url": "https://www.youtube.com/watch?v=TwDNyeYOIPY"
+          }
+        ],
+        "public_commands": [
+          "wiki videos events page 5",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.events.page_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Events and challenges — page 5",
+      "aliases": [
+        "wiki videos events page 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "events",
+        "fgf_wiki"
+      ],
+      "detail": "27 candidate videos based on titles and archive context. Page 5 of 6, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "2524N4mQeJw",
           "wpi6JoJQBi4",
           "gR-jg7u0u-g",
           "7qKgneMCpzY",
-          "RsYlDSQgR9U",
+          "RsYlDSQgR9U"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 27,
+        "page": 5,
+        "page_count": 6,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "2524N4mQeJw",
+            "title": "Calamity Befalls Boss Down! First Time Ever on Server 1026!",
+            "published": "2025-12-24T01:12:38Z",
+            "url": "https://www.youtube.com/watch?v=2524N4mQeJw"
+          },
+          {
+            "id": "wpi6JoJQBi4",
+            "title": "First Look at the Shadowfront Event!",
+            "published": "2025-12-17T19:00:56Z",
+            "url": "https://www.youtube.com/watch?v=wpi6JoJQBi4"
+          },
+          {
+            "id": "gR-jg7u0u-g",
+            "title": "Arms Race Event How To Be The Best You Can!",
+            "published": "2025-11-23T15:01:25Z",
+            "url": "https://www.youtube.com/watch?v=gR-jg7u0u-g"
+          },
+          {
+            "id": "7qKgneMCpzY",
+            "title": "Foundation Galactic Frontier Defend The Trade Route Event!",
+            "published": "2025-11-10T15:00:22Z",
+            "url": "https://www.youtube.com/watch?v=7qKgneMCpzY"
+          },
+          {
+            "id": "RsYlDSQgR9U",
+            "title": "Foundation Galactic Frontier Guild Mobilization Event!",
+            "published": "2025-11-04T18:00:28Z",
+            "url": "https://www.youtube.com/watch?v=RsYlDSQgR9U"
+          }
+        ],
+        "public_commands": [
+          "wiki videos events page 6",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.events.page_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Events and challenges — page 6",
+      "aliases": [
+        "wiki videos events page 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "events",
+        "fgf_wiki"
+      ],
+      "detail": "27 candidate videos based on titles and archive context. Page 6 of 6, presenting 2 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 2,
+        "ids": [
           "8vYtf5OFE0E",
           "AIFC7_MsdcM"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 27,
+        "page": 6,
+        "page_count": 6,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "8vYtf5OFE0E",
+            "title": "Foundation Galactic Frontier Calamity Befalls Event First Time!",
+            "published": "2025-10-30T05:00:10Z",
+            "url": "https://www.youtube.com/watch?v=8vYtf5OFE0E"
+          },
+          {
+            "id": "AIFC7_MsdcM",
+            "title": "Foundation Galactic Frontier Ruin Raiders!",
+            "published": "2025-10-26T17:00:21Z",
+            "url": "https://www.youtube.com/watch?v=AIFC7_MsdcM"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -168,7 +557,8 @@
         "wiki videos gvg",
         "wiki videos svs",
         "wiki videos guild duel",
-        "wiki videos dominion warzone"
+        "wiki videos dominion warzone",
+        "wiki videos guild war page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -176,46 +566,481 @@
         "guild-war",
         "fgf_wiki"
       ],
-      "detail": "33 candidate videos selected by title and archive context. Examples: FOUNDATION GALACTIC FRONTIER PVP VERSUS SERVER 1050 GRIM! (2026-12-12); SERVER VERSUS SERVER WAR! 1026 VRS 1025! (2026-10-24). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "33 candidate videos based on titles and archive context. Page 1 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 33,
+        "candidate_count": 5,
         "ids": [
           "t3lrRjL8QHk",
           "hylyIax7wWk",
           "UQWX3_kigO4",
           "_sihQ_GX-a4",
-          "E2lQb8ZBbG4",
+          "E2lQb8ZBbG4"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 1,
+        "page_count": 7,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "t3lrRjL8QHk",
+            "title": "FOUNDATION GALACTIC FRONTIER PVP VERSUS SERVER 1050 GRIM!",
+            "published": "2026-12-12T02:00:04Z",
+            "url": "https://www.youtube.com/watch?v=t3lrRjL8QHk"
+          },
+          {
+            "id": "hylyIax7wWk",
+            "title": "SERVER VERSUS SERVER WAR! 1026 VRS 1025!",
+            "published": "2026-10-24T17:15:11Z",
+            "url": "https://www.youtube.com/watch?v=hylyIax7wWk"
+          },
+          {
+            "id": "UQWX3_kigO4",
+            "title": "SERVER VERSUS SERVER WAR 1026 VERSUS 1024! Foundation Galactic Frontier!",
+            "published": "2026-10-10T11:12:25Z",
+            "url": "https://www.youtube.com/watch?v=UQWX3_kigO4"
+          },
+          {
+            "id": "_sihQ_GX-a4",
+            "title": "Foundation Galactic Frontier WAR WITH ODDY!",
+            "published": "2026-10-03T01:15:14Z",
+            "url": "https://www.youtube.com/watch?v=_sihQ_GX-a4"
+          },
+          {
+            "id": "E2lQb8ZBbG4",
+            "title": "SERVER VERSUS SERVER WAR! 1026 versus 1029",
+            "published": "2026-09-26T20:00:16Z",
+            "url": "https://www.youtube.com/watch?v=E2lQb8ZBbG4"
+          }
+        ],
+        "public_commands": [
+          "wiki videos guild war page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles — page 2",
+      "aliases": [
+        "wiki videos guild war page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos based on titles and archive context. Page 2 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "8MjrJC3K1uU",
           "2WLXc2vFmtM",
           "x_f1TfhSra4",
           "6-tXs-AsGDw",
-          "dHTTWLlCeGw",
+          "dHTTWLlCeGw"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 2,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "8MjrJC3K1uU",
+            "title": "NOVA VERSUS ODDY WAR!",
+            "published": "2026-08-22T01:30:16Z",
+            "url": "https://www.youtube.com/watch?v=8MjrJC3K1uU"
+          },
+          {
+            "id": "2WLXc2vFmtM",
+            "title": "YOU ARE NOT GOING TO BELIEVE THIS PVP RANT! ALSO WE DESTROYED SERVER #1045 IN SVS!",
+            "published": "2026-08-01T18:00:40Z",
+            "url": "https://www.youtube.com/watch?v=2WLXc2vFmtM"
+          },
+          {
+            "id": "x_f1TfhSra4",
+            "title": "SERVER VRS SERVER WAR! #1026 Versus #1018 PVP ACTION?",
+            "published": "2026-07-18T01:46:35Z",
+            "url": "https://www.youtube.com/watch?v=x_f1TfhSra4"
+          },
+          {
+            "id": "6-tXs-AsGDw",
+            "title": "Guild Duel League! HOT REWARDS! Foundation Galactic Frontier!",
+            "published": "2026-07-06T16:00:39Z",
+            "url": "https://www.youtube.com/watch?v=6-tXs-AsGDw"
+          },
+          {
+            "id": "dHTTWLlCeGw",
+            "title": "How to get ship build speed up points for guild vs guild and server vrs server for free!",
+            "published": "2026-07-06T15:22:21Z",
+            "url": "https://www.youtube.com/watch?v=dHTTWLlCeGw"
+          }
+        ],
+        "public_commands": [
+          "wiki videos guild war page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles — page 3",
+      "aliases": [
+        "wiki videos guild war page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos based on titles and archive context. Page 3 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "oVtOm6ISp3U",
           "0-agNUg7QR4",
           "Z3oV5Cf7RrM",
           "osYdUtgiFHY",
-          "5MflTOIJc50",
+          "5MflTOIJc50"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 3,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "oVtOm6ISp3U",
+            "title": "Foundation Galactic Frontier GUILD DUEL LEAGUE! Hot Rewards! #gaming",
+            "published": "2026-07-06T13:44:21Z",
+            "url": "https://www.youtube.com/watch?v=oVtOm6ISp3U"
+          },
+          {
+            "id": "0-agNUg7QR4",
+            "title": "Server Versus Server War! 4 Guilds Vrs 1!",
+            "published": "2026-06-20T13:00:01Z",
+            "url": "https://www.youtube.com/watch?v=0-agNUg7QR4"
+          },
+          {
+            "id": "Z3oV5Cf7RrM",
+            "title": "PVP War With Server 1022! Will We Win? Foundation Galactic Frontier",
+            "published": "2026-06-07T20:00:23Z",
+            "url": "https://www.youtube.com/watch?v=Z3oV5Cf7RrM"
+          },
+          {
+            "id": "osYdUtgiFHY",
+            "title": "PVP With Server #1022 on Day 5 of Server Versus Server!",
+            "published": "2026-06-06T18:00:34Z",
+            "url": "https://www.youtube.com/watch?v=osYdUtgiFHY"
+          },
+          {
+            "id": "5MflTOIJc50",
+            "title": "War With Server #1027 DARK and FZLG!",
+            "published": "2026-05-24T23:45:39Z",
+            "url": "https://www.youtube.com/watch?v=5MflTOIJc50"
+          }
+        ],
+        "public_commands": [
+          "wiki videos guild war page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles — page 4",
+      "aliases": [
+        "wiki videos guild war page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos based on titles and archive context. Page 4 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "6YnmEtj7nSA",
           "PyPBexDODNg",
           "oLo8BIzbpoM",
           "S3AKkex_kEM",
-          "3E5ojaMuLRM",
+          "3E5ojaMuLRM"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 4,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "6YnmEtj7nSA",
+            "title": "GVG PVP 1026 VERSUS 1028 SPACE PIRATES!",
+            "published": "2026-05-16T12:38:00Z",
+            "url": "https://www.youtube.com/watch?v=6YnmEtj7nSA"
+          },
+          {
+            "id": "PyPBexDODNg",
+            "title": "Server Versus Server WAR DAY! 1026 versus 1025",
+            "published": "2026-05-09T18:45:01Z",
+            "url": "https://www.youtube.com/watch?v=PyPBexDODNg"
+          },
+          {
+            "id": "oLo8BIzbpoM",
+            "title": "Server Versus Server WAR! 1026 vrs 1025",
+            "published": "2026-05-09T01:30:45Z",
+            "url": "https://www.youtube.com/watch?v=oLo8BIzbpoM"
+          },
+          {
+            "id": "S3AKkex_kEM",
+            "title": "Dominion Warfare BATTLE DAY!",
+            "published": "2026-04-11T17:00:36Z",
+            "url": "https://www.youtube.com/watch?v=S3AKkex_kEM"
+          },
+          {
+            "id": "3E5ojaMuLRM",
+            "title": "DOMINION WARFARE IS HERE!",
+            "published": "2026-04-05T17:00:04Z",
+            "url": "https://www.youtube.com/watch?v=3E5ojaMuLRM"
+          }
+        ],
+        "public_commands": [
+          "wiki videos guild war page 5",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war.page_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles — page 5",
+      "aliases": [
+        "wiki videos guild war page 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos based on titles and archive context. Page 5 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "ypdd50qh2OM",
           "q0xo-IoI88s",
           "4cbyD1D1oF8",
           "0ljjvmtF8Zs",
-          "0Qw_BJCZ55E",
+          "0Qw_BJCZ55E"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 5,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "ypdd50qh2OM",
+            "title": "DOMINION WARZONE FIRST LOOK!",
+            "published": "2026-03-24T17:01:31Z",
+            "url": "https://www.youtube.com/watch?v=ypdd50qh2OM"
+          },
+          {
+            "id": "q0xo-IoI88s",
+            "title": "PVP NASA VERSUS AD1! GUILD VRS GUILD!",
+            "published": "2026-03-21T15:01:31Z",
+            "url": "https://www.youtube.com/watch?v=q0xo-IoI88s"
+          },
+          {
+            "id": "4cbyD1D1oF8",
+            "title": "Guild Versus Guild PVP!",
+            "published": "2026-03-12T17:00:06Z",
+            "url": "https://www.youtube.com/watch?v=4cbyD1D1oF8"
+          },
+          {
+            "id": "0ljjvmtF8Zs",
+            "title": "Your Not Going To Believe Guild Versus Guild!",
+            "published": "2026-02-21T18:00:01Z",
+            "url": "https://www.youtube.com/watch?v=0ljjvmtF8Zs"
+          },
+          {
+            "id": "0Qw_BJCZ55E",
+            "title": "LETS OPEN GUILD VERSUS GUILD REWARDS!",
+            "published": "2026-01-26T18:30:01Z",
+            "url": "https://www.youtube.com/watch?v=0Qw_BJCZ55E"
+          }
+        ],
+        "public_commands": [
+          "wiki videos guild war page 6",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war.page_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles — page 6",
+      "aliases": [
+        "wiki videos guild war page 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos based on titles and archive context. Page 6 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "JSm5fRykswQ",
           "DBD_kE4hZo4",
           "KGKdwH-XWBY",
           "YBSXs27QdMw",
-          "Awpn7rZSQKQ",
+          "Awpn7rZSQKQ"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 6,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "JSm5fRykswQ",
+            "title": "GUILD VERSUS GUILD ACTION!",
+            "published": "2026-01-25T18:00:30Z",
+            "url": "https://www.youtube.com/watch?v=JSm5fRykswQ"
+          },
+          {
+            "id": "DBD_kE4hZo4",
+            "title": "Guild Versus Guild Day Finally Some PVP!",
+            "published": "2025-12-27T18:00:21Z",
+            "url": "https://www.youtube.com/watch?v=DBD_kE4hZo4"
+          },
+          {
+            "id": "KGKdwH-XWBY",
+            "title": "Easiest Way To Earn Points On Day 1 Of Guild Versus Guild!",
+            "published": "2025-12-09T18:00:22Z",
+            "url": "https://www.youtube.com/watch?v=KGKdwH-XWBY"
+          },
+          {
+            "id": "YBSXs27QdMw",
+            "title": "Guild Versus Guild PVP Action!",
+            "published": "2025-11-30T18:00:42Z",
+            "url": "https://www.youtube.com/watch?v=YBSXs27QdMw"
+          },
+          {
+            "id": "Awpn7rZSQKQ",
+            "title": "Our First Guild Versus Guild Rewards! Crazy LOOT!",
+            "published": "2025-11-26T18:00:11Z",
+            "url": "https://www.youtube.com/watch?v=Awpn7rZSQKQ"
+          }
+        ],
+        "public_commands": [
+          "wiki videos guild war page 7",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.guild_war.page_7",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Guild and server-versus-server battles — page 7",
+      "aliases": [
+        "wiki videos guild war page 7"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "guild-war",
+        "fgf_wiki"
+      ],
+      "detail": "33 candidate videos based on titles and archive context. Page 7 of 7, presenting 3 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 3,
+        "ids": [
           "6eSCOVwtGWc",
           "zns3cs-EW-A",
           "kfk6T4faQS4"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 33,
+        "page": 7,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "6eSCOVwtGWc",
+            "title": "Guild Versus Guild War Prism Attack! Foundation Galactic Frontier!",
+            "published": "2025-11-22T23:00:14Z",
+            "url": "https://www.youtube.com/watch?v=6eSCOVwtGWc"
+          },
+          {
+            "id": "zns3cs-EW-A",
+            "title": "Guild Versus Guild Action Foundation Galactic Frontier",
+            "published": "2025-11-22T15:02:03Z",
+            "url": "https://www.youtube.com/watch?v=zns3cs-EW-A"
+          },
+          {
+            "id": "kfk6T4faQS4",
+            "title": "Guild Versus Guild Event, Lets Talk About It!",
+            "published": "2025-11-22T01:30:44Z",
+            "url": "https://www.youtube.com/watch?v=kfk6T4faQS4"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -232,7 +1057,8 @@
         "wiki videos arena",
         "wiki video arena",
         "wiki videos valor arena",
-        "wiki videos pvp"
+        "wiki videos pvp",
+        "wiki videos arena page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -240,36 +1066,335 @@
         "arena",
         "fgf_wiki"
       ],
-      "detail": "23 candidate videos selected by title and archive context. Examples: FOUNDATION GALACTIC FRONTIER PVP VERSUS SERVER 1050 GRIM! (2026-12-12); FIRST PVP OF SEASON 2! FOUNDATION GALACTIC FRONTIER (2026-11-28). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "23 candidate videos based on titles and archive context. Page 1 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 23,
+        "candidate_count": 5,
         "ids": [
           "t3lrRjL8QHk",
           "3hB9D72nuMM",
           "Kw_hfZPD5GQ",
           "uZhH9gen3QE",
-          "2WLXc2vFmtM",
+          "2WLXc2vFmtM"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 23,
+        "page": 1,
+        "page_count": 5,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "t3lrRjL8QHk",
+            "title": "FOUNDATION GALACTIC FRONTIER PVP VERSUS SERVER 1050 GRIM!",
+            "published": "2026-12-12T02:00:04Z",
+            "url": "https://www.youtube.com/watch?v=t3lrRjL8QHk"
+          },
+          {
+            "id": "3hB9D72nuMM",
+            "title": "FIRST PVP OF SEASON 2! FOUNDATION GALACTIC FRONTIER",
+            "published": "2026-11-28T01:45:06Z",
+            "url": "https://www.youtube.com/watch?v=3hB9D72nuMM"
+          },
+          {
+            "id": "Kw_hfZPD5GQ",
+            "title": "HOT NEWS! 4 FLEETS IN VALOR ARENA!",
+            "published": "2026-08-08T14:19:39Z",
+            "url": "https://www.youtube.com/watch?v=Kw_hfZPD5GQ"
+          },
+          {
+            "id": "uZhH9gen3QE",
+            "title": "VALOR ARENA SEASON END PVP PUSH!",
+            "published": "2026-08-06T00:30:28Z",
+            "url": "https://www.youtube.com/watch?v=uZhH9gen3QE"
+          },
+          {
+            "id": "2WLXc2vFmtM",
+            "title": "YOU ARE NOT GOING TO BELIEVE THIS PVP RANT! ALSO WE DESTROYED SERVER #1045 IN SVS!",
+            "published": "2026-08-01T18:00:40Z",
+            "url": "https://www.youtube.com/watch?v=2WLXc2vFmtM"
+          }
+        ],
+        "public_commands": [
+          "wiki videos arena page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.arena.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Valor Arena and PvP — page 2",
+      "aliases": [
+        "wiki videos arena page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "arena",
+        "fgf_wiki"
+      ],
+      "detail": "23 candidate videos based on titles and archive context. Page 2 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "x_f1TfhSra4",
           "vNLoKSlMm2M",
           "Z3oV5Cf7RrM",
           "osYdUtgiFHY",
-          "wh1FHtiRmGE",
+          "wh1FHtiRmGE"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 23,
+        "page": 2,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "x_f1TfhSra4",
+            "title": "SERVER VRS SERVER WAR! #1026 Versus #1018 PVP ACTION?",
+            "published": "2026-07-18T01:46:35Z",
+            "url": "https://www.youtube.com/watch?v=x_f1TfhSra4"
+          },
+          {
+            "id": "vNLoKSlMm2M",
+            "title": "PVP Valor Arena Last Minute Push! Foundation Galactic Frontier",
+            "published": "2026-06-08T17:00:22Z",
+            "url": "https://www.youtube.com/watch?v=vNLoKSlMm2M"
+          },
+          {
+            "id": "Z3oV5Cf7RrM",
+            "title": "PVP War With Server 1022! Will We Win? Foundation Galactic Frontier",
+            "published": "2026-06-07T20:00:23Z",
+            "url": "https://www.youtube.com/watch?v=Z3oV5Cf7RrM"
+          },
+          {
+            "id": "osYdUtgiFHY",
+            "title": "PVP With Server #1022 on Day 5 of Server Versus Server!",
+            "published": "2026-06-06T18:00:34Z",
+            "url": "https://www.youtube.com/watch?v=osYdUtgiFHY"
+          },
+          {
+            "id": "wh1FHtiRmGE",
+            "title": "PVP VALOR ARENA PUSH!",
+            "published": "2026-05-22T13:30:41Z",
+            "url": "https://www.youtube.com/watch?v=wh1FHtiRmGE"
+          }
+        ],
+        "public_commands": [
+          "wiki videos arena page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.arena.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Valor Arena and PvP — page 3",
+      "aliases": [
+        "wiki videos arena page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "arena",
+        "fgf_wiki"
+      ],
+      "detail": "23 candidate videos based on titles and archive context. Page 3 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "6YnmEtj7nSA",
           "z3edFe1JBTc",
           "q0xo-IoI88s",
           "4cbyD1D1oF8",
-          "dRMIWaL0hdA",
+          "dRMIWaL0hdA"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 23,
+        "page": 3,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "6YnmEtj7nSA",
+            "title": "GVG PVP 1026 VERSUS 1028 SPACE PIRATES!",
+            "published": "2026-05-16T12:38:00Z",
+            "url": "https://www.youtube.com/watch?v=6YnmEtj7nSA"
+          },
+          {
+            "id": "z3edFe1JBTc",
+            "title": "PVP SET TO METAL!",
+            "published": "2026-03-21T23:53:01Z",
+            "url": "https://www.youtube.com/watch?v=z3edFe1JBTc"
+          },
+          {
+            "id": "q0xo-IoI88s",
+            "title": "PVP NASA VERSUS AD1! GUILD VRS GUILD!",
+            "published": "2026-03-21T15:01:31Z",
+            "url": "https://www.youtube.com/watch?v=q0xo-IoI88s"
+          },
+          {
+            "id": "4cbyD1D1oF8",
+            "title": "Guild Versus Guild PVP!",
+            "published": "2026-03-12T17:00:06Z",
+            "url": "https://www.youtube.com/watch?v=4cbyD1D1oF8"
+          },
+          {
+            "id": "dRMIWaL0hdA",
+            "title": "Foundation Galactic Frontier PVP ACTION!",
+            "published": "2026-02-28T17:27:22Z",
+            "url": "https://www.youtube.com/watch?v=dRMIWaL0hdA"
+          }
+        ],
+        "public_commands": [
+          "wiki videos arena page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.arena.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Valor Arena and PvP — page 4",
+      "aliases": [
+        "wiki videos arena page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "arena",
+        "fgf_wiki"
+      ],
+      "detail": "23 candidate videos based on titles and archive context. Page 4 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "OIgmYYQt76E",
           "yPGcFiSGwY8",
           "DBD_kE4hZo4",
           "F9oTxnKjTgI",
-          "DK393vrVXsw",
+          "DK393vrVXsw"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 23,
+        "page": 4,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "OIgmYYQt76E",
+            "title": "Lets Push The Valor Arena!",
+            "published": "2026-02-18T18:00:26Z",
+            "url": "https://www.youtube.com/watch?v=OIgmYYQt76E"
+          },
+          {
+            "id": "yPGcFiSGwY8",
+            "title": "Disciple Hunting Grounds PVP Action!",
+            "published": "2026-01-17T04:15:04Z",
+            "url": "https://www.youtube.com/watch?v=yPGcFiSGwY8"
+          },
+          {
+            "id": "DBD_kE4hZo4",
+            "title": "Guild Versus Guild Day Finally Some PVP!",
+            "published": "2025-12-27T18:00:21Z",
+            "url": "https://www.youtube.com/watch?v=DBD_kE4hZo4"
+          },
+          {
+            "id": "F9oTxnKjTgI",
+            "title": "PVP in Zone 9 Xarnas! Clean up on aisle 9",
+            "published": "2025-12-20T18:00:16Z",
+            "url": "https://www.youtube.com/watch?v=F9oTxnKjTgI"
+          },
+          {
+            "id": "DK393vrVXsw",
+            "title": "PVP ACTION! and Level 9 Star Recapture!",
+            "published": "2025-12-06T19:45:00Z",
+            "url": "https://www.youtube.com/watch?v=DK393vrVXsw"
+          }
+        ],
+        "public_commands": [
+          "wiki videos arena page 5",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.arena.page_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Valor Arena and PvP — page 5",
+      "aliases": [
+        "wiki videos arena page 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "arena",
+        "fgf_wiki"
+      ],
+      "detail": "23 candidate videos based on titles and archive context. Page 5 of 5, presenting 3 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 3,
+        "ids": [
           "YBSXs27QdMw",
           "W-eeKOpXN_c",
           "A32Ta5fwgRU"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 23,
+        "page": 5,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "YBSXs27QdMw",
+            "title": "Guild Versus Guild PVP Action!",
+            "published": "2025-11-30T18:00:42Z",
+            "url": "https://www.youtube.com/watch?v=YBSXs27QdMw"
+          },
+          {
+            "id": "W-eeKOpXN_c",
+            "title": "Foundation Galactic Frontier Valor Season #1 Ended! The Drama!",
+            "published": "2025-11-09T01:30:34Z",
+            "url": "https://www.youtube.com/watch?v=W-eeKOpXN_c"
+          },
+          {
+            "id": "A32Ta5fwgRU",
+            "title": "Foundation Galactic Frontier PVP Galactic Showdown!",
+            "published": "2025-11-01T01:26:05Z",
+            "url": "https://www.youtube.com/watch?v=A32Ta5fwgRU"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -287,7 +1412,8 @@
         "wiki video territory",
         "wiki videos planet capture",
         "wiki videos star capture",
-        "wiki videos exploration"
+        "wiki videos exploration",
+        "wiki videos territory page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -295,25 +1421,229 @@
         "territory",
         "fgf_wiki"
       ],
-      "detail": "20 candidate videos selected by title and archive context. Examples: AMAZING DOUBLE PLANET CAPTURE! FOUNDATION GALACTIC FRONTIER! (2026-11-16); YOU WONT BELIEVE THE REWARDS YOU GET FOR EXPLORING A LEVEL 8 AND 9 SYSTEM! (2026-11-11). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "20 candidate videos based on titles and archive context. Page 1 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 20,
+        "candidate_count": 5,
         "ids": [
           "VUnFF5YY-3A",
           "BpnvmLrbA-Y",
           "6KtEHXPiTHo",
           "_SJfWcChSHg",
-          "HOkoDNk1d-U",
+          "HOkoDNk1d-U"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 1,
+        "page_count": 4,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "VUnFF5YY-3A",
+            "title": "AMAZING DOUBLE PLANET CAPTURE! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-11-16T17:30:00Z",
+            "url": "https://www.youtube.com/watch?v=VUnFF5YY-3A"
+          },
+          {
+            "id": "BpnvmLrbA-Y",
+            "title": "YOU WONT BELIEVE THE REWARDS YOU GET FOR EXPLORING A LEVEL 8 AND 9 SYSTEM!",
+            "published": "2026-11-11T00:00:20Z",
+            "url": "https://www.youtube.com/watch?v=BpnvmLrbA-Y"
+          },
+          {
+            "id": "6KtEHXPiTHo",
+            "title": "SERVER FIRST SEASON 2 PLANET CAPTURE!",
+            "published": "2026-11-10T20:00:18Z",
+            "url": "https://www.youtube.com/watch?v=6KtEHXPiTHo"
+          },
+          {
+            "id": "_SJfWcChSHg",
+            "title": "Battle for Xarnas! Server 1026 versus 1024! Four Guilds Versus One!",
+            "published": "2026-06-20T23:45:24Z",
+            "url": "https://www.youtube.com/watch?v=_SJfWcChSHg"
+          },
+          {
+            "id": "HOkoDNk1d-U",
+            "title": "First Map Search!",
+            "published": "2026-03-07T01:15:03Z",
+            "url": "https://www.youtube.com/watch?v=HOkoDNk1d-U"
+          }
+        ],
+        "public_commands": [
+          "wiki videos territory page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.territory.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Territory, planets and exploration — page 2",
+      "aliases": [
+        "wiki videos territory page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "territory",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos based on titles and archive context. Page 2 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "9kIIKcyzGyw",
           "nPP5RNPN1Ps",
           "hwve6I8AHUA",
           "DK393vrVXsw",
-          "lcBvnbqJYzQ",
+          "lcBvnbqJYzQ"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 2,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "9kIIKcyzGyw",
+            "title": "FIGHT FOR XARNAS!",
+            "published": "2026-02-07T18:00:07Z",
+            "url": "https://www.youtube.com/watch?v=9kIIKcyzGyw"
+          },
+          {
+            "id": "nPP5RNPN1Ps",
+            "title": "FIGHT FOR XARNAS LEVEL 9 STAR!",
+            "published": "2026-01-25T01:01:08Z",
+            "url": "https://www.youtube.com/watch?v=nPP5RNPN1Ps"
+          },
+          {
+            "id": "hwve6I8AHUA",
+            "title": "Level 9 Star Capture Attempt! It Is WAR!",
+            "published": "2026-01-03T18:31:14Z",
+            "url": "https://www.youtube.com/watch?v=hwve6I8AHUA"
+          },
+          {
+            "id": "DK393vrVXsw",
+            "title": "PVP ACTION! and Level 9 Star Recapture!",
+            "published": "2025-12-06T19:45:00Z",
+            "url": "https://www.youtube.com/watch?v=DK393vrVXsw"
+          },
+          {
+            "id": "lcBvnbqJYzQ",
+            "title": "Level 9 Star Capture It is Finally Time! END GAME IS HERE!",
+            "published": "2025-12-03T18:01:09Z",
+            "url": "https://www.youtube.com/watch?v=lcBvnbqJYzQ"
+          }
+        ],
+        "public_commands": [
+          "wiki videos territory page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.territory.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Territory, planets and exploration — page 3",
+      "aliases": [
+        "wiki videos territory page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "territory",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos based on titles and archive context. Page 3 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "od1yVbRTfL8",
           "C3hwLGofnG8",
           "eFTWusD5NHY",
           "tvJtPh4Vf-U",
-          "mZcgK8pwxtM",
+          "mZcgK8pwxtM"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 3,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "od1yVbRTfL8",
+            "title": "Level 9 Planet Capture! End Game!",
+            "published": "2025-12-01T18:01:01Z",
+            "url": "https://www.youtube.com/watch?v=od1yVbRTfL8"
+          },
+          {
+            "id": "C3hwLGofnG8",
+            "title": "First Time Level 8 Star Capture!",
+            "published": "2025-11-28T18:00:22Z",
+            "url": "https://www.youtube.com/watch?v=C3hwLGofnG8"
+          },
+          {
+            "id": "eFTWusD5NHY",
+            "title": "Let's Capture TWO Level 8 Planets!",
+            "published": "2025-11-28T01:01:02Z",
+            "url": "https://www.youtube.com/watch?v=eFTWusD5NHY"
+          },
+          {
+            "id": "tvJtPh4Vf-U",
+            "title": "Foundation Galactic Frontier Our First Star Treasure!",
+            "published": "2025-11-09T19:01:00Z",
+            "url": "https://www.youtube.com/watch?v=tvJtPh4Vf-U"
+          },
+          {
+            "id": "mZcgK8pwxtM",
+            "title": "Foundation Galactic Frontier Level 5 Planet War!",
+            "published": "2025-11-09T14:01:16Z",
+            "url": "https://www.youtube.com/watch?v=mZcgK8pwxtM"
+          }
+        ],
+        "public_commands": [
+          "wiki videos territory page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.territory.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Territory, planets and exploration — page 4",
+      "aliases": [
+        "wiki videos territory page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "territory",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos based on titles and archive context. Page 4 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "mJy5Cd_aheQ",
           "EcGOwOjrjCQ",
           "yQdN9HjkdwE",
@@ -321,7 +1651,46 @@
           "YPA2MlFRwtY"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 4,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "mJy5Cd_aheQ",
+            "title": "Foundation Galactic Frontier Level 4 Star Capture!",
+            "published": "2025-11-02T18:00:52Z",
+            "url": "https://www.youtube.com/watch?v=mJy5Cd_aheQ"
+          },
+          {
+            "id": "EcGOwOjrjCQ",
+            "title": "Foundation Galactic Frontier Two Level 3 Planet Captures!",
+            "published": "2025-10-27T22:00:13Z",
+            "url": "https://www.youtube.com/watch?v=EcGOwOjrjCQ"
+          },
+          {
+            "id": "yQdN9HjkdwE",
+            "title": "Foundation Galactic Frontier Level 2 Star Capture!",
+            "published": "2025-10-27T17:01:36Z",
+            "url": "https://www.youtube.com/watch?v=yQdN9HjkdwE"
+          },
+          {
+            "id": "gAQ81GVDOTc",
+            "title": "Foundation Galactic Frontier Level 2 Planet Takeover!",
+            "published": "2025-10-25T16:45:03Z",
+            "url": "https://www.youtube.com/watch?v=gAQ81GVDOTc"
+          },
+          {
+            "id": "YPA2MlFRwtY",
+            "title": "Foundation Galactic Frontier SERVER FIRST PLANET CAPTURE!",
+            "published": "2025-10-23T18:04:37Z",
+            "url": "https://www.youtube.com/watch?v=YPA2MlFRwtY"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -339,7 +1708,8 @@
         "wiki video champions",
         "wiki videos crew",
         "wiki videos recruitment",
-        "wiki videos heroes"
+        "wiki videos heroes",
+        "wiki videos champions page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -347,30 +1717,255 @@
         "champions",
         "fgf_wiki"
       ],
-      "detail": "17 candidate videos selected by title and archive context. Examples: HUGE 450 SHARD STARRY RECRUITMENT! LET'S PULL ALL THREE HEROES! (2026-11-14); Foundation Galactic Frontier TWO NEW HEROES! (2026-11-09). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "17 candidate videos based on titles and archive context. Page 1 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 17,
+        "candidate_count": 5,
         "ids": [
           "kHaP_Gt3fg4",
           "gmjH_vd4i60",
           "My9_9p513qI",
           "KCvt-h99uv4",
-          "kUrg8DE37lc",
+          "kUrg8DE37lc"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 17,
+        "page": 1,
+        "page_count": 4,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "kHaP_Gt3fg4",
+            "title": "HUGE 450 SHARD STARRY RECRUITMENT! LET'S PULL ALL THREE HEROES!",
+            "published": "2026-11-14T14:00:01Z",
+            "url": "https://www.youtube.com/watch?v=kHaP_Gt3fg4"
+          },
+          {
+            "id": "gmjH_vd4i60",
+            "title": "Foundation Galactic Frontier TWO NEW HEROES!",
+            "published": "2026-11-09T10:45:31Z",
+            "url": "https://www.youtube.com/watch?v=gmjH_vd4i60"
+          },
+          {
+            "id": "My9_9p513qI",
+            "title": "LET'S PULL FOR EVAN! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-09-12T01:27:53Z",
+            "url": "https://www.youtube.com/watch?v=My9_9p513qI"
+          },
+          {
+            "id": "KCvt-h99uv4",
+            "title": "Insane Evan Luck! Lets Pull For Pay To Win Hero!",
+            "published": "2026-07-11T15:30:02Z",
+            "url": "https://www.youtube.com/watch?v=KCvt-h99uv4"
+          },
+          {
+            "id": "kUrg8DE37lc",
+            "title": "Lets Pull For Killer Bee AND Evan! Foundation Galactic Frontier",
+            "published": "2026-06-23T17:00:32Z",
+            "url": "https://www.youtube.com/watch?v=kUrg8DE37lc"
+          }
+        ],
+        "public_commands": [
+          "wiki videos champions page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.champions.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Champions, crew and recruitment — page 2",
+      "aliases": [
+        "wiki videos champions page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "champions",
+        "fgf_wiki"
+      ],
+      "detail": "17 candidate videos based on titles and archive context. Page 2 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "wUubUJ4XwlU",
           "e9ugU1xBcFU",
           "33ibrQY4DeE",
           "0djeuV32xMw",
-          "HTEv9-_QICU",
+          "HTEv9-_QICU"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 17,
+        "page": 2,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "wUubUJ4XwlU",
+            "title": "Insane Luck Pulling For Pay To Win Hero Evan!",
+            "published": "2026-06-01T14:00:32Z",
+            "url": "https://www.youtube.com/watch?v=wUubUJ4XwlU"
+          },
+          {
+            "id": "e9ugU1xBcFU",
+            "title": "Lets Pull For Evan Shards! How is my LUCK?",
+            "published": "2026-03-28T12:41:00Z",
+            "url": "https://www.youtube.com/watch?v=e9ugU1xBcFU"
+          },
+          {
+            "id": "33ibrQY4DeE",
+            "title": "Lets Pull For Evan!",
+            "published": "2026-03-08T17:00:08Z",
+            "url": "https://www.youtube.com/watch?v=33ibrQY4DeE"
+          },
+          {
+            "id": "0djeuV32xMw",
+            "title": "Lets Pull For Evan Shards!",
+            "published": "2026-02-14T18:00:03Z",
+            "url": "https://www.youtube.com/watch?v=0djeuV32xMw"
+          },
+          {
+            "id": "HTEv9-_QICU",
+            "title": "Stellar Fragments! New Legendary Crewmember!",
+            "published": "2026-02-04T13:00:37Z",
+            "url": "https://www.youtube.com/watch?v=HTEv9-_QICU"
+          }
+        ],
+        "public_commands": [
+          "wiki videos champions page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.champions.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Champions, crew and recruitment — page 3",
+      "aliases": [
+        "wiki videos champions page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "champions",
+        "fgf_wiki"
+      ],
+      "detail": "17 candidate videos based on titles and archive context. Page 3 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "JqOL0NoJ7WI",
           "-PaWmyJJtMU",
           "zxVvET61Qk8",
           "7h4J5jL7Dso",
-          "_bVyMB1NTIM",
+          "_bVyMB1NTIM"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 17,
+        "page": 3,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "JqOL0NoJ7WI",
+            "title": "OPENING PACKS FOR EVAN!",
+            "published": "2026-01-24T18:00:16Z",
+            "url": "https://www.youtube.com/watch?v=JqOL0NoJ7WI"
+          },
+          {
+            "id": "-PaWmyJJtMU",
+            "title": "Trying to Get EVAN PTW Hero!",
+            "published": "2025-12-13T20:15:00Z",
+            "url": "https://www.youtube.com/watch?v=-PaWmyJJtMU"
+          },
+          {
+            "id": "zxVvET61Qk8",
+            "title": "Foundation: Galactic Frontier Hero Tier List!",
+            "published": "2025-11-10T18:01:13Z",
+            "url": "https://www.youtube.com/watch?v=zxVvET61Qk8"
+          },
+          {
+            "id": "7h4J5jL7Dso",
+            "title": "Foundation Galactic Frontier First Chance To Get Crew Member Chest LOOT!",
+            "published": "2025-11-08T14:00:18Z",
+            "url": "https://www.youtube.com/watch?v=7h4J5jL7Dso"
+          },
+          {
+            "id": "_bVyMB1NTIM",
+            "title": "Foundation Galactic Frontier Is The Eva Champion Pass Worth Your Money?",
+            "published": "2025-11-03T01:45:07Z",
+            "url": "https://www.youtube.com/watch?v=_bVyMB1NTIM"
+          }
+        ],
+        "public_commands": [
+          "wiki videos champions page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.champions.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Champions, crew and recruitment — page 4",
+      "aliases": [
+        "wiki videos champions page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "champions",
+        "fgf_wiki"
+      ],
+      "detail": "17 candidate videos based on titles and archive context. Page 4 of 4, presenting 2 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 2,
+        "ids": [
           "SNrgLjMPlvE",
           "nOvPuTDuduA"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 17,
+        "page": 4,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "SNrgLjMPlvE",
+            "title": "Foundation Galactic Frontier 115 Venturous Memory Shard Pull Session!",
+            "published": "2025-10-31T17:00:50Z",
+            "url": "https://www.youtube.com/watch?v=SNrgLjMPlvE"
+          },
+          {
+            "id": "nOvPuTDuduA",
+            "title": "Foundation Galactic Frontier Ultimate Guide to Heroes and Ships!",
+            "published": "2025-10-28T00:01:08Z",
+            "url": "https://www.youtube.com/watch?v=nOvPuTDuduA"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -388,7 +1983,8 @@
         "wiki video equipment",
         "wiki videos flagships",
         "wiki videos weapons",
-        "wiki videos components"
+        "wiki videos components",
+        "wiki videos equipment page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -396,35 +1992,328 @@
         "equipment",
         "fgf_wiki"
       ],
-      "detail": "22 candidate videos selected by title and archive context. Examples: HOW TO GET A LOT OF PRISMATIC CORES! (2026-08-15); LET'S USE A RESONANT CATALYST DEVICE! (2026-08-12). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "22 candidate videos based on titles and archive context. Page 1 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 22,
+        "candidate_count": 5,
         "ids": [
           "9QKmAXK7JVQ",
           "jr-A04DOVDA",
           "RU90DvavXDc",
           "tEWP245Ua1Y",
-          "rJnZzQJ9ukk",
+          "rJnZzQJ9ukk"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 22,
+        "page": 1,
+        "page_count": 5,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "9QKmAXK7JVQ",
+            "title": "HOW TO GET A LOT OF PRISMATIC CORES!",
+            "published": "2026-08-15T13:00:50Z",
+            "url": "https://www.youtube.com/watch?v=9QKmAXK7JVQ"
+          },
+          {
+            "id": "jr-A04DOVDA",
+            "title": "LET'S USE A RESONANT CATALYST DEVICE!",
+            "published": "2026-08-12T11:00:29Z",
+            "url": "https://www.youtube.com/watch?v=jr-A04DOVDA"
+          },
+          {
+            "id": "RU90DvavXDc",
+            "title": "LEVELING EVA'S NEW SIGNATURE WEAPON!",
+            "published": "2026-08-03T17:00:28Z",
+            "url": "https://www.youtube.com/watch?v=RU90DvavXDc"
+          },
+          {
+            "id": "tEWP245Ua1Y",
+            "title": "HOW TO DO A POTENT EMPOWERMENT WITH A RESONANT CATALYST DEVICE! ￼",
+            "published": "2026-08-03T16:26:23Z",
+            "url": "https://www.youtube.com/watch?v=tEWP245Ua1Y"
+          },
+          {
+            "id": "rJnZzQJ9ukk",
+            "title": "Foundation Galactic Frontier NEWS! Components to Level 70!",
+            "published": "2026-07-27T12:15:08Z",
+            "url": "https://www.youtube.com/watch?v=rJnZzQJ9ukk"
+          }
+        ],
+        "public_commands": [
+          "wiki videos equipment page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.equipment.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Components, weapons and flagships — page 2",
+      "aliases": [
+        "wiki videos equipment page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "equipment",
+        "fgf_wiki"
+      ],
+      "detail": "22 candidate videos based on titles and archive context. Page 2 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "AmSjUqGhQMc",
           "HVuvqDpk16Y",
           "nbFTFon5Imo",
           "xDn5XlMYIIE",
-          "929B3xCakP4",
+          "929B3xCakP4"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 22,
+        "page": 2,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "AmSjUqGhQMc",
+            "title": "NEW EMPOWERMENT MECHANIC!",
+            "published": "2026-07-27T12:13:46Z",
+            "url": "https://www.youtube.com/watch?v=AmSjUqGhQMc"
+          },
+          {
+            "id": "HVuvqDpk16Y",
+            "title": "HOT NEWS! Flagship Component Level Cap is Going To Level 70!",
+            "published": "2026-07-27T12:03:29Z",
+            "url": "https://www.youtube.com/watch?v=HVuvqDpk16Y"
+          },
+          {
+            "id": "nbFTFon5Imo",
+            "title": "First Look at Aliya NEW WEAPON! Glimmer Oathkeeper Chakram!",
+            "published": "2026-07-21T12:21:10Z",
+            "url": "https://www.youtube.com/watch?v=nbFTFon5Imo"
+          },
+          {
+            "id": "xDn5XlMYIIE",
+            "title": "FINALLY THE NEW WEAPONS FOR EVA AND ALIYA!",
+            "published": "2026-07-20T14:40:58Z",
+            "url": "https://www.youtube.com/watch?v=xDn5XlMYIIE"
+          },
+          {
+            "id": "929B3xCakP4",
+            "title": "HOT NEWS! FIRST LOOK AT THE NEW WEAPONS!",
+            "published": "2026-07-13T13:23:29Z",
+            "url": "https://www.youtube.com/watch?v=929B3xCakP4"
+          }
+        ],
+        "public_commands": [
+          "wiki videos equipment page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.equipment.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Components, weapons and flagships — page 3",
+      "aliases": [
+        "wiki videos equipment page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "equipment",
+        "fgf_wiki"
+      ],
+      "detail": "22 candidate videos based on titles and archive context. Page 3 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "WOzsQ8PGxqA",
           "_EnohZ-4arc",
           "Mv4lbXNO8TU",
           "fgqBddyBkNA",
-          "VDYedF86Nlc",
+          "VDYedF86Nlc"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 22,
+        "page": 3,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "WOzsQ8PGxqA",
+            "title": "Let's Talk About The NEW FLAGSHIP GUNGNIR and The BINGO BOARD!",
+            "published": "2026-05-17T12:00:47Z",
+            "url": "https://www.youtube.com/watch?v=WOzsQ8PGxqA"
+          },
+          {
+            "id": "_EnohZ-4arc",
+            "title": "UPDATE NEWS May 12th NEW FLAGSHIP IS HERE!",
+            "published": "2026-05-11T13:01:11Z",
+            "url": "https://www.youtube.com/watch?v=_EnohZ-4arc"
+          },
+          {
+            "id": "Mv4lbXNO8TU",
+            "title": "Help Design The 4th Flagship Contest!",
+            "published": "2026-04-29T01:30:20Z",
+            "url": "https://www.youtube.com/watch?v=Mv4lbXNO8TU"
+          },
+          {
+            "id": "fgqBddyBkNA",
+            "title": "DEEP DIVE INTO THE WEAPON SYSTEM!",
+            "published": "2026-03-23T23:30:16Z",
+            "url": "https://www.youtube.com/watch?v=fgqBddyBkNA"
+          },
+          {
+            "id": "VDYedF86Nlc",
+            "title": "WEAPONS ADDED TO THE GAME!",
+            "published": "2026-03-02T15:15:05Z",
+            "url": "https://www.youtube.com/watch?v=VDYedF86Nlc"
+          }
+        ],
+        "public_commands": [
+          "wiki videos equipment page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.equipment.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Components, weapons and flagships — page 4",
+      "aliases": [
+        "wiki videos equipment page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "equipment",
+        "fgf_wiki"
+      ],
+      "detail": "22 candidate videos based on titles and archive context. Page 4 of 5, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "HHJC7E3C8wE",
           "xxxDFqruIp8",
           "ZVacKLv93Lk",
           "BH-Mma-QvOY",
-          "x88_VuSu7aU",
+          "x88_VuSu7aU"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 22,
+        "page": 4,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "HHJC7E3C8wE",
+            "title": "You wont believe what happened while I was empowering components!",
+            "published": "2026-02-06T01:41:06Z",
+            "url": "https://www.youtube.com/watch?v=HHJC7E3C8wE"
+          },
+          {
+            "id": "xxxDFqruIp8",
+            "title": "Finally Get To Use Prismatic Cores!",
+            "published": "2025-12-02T18:01:11Z",
+            "url": "https://www.youtube.com/watch?v=xxxDFqruIp8"
+          },
+          {
+            "id": "ZVacKLv93Lk",
+            "title": "How To Stop Loosing Your Combat Support Ships!",
+            "published": "2025-11-25T18:00:41Z",
+            "url": "https://www.youtube.com/watch?v=ZVacKLv93Lk"
+          },
+          {
+            "id": "BH-Mma-QvOY",
+            "title": "How To Get Legendary Component Drops in Foundation Galactic Frontier!",
+            "published": "2025-11-17T06:00:11Z",
+            "url": "https://www.youtube.com/watch?v=BH-Mma-QvOY"
+          },
+          {
+            "id": "x88_VuSu7aU",
+            "title": "Foundation Galactic Frontier Best Place To Get Purple Components!",
+            "published": "2025-11-12T20:00:53Z",
+            "url": "https://www.youtube.com/watch?v=x88_VuSu7aU"
+          }
+        ],
+        "public_commands": [
+          "wiki videos equipment page 5",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.equipment.page_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Components, weapons and flagships — page 5",
+      "aliases": [
+        "wiki videos equipment page 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "equipment",
+        "fgf_wiki"
+      ],
+      "detail": "22 candidate videos based on titles and archive context. Page 5 of 5, presenting 2 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 2,
+        "ids": [
           "PDuEkClCz6k",
           "kO40kD2AKeo"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 22,
+        "page": 5,
+        "page_count": 5,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "PDuEkClCz6k",
+            "title": "Foundation Galactic Frontier How To Get Purple or Epic Ship Components!",
+            "published": "2025-10-30T02:00:33Z",
+            "url": "https://www.youtube.com/watch?v=PDuEkClCz6k"
+          },
+          {
+            "id": "kO40kD2AKeo",
+            "title": "Foundation Galactic Frontier How To Get Blue Ship Components!",
+            "published": "2025-10-28T17:01:22Z",
+            "url": "https://www.youtube.com/watch?v=kO40kD2AKeo"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -442,7 +2331,8 @@
         "wiki video development",
         "wiki videos fusion seeds",
         "wiki videos resources",
-        "wiki videos buildings"
+        "wiki videos buildings",
+        "wiki videos development page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -450,31 +2340,262 @@
         "development",
         "fgf_wiki"
       ],
-      "detail": "18 candidate videos selected by title and archive context. Examples: THE ULTIMATE GUIDE TO GETTING FUSION SEEDS! (2026-08-29); LET’S BUILD THE FUSION SEED REFINERY! FOUNDATION GALACTIC FRONTIER! #mobilegaming #IOS #android (2026-08-25). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "18 candidate videos based on titles and archive context. Page 1 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 18,
+        "candidate_count": 5,
         "ids": [
           "8eS0HCPVkN4",
           "Sbi5GUrOmpE",
           "pxIBIjN0j70",
           "V7I1ortMq-s",
-          "DH91vNfYbvg",
+          "DH91vNfYbvg"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 18,
+        "page": 1,
+        "page_count": 4,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "8eS0HCPVkN4",
+            "title": "THE ULTIMATE GUIDE TO GETTING FUSION SEEDS!",
+            "published": "2026-08-29T16:30:09Z",
+            "url": "https://www.youtube.com/watch?v=8eS0HCPVkN4"
+          },
+          {
+            "id": "Sbi5GUrOmpE",
+            "title": "LET’S BUILD THE FUSION SEED REFINERY! FOUNDATION GALACTIC FRONTIER! #mobilegaming #IOS #android",
+            "published": "2026-08-25T11:43:36Z",
+            "url": "https://www.youtube.com/watch?v=Sbi5GUrOmpE"
+          },
+          {
+            "id": "pxIBIjN0j70",
+            "title": "Let's Talk About The Renewal Shop!",
+            "published": "2026-08-23T17:00:29Z",
+            "url": "https://www.youtube.com/watch?v=pxIBIjN0j70"
+          },
+          {
+            "id": "V7I1ortMq-s",
+            "title": "CORE 35 FINALLY!",
+            "published": "2026-08-09T15:58:07Z",
+            "url": "https://www.youtube.com/watch?v=V7I1ortMq-s"
+          },
+          {
+            "id": "DH91vNfYbvg",
+            "title": "CORE 35 NEWS! LET'S BREAK IT DOWN! YOUR NOT GOING TO BELIEVE THIS!",
+            "published": "2026-08-09T15:00:18Z",
+            "url": "https://www.youtube.com/watch?v=DH91vNfYbvg"
+          }
+        ],
+        "public_commands": [
+          "wiki videos development page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.development.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Building, resources and progression — page 2",
+      "aliases": [
+        "wiki videos development page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "development",
+        "fgf_wiki"
+      ],
+      "detail": "18 candidate videos based on titles and archive context. Page 2 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "bZQnOhtluMU",
           "u9Kr_Y8JogQ",
           "YTkLDNAoBMU",
           "rqsCs9FEPtg",
-          "dHTTWLlCeGw",
+          "dHTTWLlCeGw"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 18,
+        "page": 2,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "bZQnOhtluMU",
+            "title": "HOT NEWS! RECYCLING CENTER FINALLY!",
+            "published": "2026-08-08T14:51:24Z",
+            "url": "https://www.youtube.com/watch?v=bZQnOhtluMU"
+          },
+          {
+            "id": "u9Kr_Y8JogQ",
+            "title": "THE NEW RECYCLE SHOP IS HERE! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-08-08T13:02:17Z",
+            "url": "https://www.youtube.com/watch?v=u9Kr_Y8JogQ"
+          },
+          {
+            "id": "YTkLDNAoBMU",
+            "title": "New Core Level 35 In July for Foundation Galactic Frontier! #gaming #mobilegaming",
+            "published": "2026-07-12T18:58:13Z",
+            "url": "https://www.youtube.com/watch?v=YTkLDNAoBMU"
+          },
+          {
+            "id": "rqsCs9FEPtg",
+            "title": "We are getting two new buildings in foundation Galactic frontier!",
+            "published": "2026-07-12T16:31:31Z",
+            "url": "https://www.youtube.com/watch?v=rqsCs9FEPtg"
+          },
+          {
+            "id": "dHTTWLlCeGw",
+            "title": "How to get ship build speed up points for guild vs guild and server vrs server for free!",
+            "published": "2026-07-06T15:22:21Z",
+            "url": "https://www.youtube.com/watch?v=dHTTWLlCeGw"
+          }
+        ],
+        "public_commands": [
+          "wiki videos development page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.development.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Building, resources and progression — page 3",
+      "aliases": [
+        "wiki videos development page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "development",
+        "fgf_wiki"
+      ],
+      "detail": "18 candidate videos based on titles and archive context. Page 3 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "t4_1j8xlgwY",
           "WAXYFJaH1Uw",
           "zrzqUNuQNFk",
           "15KTHLSzl5Y",
-          "UWC5U0NAOlY",
+          "UWC5U0NAOlY"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 18,
+        "page": 3,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "t4_1j8xlgwY",
+            "title": "UPDATE NEWS! Warp Core Update News???",
+            "published": "2026-02-26T13:19:45Z",
+            "url": "https://www.youtube.com/watch?v=t4_1j8xlgwY"
+          },
+          {
+            "id": "WAXYFJaH1Uw",
+            "title": "Awesome MUST KNOW Resources for Foundation Galactic Frontier!",
+            "published": "2026-01-18T19:00:30Z",
+            "url": "https://www.youtube.com/watch?v=WAXYFJaH1Uw"
+          },
+          {
+            "id": "zrzqUNuQNFk",
+            "title": "Opening 150 Relentless Battle Chests!",
+            "published": "2026-01-12T18:01:12Z",
+            "url": "https://www.youtube.com/watch?v=zrzqUNuQNFk"
+          },
+          {
+            "id": "15KTHLSzl5Y",
+            "title": "Carrier Cargo Container Finally!",
+            "published": "2025-12-18T18:00:02Z",
+            "url": "https://www.youtube.com/watch?v=15KTHLSzl5Y"
+          },
+          {
+            "id": "UWC5U0NAOlY",
+            "title": "Ultimate Guide to Water and Metal In Foundation Galactic Frontier!",
+            "published": "2025-11-15T18:02:49Z",
+            "url": "https://www.youtube.com/watch?v=UWC5U0NAOlY"
+          }
+        ],
+        "public_commands": [
+          "wiki videos development page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.development.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Building, resources and progression — page 4",
+      "aliases": [
+        "wiki videos development page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "development",
+        "fgf_wiki"
+      ],
+      "detail": "18 candidate videos based on titles and archive context. Page 4 of 4, presenting 3 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 3,
+        "ids": [
           "IrzsEmpbyiA",
           "eaydY7HqHJI",
           "KxAC12id-64"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 18,
+        "page": 4,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "IrzsEmpbyiA",
+            "title": "Foundation Galactic Frontier Awesome Way To Farm Metal and Water",
+            "published": "2025-11-11T20:00:23Z",
+            "url": "https://www.youtube.com/watch?v=IrzsEmpbyiA"
+          },
+          {
+            "id": "eaydY7HqHJI",
+            "title": "Foundation Galactic Frontier How Many Resources Can You Get Per System?",
+            "published": "2025-11-03T18:00:45Z",
+            "url": "https://www.youtube.com/watch?v=eaydY7HqHJI"
+          },
+          {
+            "id": "KxAC12id-64",
+            "title": "Foundation Galactic Frontier Check Your Inventory Now!",
+            "published": "2025-10-25T22:39:47Z",
+            "url": "https://www.youtube.com/watch?v=KxAC12id-64"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -491,7 +2612,8 @@
         "wiki videos season",
         "wiki video season",
         "wiki videos season 2",
-        "wiki videos migration"
+        "wiki videos migration",
+        "wiki videos season page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -499,25 +2621,229 @@
         "season",
         "fgf_wiki"
       ],
-      "detail": "20 candidate videos selected by title and archive context. Examples: SEASON 2 DROP ANNOUNCEMENT! DONT MISS OUT! (2026-12-20); FIRST TRADER PRINCE OF SEASON 2! HAS ANYTHING CHANGED? (2026-12-05). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "20 candidate videos based on titles and archive context. Page 1 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 20,
+        "candidate_count": 5,
         "ids": [
           "SRI8QoCQ-i0",
           "0YF_vfWXzNQ",
           "3hB9D72nuMM",
           "L2XS1FsXBWM",
-          "6KtEHXPiTHo",
+          "6KtEHXPiTHo"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 1,
+        "page_count": 4,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "SRI8QoCQ-i0",
+            "title": "SEASON 2 DROP ANNOUNCEMENT! DONT MISS OUT!",
+            "published": "2026-12-20T19:00:11Z",
+            "url": "https://www.youtube.com/watch?v=SRI8QoCQ-i0"
+          },
+          {
+            "id": "0YF_vfWXzNQ",
+            "title": "FIRST TRADER PRINCE OF SEASON 2! HAS ANYTHING CHANGED?",
+            "published": "2026-12-05T21:00:14Z",
+            "url": "https://www.youtube.com/watch?v=0YF_vfWXzNQ"
+          },
+          {
+            "id": "3hB9D72nuMM",
+            "title": "FIRST PVP OF SEASON 2! FOUNDATION GALACTIC FRONTIER",
+            "published": "2026-11-28T01:45:06Z",
+            "url": "https://www.youtube.com/watch?v=3hB9D72nuMM"
+          },
+          {
+            "id": "L2XS1FsXBWM",
+            "title": "ALL THE WAYS TO GET MAGNETIC RESISTANCE IN FOUNDATION GALACTIC FRONTIER SEASON 2!",
+            "published": "2026-11-13T20:15:34Z",
+            "url": "https://www.youtube.com/watch?v=L2XS1FsXBWM"
+          },
+          {
+            "id": "6KtEHXPiTHo",
+            "title": "SERVER FIRST SEASON 2 PLANET CAPTURE!",
+            "published": "2026-11-10T20:00:18Z",
+            "url": "https://www.youtube.com/watch?v=6KtEHXPiTHo"
+          }
+        ],
+        "public_commands": [
+          "wiki videos season page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.season.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Season 2 and migration — page 2",
+      "aliases": [
+        "wiki videos season page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "season",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos based on titles and archive context. Page 2 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "CJXYwK7MTwg",
           "W02kP7UYtH0",
           "-9uSg9ClXS4",
           "pkJGbmqqsQA",
-          "AlKeWYgcQ2g",
+          "AlKeWYgcQ2g"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 2,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "CJXYwK7MTwg",
+            "title": "Foundation Galactic Frontier IS THE SEASON 2 PASS WORTH YOUR MONEY",
+            "published": "2026-11-09T15:46:23Z",
+            "url": "https://www.youtube.com/watch?v=CJXYwK7MTwg"
+          },
+          {
+            "id": "W02kP7UYtH0",
+            "title": "Foundation Galactic Frontier LETS PLAY SEASON 2!",
+            "published": "2026-11-09T13:30:07Z",
+            "url": "https://www.youtube.com/watch?v=W02kP7UYtH0"
+          },
+          {
+            "id": "-9uSg9ClXS4",
+            "title": "The Most Important TIP to Survive SEASON 2!",
+            "published": "2026-11-02T14:00:01Z",
+            "url": "https://www.youtube.com/watch?v=-9uSg9ClXS4"
+          },
+          {
+            "id": "pkJGbmqqsQA",
+            "title": "INTERSTELLAR MIGRATION IS HERE! JOIN ME ON SERVER 1026!",
+            "published": "2026-09-19T15:00:13Z",
+            "url": "https://www.youtube.com/watch?v=pkJGbmqqsQA"
+          },
+          {
+            "id": "AlKeWYgcQ2g",
+            "title": "HUGE REVEAL! FIRST LOOK AT SEASON 2 CONTENT LIVE! FOUNDATION GALACTIC FRONTIER! #IOS #android #games",
+            "published": "2026-09-14T11:30:15Z",
+            "url": "https://www.youtube.com/watch?v=AlKeWYgcQ2g"
+          }
+        ],
+        "public_commands": [
+          "wiki videos season page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.season.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Season 2 and migration — page 3",
+      "aliases": [
+        "wiki videos season page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "season",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos based on titles and archive context. Page 3 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "Cw5Zfwnd-6g",
           "XUtKdziLWOA",
           "QTcIBc1gWTs",
           "NVa4HhmZmaQ",
-          "Quv1r6ykebw",
+          "Quv1r6ykebw"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 3,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "Cw5Zfwnd-6g",
+            "title": "FOUNDATION GALACTIC FRONTIER OFFICIAL SEASON 2 TRAILER! #mobilegames #IOS #android",
+            "published": "2026-09-13T18:10:41Z",
+            "url": "https://www.youtube.com/watch?v=Cw5Zfwnd-6g"
+          },
+          {
+            "id": "XUtKdziLWOA",
+            "title": "SEASON TWO CONTENT LEAK! Foundation Galactic Frontier #gaming #FGF #mobilegaming #android #IOS",
+            "published": "2026-09-07T15:22:44Z",
+            "url": "https://www.youtube.com/watch?v=XUtKdziLWOA"
+          },
+          {
+            "id": "QTcIBc1gWTs",
+            "title": "SEASON TWO LEAK! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-09-07T14:19:14Z",
+            "url": "https://www.youtube.com/watch?v=QTcIBc1gWTs"
+          },
+          {
+            "id": "NVa4HhmZmaQ",
+            "title": "Let's Talk About SEASON 2!",
+            "published": "2026-09-06T17:00:10Z",
+            "url": "https://www.youtube.com/watch?v=NVa4HhmZmaQ"
+          },
+          {
+            "id": "Quv1r6ykebw",
+            "title": "SEASON TWO TESTING RELEASE DATE! #gaming #FGF #foundation #mobilegames #android #IOS",
+            "published": "2026-09-06T16:09:32Z",
+            "url": "https://www.youtube.com/watch?v=Quv1r6ykebw"
+          }
+        ],
+        "public_commands": [
+          "wiki videos season page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.season.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Season 2 and migration — page 4",
+      "aliases": [
+        "wiki videos season page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "season",
+        "fgf_wiki"
+      ],
+      "detail": "20 candidate videos based on titles and archive context. Page 4 of 4, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "lUgZ8Cc4YSY",
           "neHlpfqXP10",
           "Zzzry4NnWcc",
@@ -525,7 +2851,46 @@
           "ejvr_id1zRA"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 20,
+        "page": 4,
+        "page_count": 4,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "lUgZ8Cc4YSY",
+            "title": "HOT NEWS SEASON 2 MAP FIRST LOOK!",
+            "published": "2026-07-12T19:25:33Z",
+            "url": "https://www.youtube.com/watch?v=lUgZ8Cc4YSY"
+          },
+          {
+            "id": "neHlpfqXP10",
+            "title": "FOUNDATION GALACTIC FRONTIER SEASON 2 LEAK! HOT NEWS!",
+            "published": "2026-06-13T13:02:02Z",
+            "url": "https://www.youtube.com/watch?v=neHlpfqXP10"
+          },
+          {
+            "id": "Zzzry4NnWcc",
+            "title": "The Details About Server Migration!",
+            "published": "2026-05-01T23:30:26Z",
+            "url": "https://www.youtube.com/watch?v=Zzzry4NnWcc"
+          },
+          {
+            "id": "Ne5G7Uthfc4",
+            "title": "FGF SERVER TRANSFERS ARE HERE!",
+            "published": "2026-04-22T12:00:43Z",
+            "url": "https://www.youtube.com/watch?v=Ne5G7Uthfc4"
+          },
+          {
+            "id": "ejvr_id1zRA",
+            "title": "Foundation Galactic Frontier How To Change Servers",
+            "published": "2025-10-25T14:30:34Z",
+            "url": "https://www.youtube.com/watch?v=ejvr_id1zRA"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -543,7 +2908,8 @@
         "wiki video gameplay",
         "wiki videos tips",
         "wiki videos strikeback missions",
-        "wiki videos rallies"
+        "wiki videos rallies",
+        "wiki videos gameplay page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -551,40 +2917,448 @@
         "gameplay",
         "fgf_wiki"
       ],
-      "detail": "35 candidate videos selected by title and archive context. Examples: FIRST TRADER PRINCE OF SEASON 2! HAS ANYTHING CHANGED? (2026-12-05); LETS PLAY STRIKEBACK MISSIONS! BORDER SAFE ROUTE 1 (2026-11-09). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "35 candidate videos based on titles and archive context. Page 1 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 35,
+        "candidate_count": 5,
         "ids": [
           "0YF_vfWXzNQ",
           "urqqpulXkw4",
           "-9uSg9ClXS4",
           "6hSjhAM5HOE",
-          "oHXRzK5nstk",
+          "oHXRzK5nstk"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 1,
+        "page_count": 7,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "0YF_vfWXzNQ",
+            "title": "FIRST TRADER PRINCE OF SEASON 2! HAS ANYTHING CHANGED?",
+            "published": "2026-12-05T21:00:14Z",
+            "url": "https://www.youtube.com/watch?v=0YF_vfWXzNQ"
+          },
+          {
+            "id": "urqqpulXkw4",
+            "title": "LETS PLAY STRIKEBACK MISSIONS! BORDER SAFE ROUTE 1",
+            "published": "2026-11-09T14:30:18Z",
+            "url": "https://www.youtube.com/watch?v=urqqpulXkw4"
+          },
+          {
+            "id": "-9uSg9ClXS4",
+            "title": "The Most Important TIP to Survive SEASON 2!",
+            "published": "2026-11-02T14:00:01Z",
+            "url": "https://www.youtube.com/watch?v=-9uSg9ClXS4"
+          },
+          {
+            "id": "6hSjhAM5HOE",
+            "title": "New Rewards! Stand Down Mechanic Added to Foundation Galactic Frontier!",
+            "published": "2026-10-18T15:30:12Z",
+            "url": "https://www.youtube.com/watch?v=6hSjhAM5HOE"
+          },
+          {
+            "id": "oHXRzK5nstk",
+            "title": "LET'S PLAY THE COMBAT LAB! NEW GAMEPLAY MECHANIC!",
+            "published": "2026-09-20T16:00:15Z",
+            "url": "https://www.youtube.com/watch?v=oHXRzK5nstk"
+          }
+        ],
+        "public_commands": [
+          "wiki videos gameplay page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips — page 2",
+      "aliases": [
+        "wiki videos gameplay page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos based on titles and archive context. Page 2 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "8eS0HCPVkN4",
           "9QKmAXK7JVQ",
           "tEWP245Ua1Y",
           "dHTTWLlCeGw",
-          "2uWkd7AN59o",
+          "2uWkd7AN59o"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 2,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "8eS0HCPVkN4",
+            "title": "THE ULTIMATE GUIDE TO GETTING FUSION SEEDS!",
+            "published": "2026-08-29T16:30:09Z",
+            "url": "https://www.youtube.com/watch?v=8eS0HCPVkN4"
+          },
+          {
+            "id": "9QKmAXK7JVQ",
+            "title": "HOW TO GET A LOT OF PRISMATIC CORES!",
+            "published": "2026-08-15T13:00:50Z",
+            "url": "https://www.youtube.com/watch?v=9QKmAXK7JVQ"
+          },
+          {
+            "id": "tEWP245Ua1Y",
+            "title": "HOW TO DO A POTENT EMPOWERMENT WITH A RESONANT CATALYST DEVICE! ￼",
+            "published": "2026-08-03T16:26:23Z",
+            "url": "https://www.youtube.com/watch?v=tEWP245Ua1Y"
+          },
+          {
+            "id": "dHTTWLlCeGw",
+            "title": "How to get ship build speed up points for guild vs guild and server vrs server for free!",
+            "published": "2026-07-06T15:22:21Z",
+            "url": "https://www.youtube.com/watch?v=dHTTWLlCeGw"
+          },
+          {
+            "id": "2uWkd7AN59o",
+            "title": "The ULTIMATE Guide To Getting Your BEST Scores In CALAMITY Event!",
+            "published": "2026-05-07T00:30:05Z",
+            "url": "https://www.youtube.com/watch?v=2uWkd7AN59o"
+          }
+        ],
+        "public_commands": [
+          "wiki videos gameplay page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips — page 3",
+      "aliases": [
+        "wiki videos gameplay page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos based on titles and archive context. Page 3 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "OHvTdxsuyso",
           "Y8SsE7JzWQE",
           "GF592yIu27w",
           "kqHex2HpQqo",
-          "ZVacKLv93Lk",
+          "ZVacKLv93Lk"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 3,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "OHvTdxsuyso",
+            "title": "The Ultimate Guide To The Best Scores in KABOOM ROBOTS!",
+            "published": "2026-04-26T17:00:26Z",
+            "url": "https://www.youtube.com/watch?v=OHvTdxsuyso"
+          },
+          {
+            "id": "Y8SsE7JzWQE",
+            "title": "Lets Talk About The PRINCE Position!",
+            "published": "2026-02-16T18:00:37Z",
+            "url": "https://www.youtube.com/watch?v=Y8SsE7JzWQE"
+          },
+          {
+            "id": "GF592yIu27w",
+            "title": "IS AI RALLY WORTH IT?",
+            "published": "2026-02-01T18:00:19Z",
+            "url": "https://www.youtube.com/watch?v=GF592yIu27w"
+          },
+          {
+            "id": "kqHex2HpQqo",
+            "title": "Finishing The Radiant Mode!",
+            "published": "2025-12-30T19:00:51Z",
+            "url": "https://www.youtube.com/watch?v=kqHex2HpQqo"
+          },
+          {
+            "id": "ZVacKLv93Lk",
+            "title": "How To Stop Loosing Your Combat Support Ships!",
+            "published": "2025-11-25T18:00:41Z",
+            "url": "https://www.youtube.com/watch?v=ZVacKLv93Lk"
+          }
+        ],
+        "public_commands": [
+          "wiki videos gameplay page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips — page 4",
+      "aliases": [
+        "wiki videos gameplay page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos based on titles and archive context. Page 4 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "gR-jg7u0u-g",
           "oLDIuCn0drE",
           "BH-Mma-QvOY",
           "gfaN3UsKBQ8",
-          "R30ec545pFA",
+          "R30ec545pFA"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 4,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "gR-jg7u0u-g",
+            "title": "Arms Race Event How To Be The Best You Can!",
+            "published": "2025-11-23T15:01:25Z",
+            "url": "https://www.youtube.com/watch?v=gR-jg7u0u-g"
+          },
+          {
+            "id": "oLDIuCn0drE",
+            "title": "How To Properly Set Rallies In Foundation Galactic Frontier!",
+            "published": "2025-11-19T06:00:50Z",
+            "url": "https://www.youtube.com/watch?v=oLDIuCn0drE"
+          },
+          {
+            "id": "BH-Mma-QvOY",
+            "title": "How To Get Legendary Component Drops in Foundation Galactic Frontier!",
+            "published": "2025-11-17T06:00:11Z",
+            "url": "https://www.youtube.com/watch?v=BH-Mma-QvOY"
+          },
+          {
+            "id": "gfaN3UsKBQ8",
+            "title": "Using The Fleet Swapping Mechanic in Foundation Galactic Frontier!",
+            "published": "2025-11-16T18:00:45Z",
+            "url": "https://www.youtube.com/watch?v=gfaN3UsKBQ8"
+          },
+          {
+            "id": "R30ec545pFA",
+            "title": "Number 1 Tip To Be Strong In Foundation Galactic Frontier!",
+            "published": "2025-11-16T02:00:35Z",
+            "url": "https://www.youtube.com/watch?v=R30ec545pFA"
+          }
+        ],
+        "public_commands": [
+          "wiki videos gameplay page 5",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay.page_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips — page 5",
+      "aliases": [
+        "wiki videos gameplay page 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos based on titles and archive context. Page 5 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "UWC5U0NAOlY",
           "K5nUFF1Ajd8",
           "shgndQv-JwY",
           "1Dj58GcJthQ",
-          "PDuEkClCz6k",
+          "PDuEkClCz6k"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 5,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "UWC5U0NAOlY",
+            "title": "Ultimate Guide to Water and Metal In Foundation Galactic Frontier!",
+            "published": "2025-11-15T18:02:49Z",
+            "url": "https://www.youtube.com/watch?v=UWC5U0NAOlY"
+          },
+          {
+            "id": "K5nUFF1Ajd8",
+            "title": "Foundation Galactic Frontier Traders Network Is A Huge Deal!",
+            "published": "2025-11-08T19:00:23Z",
+            "url": "https://www.youtube.com/watch?v=K5nUFF1Ajd8"
+          },
+          {
+            "id": "shgndQv-JwY",
+            "title": "Foundation Galactic Frontier Lets Push Radiant Mode!",
+            "published": "2025-11-02T01:01:00Z",
+            "url": "https://www.youtube.com/watch?v=shgndQv-JwY"
+          },
+          {
+            "id": "1Dj58GcJthQ",
+            "title": "Foundation Galactic Frontier Pushing The Strikeback Missions!",
+            "published": "2025-11-01T17:00:02Z",
+            "url": "https://www.youtube.com/watch?v=1Dj58GcJthQ"
+          },
+          {
+            "id": "PDuEkClCz6k",
+            "title": "Foundation Galactic Frontier How To Get Purple or Epic Ship Components!",
+            "published": "2025-10-30T02:00:33Z",
+            "url": "https://www.youtube.com/watch?v=PDuEkClCz6k"
+          }
+        ],
+        "public_commands": [
+          "wiki videos gameplay page 6",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay.page_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips — page 6",
+      "aliases": [
+        "wiki videos gameplay page 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos based on titles and archive context. Page 6 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "8QeZln6Zkro",
           "kO40kD2AKeo",
           "nOvPuTDuduA",
           "-oq7tjenBSA",
-          "gP3Mlv2FHWw",
+          "gP3Mlv2FHWw"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 6,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "8QeZln6Zkro",
+            "title": "Foundation Galactic Frontier Why You Should Be In A Guild!",
+            "published": "2025-10-29T05:00:10Z",
+            "url": "https://www.youtube.com/watch?v=8QeZln6Zkro"
+          },
+          {
+            "id": "kO40kD2AKeo",
+            "title": "Foundation Galactic Frontier How To Get Blue Ship Components!",
+            "published": "2025-10-28T17:01:22Z",
+            "url": "https://www.youtube.com/watch?v=kO40kD2AKeo"
+          },
+          {
+            "id": "nOvPuTDuduA",
+            "title": "Foundation Galactic Frontier Ultimate Guide to Heroes and Ships!",
+            "published": "2025-10-28T00:01:08Z",
+            "url": "https://www.youtube.com/watch?v=nOvPuTDuduA"
+          },
+          {
+            "id": "-oq7tjenBSA",
+            "title": "Foundation Galactic Frontier Is The Strikeback Fund Worth it?",
+            "published": "2025-10-26T22:00:01Z",
+            "url": "https://www.youtube.com/watch?v=-oq7tjenBSA"
+          },
+          {
+            "id": "gP3Mlv2FHWw",
+            "title": "Foundation Galactic Frontier Strikeback Missions!",
+            "published": "2025-10-25T22:45:05Z",
+            "url": "https://www.youtube.com/watch?v=gP3Mlv2FHWw"
+          }
+        ],
+        "public_commands": [
+          "wiki videos gameplay page 7",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.gameplay.page_7",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Gameplay, missions and tips — page 7",
+      "aliases": [
+        "wiki videos gameplay page 7"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "gameplay",
+        "fgf_wiki"
+      ],
+      "detail": "35 candidate videos based on titles and archive context. Page 7 of 7, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "al54SPaAkVc",
           "fGmVg76W6tM",
           "ejvr_id1zRA",
@@ -592,7 +3366,46 @@
           "rtvpCBagDR0"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 35,
+        "page": 7,
+        "page_count": 7,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "al54SPaAkVc",
+            "title": "Foundation Galactic Frontier Traders Network!",
+            "published": "2025-10-25T19:45:00Z",
+            "url": "https://www.youtube.com/watch?v=al54SPaAkVc"
+          },
+          {
+            "id": "fGmVg76W6tM",
+            "title": "How To Do Port Raids in Foundation Galactic Frontier!",
+            "published": "2025-10-25T18:45:05Z",
+            "url": "https://www.youtube.com/watch?v=fGmVg76W6tM"
+          },
+          {
+            "id": "ejvr_id1zRA",
+            "title": "Foundation Galactic Frontier How To Change Servers",
+            "published": "2025-10-25T14:30:34Z",
+            "url": "https://www.youtube.com/watch?v=ejvr_id1zRA"
+          },
+          {
+            "id": "U5l1YxvTB-0",
+            "title": "FREE LOOT CODES FOR FOUNDATION GALACTIC FRONTIER!",
+            "published": "2025-10-20T22:45:45Z",
+            "url": "https://www.youtube.com/watch?v=U5l1YxvTB-0"
+          },
+          {
+            "id": "rtvpCBagDR0",
+            "title": "Foundation Galactic Frontier How To Play On Your PC",
+            "published": "2025-10-20T22:19:07Z",
+            "url": "https://www.youtube.com/watch?v=rtvpCBagDR0"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -609,7 +3422,8 @@
         "wiki videos updates",
         "wiki video updates",
         "wiki videos roadmap",
-        "wiki videos patch notes"
+        "wiki videos patch notes",
+        "wiki videos updates page 1"
       ],
       "verification": "community_unverified",
       "server_verified": false,
@@ -617,56 +3431,627 @@
         "updates",
         "fgf_wiki"
       ],
-      "detail": "43 candidate videos selected by title and archive context. Examples: Foundation Galactic Frontier CONTEST WINNERS ANNOUNCED! (2026-11-16); FOUNDATION GALACTIC FRONTIER CONTEST! ENTER TO WIN! (2026-11-07). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "43 candidate videos based on titles and archive context. Page 1 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
-        "candidate_count": 43,
+        "candidate_count": 5,
         "ids": [
           "om5ZD80s-1c",
           "ouvBCOhU4xM",
           "wi08K_nza2E",
           "RG-dhI4rn64",
-          "jgoKIimShpQ",
+          "jgoKIimShpQ"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 1,
+        "page_count": 9,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "om5ZD80s-1c",
+            "title": "Foundation Galactic Frontier CONTEST WINNERS ANNOUNCED!",
+            "published": "2026-11-16T13:00:45Z",
+            "url": "https://www.youtube.com/watch?v=om5ZD80s-1c"
+          },
+          {
+            "id": "ouvBCOhU4xM",
+            "title": "FOUNDATION GALACTIC FRONTIER CONTEST! ENTER TO WIN!",
+            "published": "2026-11-07T21:18:15Z",
+            "url": "https://www.youtube.com/watch?v=ouvBCOhU4xM"
+          },
+          {
+            "id": "wi08K_nza2E",
+            "title": "ASTRAL ALIGNMENT PARTY 1 YEAR ANNIVERSARY EVENT!",
+            "published": "2026-10-19T19:30:15Z",
+            "url": "https://www.youtube.com/watch?v=wi08K_nza2E"
+          },
+          {
+            "id": "RG-dhI4rn64",
+            "title": "FOUNDATION GALACTIC FRONTIER 1 YEAR ANNIVERSARY VIDEO!",
+            "published": "2026-10-17T01:00:36Z",
+            "url": "https://www.youtube.com/watch?v=RG-dhI4rn64"
+          },
+          {
+            "id": "jgoKIimShpQ",
+            "title": "Foundation Galactic Frontier 1 Year Anniversary Contest!",
+            "published": "2026-10-12T12:50:31Z",
+            "url": "https://www.youtube.com/watch?v=jgoKIimShpQ"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 2",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_2",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 2",
+      "aliases": [
+        "wiki videos updates page 2"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 2 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "mvajvAQpHms",
           "hEixo0zvXLM",
           "3DA7NCO-G8o",
           "AlKeWYgcQ2g",
-          "o65Njj5kqms",
+          "o65Njj5kqms"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 2,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "mvajvAQpHms",
+            "title": "Foundation Galactic Frontier Q4 DEVELOPMENT ROADMAP HOT NEWS!",
+            "published": "2026-10-10T18:30:07Z",
+            "url": "https://www.youtube.com/watch?v=mvajvAQpHms"
+          },
+          {
+            "id": "hEixo0zvXLM",
+            "title": "Let's Talk About The Latest Developer Feedback In FGF!",
+            "published": "2026-09-28T15:30:00Z",
+            "url": "https://www.youtube.com/watch?v=hEixo0zvXLM"
+          },
+          {
+            "id": "3DA7NCO-G8o",
+            "title": "ROADMAP ANNOUNCEMENT! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-09-26T16:00:39Z",
+            "url": "https://www.youtube.com/watch?v=3DA7NCO-G8o"
+          },
+          {
+            "id": "AlKeWYgcQ2g",
+            "title": "HUGE REVEAL! FIRST LOOK AT SEASON 2 CONTENT LIVE! FOUNDATION GALACTIC FRONTIER! #IOS #android #games",
+            "published": "2026-09-14T11:30:15Z",
+            "url": "https://www.youtube.com/watch?v=AlKeWYgcQ2g"
+          },
+          {
+            "id": "o65Njj5kqms",
+            "title": "Let's Talk About The Update! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-09-12T17:15:09Z",
+            "url": "https://www.youtube.com/watch?v=o65Njj5kqms"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 3",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_3",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 3",
+      "aliases": [
+        "wiki videos updates page 3"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 3 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "XUtKdziLWOA",
           "QTcIBc1gWTs",
           "yDh2xCpeuJs",
           "DH91vNfYbvg",
-          "bZQnOhtluMU",
+          "bZQnOhtluMU"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 3,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "XUtKdziLWOA",
+            "title": "SEASON TWO CONTENT LEAK! Foundation Galactic Frontier #gaming #FGF #mobilegaming #android #IOS",
+            "published": "2026-09-07T15:22:44Z",
+            "url": "https://www.youtube.com/watch?v=XUtKdziLWOA"
+          },
+          {
+            "id": "QTcIBc1gWTs",
+            "title": "SEASON TWO LEAK! FOUNDATION GALACTIC FRONTIER!",
+            "published": "2026-09-07T14:19:14Z",
+            "url": "https://www.youtube.com/watch?v=QTcIBc1gWTs"
+          },
+          {
+            "id": "yDh2xCpeuJs",
+            "title": "UPDATE NEWS! August 25th! HOT Changes coming to Foundation Galactic Frontier!",
+            "published": "2026-08-24T09:57:05Z",
+            "url": "https://www.youtube.com/watch?v=yDh2xCpeuJs"
+          },
+          {
+            "id": "DH91vNfYbvg",
+            "title": "CORE 35 NEWS! LET'S BREAK IT DOWN! YOUR NOT GOING TO BELIEVE THIS!",
+            "published": "2026-08-09T15:00:18Z",
+            "url": "https://www.youtube.com/watch?v=DH91vNfYbvg"
+          },
+          {
+            "id": "bZQnOhtluMU",
+            "title": "HOT NEWS! RECYCLING CENTER FINALLY!",
+            "published": "2026-08-08T14:51:24Z",
+            "url": "https://www.youtube.com/watch?v=bZQnOhtluMU"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 4",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_4",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 4",
+      "aliases": [
+        "wiki videos updates page 4"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 4 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "Kw_hfZPD5GQ",
           "rJnZzQJ9ukk",
           "HVuvqDpk16Y",
           "nbFTFon5Imo",
-          "929B3xCakP4",
+          "929B3xCakP4"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 4,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "Kw_hfZPD5GQ",
+            "title": "HOT NEWS! 4 FLEETS IN VALOR ARENA!",
+            "published": "2026-08-08T14:19:39Z",
+            "url": "https://www.youtube.com/watch?v=Kw_hfZPD5GQ"
+          },
+          {
+            "id": "rJnZzQJ9ukk",
+            "title": "Foundation Galactic Frontier NEWS! Components to Level 70!",
+            "published": "2026-07-27T12:15:08Z",
+            "url": "https://www.youtube.com/watch?v=rJnZzQJ9ukk"
+          },
+          {
+            "id": "HVuvqDpk16Y",
+            "title": "HOT NEWS! Flagship Component Level Cap is Going To Level 70!",
+            "published": "2026-07-27T12:03:29Z",
+            "url": "https://www.youtube.com/watch?v=HVuvqDpk16Y"
+          },
+          {
+            "id": "nbFTFon5Imo",
+            "title": "First Look at Aliya NEW WEAPON! Glimmer Oathkeeper Chakram!",
+            "published": "2026-07-21T12:21:10Z",
+            "url": "https://www.youtube.com/watch?v=nbFTFon5Imo"
+          },
+          {
+            "id": "929B3xCakP4",
+            "title": "HOT NEWS! FIRST LOOK AT THE NEW WEAPONS!",
+            "published": "2026-07-13T13:23:29Z",
+            "url": "https://www.youtube.com/watch?v=929B3xCakP4"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 5",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_5",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 5",
+      "aliases": [
+        "wiki videos updates page 5"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 5 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "lUgZ8Cc4YSY",
           "Bal5DMFhKKA",
           "HEmj_8Cjz_Q",
           "neHlpfqXP10",
-          "GWSIyWN1zms",
+          "GWSIyWN1zms"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 5,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "lUgZ8Cc4YSY",
+            "title": "HOT NEWS SEASON 2 MAP FIRST LOOK!",
+            "published": "2026-07-12T19:25:33Z",
+            "url": "https://www.youtube.com/watch?v=lUgZ8Cc4YSY"
+          },
+          {
+            "id": "Bal5DMFhKKA",
+            "title": "Let's Talk About The Latest Developer Feedback on Foundation Galactic Frontier!",
+            "published": "2026-07-01T17:00:03Z",
+            "url": "https://www.youtube.com/watch?v=Bal5DMFhKKA"
+          },
+          {
+            "id": "HEmj_8Cjz_Q",
+            "title": "FIRST LOOK AT THE STAR OF THE GUILD REWARDS! Foundation Galactic Frontier!",
+            "published": "2026-06-28T15:00:15Z",
+            "url": "https://www.youtube.com/watch?v=HEmj_8Cjz_Q"
+          },
+          {
+            "id": "neHlpfqXP10",
+            "title": "FOUNDATION GALACTIC FRONTIER SEASON 2 LEAK! HOT NEWS!",
+            "published": "2026-06-13T13:02:02Z",
+            "url": "https://www.youtube.com/watch?v=neHlpfqXP10"
+          },
+          {
+            "id": "GWSIyWN1zms",
+            "title": "SERVER #1026 WANTS YOU!",
+            "published": "2026-05-19T10:27:00Z",
+            "url": "https://www.youtube.com/watch?v=GWSIyWN1zms"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 6",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_6",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 6",
+      "aliases": [
+        "wiki videos updates page 6"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 6 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "KRiqdrRLGg8",
           "_EnohZ-4arc",
           "Mv4lbXNO8TU",
           "QLhQ8ZTVagI",
-          "0q1R66N6DLQ",
+          "0q1R66N6DLQ"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 6,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "KRiqdrRLGg8",
+            "title": "HOT UPDATE NEWS! MAY 19th Foundation Galactic Frontier",
+            "published": "2026-05-18T00:00:15Z",
+            "url": "https://www.youtube.com/watch?v=KRiqdrRLGg8"
+          },
+          {
+            "id": "_EnohZ-4arc",
+            "title": "UPDATE NEWS May 12th NEW FLAGSHIP IS HERE!",
+            "published": "2026-05-11T13:01:11Z",
+            "url": "https://www.youtube.com/watch?v=_EnohZ-4arc"
+          },
+          {
+            "id": "Mv4lbXNO8TU",
+            "title": "Help Design The 4th Flagship Contest!",
+            "published": "2026-04-29T01:30:20Z",
+            "url": "https://www.youtube.com/watch?v=Mv4lbXNO8TU"
+          },
+          {
+            "id": "QLhQ8ZTVagI",
+            "title": "The Next Chapter In Foundation Galactic Frontier With \"The Northern Guard\" aka ATC!",
+            "published": "2026-04-15T14:38:16Z",
+            "url": "https://www.youtube.com/watch?v=QLhQ8ZTVagI"
+          },
+          {
+            "id": "0q1R66N6DLQ",
+            "title": "IMMORTAL ASCENDANCY SHRINES! FIRST LOOK! NEW LOOT!",
+            "published": "2026-04-13T11:00:02Z",
+            "url": "https://www.youtube.com/watch?v=0q1R66N6DLQ"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 7",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_7",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 7",
+      "aliases": [
+        "wiki videos updates page 7"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 7 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "4_ASsnJYZe8",
           "DTEXy6Hsi3I",
           "ypdd50qh2OM",
           "M_nlEDaC-_E",
-          "WFbhJfBkOAI",
+          "WFbhJfBkOAI"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 7,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "4_ASsnJYZe8",
+            "title": "First Look at the SPRING WONDERLAND EVENT!",
+            "published": "2026-04-03T13:15:01Z",
+            "url": "https://www.youtube.com/watch?v=4_ASsnJYZe8"
+          },
+          {
+            "id": "DTEXy6Hsi3I",
+            "title": "New Features Coming SOON??",
+            "published": "2026-03-30T19:30:02Z",
+            "url": "https://www.youtube.com/watch?v=DTEXy6Hsi3I"
+          },
+          {
+            "id": "ypdd50qh2OM",
+            "title": "DOMINION WARZONE FIRST LOOK!",
+            "published": "2026-03-24T17:01:31Z",
+            "url": "https://www.youtube.com/watch?v=ypdd50qh2OM"
+          },
+          {
+            "id": "M_nlEDaC-_E",
+            "title": "UPDATE TO THE GAME!",
+            "published": "2026-03-23T13:00:42Z",
+            "url": "https://www.youtube.com/watch?v=M_nlEDaC-_E"
+          },
+          {
+            "id": "WFbhJfBkOAI",
+            "title": "EMERALD ADVENTURES EVENT FIRST LOOK!",
+            "published": "2026-03-15T20:00:31Z",
+            "url": "https://www.youtube.com/watch?v=WFbhJfBkOAI"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 8",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_8",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 8",
+      "aliases": [
+        "wiki videos updates page 8"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 8 of 9, presenting 5 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 5,
+        "ids": [
           "EJSEfs0mBIA",
           "t4_1j8xlgwY",
           "bAJfEW8eB6s",
           "JzCIeZtBsqg",
-          "mp1YUuChWU8",
+          "mp1YUuChWU8"
+        ],
+        "classification": "title_and_archive_context",
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 8,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "EJSEfs0mBIA",
+            "title": "SERVER SHUTDOWNS! HOT NEWS!",
+            "published": "2026-03-09T20:45:01Z",
+            "url": "https://www.youtube.com/watch?v=EJSEfs0mBIA"
+          },
+          {
+            "id": "t4_1j8xlgwY",
+            "title": "UPDATE NEWS! Warp Core Update News???",
+            "published": "2026-02-26T13:19:45Z",
+            "url": "https://www.youtube.com/watch?v=t4_1j8xlgwY"
+          },
+          {
+            "id": "bAJfEW8eB6s",
+            "title": "Update With Some Exciting New Features!",
+            "published": "2026-02-03T13:08:00Z",
+            "url": "https://www.youtube.com/watch?v=bAJfEW8eB6s"
+          },
+          {
+            "id": "JzCIeZtBsqg",
+            "title": "Dev Roadmap For 2026! New Features Coming Soon!",
+            "published": "2026-01-04T17:45:00Z",
+            "url": "https://www.youtube.com/watch?v=JzCIeZtBsqg"
+          },
+          {
+            "id": "mp1YUuChWU8",
+            "title": "New Features Update! December 17th 2025",
+            "published": "2025-12-19T18:01:05Z",
+            "url": "https://www.youtube.com/watch?v=mp1YUuChWU8"
+          }
+        ],
+        "public_commands": [
+          "wiki videos updates page 9",
+          "wiki videos"
+        ]
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/videos.json"
+      }
+    },
+    {
+      "id": "fgfwiki.videos.updates.page_9",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki videos — Updates, previews and community — page 9",
+      "aliases": [
+        "wiki videos updates page 9"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "updates",
+        "fgf_wiki"
+      ],
+      "detail": "43 candidate videos based on titles and archive context. Page 9 of 9, presenting 3 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "video_metadata": {
+        "candidate_count": 3,
+        "ids": [
           "wpi6JoJQBi4",
           "oPU33B1mexM",
           "KkZ5_tNAqzE"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 43,
+        "page": 9,
+        "page_count": 9,
+        "continuation_page": true,
+        "public_links": [
+          {
+            "id": "wpi6JoJQBi4",
+            "title": "First Look at the Shadowfront Event!",
+            "published": "2025-12-17T19:00:56Z",
+            "url": "https://www.youtube.com/watch?v=wpi6JoJQBi4"
+          },
+          {
+            "id": "oPU33B1mexM",
+            "title": "Let's Talk About The Latest Game Update! 11 26 2025",
+            "published": "2025-11-29T18:00:55Z",
+            "url": "https://www.youtube.com/watch?v=oPU33B1mexM"
+          },
+          {
+            "id": "KkZ5_tNAqzE",
+            "title": "New Mobile Game! Foundation Galactic Frontier!",
+            "published": "2025-10-20T17:21:22Z",
+            "url": "https://www.youtube.com/watch?v=KkZ5_tNAqzE"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
@@ -689,14 +4074,29 @@
         "general",
         "fgf_wiki"
       ],
-      "detail": "1 candidate videos selected by title and archive context. Examples: Foundation Galactic Frontier Is The Black Card Membership Worth it? (2025-10-26). Use Sources to open the full topic list of dated YouTube links. Historical video metadata only; availability and contents are not verified. Do not treat titles as confirmed mechanics, current events or purchase advice. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and the original community contributors) for the archived catalog. Snapshot 2026-12-24.",
+      "detail": "1 candidate videos based on titles and archive context. Page 1 of 1, presenting 1 direct YouTube links in date order. Historical video metadata only; availability and contents are not verified. Titles and dates are original. Do not treat titles as confirmed game mechanics or current events. Credit: Mirandus Plays (video creator); FGF Wiki (HawkEye and community contributors) for the archived catalog. Snapshot 2026-12-24.",
       "video_metadata": {
         "candidate_count": 1,
         "ids": [
           "wROTSA1mB5g"
         ],
         "classification": "title_and_archive_context",
-        "availability": "not_checked"
+        "availability": "not_checked",
+        "topic_candidate_count": 1,
+        "page": 1,
+        "page_count": 1,
+        "continuation_page": false,
+        "public_links": [
+          {
+            "id": "wROTSA1mB5g",
+            "title": "Foundation Galactic Frontier Is The Black Card Membership Worth it?",
+            "published": "2025-10-26T13:30:57Z",
+            "url": "https://www.youtube.com/watch?v=wROTSA1mB5g"
+          }
+        ],
+        "public_commands": [
+          "wiki videos"
+        ]
       },
       "provenance": {
         "source": "FGF Wiki",
