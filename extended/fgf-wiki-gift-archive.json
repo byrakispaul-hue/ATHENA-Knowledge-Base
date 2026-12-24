@@ -1,0 +1,2920 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-gift-archive",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical lookup only: never use this dataset to populate active gift-code services or notifications. Existing publication statuses preserved separately, with comparison date.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.gift_archive.overview",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift codes — historical overview",
+      "aliases": [
+        "wiki gift codes archive",
+        "wiki gift code archive",
+        "wiki historical gift codes"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical gift-code archive contains 75 code records. Compared with the existing ATHENA publication snapshot dated 2026-12-21: 33 matching codes (23 candidates, 6 expired, 4 conflicting) and 42 not listed. Two Wiki entries have explicit past expiry dates, including one not listed in the publication snapshot. The Wiki marked all 75 verified in its archived data, not evidence they work now. No archived code is activated, published or notified. For current confirmed information use the existing Gift Codes service. For one historical code, use the lookup command below. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "total": 75,
+        "comparison_counts": {
+          "expired": 6,
+          "not_listed": 42,
+          "conflicting": 4,
+          "candidate": 23
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.s2supplydrop",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — S2SupplyDrop",
+      "aliases": [
+        "wiki gift code S2SupplyDrop"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: expired. Not active in that snapshot. Recorded expiry: 2026-09-30T23:59:00Z. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "S2SupplyDrop",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "expired",
+          "verification": "developer_attributed",
+          "expiry_utc": "2026-09-30T23:59:00Z",
+          "expiry_date": null,
+          "checked_at": "2026-12-20",
+          "source_url": "https://imginn.com/p/DcQtuZiDWtP/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/0"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.galaxywithyou",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — GALAXYWITHYOU",
+      "aliases": [
+        "wiki gift code GALAXYWITHYOU"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: expired. Not active in that snapshot. Recorded expiry: 2026-07-31. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "GALAXYWITHYOU",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "expired",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": "2026-07-31",
+          "checked_at": "2026-12-20",
+          "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/1"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.niu0716",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — niu0716",
+      "aliases": [
+        "wiki gift code niu0716"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "niu0716",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/2"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.mizuyuno",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — mizuyuno",
+      "aliases": [
+        "wiki gift code mizuyuno"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "mizuyuno",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/3"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.pudding1223",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — pudding1223",
+      "aliases": [
+        "wiki gift code pudding1223"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "pudding1223",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/4"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.sixwong",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — sixwong",
+      "aliases": [
+        "wiki gift code sixwong"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "sixwong",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/5"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.thegoldman",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — thegoldman",
+      "aliases": [
+        "wiki gift code thegoldman"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "thegoldman",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/6"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.screencrush",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — screencrush",
+      "aliases": [
+        "wiki gift code screencrush"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "screencrush",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/7"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.playonpc2026",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — PLAYONPC2026",
+      "aliases": [
+        "wiki gift code PLAYONPC2026"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: conflicting. Conflicting reports; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "PLAYONPC2026",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "conflicting",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-20",
+          "source_url": "https://www.supercheats.com/foundation-galactic-frontier-codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/8"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.hmt888",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — HMT888",
+      "aliases": [
+        "wiki gift code HMT888"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "HMT888",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/9"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.heavyspoilers",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — heavyspoilers",
+      "aliases": [
+        "wiki gift code heavyspoilers"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "heavyspoilers",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/10"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.cinepals",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — cinepals",
+      "aliases": [
+        "wiki gift code cinepals"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "cinepals",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/11"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.cartoonz",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — Cartoonz",
+      "aliases": [
+        "wiki gift code Cartoonz"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "Cartoonz",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/12"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.childrensday26",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — CHILDRENSDAY26",
+      "aliases": [
+        "wiki gift code CHILDRENSDAY26"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: expired. Not active in that snapshot. Recorded expiry: 2026-06-26. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "CHILDRENSDAY26",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "expired",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": "2026-06-26",
+          "checked_at": "2026-12-20",
+          "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/13"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.vinegar2026",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — vinegar2026",
+      "aliases": [
+        "wiki gift code vinegar2026"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "vinegar2026",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/14"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.yobonus",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — YObonus",
+      "aliases": [
+        "wiki gift code YObonus"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "YObonus",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/15"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.hit114",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — HIT114",
+      "aliases": [
+        "wiki gift code HIT114"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "HIT114",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/16"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.hero777",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — HERO777",
+      "aliases": [
+        "wiki gift code HERO777"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "HERO777",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/17"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.misoshirudayo",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — Misoshirudayo",
+      "aliases": [
+        "wiki gift code Misoshirudayo"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "Misoshirudayo",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/18"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.hawkeyegamegift",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — hawkeyegamegift",
+      "aliases": [
+        "wiki gift code hawkeyegamegift"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "hawkeyegamegift",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/19"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.nemaru",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — nemaru",
+      "aliases": [
+        "wiki gift code nemaru"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "nemaru",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/20"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.motherday26",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — MOTHERDAY26",
+      "aliases": [
+        "wiki gift code MOTHERDAY26"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: expired. Not active in that snapshot. Recorded expiry: 2026-06-07. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "MOTHERDAY26",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "expired",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": "2026-06-07",
+          "checked_at": "2026-12-20",
+          "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/21"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.ggya0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — ggya0327",
+      "aliases": [
+        "wiki gift code ggya0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "ggya0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/22"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.ugeple007",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — ugeple007",
+      "aliases": [
+        "wiki gift code ugeple007"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "ugeple007",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/23"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.ranchannelgift",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — ranchannelgift",
+      "aliases": [
+        "wiki gift code ranchannelgift"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "ranchannelgift",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/24"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.tonbokiri",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — TONBOKIRI",
+      "aliases": [
+        "wiki gift code TONBOKIRI"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "TONBOKIRI",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/25"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.yamamidoriirogift",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — yamamidoriirogift",
+      "aliases": [
+        "wiki gift code yamamidoriirogift"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "yamamidoriirogift",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/26"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.fujinattugift",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — fujinattugift",
+      "aliases": [
+        "wiki gift code fujinattugift"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "fujinattugift",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/27"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.natv0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — NATV0327",
+      "aliases": [
+        "wiki gift code NATV0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "NATV0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/28"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.jiforcev",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — JiForceV",
+      "aliases": [
+        "wiki gift code JiForceV"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "JiForceV",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/29"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.yuyu",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — yuyu",
+      "aliases": [
+        "wiki gift code yuyu"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "yuyu",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/30"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.ssamdol0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — SSAMDOL0327",
+      "aliases": [
+        "wiki gift code SSAMDOL0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "SSAMDOL0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/31"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.nari0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — NARI0327",
+      "aliases": [
+        "wiki gift code NARI0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "NARI0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/32"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.koognuj0",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — KOOGNUJ0",
+      "aliases": [
+        "wiki gift code KOOGNUJ0"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "KOOGNUJ0",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/33"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.levelmap0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — LEVELMAP0327",
+      "aliases": [
+        "wiki gift code LEVELMAP0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "LEVELMAP0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/34"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.aktube0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — AKTUBE0327",
+      "aliases": [
+        "wiki gift code AKTUBE0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "AKTUBE0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/35"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.yunseo0327",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — YUNSEO0327",
+      "aliases": [
+        "wiki gift code YUNSEO0327"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "YUNSEO0327",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/36"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.gamema27",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — GAMEMA27",
+      "aliases": [
+        "wiki gift code GAMEMA27"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "GAMEMA27",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/37"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.galaxythanks",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — GALAXYTHANKS",
+      "aliases": [
+        "wiki gift code GALAXYTHANKS"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: expired. Not active in that snapshot. Recorded expiry: 2026-10-25T23:59:00Z. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "GALAXYTHANKS",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "expired",
+          "verification": "community_reported",
+          "expiry_utc": "2026-10-25T23:59:00Z",
+          "expiry_date": null,
+          "checked_at": "2026-12-20",
+          "source_url": "https://www.mrguider.org/codes/foundation-galactic-frontier-codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/38"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.newfrontier",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — NEWFRONTIER",
+      "aliases": [
+        "wiki gift code NEWFRONTIER"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki archived expiry: 2026-06-26T23:59:00Z; this date had passed by the snapshot review. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "NEWFRONTIER",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": "2026-06-26T23:59:00Z",
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/39"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.foundation",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — FOUNDATION",
+      "aliases": [
+        "wiki gift code FOUNDATION"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: conflicting. Conflicting reports; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "FOUNDATION",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "conflicting",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-20",
+          "source_url": "https://www.pocketgamer.com/foundation-galactic-frontier/codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/40"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.furtherfuture",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — FURTHERFUTURE",
+      "aliases": [
+        "wiki gift code FURTHERFUTURE"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: conflicting. Conflicting reports; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "FURTHERFUTURE",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "conflicting",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-20",
+          "source_url": "https://www.pocketgamer.com/foundation-galactic-frontier/codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/41"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.championspirit",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — CHAMPIONSPIRIT",
+      "aliases": [
+        "wiki gift code CHAMPIONSPIRIT"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: conflicting. Conflicting reports; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "CHAMPIONSPIRIT",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "conflicting",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-20",
+          "source_url": "https://genzgamecode.com/games/foundation-galactic-frontier/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/42"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.veteransgift",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — VETERANSGIFT",
+      "aliases": [
+        "wiki gift code VETERANSGIFT"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "VETERANSGIFT",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/43"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.wizards",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — WIZARDS",
+      "aliases": [
+        "wiki gift code WIZARDS"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "WIZARDS",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/44"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.wankil",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — WANKIL",
+      "aliases": [
+        "wiki gift code WANKIL"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "WANKIL",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/45"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.bitt3rsteel",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — Bitt3rSteel",
+      "aliases": [
+        "wiki gift code Bitt3rSteel"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "Bitt3rSteel",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/46"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.sinkiller",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — Sinkiller",
+      "aliases": [
+        "wiki gift code Sinkiller"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "Sinkiller",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/47"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.nooch2gud",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — Nooch2Gud",
+      "aliases": [
+        "wiki gift code Nooch2Gud"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "Nooch2Gud",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/48"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.mrsneakyy",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — MrSneakyy",
+      "aliases": [
+        "wiki gift code MrSneakyy"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "MrSneakyy",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/49"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.catzilla",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — catzilla",
+      "aliases": [
+        "wiki gift code catzilla"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "catzilla",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/50"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.actman",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — ACTMAN",
+      "aliases": [
+        "wiki gift code ACTMAN"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "ACTMAN",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/51"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.gametheory",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — gametheory",
+      "aliases": [
+        "wiki gift code gametheory"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "gametheory",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/52"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.tankfish",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — TANKFISH",
+      "aliases": [
+        "wiki gift code TANKFISH"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "TANKFISH",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/53"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.fleet777",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — FLEET777",
+      "aliases": [
+        "wiki gift code FLEET777"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "FLEET777",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/54"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.badstory",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — badstory",
+      "aliases": [
+        "wiki gift code badstory"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "badstory",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/55"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.oddcomet",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — oddcomet",
+      "aliases": [
+        "wiki gift code oddcomet"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "oddcomet",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/56"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.520pupupipi",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — 520pupupipi",
+      "aliases": [
+        "wiki gift code 520pupupipi"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "520pupupipi",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/57"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.ching",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — CHING",
+      "aliases": [
+        "wiki gift code CHING"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "CHING",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/58"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.tesscube",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — tesscube",
+      "aliases": [
+        "wiki gift code tesscube"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "tesscube",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/59"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.cmed",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — CMED",
+      "aliases": [
+        "wiki gift code CMED"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "CMED",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/60"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.scplay",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — SCPLAY",
+      "aliases": [
+        "wiki gift code SCPLAY"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "SCPLAY",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/61"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.alansmart123",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — alansmart123",
+      "aliases": [
+        "wiki gift code alansmart123"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "alansmart123",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/62"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.drumstick",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — drumstick",
+      "aliases": [
+        "wiki gift code drumstick"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "drumstick",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/63"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.yuniko",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — yuniko",
+      "aliases": [
+        "wiki gift code yuniko"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "yuniko",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/64"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.yuyu31555",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — yuyu31555",
+      "aliases": [
+        "wiki gift code yuyu31555"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "yuyu31555",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/65"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.888nicemonster",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — 888nicemonster",
+      "aliases": [
+        "wiki gift code 888nicemonster"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "888nicemonster",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/66"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.mrbay888",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — mrbay888",
+      "aliases": [
+        "wiki gift code mrbay888"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "mrbay888",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/67"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.japhk",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — JAPHK",
+      "aliases": [
+        "wiki gift code JAPHK"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "JAPHK",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/68"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.hkice",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — HKICE",
+      "aliases": [
+        "wiki gift code HKICE"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "HKICE",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/69"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.bahagamecrazy",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — bahagamecrazy",
+      "aliases": [
+        "wiki gift code bahagamecrazy"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: not listed; not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "bahagamecrazy",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": null,
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/70"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.ayi0303",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — ayi0303",
+      "aliases": [
+        "wiki gift code ayi0303"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "ayi0303",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/71"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.fantasylibrary",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — FantasyLibrary",
+      "aliases": [
+        "wiki gift code FantasyLibrary"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "FantasyLibrary",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/72"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.bdwayne",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — Bdwayne",
+      "aliases": [
+        "wiki gift code Bdwayne"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: candidate. Not confirmed active. Wiki expiry not supplied. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "Bdwayne",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": null,
+        "publication_snapshot": {
+          "status": "candidate",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": null,
+          "checked_at": "2026-12-21",
+          "source_url": "https://fgfdeck.com/codes"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/73"
+      }
+    },
+    {
+      "id": "fgfwiki.gift_archive.herpower",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki archived gift code — HERPOWER",
+      "aliases": [
+        "wiki gift code HERPOWER"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical code lookup only. Wiki label: verified; not present-day proof of validity. ATHENA publication snapshot 2026-12-21: expired. Not active in that snapshot. Recorded expiry: 2026-04-08. Wiki archived expiry: 2026-04-08T11:59:00Z; this date had passed by the snapshot review. Archive only: no activation or notification. For current confirmed codes use the Gift Codes service. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "gift_archive": {
+        "code": "HERPOWER",
+        "wiki_status": "verified",
+        "wiki_expiry_utc": "2026-04-08T11:59:00Z",
+        "publication_snapshot": {
+          "status": "expired",
+          "verification": "community_reported",
+          "expiry_utc": null,
+          "expiry_date": "2026-04-08",
+          "checked_at": "2026-12-20",
+          "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/"
+        },
+        "publication_snapshot_date": "2026-12-21",
+        "publication_blob_sha": "35202db22e4914aaa69517d9e7f72728d2b934ba",
+        "current_status": "not_verified",
+        "archive_only": true,
+        "publish": false,
+        "notify": false,
+        "redemption_recommended": false
+      },
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/giftCodes.json",
+        "record_path": "/74"
+      }
+    }
+  ]
+}

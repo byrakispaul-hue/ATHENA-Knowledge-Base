@@ -41,6 +41,13 @@ const hash=v=>{let h=2166136261;for(let i=0;i<v.length;i++){h^=v.charCodeAt(i);h
    if(commands.some(v=>!/^wiki videos(?: [a-z0-9 ]{1,80})?$/.test(v)))throw Error("Invalid video commands "+r.id);
    footer="\n\nEvidence: "+status.replace(/_/g," ")+". Not live-verified on Server #1130.\nFull record: "+url+"\nSources:\n"+lines.join("\n")+(commands.length?"\n\nSearch commands:\n"+commands.map(v=>"- `"+v+"`").join("\n"):"");
  }
+ if(d.id==="fgf-wiki-gift-archive"&&r.gift_archive?.archive_only===true){
+   const code=r.gift_archive.code;
+   if(code!==undefined){
+     if(!/^[A-Za-z0-9]{1,32}$/.test(code)||r.gift_archive.publish!==false||r.gift_archive.notify!==false||r.gift_archive.redemption_recommended!==false)throw Error("Invalid archived gift code "+r.id);
+     footer+="\nArchived code (not a redemption recommendation): `"+code+"`";
+   }else footer+="\nHistorical lookup command: `wiki gift code CODE`";
+ }
  const budget=Math.min(1050,1750-name.length-footer.length-100);if(budget<250)throw Error("Insufficient answer space "+r.id);
  if(detail.length>budget){const ends=[...detail.matchAll(/[.!?](?=\s|$)/g)].map(m=>m.index+1).filter(i=>i<=budget&&i>=100);let cut=ends.length?ends[ends.length-1]:detail.lastIndexOf("; ",budget);if(cut<80)cut=detail.lastIndexOf(" ",budget);if(cut<50)throw Error("No bounded excerpt "+r.id);detail="Selected excerpt only: "+detail.slice(0,cut).trim()+"\nAdditional figures, conditions and qualifications: see the full record.";linksOnly.add(d.id+"|"+r.id)}else ready.add(d.id+"|"+r.id);
  const answer=name+"\n"+detail+footer;
