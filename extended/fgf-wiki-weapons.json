@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_version": "0.1.0",
+  "dataset": "fgf-wiki-weapons",
+  "game": "Foundation: Galactic Frontier",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "status": "staging_supplement",
+  "scope": "Historical source-specific frame and weapon EXP labels; no current weapon compatibility, stats, costs or availability. Existing Champion Weapons records unchanged.",
+  "verification_labels": {
+    "community_unverified": "Community source evidence; not verified on current Server #1130."
+  },
+  "sources": {
+    "fgf_wiki": {
+      "title": "FGF Wiki, HawkEye and community contributors",
+      "url": "https://fgfwiki.com/en/home"
+    },
+    "archive": {
+      "title": "FGF Wiki export and attribution",
+      "url": "https://github.com/byrakispaul-hue/ATHENA-Knowledge-Base/blob/main/sources/fgf-wiki/2026-12-24/ATTRIBUTION.md"
+    }
+  },
+  "records": [
+    {
+      "id": "fgfwiki.weapon.series_1xx",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki weapon — Series 1xx",
+      "aliases": [
+        "wiki weapon series 1xx",
+        "wiki weapon frame 10101",
+        "wiki weapon frame 10201",
+        "wiki weapon frame 10301",
+        "wiki weapon frame 11101",
+        "wiki weapon frame 11201"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical Wiki catalogue, series 1xx: Frame 10101 (Kinetic Pistol) — T1; Frame 10201 (Beam Carbine) — T1; Frame 10301 (Ion Blaster) — T1; Frame 11101 (Reinforced Kinetic) — T1+; Frame 11201 (Precision Beam) — T1+. The archive lists labels and tier tags only. No verified current weapon identity, compatibility, unlock, effect, drop rate, price or numerical damage value is established. These generic frames have not been mapped to the existing named Champion Weapons (such as Stellar Edict or Particle Storm). They may reflect an older version; check the current client. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/weapons.json",
+        "record_path": "/series/0",
+        "scope": "Public historical game reference; possibly version-specific; not live-verified on Server #1130.",
+        "compared_existing_dataset": "champion-weapons"
+      },
+      "source_record": {
+        "id": "series-1xx",
+        "name": "Series 1xx (Base Weapons)",
+        "description": "Standard ballistic and energy frames suited for initial champion deployments.",
+        "weapons": [
+          {
+            "id": "10101",
+            "name": "Frame 10101 (Kinetic Pistol)",
+            "tier": "T1"
+          },
+          {
+            "id": "10201",
+            "name": "Frame 10201 (Beam Carbine)",
+            "tier": "T1"
+          },
+          {
+            "id": "10301",
+            "name": "Frame 10301 (Ion Blaster)",
+            "tier": "T1"
+          },
+          {
+            "id": "11101",
+            "name": "Frame 11101 (Reinforced Kinetic)",
+            "tier": "T1+"
+          },
+          {
+            "id": "11201",
+            "name": "Frame 11201 (Precision Beam)",
+            "tier": "T1+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.weapon.series_2xx",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki weapon — Series 2xx",
+      "aliases": [
+        "wiki weapon series 2xx",
+        "wiki weapon frame 20101",
+        "wiki weapon frame 20201",
+        "wiki weapon frame 20301",
+        "wiki weapon frame 21201"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical Wiki catalogue, series 2xx: Frame 20101 (Heavy Assault Railgun) — T2; Frame 20201 (Pulse Laser Array) — T2; Frame 20301 (Plasma Ion Disruptor) — T2; Frame 21201 (Calibrated Beam Rifle) — T2+. The archive lists labels and tier tags only. No verified current weapon identity, compatibility, unlock, effect, drop rate, price or numerical damage value is established. These generic frames have not been mapped to the existing named Champion Weapons (such as Stellar Edict or Particle Storm). They may reflect an older version; check the current client. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/weapons.json",
+        "record_path": "/series/1",
+        "scope": "Public historical game reference; possibly version-specific; not live-verified on Server #1130.",
+        "compared_existing_dataset": "champion-weapons"
+      },
+      "source_record": {
+        "id": "series-2xx",
+        "name": "Series 2xx (Intermediate Weapons)",
+        "description": "Enhanced military-grade weaponry offering reinforced combat attributes.",
+        "weapons": [
+          {
+            "id": "20101",
+            "name": "Frame 20101 (Heavy Assault Railgun)",
+            "tier": "T2"
+          },
+          {
+            "id": "20201",
+            "name": "Frame 20201 (Pulse Laser Array)",
+            "tier": "T2"
+          },
+          {
+            "id": "20301",
+            "name": "Frame 20301 (Plasma Ion Disruptor)",
+            "tier": "T2"
+          },
+          {
+            "id": "21201",
+            "name": "Frame 21201 (Calibrated Beam Rifle)",
+            "tier": "T2+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.weapon.series_3xx",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki weapon — Series 3xx",
+      "aliases": [
+        "wiki weapon series 3xx",
+        "wiki weapon frame 30101",
+        "wiki weapon frame 30201",
+        "wiki weapon frame 30301",
+        "wiki weapon frame 31201"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical Wiki catalogue, series 3xx: Frame 30101 (Imperial Kinetic Cannon) — T3; Frame 30201 (Supernova Beam Emitter) — T3; Frame 30301 (Singularity Ion Cannon) — T3; Frame 31201 (Terminus Masterpiece Beam) — T3+. The archive lists labels and tier tags only. No verified current weapon identity, compatibility, unlock, effect, drop rate, price or numerical damage value is established. These generic frames have not been mapped to the existing named Champion Weapons (such as Stellar Edict or Particle Storm). They may reflect an older version; check the current client. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/weapons.json",
+        "record_path": "/series/2",
+        "scope": "Public historical game reference; possibly version-specific; not live-verified on Server #1130.",
+        "compared_existing_dataset": "champion-weapons"
+      },
+      "source_record": {
+        "id": "series-3xx",
+        "name": "Series 3xx (Advanced Weapons)",
+        "description": "Cutting-edge imperial technology delivering supreme firepower and awakened abilities.",
+        "weapons": [
+          {
+            "id": "30101",
+            "name": "Frame 30101 (Imperial Kinetic Cannon)",
+            "tier": "T3"
+          },
+          {
+            "id": "30201",
+            "name": "Frame 30201 (Supernova Beam Emitter)",
+            "tier": "T3"
+          },
+          {
+            "id": "30301",
+            "name": "Frame 30301 (Singularity Ion Cannon)",
+            "tier": "T3"
+          },
+          {
+            "id": "31201",
+            "name": "Frame 31201 (Terminus Masterpiece Beam)",
+            "tier": "T3+"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fgfwiki.weapon.exp_modules",
+      "kind": "fgf_wiki_reference",
+      "name": "FGF Wiki weapon — Firearm EXP modules",
+      "aliases": [
+        "wiki weapon exp modules",
+        "wiki firearm module i",
+        "wiki firearm module ii",
+        "wiki firearm module iii"
+      ],
+      "verification": "community_unverified",
+      "server_verified": false,
+      "sources": [
+        "fgf_wiki",
+        "archive"
+      ],
+      "detail": "Historical Wiki labels for weapon experience modules: Firearm Module I (Small); Firearm Module II (Medium); Firearm Module III (Large). The archive describes these as small, medium and large weapon EXP items; no numeric EXP quantity, conversion rate, required quantity, source or current availability is established. This may reflect an older game version. Do not equate weapon EXP with Champion Food, Training Manuals or component materials. Source: FGF Wiki (HawkEye and the original community contributors). Snapshot 2026-12-24.",
+      "provenance": {
+        "source": "FGF Wiki",
+        "credit": "FGF Wiki (HawkEye and the original community contributors)",
+        "generated_at": "2026-12-24T17:58:39.655Z",
+        "language": "en",
+        "archive_sha256": "d72c8d45b421479ba94edf56fd7bf566fe89161335ba82ebd640f28de7c12ab8",
+        "archive_file": "fgf-wiki-data/en/domains/weapons.json",
+        "record_path": "/expModules",
+        "scope": "Public historical game reference; possibly version-specific; not live-verified on Server #1130.",
+        "compared_existing_dataset": "champion-weapons"
+      },
+      "source_record": [
+        {
+          "id": "mod-exp-1",
+          "name": "Firearm Module I (Small)",
+          "description": "Provides a modest amount of weapon EXP for early upgrades.",
+          "size": "Small",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "mod-exp-2",
+          "name": "Firearm Module II (Medium)",
+          "description": "Stores refined weapon EXP for rapid weapon leveling.",
+          "size": "Medium",
+          "color": "#a855f7"
+        },
+        {
+          "id": "mod-exp-3",
+          "name": "Firearm Module III (Large)",
+          "description": "High-density technological essence for high-tier weapon mastery.",
+          "size": "Large",
+          "color": "#f97316"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": "0.41.0",
+  "catalog_version": "0.42.0",
   "updated_at": "2026-12-24",
   "max_datasets": 3,
   "max_context_chars": 10000,
@@ -5732,6 +5732,13 @@
       "id": "fgf-wiki-champions",
       "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-champions.json",
       "topic": "FGF Wiki source-qualified champion roster and skill-label comparisons",
+      "entities": [],
+      "rules": []
+    },
+    {
+      "id": "fgf-wiki-weapons",
+      "url": "https://raw.githubusercontent.com/byrakispaul-hue/ATHENA-Knowledge-Base/main/extended/fgf-wiki-weapons.json",
+      "topic": "FGF Wiki historical weapon frame and experience module catalogue",
       "entities": [],
       "rules": []
     }
