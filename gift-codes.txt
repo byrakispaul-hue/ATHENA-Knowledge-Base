@@ -3,7 +3,7 @@ GIFT CODE CENTER
 Version: 0.7
 GAME: Foundation: Galactic Frontier
 PROJECT: AOTA | Alliance of the Achaean
-LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; 34 successful live redemptions and 36 unsuccessful tests)
+LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; 34 successful live redemptions and 37 unsuccessful tests)
 
 ACTIVE / AOTA VERIFIED GIFT CODES
 CHRISTMAS26 | active, developer-attributed announcement and AOTA verified on #1130 | announced 2026-12-25 | expires 2027-01-07 23:59 UTC | AOTA screenshot: 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_discord; code_memu
@@ -49,8 +49,9 @@ FAILED REDEMPTION — 2026-12-25 — SERVER #1130
 520pupupipi, 888nicemonster, ACTMAN, ayi0303, alansmart123, badstory, bahagamecrazy, Bitt3rSteel, Cartoonz, catzilla, CHING, cinepals, CMED, drumstick, GALAXYTHANKS, gametheory, heavyspoilers, HKICE, JAPHK, mrbay888, MrSneakyy, NEWFRONTIER, Nooch2Gud, oddcomet, SCPLAY, screencrush, Sinkiller, TANKFISH, tesscube, thegoldman, VETERANSGIFT, WANKIL, WIZARDS, yuniko, yuyu, yuyu31555
 36 codes in the comparison did not redeem, including GALAXYTHANKS and NEWFRONTIER with previously reported past expiration. For the other 34, exact cause is unknown (may be expired, limit reached, or account eligibility); do not infer global expiry from failure. Preserve failed_on_server/failed_at until a later explicit live test supersedes it. Do not notify any of these historical codes as newly issued.
 
-OFFICIAL / DEVELOPER CODES WITH UNCONFIRMED CURRENT VALIDITY
-NavigationDay26 | announcement 2026-08-28 | no expiry stated | not live verified | code_discord
+ADDITIONAL FAILED REDEMPTION — 2026-12-25 — SERVER #1130
+NavigationDay26 | announcement 2026-08-28 | no expiry stated | game displayed invalid gift code; AOTA screenshot supplied | code_discord
+Do not present as currently valid; global expiry is not established. Total failed tests: 37, including 2 previously documented expired and 35 without established expiry.
 
 UNVERIFIED CANDIDATES / CONFLICTING REPORTS
 FOUNDATION | unverified_conflicting | pinned CM list | No expiry date announced | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost; code_super
