@@ -3,7 +3,7 @@ GIFT CODE CENTER
 Version: 0.7
 GAME: Foundation: Galactic Frontier
 PROJECT: AOTA | Alliance of the Achaean
-LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; 34 successful live redemptions and 37 unsuccessful tests)
+LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; 39 successful live redemptions and 37 unsuccessful tests)
 
 ACTIVE / AOTA VERIFIED GIFT CODES
 CHRISTMAS26 | active, developer-attributed announcement and AOTA verified on #1130 | announced 2026-12-25 | expires 2027-01-07 23:59 UTC | AOTA screenshot: 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_discord; code_memu
@@ -56,7 +56,8 @@ Do not present as currently valid; global expiry is not established. Total faile
 UNVERIFIED CANDIDATES / CONFLICTING REPORTS
 FOUNDATION | unverified_conflicting | pinned CM list | No expiry date announced | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost; code_super
 Not part of the 69-code test. Earlier conflicting reports on FURTHERFUTURE, CHAMPIONSPIRIT and PLAYONPC2026 are superseded for the tested account by the actual successful test; do not erase original provenance or guarantee other accounts.
-24EGaming, MrSneakyyFGF, MONTUPLAYS, SCRYBE, shappy — FGF Deck candidates not included in the live test; expiry and current validity unknown. MrSneakyy and MrSneakyyFGF are different exact codes.
+ADDITIONAL VERIFIED REDEMPTIONS — 2026-12-25 — SERVER #1130
+24EGaming, MrSneakyyFGF, MONTUPLAYS, SCRYBE, shappy — administrator confirmed all five redeemed successfully. Expiry unknown; account-specific. Total confirmed successful: 39. MrSneakyy and MrSneakyyFGF are different exact codes.
 
 HISTORICAL MODERATOR COMPILATION — 2026-06-08
 520pupupipi, 888nicemonster, ACTMAN, AKTUBE0327, ayi0303, alansmart123, badstory, bahagamecrazy, Bdwayne, Bitt3rSteel, Cartoonz, catzilla, CHAMPIONSPIRIT, CHING, cinepals, CMED, drumstick, FantasyLibrary, FLEET777, FURTHERFUTURE, fujinattugift, GALAXYTHANKS, GAMEMA27, gametheory, ggya0327, hawkeyegamegift, heavyspoilers, HERO777, HIT114, HKICE, HMT888, JAPHK, JiForceV, KOOGNUJ0, LEVELMAP0327, mrbay888, MrSneakyy, NARI0327, NATV0327, nemaru, NEWFRONTIER, Nooch2Gud, oddcomet, PLAYONPC2026, ranchannelgift, SCPLAY, screencrush, Sinkiller, SSAMDOL0327, TANKFISH, tesscube, thegoldman, TONBOKIRI, ugeple007, VETERANSGIFT, WANKIL, WIZARDS, yamamidoriirogift, yuniko, YUNSEO0327, yuyu, yuyu31555, YObonus, vinegar2026, sixwong, pudding1223, mizuyuno, Misoshirudayo, niu0716
