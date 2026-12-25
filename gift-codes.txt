@@ -19,8 +19,8 @@ ADDITIONAL COMMUNITY CANDIDATES (FGF Deck, checked 2026-12-21; no confirmed expi
 FGF Deck lists these under More codes to try, not confirmed active. Existing conflicting reports take precedence. No code guaranteed on #1130.
 
 ADDITIONAL COMMUNITY CANDIDATE (checked 2026-12-25)
-CHRISTMAS26 | candidate; successful player redemption reported 2026-12-25 | release date unknown | January 7, 2027, 23:59 UTC (community-reported; unconfirmed) | reward screenshot shows 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_memu
-A player reported successful in-game redemption on December 25, 2026 and supplied a reward screenshot. The screenshot does not display the server number or gift code text; the report identifies the code as CHRISTMAS26. Server-specific eligibility and the MEmu-reported expiry remain unconfirmed. Keep the candidate status until the applicable evidence policy is satisfied.
+CHRISTMAS26 | AOTA-verified redemption on Server #1130 on 2026-12-25 | release date unknown | January 7, 2027, 23:59 UTC (community-reported; unconfirmed) | reward screenshot shows 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_memu
+AOTA administrator confirmed successful in-game redemption of CHRISTMAS26 on Server #1130 on December 25, 2026 and provided a reward screenshot. Exact item names and official expiry are not established. This verification is account-specific and date-specific; do not guarantee redemption for every account. Catalog keeps candidate status for community-sourced codes, with separate AOTA verification fields and authorized notification.
 
 HISTORICAL / EXPIRED GIFT CODES
 Code | status | release | expiry | rewards | source key
