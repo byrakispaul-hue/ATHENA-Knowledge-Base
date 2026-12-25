@@ -549,8 +549,10 @@
       "expiry_date": null,
       "source_url": "https://www.memuplay.com/blog/foundation-galactic-frontier-codes.html",
       "checked_at": "2026-12-25",
-      "notify": false,
-      "note": "Player reported successful in-game redemption on 2026-12-25 with reward screenshot; server not visible. Expiry is community-reported, not official."
+      "notify": true,
+      "note": "AOTA administrator confirmed successful redemption on Server #1130 on 2026-12-25; reward screenshot supplied. Expiry is community-reported, not official.",
+      "verified_on_server": 1130,
+      "verified_at": "2026-12-25"
     }
   ]
 }
