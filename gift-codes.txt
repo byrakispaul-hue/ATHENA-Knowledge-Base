@@ -1,52 +1,70 @@
 ATHENA KNOWLEDGE BASE
 GIFT CODE CENTER
-Version: 0.5
+Version: 0.6
 GAME: Foundation: Galactic Frontier
 PROJECT: AOTA | Alliance of the Achaean
-LAST SOURCE CHECK: 2026-12-25 (partial; not live redemption)
+LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; one live redemption)
 
-ACTIVE GIFT CODES
-No confirmed active code recorded by an unexpired official announcement or a live Server #1130 test. This is not proof none work.
+ACTIVE / AOTA VERIFIED GIFT CODES
+CHRISTMAS26 | active, developer-attributed announcement and AOTA verified on #1130 | announced 2026-12-25 | expires 2027-01-07 23:59 UTC | AOTA screenshot: 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_discord; code_memu
+The expiry is stated in the supplied official CM announcement. AOTA administrator successfully redeemed on #1130 on 2026-12-25; account-specific evidence, not a guarantee for other accounts. One redemption per applicable promotion terms.
+
+OFFICIAL / DEVELOPER CODES WITH UNCONFIRMED CURRENT VALIDITY
+NavigationDay26 | announcement 2026-08-28 | no expiry stated | not live verified | code_discord
 
 UNVERIFIED CANDIDATES / CONFLICTING REPORTS
-FOUNDATION | unverified_conflicting | unknown | UNKNOWN | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost; code_super
-FURTHERFUTURE | unverified_conflicting | unknown | UNKNOWN | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost
-CHAMPIONSPIRIT | unverified_conflicting | unknown | UNKNOWN (2029-02-03 claimed; also reported expired) | not reliably verified | code_genz; code_super; code_boost; code_pocket
+FOUNDATION | unverified_conflicting | pinned CM list | No expiry date announced | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost; code_super
+FURTHERFUTURE | unverified_conflicting | pinned CM list | No expiry date announced | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost
+CHAMPIONSPIRIT | unverified_conflicting | pinned CM list | 2029-02-03 (announced date; also reported expired) | not reliably verified | code_genz; code_super; code_boost; code_pocket
 PLAYONPC2026 | unverified_conflicting | unknown | UNKNOWN | not published | code_super; code_mr
 
 ADDITIONAL COMMUNITY CANDIDATES (FGF Deck, checked 2026-12-21; no confirmed expiry or live redemption)
 24EGaming, MrSneakyyFGF, MONTUPLAYS, SCRYBE, shappy, HERO777, FLEET777, HMT888, GAMEMA27, YUNSEO0327, ugeple007, JiForceV, ggya0327, ayi0303, FantasyLibrary, Bdwayne, HIT114, KOOGNUJ0, LEVELMAP0327, SSAMDOL0327, TONBOKIRI, NATV0327, NARI0327, ranchannelgift, fujinattugift, hawkeyegamegift, yuyu31555, AKTUBE0327
 FGF Deck lists these under More codes to try, not confirmed active. Existing conflicting reports take precedence. No code guaranteed on #1130.
 
-ADDITIONAL COMMUNITY CANDIDATE (checked 2026-12-25)
-CHRISTMAS26 | AOTA-verified redemption on Server #1130 on 2026-12-25 | release date unknown | January 7, 2027, 23:59 UTC (community-reported; unconfirmed) | reward screenshot shows 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_memu
-AOTA administrator confirmed successful in-game redemption of CHRISTMAS26 on Server #1130 on December 25, 2026 and provided a reward screenshot. Exact item names and official expiry are not established. This verification is account-specific and date-specific; do not guarantee redemption for every account. Catalog keeps candidate status for community-sourced codes, with separate AOTA verification fields and authorized notification.
+The official pinned CM list supplied by AOTA establishes announced origin for FOUNDATION, FURTHERFUTURE and CHAMPIONSPIRIT, not current in-game availability; subsequent conflicting reports remain unresolved. PLAYONPC2026 was in the June moderator compilation; contradictory reports remain.
+
+HISTORICAL MODERATOR COMPILATION — 2026-06-08
+520pupupipi, 888nicemonster, ACTMAN, AKTUBE0327, ayi0303, alansmart123, badstory, bahagamecrazy, Bdwayne, Bitt3rSteel, Cartoonz, catzilla, CHAMPIONSPIRIT, CHING, cinepals, CMED, drumstick, FantasyLibrary, FLEET777, FURTHERFUTURE, fujinattugift, GALAXYTHANKS, GAMEMA27, gametheory, ggya0327, hawkeyegamegift, heavyspoilers, HERO777, HIT114, HKICE, HMT888, JAPHK, JiForceV, KOOGNUJ0, LEVELMAP0327, mrbay888, MrSneakyy, NARI0327, NATV0327, nemaru, NEWFRONTIER, Nooch2Gud, oddcomet, PLAYONPC2026, ranchannelgift, SCPLAY, screencrush, Sinkiller, SSAMDOL0327, TANKFISH, tesscube, thegoldman, TONBOKIRI, ugeple007, VETERANSGIFT, WANKIL, WIZARDS, yamamidoriirogift, yuniko, YUNSEO0327, yuyu, yuyu31555, YObonus, vinegar2026, sixwong, pudding1223, mizuyuno, Misoshirudayo, niu0716
+This list was reposted in the official channel, but is a historical moderator compilation, not a fresh developer issuance or current validity check. Older candidates are retained without notification; known expired/conflicting codes retain their statuses.
 
 HISTORICAL / EXPIRED GIFT CODES
-Code | status | release | expiry | rewards | source key
-GALACTICFEAST | expired_announced | 2026-11-25 | 2026-12-08 23:59 UTC | not published | code_banquet
-FGF1stAnniv | expired_announced | 2026-10-21 | 2026-11-07 23:59 UTC | not published | code_anniv
-S2SupplyDrop | expired_announced | 2026-08-20 | 2026-09-30 23:59 UTC | not published | code_s2
-CHEERS100K | expired_announced | unknown | 2026-09-30 23:59 UTC | not published | code_cheers
-GALAXYTHANKU | expired_announced_caption_spelling | 2026-09-26 | 2026-10-25 23:59 UTC | not published | code_roadmap
-GALAXYTHANKS | expired_reported_alternate_spelling | unknown | 2026-10-25 23:59 UTC (community) | not published | code_roadmap; code_mr
-FNDBOO26 | expired_announced_republished | 2026-10-31 | 2026-11-11 23:59 UTC | not published | code_halloween
-CelebrateWithFGF | expired_reported | unknown | 2026-11-30 (time unknown) | not published | code_mr; code_super
-FGFAnnivCheers | expired_reported | unknown | 2026-11-30 (time unknown) | not published | code_mr; code_super
-MOONFESTIVAL26 | expired_reported | unknown | 2026-10-07 23:59 UTC (community) | not published | code_mr; code_ucn
-GALAXYWITHYOU | expired_reported | unknown | 2026-07-31 (time unknown) | not published | code_ucn
-CHILDRENSDAY26 | expired_reported | unknown | 2026-06-26 (time unknown) | not published | code_ucn
-MOTHERDAY26 | expired_reported | unknown | 2026-06-07 (time unknown) | not published | code_ucn
-HERPOWER | expired_reported | unknown | 2026-04-08 (time unknown) | not published | code_ucn
-LUNARFOUNDATION | expired_reported | unknown | 2026-03-17 (time unknown) | not published | code_ucn
-TRADERS100K | expired_reported | unknown | 2026-02-25 (time unknown) | not published | code_ucn
-COSMIC2026 | expired_reported | unknown | 2026-02-01 (time unknown) | not published | code_ucn
+Code | evidence | expiry | notes | source
+GALACTICFEAST | developer_attributed | 2026-12-08T23:59:00Z | CM post 2026-11-26; validity starts 2026-11-25. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://murpo.com/news/klara-community-news-862de712c831753d58b0 | https://discord.com/channels/1275441685031157902/1353763012158160996
+FGF1stAnniv | developer_attributed | 2026-11-07T23:59:00Z | Historical record | https://imginn.com/p/DewW63kD7VW/
+S2SupplyDrop | developer_attributed | 2026-09-30T23:59:00Z | CM post 2026-08-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://imginn.com/p/DcQtuZiDWtP/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+CHEERS100K | developer_attributed | 2026-09-30T23:59:00Z | CM post 2026-09-18. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ngntipkolamrenang.twstalker.com/FoundationGF_EN | https://discord.com/channels/1275441685031157902/1353763012158160996
+GALAXYTHANKU | developer_attributed | 2026-10-25T23:59:00Z | Announced caption spelling. | https://imginn.com/p/DdwGB-qlyKZ/
+GALAXYTHANKS | community_reported | 2026-10-25T23:59:00Z | Reported alternate spelling. | https://www.mrguider.org/codes/foundation-galactic-frontier-codes/
+FNDBOO26 | developer_attributed | 2026-11-11T23:59:00Z | Historical record | https://www.gdr-online.com/news-gioco.asp?idgioco=18271&pag=2
+CelebrateWithFGF | developer_attributed | 2026-11-30 | CM post 2026-11-10 (UTC date, time unspecified). Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+FGFAnnivCheers | developer_attributed | 2026-11-30 | CM post 2026-11-06 (UTC date, time unspecified). Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+MOONFESTIVAL26 | developer_attributed | 2026-10-07T23:59:00Z | CM post 2026-09-25. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+GALAXYWITHYOU | community_reported | 2026-07-31 | Historical record | https://ucngame.com/codes/foundation-galactic-frontier-codes/
+CHILDRENSDAY26 | developer_attributed | 2026-06-26T23:59:00Z | CM post 2026-06-01. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+MOTHERDAY26 | developer_attributed | 2026-06-07T23:59:00Z | CM post 2026-05-10. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+HERPOWER | community_reported | 2026-04-08 | Historical record | https://ucngame.com/codes/foundation-galactic-frontier-codes/
+LUNARFOUNDATION | developer_attributed | 2026-03-17T23:59:00Z | Official channel post 2026-02-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+TRADERS100K | community_reported | 2026-02-25 | Historical record | https://ucngame.com/codes/foundation-galactic-frontier-codes/
+COSMIC2026 | developer_attributed | UNKNOWN | CM post 2026-01-01 prints expiry 2025-02-01 23:59 UTC before publication; community reports 2026-02-01; exact expiry unresolved. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
+SCIFILOVERS | developer_attributed | 2025-06-04T23:59:00Z | CM post 2025-05-04. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+PSYCHICEGG | developer_attributed | 2025-06-16T23:59:00Z | CM post 2025-04-18. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+TRUEVETERAN | developer_attributed | 2025-07-31 | Pinned CM list. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+HAPPYFRIDAY | developer_attributed | 2026-02-28T23:59:00Z | CM post 2025-04-11. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+HERORIZON | developer_attributed | 2026-03-08 | Pinned CM list. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+ONEMORE | developer_attributed | 2025-10-30T23:59:00Z | CM post 2025-08-13; Prismatic Core available after 45 server days; Multidimensional Beacon requires Energy Core level 20 for use. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+SELFCARE | developer_attributed | 2025-10-30T23:59:00Z | CM post 2025-09-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+STELLARSTART | developer_attributed | 2025-11-21T23:59:00Z | Official channel post 2025-10-22. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+FOUNDALLOWEEN25 | developer_attributed | 2025-11-30T23:59:00Z | CM post 2025-10-31. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+STARGIVING25 | developer_attributed | 2025-12-27T23:59:00Z | Official channel post 2025-11-28. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+WINTERSTARS | developer_attributed | UNKNOWN | CM post 2025-12-25 prints expiry 2025-01-25 23:59 UTC, before publication; likely typo, actual expiry unknown; historical only. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+NEWFRONTIER | developer_attributed | 2026-06-26T23:59:00Z | Official channel post 2026-03-27. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
 
 REDEMPTION & ACCURACY
-Snapshot checked December 21, 2026; no code has been live-redeemed on Server #1130 in this research. No currently active code verified by an unexpired developer-announced validity window or a live #1130 test. This is not a claim that no code works. Official announcements specify the in-game path: Profile icon → Settings → Account tab → scroll to Redeem Gift Code → enter and confirm. Use the exact capitalization, no extra spaces; follow on-screen status. Community guides report codes generally single-use per account and possible region, server or eligibility restrictions, but exact scope (account vs character, Steam or platform), quotas and minimum levels are not established universally. Check your intended character/server, actual promo terms, expiry timestamp and whether you used it before. Check Mail for attachments if rewards are not credited directly; no universal reward delivery/expiry timer. If a valid code fails, save the error and contact official game support without sharing passwords, login codes or credentials. Do not send players to unverified redemption websites or code generators. Distinguish announced expiry from site's check date and account-specific redemption failure; UTC is authoritative when published. No published expiry means UNKNOWN, not permanent or guaranteed. Sources disagree: Pocket Gamer Dec 12 and Mobile Codes Dec 19 list FOUNDATION/FURTHERFUTURE as working, BoostBot Dec 19 marks both older with uncertain availability, SuperCheats has internally conflicting FOUNDATION entries. The reported bundle per successful redemption of either is 90 minutes Universal Speedup, 30,000 Water and 30,000 Metal (3 packs of each). CHAMPIONSPIRIT has contradictory 2029-expiry and expired reports; PLAYONPC2026 is reported inconsistently. Keep all four unverified, never label active or guarantee use. For Galaxy Checkpoint 3 the archived developer caption spells GALAXYTHANKU, while community sources use GALAXYTHANKS; both should stay historical, not offered as active. Do not equate contest prizes delivered via mail with the separate public gift code's contents. Use newest official announcements and live in-game redemption for current checks. No generic active list count or current server-wide status verified.
-Never invent a code, reward, release date, or expiry. Retain the exact source spelling and UTC where stated. Never present historic or conflicting reports as active. Verify new codes in the game or official announcement before publishing.
+Official in-game path: Profile icon → Settings → Account tab → Redeem Gift Code → enter and confirm. Use exact capitalization, no extra spaces; follow on-screen status. Availability may vary by account, server, region, platform and eligibility. Do not guarantee redemption. No expiry announced does not mean permanent. Preserve conflicting reports even when the official origin or announced expiry is known. WINTERSTARS and COSMIC2026 announcement copies print expiration dates before publication; do not silently correct these. Retain historical records without notifying players as new. Do not equate GALAXYTHANKU with GALAXYTHANKS or MrSneakyy with MrSneakyyFGF. Check Mail if rewards do not arrive, contact official game support without sharing passwords, login codes or credentials. Do not send players to unverified redemption websites or code generators. Distinguish developer announcements, moderator lists, community reports and account-specific tests. Never invent codes, rewards, release dates or expiry.
 
 SOURCE REGISTER
+code_discord: Official FGF Gift Codes channel — transcript supplied by AOTA administrator on 2026-12-25; individual posts not independently fetched — https://discord.com/channels/1275441685031157902/1353763012158160996
 code_deck: FGF Deck — community gift code listings (checked December 21, 2026) — https://fgfdeck.com/codes
 code_banquet: Frontier News — Galactic Fest Banquet gift code (November 26, 2026) — https://murpo.com/news/klara-community-news-862de712c831753d58b0
 code_anniv: Foundation official Instagram — first anniversary, October 21, 2026 (archived) — https://imginn.com/p/DewW63kD7VW/
@@ -65,7 +83,7 @@ code_mobile: Mobile Codes — December 19, 2026 list — https://mobile.gamesror
 code_memu: MEmu — gift code list checked December 25, 2026 — https://www.memuplay.com/blog/foundation-galactic-frontier-codes.html
 
 ADDITIONAL DAILY MONITORING TARGETS (access and individual code claims must be checked each run; not a claim of live verification)
-Official Discord: https://discord.gg/GrndnDvBPS (validated AOTA official crossposts)
+Official Discord Gift Codes: https://discord.com/channels/1275441685031157902/1353763012158160996 (official channel; crosspost connection reported by AOTA administrator)
 Official Facebook: https://www.facebook.com/FoundationGalacticFrontier
 Official X: https://x.com/FoundationGF_EN
 FGF Wiki: https://fgfwiki.com/gift-codes
