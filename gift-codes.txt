@@ -3,7 +3,7 @@ GIFT CODE CENTER
 Version: 0.5
 GAME: Foundation: Galactic Frontier
 PROJECT: AOTA | Alliance of the Achaean
-LAST SOURCE CHECK: 2026-12-21 (not live redemption)
+LAST SOURCE CHECK: 2026-12-25 (partial; not live redemption)
 
 ACTIVE GIFT CODES
 No confirmed active code recorded by an unexpired official announcement or a live Server #1130 test. This is not proof none work.
@@ -17,6 +17,10 @@ PLAYONPC2026 | unverified_conflicting | unknown | UNKNOWN | not published | code
 ADDITIONAL COMMUNITY CANDIDATES (FGF Deck, checked 2026-12-21; no confirmed expiry or live redemption)
 24EGaming, MrSneakyyFGF, MONTUPLAYS, SCRYBE, shappy, HERO777, FLEET777, HMT888, GAMEMA27, YUNSEO0327, ugeple007, JiForceV, ggya0327, ayi0303, FantasyLibrary, Bdwayne, HIT114, KOOGNUJ0, LEVELMAP0327, SSAMDOL0327, TONBOKIRI, NATV0327, NARI0327, ranchannelgift, fujinattugift, hawkeyegamegift, yuyu31555, AKTUBE0327
 FGF Deck lists these under More codes to try, not confirmed active. Existing conflicting reports take precedence. No code guaranteed on #1130.
+
+ADDITIONAL COMMUNITY CANDIDATE (checked 2026-12-25)
+CHRISTMAS26 | unverified_candidate | release date unknown | January 7, 2027, 23:59 UTC (community-reported; unconfirmed) | rewards unknown | code_memu
+Single MEmu listing, no independent or official corroboration found; not tested on Server #1130. Do not announce as active or notify until confirmed by the evidence policy.
 
 HISTORICAL / EXPIRED GIFT CODES
 Code | status | release | expiry | rewards | source key
@@ -58,6 +62,16 @@ code_ucn: UCNGame — November 26, 2026 code archive — https://ucngame.com/cod
 code_genz: GenZGameCode — December 20, 2026 list — https://genzgamecode.com/games/foundation-galactic-frontier/
 code_redeem: FGF Guides — gift code redemption and troubleshooting — https://foundationgalacticfrontiergame.wiki/codes/how-to-redeem/
 code_mobile: Mobile Codes — December 19, 2026 list — https://mobile.gamesror.com/codes/foundation-galactic-frontier
+code_memu: MEmu — gift code list checked December 25, 2026 — https://www.memuplay.com/blog/foundation-galactic-frontier-codes.html
+
+ADDITIONAL DAILY MONITORING TARGETS (access and individual code claims must be checked each run; not a claim of live verification)
+Official Discord: https://discord.gg/GrndnDvBPS (validated AOTA official crossposts)
+Official Facebook: https://www.facebook.com/FoundationGalacticFrontier
+Official X: https://x.com/FoundationGF_EN
+FGF Wiki: https://fgfwiki.com/gift-codes
+Murpo news archive: https://murpo.com/news
+BlueStacks: https://www.bluestacks.com/blog/redeem-codes/foundation-galactic-frontier-redeem-codes-en.html
+MrGuider, BoostBot and MEmu: see source register above.
 Official game: https://www.foundation.game/
 
 ATHENA | Wisdom & Strategy
