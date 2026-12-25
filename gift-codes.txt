@@ -1,32 +1,65 @@
 ATHENA KNOWLEDGE BASE
 GIFT CODE CENTER
-Version: 0.6
+Version: 0.7
 GAME: Foundation: Galactic Frontier
 PROJECT: AOTA | Alliance of the Achaean
-LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; one live redemption)
+LAST SOURCE CHECK: 2026-12-25 (official-channel transcript supplied by AOTA; 34 successful live redemptions and 36 unsuccessful tests)
 
 ACTIVE / AOTA VERIFIED GIFT CODES
 CHRISTMAS26 | active, developer-attributed announcement and AOTA verified on #1130 | announced 2026-12-25 | expires 2027-01-07 23:59 UTC | AOTA screenshot: 5 gold-colored crystals, 3 x 40T currency items, 3 x 30-minute speedups; exact item names not shown | code_discord; code_memu
 The expiry is stated in the supplied official CM announcement. AOTA administrator successfully redeemed on #1130 on 2026-12-25; account-specific evidence, not a guarantee for other accounts. One redemption per applicable promotion terms.
+
+AOTA LIVE REDEMPTION TEST — 2026-12-25 — SERVER #1130
+Administrator reports 33 successful redemptions from the 69-code June compilation (34 including CHRISTMAS26). This is date- and account-specific, not guaranteed for all accounts. Successful codes are displayed under AOTA verified for seven days unless superseded or expired.
+FURTHERFUTURE | verified #1130 2026-12-25 | official pinned list: no expiry date announced
+CHAMPIONSPIRIT | verified #1130 2026-12-25 | announced expiry 2029-02-03, time unknown
+AKTUBE0327 | verified #1130 2026-12-25 | expiry unknown
+Bdwayne | verified #1130 2026-12-25 | expiry unknown
+FantasyLibrary | verified #1130 2026-12-25 | expiry unknown
+FLEET777 | verified #1130 2026-12-25 | expiry unknown
+fujinattugift | verified #1130 2026-12-25 | expiry unknown
+GAMEMA27 | verified #1130 2026-12-25 | expiry unknown
+ggya0327 | verified #1130 2026-12-25 | expiry unknown
+hawkeyegamegift | verified #1130 2026-12-25 | expiry unknown
+HERO777 | verified #1130 2026-12-25 | expiry unknown
+HIT114 | verified #1130 2026-12-25 | expiry unknown
+HMT888 | verified #1130 2026-12-25 | expiry unknown
+JiForceV | verified #1130 2026-12-25 | expiry unknown
+KOOGNUJ0 | verified #1130 2026-12-25 | expiry unknown
+LEVELMAP0327 | verified #1130 2026-12-25 | expiry unknown
+NARI0327 | verified #1130 2026-12-25 | expiry unknown
+NATV0327 | verified #1130 2026-12-25 | expiry unknown
+nemaru | verified #1130 2026-12-25 | expiry unknown
+PLAYONPC2026 | verified #1130 2026-12-25 | expiry unknown
+ranchannelgift | verified #1130 2026-12-25 | expiry unknown
+SSAMDOL0327 | verified #1130 2026-12-25 | expiry unknown
+TONBOKIRI | verified #1130 2026-12-25 | expiry unknown
+ugeple007 | verified #1130 2026-12-25 | expiry unknown
+yamamidoriirogift | verified #1130 2026-12-25 | expiry unknown
+YUNSEO0327 | verified #1130 2026-12-25 | expiry unknown
+YObonus | verified #1130 2026-12-25 | expiry unknown
+vinegar2026 | verified #1130 2026-12-25 | expiry unknown
+sixwong | verified #1130 2026-12-25 | expiry unknown
+pudding1223 | verified #1130 2026-12-25 | expiry unknown
+mizuyuno | verified #1130 2026-12-25 | expiry unknown
+Misoshirudayo | verified #1130 2026-12-25 | expiry unknown
+niu0716 | verified #1130 2026-12-25 | expiry unknown
+
+FAILED REDEMPTION — 2026-12-25 — SERVER #1130
+520pupupipi, 888nicemonster, ACTMAN, ayi0303, alansmart123, badstory, bahagamecrazy, Bitt3rSteel, Cartoonz, catzilla, CHING, cinepals, CMED, drumstick, GALAXYTHANKS, gametheory, heavyspoilers, HKICE, JAPHK, mrbay888, MrSneakyy, NEWFRONTIER, Nooch2Gud, oddcomet, SCPLAY, screencrush, Sinkiller, TANKFISH, tesscube, thegoldman, VETERANSGIFT, WANKIL, WIZARDS, yuniko, yuyu, yuyu31555
+36 codes in the comparison did not redeem, including GALAXYTHANKS and NEWFRONTIER with previously reported past expiration. For the other 34, exact cause is unknown (may be expired, limit reached, or account eligibility); do not infer global expiry from failure. Preserve failed_on_server/failed_at until a later explicit live test supersedes it. Do not notify any of these historical codes as newly issued.
 
 OFFICIAL / DEVELOPER CODES WITH UNCONFIRMED CURRENT VALIDITY
 NavigationDay26 | announcement 2026-08-28 | no expiry stated | not live verified | code_discord
 
 UNVERIFIED CANDIDATES / CONFLICTING REPORTS
 FOUNDATION | unverified_conflicting | pinned CM list | No expiry date announced | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost; code_super
-FURTHERFUTURE | unverified_conflicting | pinned CM list | No expiry date announced | Community: 3 x 30-min Universal Speedup, 3 x 10,000 Water, 3 x 10,000 Metal | code_pocket; code_mobile; code_boost
-CHAMPIONSPIRIT | unverified_conflicting | pinned CM list | 2029-02-03 (announced date; also reported expired) | not reliably verified | code_genz; code_super; code_boost; code_pocket
-PLAYONPC2026 | unverified_conflicting | unknown | UNKNOWN | not published | code_super; code_mr
-
-ADDITIONAL COMMUNITY CANDIDATES (FGF Deck, checked 2026-12-21; no confirmed expiry or live redemption)
-24EGaming, MrSneakyyFGF, MONTUPLAYS, SCRYBE, shappy, HERO777, FLEET777, HMT888, GAMEMA27, YUNSEO0327, ugeple007, JiForceV, ggya0327, ayi0303, FantasyLibrary, Bdwayne, HIT114, KOOGNUJ0, LEVELMAP0327, SSAMDOL0327, TONBOKIRI, NATV0327, NARI0327, ranchannelgift, fujinattugift, hawkeyegamegift, yuyu31555, AKTUBE0327
-FGF Deck lists these under More codes to try, not confirmed active. Existing conflicting reports take precedence. No code guaranteed on #1130.
-
-The official pinned CM list supplied by AOTA establishes announced origin for FOUNDATION, FURTHERFUTURE and CHAMPIONSPIRIT, not current in-game availability; subsequent conflicting reports remain unresolved. PLAYONPC2026 was in the June moderator compilation; contradictory reports remain.
+Not part of the 69-code test. Earlier conflicting reports on FURTHERFUTURE, CHAMPIONSPIRIT and PLAYONPC2026 are superseded for the tested account by the actual successful test; do not erase original provenance or guarantee other accounts.
+24EGaming, MrSneakyyFGF, MONTUPLAYS, SCRYBE, shappy — FGF Deck candidates not included in the live test; expiry and current validity unknown. MrSneakyy and MrSneakyyFGF are different exact codes.
 
 HISTORICAL MODERATOR COMPILATION — 2026-06-08
 520pupupipi, 888nicemonster, ACTMAN, AKTUBE0327, ayi0303, alansmart123, badstory, bahagamecrazy, Bdwayne, Bitt3rSteel, Cartoonz, catzilla, CHAMPIONSPIRIT, CHING, cinepals, CMED, drumstick, FantasyLibrary, FLEET777, FURTHERFUTURE, fujinattugift, GALAXYTHANKS, GAMEMA27, gametheory, ggya0327, hawkeyegamegift, heavyspoilers, HERO777, HIT114, HKICE, HMT888, JAPHK, JiForceV, KOOGNUJ0, LEVELMAP0327, mrbay888, MrSneakyy, NARI0327, NATV0327, nemaru, NEWFRONTIER, Nooch2Gud, oddcomet, PLAYONPC2026, ranchannelgift, SCPLAY, screencrush, Sinkiller, SSAMDOL0327, TANKFISH, tesscube, thegoldman, TONBOKIRI, ugeple007, VETERANSGIFT, WANKIL, WIZARDS, yamamidoriirogift, yuniko, YUNSEO0327, yuyu, yuyu31555, YObonus, vinegar2026, sixwong, pudding1223, mizuyuno, Misoshirudayo, niu0716
-This list was reposted in the official channel, but is a historical moderator compilation, not a fresh developer issuance or current validity check. Older candidates are retained without notification; known expired/conflicting codes retain their statuses.
+This list was reposted in the official channel, but is a historical moderator compilation, not a fresh developer issuance or current validity check. Use the 2026-12-25 live test above for the 69-code compilation; historical list does not establish current validity. No old codes are newly announced.
 
 HISTORICAL / EXPIRED GIFT CODES
 Code | evidence | expiry | notes | source
@@ -35,7 +68,7 @@ FGF1stAnniv | developer_attributed | 2026-11-07T23:59:00Z | Historical record | 
 S2SupplyDrop | developer_attributed | 2026-09-30T23:59:00Z | CM post 2026-08-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://imginn.com/p/DcQtuZiDWtP/ | https://discord.com/channels/1275441685031157902/1353763012158160996
 CHEERS100K | developer_attributed | 2026-09-30T23:59:00Z | CM post 2026-09-18. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ngntipkolamrenang.twstalker.com/FoundationGF_EN | https://discord.com/channels/1275441685031157902/1353763012158160996
 GALAXYTHANKU | developer_attributed | 2026-10-25T23:59:00Z | Announced caption spelling. | https://imginn.com/p/DdwGB-qlyKZ/
-GALAXYTHANKS | community_reported | 2026-10-25T23:59:00Z | Reported alternate spelling. | https://www.mrguider.org/codes/foundation-galactic-frontier-codes/
+GALAXYTHANKS | community_reported | 2026-10-25T23:59:00Z | Reported alternate spelling; failed AOTA redemption 2026-12-25. | https://www.mrguider.org/codes/foundation-galactic-frontier-codes/
 FNDBOO26 | developer_attributed | 2026-11-11T23:59:00Z | Historical record | https://www.gdr-online.com/news-gioco.asp?idgioco=18271&pag=2
 CelebrateWithFGF | developer_attributed | 2026-11-30 | CM post 2026-11-10 (UTC date, time unspecified). Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
 FGFAnnivCheers | developer_attributed | 2026-11-30 | CM post 2026-11-06 (UTC date, time unspecified). Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/ | https://discord.com/channels/1275441685031157902/1353763012158160996
@@ -58,7 +91,7 @@ STELLARSTART | developer_attributed | 2025-11-21T23:59:00Z | Official channel po
 FOUNDALLOWEEN25 | developer_attributed | 2025-11-30T23:59:00Z | CM post 2025-10-31. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
 STARGIVING25 | developer_attributed | 2025-12-27T23:59:00Z | Official channel post 2025-11-28. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
 WINTERSTARS | developer_attributed | UNKNOWN | CM post 2025-12-25 prints expiry 2025-01-25 23:59 UTC, before publication; likely typo, actual expiry unknown; historical only. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
-NEWFRONTIER | developer_attributed | 2026-06-26T23:59:00Z | Official channel post 2026-03-27. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
+NEWFRONTIER | developer_attributed | 2026-06-26T23:59:00Z | Official channel post 2026-03-27; failed AOTA redemption 2026-12-25. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. | https://discord.com/channels/1275441685031157902/1353763012158160996
 
 REDEMPTION & ACCURACY
 Official in-game path: Profile icon → Settings → Account tab → Redeem Gift Code → enter and confirm. Use exact capitalization, no extra spaces; follow on-screen status. Availability may vary by account, server, region, platform and eligibility. Do not guarantee redemption. No expiry announced does not mean permanent. Preserve conflicting reports even when the official origin or announced expiry is known. WINTERSTARS and COSMIC2026 announcement copies print expiration dates before publication; do not silently correct these. Retain historical records without notifying players as new. Do not equate GALAXYTHANKU with GALAXYTHANKS or MrSneakyy with MrSneakyyFGF. Check Mail if rewards do not arrive, contact official game support without sharing passwords, login codes or credentials. Do not send players to unverified redemption websites or code generators. Distinguish developer announcements, moderator lists, community reports and account-specific tests. Never invent codes, rewards, release dates or expiry.
