@@ -5,35 +5,35 @@
     {
       "code": "FOUNDATION",
       "status": "conflicting",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": null,
       "expiry_date": null,
-      "source_url": "https://www.pocketgamer.com/foundation-galactic-frontier/codes/",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": "Conflicting community reports; not confirmed active."
+      "note": "Pinned CM list: no expiry date; later community reports conflict. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.pocketgamer.com/foundation-galactic-frontier/codes/"
     },
     {
       "code": "FURTHERFUTURE",
       "status": "conflicting",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": null,
       "expiry_date": null,
-      "source_url": "https://www.pocketgamer.com/foundation-galactic-frontier/codes/",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": "Conflicting community reports; not confirmed active."
+      "note": "Pinned CM list: no expiry date; later community reports conflict. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.pocketgamer.com/foundation-galactic-frontier/codes/"
     },
     {
       "code": "CHAMPIONSPIRIT",
       "status": "conflicting",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": null,
-      "expiry_date": null,
-      "source_url": "https://genzgamecode.com/games/foundation-galactic-frontier/",
-      "checked_at": "2026-12-20",
+      "expiry_date": "2029-02-03",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": "Conflicting community reports; not confirmed active."
+      "note": "Pinned CM list: advertised expiry 3 February 2029; later community reports conflict. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://genzgamecode.com/games/foundation-galactic-frontier/"
     },
     {
       "code": "PLAYONPC2026",
@@ -52,10 +52,10 @@
       "verification": "developer_attributed",
       "expiry_utc": "2026-12-08T23:59:00Z",
       "expiry_date": null,
-      "source_url": "https://murpo.com/news/klara-community-news-862de712c831753d58b0",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-11-26; validity starts 2026-11-25. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://murpo.com/news/klara-community-news-862de712c831753d58b0"
     },
     {
       "code": "FGF1stAnniv",
@@ -74,10 +74,10 @@
       "verification": "developer_attributed",
       "expiry_utc": "2026-09-30T23:59:00Z",
       "expiry_date": null,
-      "checked_at": "2026-12-20",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": "",
-      "source_url": "https://imginn.com/p/DcQtuZiDWtP/"
+      "note": "CM post 2026-08-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://imginn.com/p/DcQtuZiDWtP/",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996"
     },
     {
       "code": "CHEERS100K",
@@ -85,10 +85,10 @@
       "verification": "developer_attributed",
       "expiry_utc": "2026-09-30T23:59:00Z",
       "expiry_date": null,
-      "source_url": "https://ngntipkolamrenang.twstalker.com/FoundationGF_EN",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-09-18. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ngntipkolamrenang.twstalker.com/FoundationGF_EN"
     },
     {
       "code": "GALAXYTHANKU",
@@ -126,35 +126,35 @@
     {
       "code": "CelebrateWithFGF",
       "status": "expired",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": null,
       "expiry_date": "2026-11-30",
-      "source_url": "https://www.mrguider.org/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-11-10 (UTC date, time unspecified). Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "FGFAnnivCheers",
       "status": "expired",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": null,
       "expiry_date": "2026-11-30",
-      "source_url": "https://www.mrguider.org/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-11-06 (UTC date, time unspecified). Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "MOONFESTIVAL26",
       "status": "expired",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": "2026-10-07T23:59:00Z",
       "expiry_date": null,
-      "source_url": "https://www.mrguider.org/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-09-25. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.mrguider.org/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "GALAXYWITHYOU",
@@ -170,24 +170,24 @@
     {
       "code": "CHILDRENSDAY26",
       "status": "expired",
-      "verification": "community_reported",
-      "expiry_utc": null,
-      "expiry_date": "2026-06-26",
-      "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "verification": "developer_attributed",
+      "expiry_utc": "2026-06-26T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-06-01. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "MOTHERDAY26",
       "status": "expired",
-      "verification": "community_reported",
-      "expiry_utc": null,
-      "expiry_date": "2026-06-07",
-      "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "verification": "developer_attributed",
+      "expiry_utc": "2026-06-07T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-05-10. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "HERPOWER",
@@ -203,13 +203,13 @@
     {
       "code": "LUNARFOUNDATION",
       "status": "expired",
-      "verification": "community_reported",
-      "expiry_utc": null,
-      "expiry_date": "2026-03-17",
-      "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "verification": "developer_attributed",
+      "expiry_utc": "2026-03-17T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "Official channel post 2026-02-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "TRADERS100K",
@@ -225,13 +225,13 @@
     {
       "code": "COSMIC2026",
       "status": "expired",
-      "verification": "community_reported",
+      "verification": "developer_attributed",
       "expiry_utc": null,
-      "expiry_date": "2026-02-01",
-      "source_url": "https://ucngame.com/codes/foundation-galactic-frontier-codes/",
-      "checked_at": "2026-12-20",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
       "notify": false,
-      "note": ""
+      "note": "CM post 2026-01-01 prints expiry 2025-02-01 23:59 UTC before publication; community reports 2026-02-01; exact expiry unresolved. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://ucngame.com/codes/foundation-galactic-frontier-codes/"
     },
     {
       "code": "24EGaming",
@@ -543,16 +543,610 @@
     },
     {
       "code": "CHRISTMAS26",
-      "status": "candidate",
-      "verification": "community_reported",
+      "status": "active",
+      "verification": "developer_attributed",
       "expiry_utc": "2027-01-07T23:59:00Z",
       "expiry_date": null,
-      "source_url": "https://www.memuplay.com/blog/foundation-galactic-frontier-codes.html",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
       "checked_at": "2026-12-25",
       "notify": true,
-      "note": "AOTA administrator confirmed successful redemption on Server #1130 on 2026-12-25; reward screenshot supplied. Expiry is community-reported, not official.",
+      "note": "CM post 2026-12-25; AOTA administrator successfully redeemed on Server #1130 on 2026-12-25 (reward screenshot supplied); account-specific. Official-channel copy supplied by AOTA administrator; individual post not independently fetched. Prior source: https://www.memuplay.com/blog/foundation-galactic-frontier-codes.html",
       "verified_on_server": 1130,
       "verified_at": "2026-12-25"
+    },
+    {
+      "code": "SCIFILOVERS",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-06-04T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-05-04. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "PSYCHICEGG",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-06-16T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-04-18. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "TRUEVETERAN",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": null,
+      "expiry_date": "2025-07-31",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "Pinned CM list. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "HAPPYFRIDAY",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2026-02-28T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-04-11. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "HERORIZON",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": null,
+      "expiry_date": "2026-03-08",
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "Pinned CM list. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "ONEMORE",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-10-30T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-08-13; Prismatic Core available after 45 server days; Multidimensional Beacon requires Energy Core level 20 for use. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "SELFCARE",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-10-30T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-09-19. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "STELLARSTART",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-11-21T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "Official channel post 2025-10-22. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "FOUNDALLOWEEN25",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-11-30T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-10-31. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "STARGIVING25",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2025-12-27T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "Official channel post 2025-11-28. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "WINTERSTARS",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2025-12-25 prints expiry 2025-01-25 23:59 UTC, before publication; likely typo, actual expiry unknown; historical only. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "NEWFRONTIER",
+      "status": "expired",
+      "verification": "developer_attributed",
+      "expiry_utc": "2026-06-26T23:59:00Z",
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "Official channel post 2026-03-27. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "NavigationDay26",
+      "status": "candidate",
+      "verification": "developer_attributed",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-12-25",
+      "notify": false,
+      "note": "CM post 2026-08-28; no expiry stated. Current validity unknown. Official-channel copy supplied by AOTA administrator; individual post not independently fetched."
+    },
+    {
+      "code": "520pupupipi",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "888nicemonster",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "ACTMAN",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "alansmart123",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "badstory",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "bahagamecrazy",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "Bitt3rSteel",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "Cartoonz",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "catzilla",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "CHING",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "cinepals",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "CMED",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "drumstick",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "gametheory",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "heavyspoilers",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "HKICE",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "JAPHK",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "mrbay888",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "MrSneakyy",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "nemaru",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "Nooch2Gud",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "oddcomet",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "SCPLAY",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "screencrush",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "Sinkiller",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "TANKFISH",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "tesscube",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "thegoldman",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "VETERANSGIFT",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "WANKIL",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "WIZARDS",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "yamamidoriirogift",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "yuniko",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "yuyu",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "YObonus",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "vinegar2026",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "sixwong",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "pudding1223",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "mizuyuno",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "Misoshirudayo",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
+    },
+    {
+      "code": "niu0716",
+      "status": "candidate",
+      "verification": "community_reported",
+      "expiry_utc": null,
+      "expiry_date": null,
+      "source_url": "https://discord.com/channels/1275441685031157902/1353763012158160996",
+      "checked_at": "2026-06-08",
+      "notify": false,
+      "note": "Historical moderator-compiled list reposted in official channel on 2026-06-08; user-supplied copy. Current validity and expiry unknown."
     }
   ]
 }
