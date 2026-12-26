@@ -221,3 +221,6 @@ https://topgamestrategies.com/guide/foundation-galactic-frontier-troops-army-bui
 
 REPAIR CABIN PRODUCTION AND STORAGE
 DonatMania historical v1.1.233 chart: one Level 30 Repair Cabin produces 2,088 Repair Modules/hour, holds 150,336 modules; 24 hours at uninterrupted base rate = 50,112. Level 20 produces 1,728/hour, storage 124,416. For every listed L1–30 row, storage divided by base hourly output = 72 hours (3 days). A theoretical empty-to-full fill time with no withdrawals, modifiers, restrictions or interruptions; not a guaranteed offline cap or time to repair a fleet. Live research, crew, power and stock may change the result. Source: https://donatmania.com/wiki/foundation-galactic-frontier/ship/remontnyy-otsek (historical stored chart; not live verified for #1130; re-open unavailable during this pass).
+
+MOTHERSHIP POWER LOAD AND BUILDING BREAKTHROUGH — GAMEPLAY NOTES (2026-12-26)
+Captured power-system rule: when load exceeds 100%, resource production is reduced by 10%. Check the live power/production panel before calculating exact net output. Captured level-30 building progression describes five improvement stages per additional level; eligibility and costs depend on the building and current unlocks. This is not a claim that level 30 is the current maximum.
