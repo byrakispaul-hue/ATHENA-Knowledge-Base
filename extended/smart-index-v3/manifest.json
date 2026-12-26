@@ -1,5 +1,5 @@
 {
-  "stale_reviewed_records": 1,
+  "stale_reviewed_records": 2,
   "schema": "athena-smart-index-3",
   "dataset_count": 48,
   "record_count": 1037,
@@ -7,8 +7,8 @@
   "complete_short_summaries": 996,
   "excerpt_summaries": 41,
   "reference_only_records": 0,
-  "reviewed_records": 32,
+  "reviewed_records": 31,
   "ambiguous_aliases": 58,
   "shards": 128,
-  "exact_keys": 5094
+  "exact_keys": 5087
 }
