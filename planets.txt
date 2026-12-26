@@ -2,6 +2,10 @@ ATHENA Knowledge Base v0.2 | Planets and Ports
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+OFFICIAL PORT GUIDE — ADDITIONAL DETAILS (26-12-2026)
+The 21-10-2025 Port Occupation guide specifies that when several guilds declare war on the same port, its battle schedule is determined by the first declaration. Defeating the station garrison is part of occupation; in a contested assault the final Fortress HP hit determines victory. The guide describes five provincial Overlord positions (four quadrants plus the central position), with at most one Overlord per guild per quadrant. This is the ordinary Overlord system, not proof of Season 2 title rules. The Home Port guide states that Trader Commissions refresh in the Home Port's system; a defeated fleet respawns at a random nearby location. Star Ports can be garrisoned, not settled. These historical official details complement the existing mechanics below; verify current #1130 season behavior before applying them.
+Sources: https://www.foundation.game/en/news/official-guide-port-occupation ; https://www.foundation.game/en/news/official-guide-home-port
+
 DOMINION WARZONE STRONGHOLDS — CROSS-REFERENCE (not territorial Port Occupation)
 
 The community guide describes the first player to station a fleet in a Garrison Stronghold as setting its maximum rally capacity. Outside combat, only the Trader Prince or Military Counselor may reassign the Garrison Leader.
