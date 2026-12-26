@@ -2,6 +2,10 @@ ATHENA Knowledge Base v0.2 | Strategy
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+BEGINNER PROGRESSION — OFFICIAL GUIDE AND AOTA PRACTICAL ADVICE (26-12-2026)
+The official 21-10-2025 tips guide describes starting in one of four outer Border Regions (I–IV), progressive system access, and exploration rewards from planets, systems and floating debris. It identifies Food, Water, Metal and Galactic Coin as development resources; Credits can accelerate eligible tasks or purchase items, while AP is used for certain activities. Sacred Tribute rallies are a documented route to Prismatic Cores; check actual reward eligibility. Space and ground Champion skills must be considered separately. Source: https://www.foundation.game/en/news/official-guide-10-tips-you-must-know
+Practical planning advice (not an official rule): choose a concrete progression goal, inspect all its prerequisites and available resources, and spend the minimum necessary to remove the current bottleneck. If another prerequisite still prevents progress, avoid unnecessary acceleration; reserve flexible items for the next eligible requirement. For event-related spending, read the current scoring stage and claim deadline before committing items. Do not guarantee rewards or assume all items share a currency or queue type. Choose activity targets using live AP cost, eligibility and intended rewards; keep guild and server rules in force.
+
 SOCIAL FEATURES AND INTERFACE — QUICK REFERENCE
 
 Friends: developer version 1.1.111 added the ability to add traders as friends and organize friend lists. Maximum friend count and cross-server friendship eligibility are not specified.
