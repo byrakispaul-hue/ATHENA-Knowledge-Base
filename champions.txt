@@ -2,6 +2,36 @@ ATHENA Knowledge Base v0.2 | Champions
 Updated: 2026-12-20
 Game: Foundation: Galactic Frontier
 
+OFFICIAL GAME LORE — CHARACTER ENCYCLOPEDIA (26-12-2026)
+Source: Foundation: Galactic Frontier official Legends character profiles, as supplied in screenshots on 26-12-2026; https://www.foundation.game/en/ (official site, exact profile URL not established). These are fictional story backgrounds, NOT skill tooltips, recruitment information, unlock requirements, energy classifications or current gameplay statistics. All entries are original brief summaries. Names and aliases are for identification only.
+
+Hari Seldon — Psychohistorian
+A mathematician who developed psychohistory, predicted the Galactic Empire would fall within three centuries and foresaw a 30,000-year period of barbarism. He established the Foundation through the Seldon Plan, which continues influencing his followers after his death.
+
+Klara — Navigator
+A robot living under human appearance after the Empire outlawed robots. She remains curious about human nature despite her extensive knowledge and seemingly ageless existence.
+
+Riian Dessos — Space Cowboy
+A roving adventurer associated with Paine, where tales of his troublemaking persist.
+
+Jodie Béart — Agent
+An elite Foundation Security operative whose duties continually interrupt her hoped-for vacation. She remains committed to protecting the Foundation.
+
+Ajita — Athlete
+A former Foundation security guard who thrives on physical challenges. She left to protect traders and seeks opponents who test her abilities.
+
+Cocoon — Unyielding Loyalty
+A former Imperial Guard member exiled after failing her duty. She remains devoted to the Emperor, who gave her a mobility-support device following a spinal injury.
+
+Doug Rockwell — Living Legend
+Former youngest member of the Twelve Owls and the last surviving member in the profile. Experiencing amnesia, he carries his fallen comrades' identification tags and works as a trader guard, hoping to recover memories.
+
+Zora Domini (also listed as Zora Dominii in gameplay references) — Governor
+Rose to govern Helicon with help from Solnada, a businesswoman and close ally. After Solnada was killed by the Ascendancy, Zora became a determined opponent of that faction.
+
+Unknown character (profile marked ???; refers to 'the Mule') — Identity unconfirmed
+The profile describes an unknown entity hostile to humanity and capable of influencing human behavior. Its precise identity, biology and other details are obscured. Do not fill in the redacted passages or infer gameplay attributes.
+
 NUMERICAL SPACE SKILLS — IMPORTANT CONTEXT
 The following community charts provide explicit numeric examples for 16 champions. These are not official current tooltips and are not independently verified on Server #1130. Earlier general descriptions of missing exact official stats do not negate these community-reported values. Report the documented number with that caveat when relevant.
 
